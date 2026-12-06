@@ -1,0 +1,2669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>TAHANAN</title>
+<style>
+
+  @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap');
+
+  :root {
+    --night: #0b111c;
+    --night-2: #0f1626;
+    --panel: #172038;
+    --panel-edge: #2a3752;
+    --capiz: #f1ead9;
+    --capiz-dim: #a9a798;
+    --brass: #c6a15b;
+    --brass-bright: #e6c374;
+    --verdigris: #5c8c82;
+    --ember: #b65c42;
+    --plum: #8a6a9e;
+    --ring1: #3e5c56;
+    --ring2: #5c7458;
+    --ring3: #8a7a4a;
+    --ring4: #b4933f;
+    --ring5: #e6c374;
+  }
+
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--night); color: var(--capiz); font-family: 'Inter', sans-serif; -webkit-font-smoothing: antialiased; }
+  body { background: radial-gradient(ellipse 900px 500px at 50% -10%, #1a2440 0%, transparent 60%), var(--night); min-height: 100vh; }
+  :focus-visible { outline: 2px solid var(--brass-bright); outline-offset: 2px; }
+  ::placeholder { color: #5a6478; }
+
+  .tahanan-module { display: none; }
+  .tahanan-module.active { display: block; }
+
+  /* ---------- Shell nav ---------- */
+  .shell-nav {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(11, 17, 28, 0.92);
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid var(--panel-edge);
+  }
+  .shell-nav-inner {
+    max-width: 1180px; margin: 0 auto; padding: 14px 24px;
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+  }
+  .shell-brand {
+    font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 600; font-size: 1.25rem; color: var(--capiz);
+    letter-spacing: 0.02em;
+  }
+  .shell-brand .dot { color: var(--brass); font-style: normal; margin: 0 8px; }
+  .shell-tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+  .shell-tab {
+    font-family: 'IBM Plex Mono', monospace; font-size: 10.5px; letter-spacing: 0.05em; text-transform: uppercase;
+    padding: 7px 14px; border-radius: 999px; border: 1px solid var(--panel-edge); background: transparent; color: var(--capiz-dim); cursor: pointer;
+    transition: all 0.2s;
+  }
+  .shell-tab.active { background: var(--brass); border-color: var(--brass); color: var(--night); }
+  .shell-tab:not(.active):hover { border-color: var(--brass); color: var(--capiz); }
+
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+  @media (max-width: 640px) {
+    .shell-nav-inner { flex-direction: column; align-items: flex-start; }
+    .shell-tabs { width: 100%; }
+    .shell-tab { flex: 1; text-align: center; padding: 8px 6px; }
+  }
+#mod-genii .wrap {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 40px 24px 80px;
+  }
+#mod-genii .hero {
+    position: relative;
+    padding: 56px 24px 40px;
+    border-radius: 16px;
+    overflow: hidden;
+    text-align: center;
+    background: linear-gradient(180deg, #131c33 0%, #0d1526 100%);
+    border: 1px solid var(--panel-edge);
+    margin-bottom: 8px;
+  }
+#mod-genii .starfield {
+    position: absolute;
+    inset: 0;
+    background-image:
+      radial-gradient(1.5px 1.5px at 12% 22%, rgba(241,234,217,0.55), transparent),
+      radial-gradient(1.5px 1.5px at 82% 15%, rgba(241,234,217,0.4), transparent),
+      radial-gradient(1px 1px at 32% 68%, rgba(241,234,217,0.5), transparent),
+      radial-gradient(1.5px 1.5px at 68% 78%, rgba(241,234,217,0.35), transparent),
+      radial-gradient(1px 1px at 91% 55%, rgba(241,234,217,0.5), transparent),
+      radial-gradient(1px 1px at 6% 82%, rgba(241,234,217,0.4), transparent);
+    opacity: 0.9;
+    pointer-events: none;
+  }
+#mod-genii .hero svg.constellation {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0.35;
+  }
+#mod-genii .hero-content { position: relative; z-index: 1; }
+#mod-genii .eyebrow {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--brass);
+    margin: 0 0 14px;
+  }
+#mod-genii h1.title {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-style: italic;
+    font-size: clamp(2.2rem, 5vw, 3.4rem);
+    margin: 0 0 14px;
+    color: var(--capiz);
+    letter-spacing: 0.01em;
+  }
+#mod-genii .sub {
+    max-width: 560px;
+    margin: 0 auto 22px;
+    color: var(--capiz-dim);
+    font-size: 15px;
+    line-height: 1.6;
+  }
+#mod-genii .privacy-vow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11.5px;
+    letter-spacing: 0.05em;
+    color: var(--night);
+    background: var(--brass-bright);
+    border-radius: 999px;
+    padding: 8px 16px;
+  }
+#mod-genii .toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 28px 4px 18px;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+#mod-genii .toolbar h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: 1.4rem;
+    margin: 0;
+    color: var(--capiz);
+  }
+#mod-genii .toolbar .meta {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px;
+    color: var(--capiz-dim);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+#mod-genii #save-dot {
+    width: 6px; height: 6px; border-radius: 50%;
+    background: var(--verdigris);
+    transition: background 0.3s, box-shadow 0.3s;
+  }
+#mod-genii #save-dot.pulse {
+    background: var(--brass-bright);
+    box-shadow: 0 0 8px 1px var(--brass-bright);
+  }
+#mod-genii .reset-btn {
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    color: var(--capiz-dim);
+    background: transparent;
+    border: 1px solid var(--panel-edge);
+    border-radius: 7px;
+    padding: 7px 12px;
+    cursor: pointer;
+    transition: border-color 0.2s, color 0.2s;
+  }
+#mod-genii .reset-btn:hover { border-color: var(--ember); color: var(--ember); }
+#mod-genii .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+    gap: 18px;
+  }
+#mod-genii .genii-card {
+    position: relative;
+    background: var(--panel);
+    border: 1px solid var(--panel-edge);
+    border-top: 2px solid var(--brass);
+    border-radius: 12px;
+    padding: 20px 20px 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    background-image: linear-gradient(135deg, rgba(230,195,116,0.05) 0%, transparent 35%, rgba(92,140,130,0.05) 100%);
+  }
+#mod-genii .chamber-tag {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 10.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--brass);
+  }
+#mod-genii .codename-row {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+  }
+#mod-genii input.codename-input {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: 1.7rem;
+    color: var(--capiz);
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid var(--panel-edge);
+    padding: 2px 0 6px;
+    width: 100%;
+    letter-spacing: 0.02em;
+  }
+#mod-genii input.codename-input:focus { border-bottom-color: var(--brass); }
+#mod-genii .default-function {
+    font-style: italic;
+    color: var(--capiz-dim);
+    font-size: 12.5px;
+    margin-top: -8px;
+  }
+#mod-genii .ring-block {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 10px 4px;
+  }
+#mod-genii .ring-dial-svg { flex-shrink: 0; cursor: pointer; }
+#mod-genii .ring-dial-svg circle { transition: opacity 0.25s ease, filter 0.25s ease; }
+#mod-genii .ring-info { display: flex; flex-direction: column; gap: 6px; }
+#mod-genii .ring-label {
+    font-size: 13px;
+    color: var(--capiz);
+  }
+#mod-genii .ring-label .term {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    color: var(--brass-bright);
+    font-size: 15px;
+  }
+#mod-genii .ring-chips { display: flex; gap: 5px; }
+#mod-genii .ring-chip {
+    width: 22px; height: 22px;
+    border-radius: 50%;
+    border: 1px solid var(--panel-edge);
+    background: transparent;
+    color: var(--capiz-dim);
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 10.5px;
+    cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+    transition: all 0.2s;
+  }
+#mod-genii .ring-chip[aria-pressed="true"] {
+    background: var(--brass);
+    border-color: var(--brass);
+    color: var(--night);
+  }
+#mod-genii .ring-chip:hover { border-color: var(--brass); }
+#mod-genii label.field-label {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--capiz-dim);
+    display: block;
+    margin-bottom: 5px;
+  }
+#mod-genii input.text-input,
+  #mod-genii textarea.text-input {
+    width: 100%;
+    background: rgba(10, 16, 28, 0.4);
+    border: 1px solid var(--panel-edge);
+    border-radius: 7px;
+    color: var(--capiz);
+    font-family: 'Inter', sans-serif;
+    font-size: 13.5px;
+    padding: 9px 11px;
+    resize: vertical;
+  }
+#mod-genii input.text-input:focus,
+  #mod-genii textarea.text-input:focus {
+    border-color: var(--brass);
+  }
+#mod-genii textarea.text-input { min-height: 56px; line-height: 1.5; }
+#mod-genii .legend {
+    margin-top: 40px;
+    padding: 20px 22px;
+    border: 1px solid var(--panel-edge);
+    border-radius: 12px;
+    background: var(--night-2);
+  }
+#mod-genii .legend h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-weight: 600;
+    font-size: 1.15rem;
+    margin: 0 0 14px;
+    color: var(--capiz);
+  }
+#mod-genii .legend-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+  }
+#mod-genii .legend-item { display: flex; align-items: center; gap: 9px; }
+#mod-genii .legend-dot { width: 12px; height: 12px; border-radius: 50%; }
+#mod-genii .legend-text { font-size: 12.5px; color: var(--capiz-dim); }
+#mod-genii .legend-text .term { color: var(--capiz); font-weight: 500; }
+#mod-genii .footnote {
+    margin-top: 18px;
+    font-size: 11.5px;
+    color: #5a6478;
+    line-height: 1.6;
+    max-width: 760px;
+  }
+@media (prefers-reduced-motion: reduce) {
+
+}
+@media (max-width: 520px) {
+#mod-genii .wrap { padding: 24px 14px 60px; }
+#mod-genii .hero { padding: 40px 16px 30px; }
+#mod-genii .ring-block { flex-direction: column; align-items: flex-start; }
+}
+#mod-walk .wrap { max-width: 760px; margin: 0 auto; padding: 40px 24px 80px; }
+#mod-walk .hero {
+    text-align: center;
+    padding: 40px 20px 30px;
+    border-radius: 16px;
+    border: 1px solid var(--panel-edge);
+    background: linear-gradient(180deg, #131c33 0%, #0d1526 100%);
+    margin-bottom: 30px;
+  }
+#mod-walk .eyebrow {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase;
+    color: var(--brass); margin: 0 0 12px;
+  }
+#mod-walk h1.title {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600; font-style: italic;
+    font-size: clamp(2rem, 5vw, 3rem);
+    margin: 0 0 12px; color: var(--capiz);
+  }
+#mod-walk .sub { max-width: 500px; margin: 0 auto; color: var(--capiz-dim); font-size: 14.5px; line-height: 1.65; }
+#mod-walk details.ethos {
+    margin-top: 18px; text-align: left; font-size: 12.5px; color: var(--capiz-dim);
+    max-width: 460px; margin-left: auto; margin-right: auto;
+  }
+#mod-walk details.ethos summary {
+    cursor: pointer; color: var(--brass); font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px; letter-spacing: 0.05em; text-transform: uppercase;
+  }
+#mod-walk details.ethos p { line-height: 1.6; margin: 10px 0 0; }
+#mod-walk .stairs-wrap { display: flex; justify-content: center; margin-bottom: 8px; }
+#mod-walk .stairs {
+    display: flex; align-items: flex-end; gap: 6px; padding: 0 4px 14px;
+    border-bottom: 1px solid var(--panel-edge);
+  }
+#mod-walk .stair-btn {
+    width: 34px;
+    border: 1px solid var(--panel-edge);
+    border-bottom: none;
+    border-radius: 5px 5px 0 0;
+    background: var(--panel);
+    color: var(--capiz-dim);
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 10px;
+    cursor: pointer;
+    display: flex; align-items: flex-start; justify-content: center; padding-top: 6px;
+    transition: background 0.25s, color 0.25s, box-shadow 0.25s;
+  }
+#mod-walk .stair-btn.filled { background: #2a3752; color: var(--capiz); }
+#mod-walk .stair-btn.active { background: var(--brass); color: var(--night); box-shadow: 0 0 14px 0 rgba(230,195,116,0.45); }
+#mod-walk .mirror-btn {
+    width: 40px; height: 40px; border-radius: 50%;
+    border: 1px solid var(--panel-edge);
+    background: var(--panel);
+    color: var(--capiz-dim);
+    font-size: 15px;
+    cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+    margin-left: 10px; margin-bottom: -1px;
+    transition: all 0.25s;
+  }
+#mod-walk .mirror-btn.active { background: var(--verdigris); color: var(--night); box-shadow: 0 0 14px 0 rgba(92,140,130,0.5); border-color: var(--verdigris); }
+#mod-walk .stair-caption { text-align: center; font-size: 11px; color: var(--capiz-dim); margin: 10px 0 30px; font-family: 'IBM Plex Mono', monospace; letter-spacing: 0.04em; }
+#mod-walk .panel {
+    background: var(--panel);
+    border: 1px solid var(--panel-edge);
+    border-top: 2px solid var(--brass);
+    border-radius: 12px;
+    padding: 28px 26px 26px;
+  }
+#mod-walk .panel.mirror-panel { border-top-color: var(--verdigris); }
+#mod-walk .step-tag { font-family: 'IBM Plex Mono', monospace; font-size: 10.5px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--brass); margin-bottom: 6px; }
+#mod-walk .panel.mirror-panel .step-tag { color: var(--verdigris); }
+#mod-walk h2.step-term {
+    font-family: 'Cormorant Garamond', serif; font-weight: 600; font-style: italic;
+    font-size: 2rem; margin: 0 0 14px; color: var(--capiz);
+  }
+#mod-walk p.step-prompt { color: var(--capiz-dim); font-size: 14.5px; line-height: 1.65; margin: 0 0 22px; }
+#mod-walk label.field-label {
+    font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase;
+    color: var(--capiz-dim); display: block; margin-bottom: 6px;
+  }
+#mod-walk input.text-input,
+  #mod-walk textarea.text-input {
+    width: 100%; background: rgba(10,16,28,0.4); border: 1px solid var(--panel-edge); border-radius: 7px;
+    color: var(--capiz); font-family: 'Inter', sans-serif; font-size: 14px; padding: 10px 12px; margin-bottom: 18px;
+  }
+#mod-walk textarea.text-input { min-height: 90px; line-height: 1.55; resize: vertical; }
+#mod-walk input.text-input:focus,
+  #mod-walk textarea.text-input:focus { border-color: var(--brass); }
+#mod-walk blockquote.bruno-quote {
+    margin: 0 0 20px; padding: 14px 16px; border-left: 2px solid var(--verdigris);
+    font-style: italic; font-size: 13.5px; color: var(--capiz-dim); line-height: 1.6; background: rgba(92,140,130,0.06);
+  }
+#mod-walk blockquote.bruno-quote cite { display: block; margin-top: 8px; font-style: normal; font-size: 11px; color: #5a6478; }
+#mod-walk .horizon-note {
+    font-size: 12px; color: #5a6478; line-height: 1.65; margin: 0 0 22px;
+    border-top: 1px solid var(--panel-edge); padding-top: 16px;
+  }
+#mod-walk .nav-row { display: flex; justify-content: space-between; align-items: center; margin-top: 6px; }
+#mod-walk .nav-btn {
+    font-family: 'Inter', sans-serif; font-size: 13px; padding: 9px 18px; border-radius: 8px; cursor: pointer;
+    border: 1px solid var(--panel-edge); background: transparent; color: var(--capiz-dim);
+  }
+#mod-walk .nav-btn.primary { background: var(--brass); border-color: var(--brass); color: var(--night); font-weight: 500; }
+#mod-walk .nav-btn.primary.mirror { background: var(--verdigris); border-color: var(--verdigris); }
+#mod-walk .nav-btn:disabled { opacity: 0.35; cursor: default; }
+#mod-walk .nav-btn:not(:disabled):hover { border-color: var(--brass); color: var(--capiz); }
+#mod-walk .toolbar-bottom { text-align: center; margin-top: 26px; }
+#mod-walk .reset-btn {
+    font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: var(--capiz-dim); background: transparent;
+    border: none; cursor: pointer; text-decoration: underline; text-underline-offset: 3px;
+  }
+#mod-walk .reset-btn:hover { color: var(--ember); }
+#mod-walk #save-note { text-align: center; font-family: 'IBM Plex Mono', monospace; font-size: 10.5px; color: #5a6478; margin-top: 10px; }
+@media (prefers-reduced-motion: reduce) {
+
+}
+@media (max-width: 480px) {
+#mod-walk .stair-btn { width: 24px; }
+#mod-walk .panel { padding: 22px 18px; }
+}
+#mod-chain .wrap { max-width: 1100px; margin: 0 auto; padding: 40px 24px 80px; }
+#mod-chain .hero { text-align: center; padding: 40px 20px 28px; border-radius: 16px; border: 1px solid var(--panel-edge);
+    background: linear-gradient(180deg, #131c33 0%, #0d1526 100%); margin-bottom: 26px; }
+#mod-chain .eyebrow { font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--brass); margin: 0 0 12px; }
+#mod-chain h1.title { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-style: italic; font-size: clamp(2rem, 5vw, 3rem); margin: 0 0 12px; color: var(--capiz); }
+#mod-chain .sub { max-width: 560px; margin: 0 auto; color: var(--capiz-dim); font-size: 14.5px; line-height: 1.65; }
+#mod-chain details.info { margin-top: 18px; text-align: left; font-size: 12.5px; color: var(--capiz-dim); max-width: 520px; margin-left: auto; margin-right: auto; }
+#mod-chain details.info summary { cursor: pointer; color: var(--brass); font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.05em; text-transform: uppercase; }
+#mod-chain details.info p { line-height: 1.6; margin: 10px 0 0; }
+#mod-chain details.info ul { margin: 10px 0 0; padding-left: 18px; line-height: 1.6; }
+#mod-chain .mode-toggle { display: flex; justify-content: center; gap: 8px; margin-bottom: 10px; }
+#mod-chain .mode-btn { font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase;
+    padding: 7px 20px; border-radius: 999px; border: 1px solid var(--panel-edge); background: transparent; color: var(--capiz-dim); cursor: pointer; transition: all 0.2s; }
+#mod-chain .mode-btn.active { background: var(--brass); border-color: var(--brass); color: var(--night); }
+#mod-chain .mode-btn:not(.active):hover { border-color: var(--brass); color: var(--capiz); }
+#mod-chain .mode-desc { text-align: center; font-size: 12px; color: var(--capiz-dim); margin: 0 0 22px; }
+#mod-chain .layout { display: grid; grid-template-columns: 1fr 320px; gap: 22px; align-items: start; }
+@media (max-width: 860px) {
+#mod-chain .layout { grid-template-columns: 1fr; }
+}
+#mod-chain .graph-card,
+  #mod-chain .side-card { background: var(--panel); border: 1px solid var(--panel-edge); border-top: 2px solid var(--brass); border-radius: 12px; padding: 18px; }
+#mod-chain .graph-card { display: flex; flex-direction: column; align-items: center; }
+#mod-chain svg#chain-svg { width: 100%; height: auto; max-width: 640px; }
+#mod-chain .node-dot { fill: var(--capiz); stroke: var(--brass); stroke-width: 1.5; cursor: pointer; transition: r 0.2s, fill 0.2s; }
+#mod-chain .node-dot.dim { opacity: 0.35; }
+#mod-chain .node-dot.active { fill: var(--brass-bright); }
+#mod-chain .node-label { fill: var(--capiz-dim); font-family: 'Inter', sans-serif; font-size: 11px; pointer-events: none; transition: opacity 0.2s; }
+#mod-chain svg.grammar-mode .node-label { font-size: 8.6px; }
+#mod-chain svg.grammar-mode .node-dot { r: 4.5; }
+#mod-chain .node-label.dim { opacity: 0.3; }
+#mod-chain .link-line { cursor: pointer; transition: opacity 0.2s, stroke-width 0.2s; fill: none; }
+#mod-chain .link-line.dim { opacity: 0.12; }
+#mod-chain .link-line.selected { stroke-width: 3.4 !important; }
+#mod-chain .legend-row { display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; margin-top: 14px; }
+#mod-chain .legend-item { display: flex; align-items: center; gap: 7px; font-size: 11.5px; color: var(--capiz-dim); }
+#mod-chain .legend-swatch { width: 22px; height: 0; border-top-width: 2.4px; border-top-style: solid; }
+#mod-chain .side-card h3 { font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 600; font-size: 1.2rem; margin: 0 0 14px; color: var(--capiz); }
+#mod-chain .link-detail { font-size: 13px; line-height: 1.6; margin-bottom: 18px; }
+#mod-chain .link-detail .resonance { font-family: 'Cormorant Garamond', serif; font-style: italic; color: var(--brass-bright); font-size: 16px; }
+#mod-chain .link-detail .from-to { color: var(--capiz-dim); font-size: 12px; }
+#mod-chain .type-badge { display: inline-block; padding: 2px 9px; border-radius: 999px; font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.05em; margin-top: 6px; }
+#mod-chain .type-badge.fixed { background: rgba(198,161,91,0.18); color: var(--brass-bright); }
+#mod-chain .type-badge.reversed { background: rgba(92,140,130,0.18); color: var(--verdigris); }
+#mod-chain .type-badge.fluid { background: rgba(182,92,66,0.18); color: var(--ember); }
+#mod-chain .delete-link-btn { margin-top: 10px; font-size: 11.5px; color: var(--capiz-dim); background: transparent; border: 1px solid var(--panel-edge); border-radius: 6px; padding: 5px 10px; cursor: pointer; }
+#mod-chain .delete-link-btn:hover { border-color: var(--ember); color: var(--ember); }
+#mod-chain .empty-hint { font-size: 12.5px; color: #5a6478; line-height: 1.6; }
+#mod-chain hr.divider { border: none; border-top: 1px solid var(--panel-edge); margin: 18px 0; }
+#mod-chain form#add-form label.field-label { font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.07em; text-transform: uppercase; color: var(--capiz-dim); display: block; margin: 12px 0 5px; }
+#mod-chain form#add-form select,
+  #mod-chain form#add-form input.text-input {
+    width: 100%; background: rgba(10,16,28,0.4); border: 1px solid var(--panel-edge); border-radius: 7px;
+    color: var(--capiz); font-family: 'Inter', sans-serif; font-size: 13px; padding: 8px 10px;
+  }
+#mod-chain form#add-form select:focus,
+  #mod-chain form#add-form input.text-input:focus { border-color: var(--brass); }
+#mod-chain .type-radios { display: flex; flex-direction: column; gap: 8px; margin-top: 6px; }
+#mod-chain .type-radio { display: flex; align-items: flex-start; gap: 8px; font-size: 12px; color: var(--capiz-dim); cursor: pointer; }
+#mod-chain .type-radio input { margin-top: 3px; }
+#mod-chain .type-radio .type-name { color: var(--capiz); font-weight: 500; }
+#mod-chain .type-radio .type-gloss { display: block; font-size: 11px; color: #7c8499; }
+#mod-chain .add-btn {
+    width: 100%; margin-top: 16px; padding: 10px; border-radius: 8px; border: 1px solid var(--brass);
+    background: var(--brass); color: var(--night); font-family: 'Inter', sans-serif; font-weight: 500; font-size: 13px; cursor: pointer;
+  }
+#mod-chain .add-btn:hover { background: var(--brass-bright); border-color: var(--brass-bright); }
+#mod-chain #save-note { text-align: center; font-family: 'IBM Plex Mono', monospace; font-size: 10.5px; color: #5a6478; margin-top: 18px; }
+@media (prefers-reduced-motion: reduce) {
+
+}
+#mod-pegs .wrap { max-width: 1180px; margin: 0 auto; padding: 40px 24px 80px; }
+#mod-pegs .hero { text-align: center; padding: 40px 20px 30px; border-radius: 16px; border: 1px solid var(--panel-edge);
+    background: linear-gradient(180deg, #131c33 0%, #0d1526 100%); margin-bottom: 26px; }
+#mod-pegs .eyebrow { font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--brass); margin: 0 0 12px; }
+#mod-pegs h1.title { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-style: italic; font-size: clamp(2rem, 5vw, 3rem); margin: 0 0 12px; color: var(--capiz); }
+#mod-pegs .sub { max-width: 580px; margin: 0 auto; color: var(--capiz-dim); font-size: 14.5px; line-height: 1.65; }
+#mod-pegs .controls { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px; margin: 26px 0 22px; }
+#mod-pegs .filter-btn {
+    font-family: 'IBM Plex Mono', monospace; font-size: 10.5px; letter-spacing: 0.05em; text-transform: uppercase;
+    padding: 7px 14px; border-radius: 999px; border: 1px solid var(--panel-edge); background: transparent; color: var(--capiz-dim); cursor: pointer;
+  }
+#mod-pegs .filter-btn.active { color: var(--night); }
+#mod-pegs .filter-btn[data-filter="all"].active { background: var(--capiz); border-color: var(--capiz); }
+#mod-pegs .filter-btn[data-filter="singular"].active { background: var(--brass); border-color: var(--brass); }
+#mod-pegs .filter-btn[data-filter="plural"].active { background: var(--verdigris); border-color: var(--verdigris); }
+#mod-pegs .filter-btn[data-filter="context"].active { background: var(--plum); border-color: var(--plum); }
+#mod-pegs .filter-btn[data-filter="ignore"].active { background: var(--ember); border-color: var(--ember); }
+#mod-pegs .quiz-toggle {
+    font-family: 'Inter', sans-serif; font-size: 12px; color: var(--capiz-dim);
+    display: flex; align-items: center; gap: 7px; margin-left: 10px; cursor: pointer; user-select: none;
+  }
+#mod-pegs .quiz-toggle input { accent-color: var(--brass); }
+#mod-pegs .progress-note { text-align: center; font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: var(--capiz-dim); margin-bottom: 22px; }
+#mod-pegs .progress-note strong { color: var(--brass-bright); }
+#mod-pegs .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 14px; }
+#mod-pegs .pegs-card {
+    background: var(--panel); border: 1px solid var(--panel-edge); border-radius: 12px; padding: 16px 16px 14px;
+    display: flex; flex-direction: column; gap: 8px; transition: opacity 0.2s, border-color 0.2s;
+  }
+#mod-pegs .pegs-card.known { border-color: var(--verdigris); }
+#mod-pegs .pegs-card.filtered-out { display: none; }
+#mod-pegs .card-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+#mod-pegs .num-peg { display: flex; align-items: baseline; gap: 8px; }
+#mod-pegs .num { font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: var(--brass); min-width: 20px; }
+#mod-pegs .peg-word { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-style: italic; font-size: 1.35rem; color: var(--capiz); }
+#mod-pegs .know-check { width: 18px; height: 18px; border-radius: 5px; border: 1px solid var(--panel-edge); background: transparent; cursor: pointer; flex-shrink: 0; }
+#mod-pegs .know-check.checked { background: var(--verdigris); border-color: var(--verdigris); }
+#mod-pegs .banner-chip { display: inline-block; align-self: flex-start; font-family: 'IBM Plex Mono', monospace; font-size: 9px; letter-spacing: 0.05em; text-transform: uppercase;
+    padding: 2px 8px; border-radius: 999px; }
+#mod-pegs .banner-chip.singular { background: rgba(198,161,91,0.18); color: var(--brass-bright); }
+#mod-pegs .banner-chip.plural { background: rgba(92,140,130,0.18); color: var(--verdigris); }
+#mod-pegs .banner-chip.context { background: rgba(138,106,158,0.2); color: #b79bc9; }
+#mod-pegs .banner-chip.ignore { background: rgba(182,92,66,0.18); color: var(--ember); }
+#mod-pegs .rule-name { font-size: 12.5px; font-weight: 500; color: var(--capiz-dim); }
+#mod-pegs .scene { font-size: 12.5px; line-height: 1.55; color: var(--capiz-dim); font-style: italic; }
+#mod-pegs .quiz-mode .rule-name,
+  #mod-pegs .quiz-mode .scene,
+  #mod-pegs .quiz-mode .banner-chip { display: none; }
+#mod-pegs .quiz-mode .pegs-card { min-height: 76px; justify-content: center; }
+#mod-pegs #save-note { text-align: center; font-family: 'IBM Plex Mono', monospace; font-size: 10.5px; color: #5a6478; margin-top: 30px; }
+@media (prefers-reduced-motion: reduce) {
+
+}
+#mod-palace .wrap { max-width: 1180px; margin: 0 auto; padding: 40px 24px 80px; }
+#mod-palace .hero { text-align: center; padding: 40px 20px 30px; border-radius: 16px; border: 1px solid var(--panel-edge);
+  background: linear-gradient(180deg, #131c33 0%, #0d1526 100%); margin-bottom: 26px; }
+#mod-palace .eyebrow { font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--brass); margin: 0 0 12px; }
+#mod-palace h1.title { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-style: italic; font-size: clamp(2rem, 5vw, 3rem); margin: 0 0 12px; color: var(--capiz); }
+#mod-palace .sub { max-width: 620px; margin: 0 auto; color: var(--capiz-dim); font-size: 14.5px; line-height: 1.65; }
+#mod-palace .field-label { font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--capiz-dim); display: block; margin: 0 0 5px; }
+#mod-palace .text-input,
+  #mod-palace .sel { width: 100%; background: rgba(10,16,28,0.4); border: 1px solid var(--panel-edge); border-radius: 7px; color: var(--capiz);
+  font-family: 'Inter', sans-serif; font-size: 13.5px; padding: 9px 11px; }
+#mod-palace textarea.text-input { resize: vertical; min-height: 56px; line-height: 1.5; }
+#mod-palace .text-input:focus,
+  #mod-palace .sel:focus { border-color: var(--brass); }
+#mod-palace .btn { font-family: 'Inter', sans-serif; font-size: 12.5px; padding: 8px 14px; border-radius: 8px; cursor: pointer; border: 1px solid var(--panel-edge); background: transparent; color: var(--capiz-dim); }
+#mod-palace .btn:hover { border-color: var(--brass); color: var(--capiz); }
+#mod-palace .btn.primary { background: var(--brass); border-color: var(--brass); color: var(--night); font-weight: 500; }
+#mod-palace .btn.primary:hover { background: var(--brass-bright); border-color: var(--brass-bright); color: var(--night); }
+#mod-palace .btn:disabled { opacity: 0.4; cursor: default; }
+#mod-palace .save-note { text-align: center; font-family: 'IBM Plex Mono', monospace; font-size: 10.5px; color: #5a6478; margin-top: 26px; }
+@media (prefers-reduced-motion: reduce) {
+#mod-palace * { transition: none !important; }
+}
+#mod-palace .pal-layout { display: grid; grid-template-columns: 250px 1fr; gap: 22px; align-items: start; }
+#mod-palace .pal-list { display: flex; flex-direction: column; gap: 8px; position: sticky; top: 84px; }
+#mod-palace .pal-loc { text-align: left; background: var(--panel); border: 1px solid var(--panel-edge); border-radius: 10px; padding: 10px 12px; color: var(--capiz); cursor: pointer; font-family: 'Inter', sans-serif; }
+#mod-palace .pal-loc:hover { border-color: var(--brass); }
+#mod-palace .pal-loc.active { border-color: var(--brass); box-shadow: inset 0 0 0 1px var(--brass); }
+#mod-palace .pal-loc .name { font-weight: 500; font-size: 13.5px; }
+#mod-palace .pal-loc .meta { font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: var(--capiz-dim); margin-top: 3px; display: flex; justify-content: space-between; gap: 8px; }
+#mod-palace .pal-bar { height: 3px; background: var(--panel-edge); border-radius: 2px; margin-top: 7px; overflow: hidden; }
+#mod-palace .pal-bar > span { display: block; height: 100%; background: var(--brass); }
+#mod-palace .pal-editor { background: var(--panel); border: 1px solid var(--panel-edge); border-top: 2px solid var(--brass); border-radius: 12px; padding: 22px; }
+#mod-palace .pal-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 14px; flex-wrap: wrap; margin-bottom: 16px; }
+#mod-palace .pal-head h2 { font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 600; font-size: 2rem; margin: 0; color: var(--capiz); }
+#mod-palace .pal-head .pal-count { font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: var(--capiz-dim); margin-top: 4px; }
+#mod-palace .pal-steps { display: flex; align-items: flex-end; gap: 4px; height: 38px; }
+#mod-palace .pal-steps span { width: 18px; background: var(--panel-edge); border-radius: 3px 3px 0 0; }
+#mod-palace .pal-steps span.on { background: var(--brass); }
+#mod-palace .pal-grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 12px; }
+#mod-palace .pal-block { margin-bottom: 12px; }
+#mod-palace .pal-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+#mod-palace .pal-chip { font-family: 'IBM Plex Mono', monospace; font-size: 11px; padding: 4px 10px; border-radius: 999px; border: 1px solid var(--panel-edge); background: transparent; color: var(--brass-bright); cursor: pointer; }
+#mod-palace .pal-chip:hover { border-color: var(--brass); }
+#mod-palace .pal-chip-hint { font-size: 11px; color: #5a6478; margin-top: 6px; }
+#mod-palace .pal-actions { display: flex; gap: 8px; flex-wrap: wrap; margin: 14px 0 18px; }
+#mod-palace .pal-stations { display: flex; flex-direction: column; gap: 12px; }
+#mod-palace .pal-station { border: 1px solid var(--panel-edge); border-radius: 10px; padding: 14px; background: rgba(10,16,28,0.35); }
+#mod-palace .pal-station.filled { border-left: 3px solid var(--brass); }
+#mod-palace .pal-st-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; }
+#mod-palace .pal-st-stair { font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 600; font-size: 1.15rem; color: var(--capiz); }
+#mod-palace .pal-st-slot { font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.05em; text-transform: uppercase; color: var(--brass); }
+#mod-palace .pal-st-foot { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-top: 4px; }
+#mod-palace .pal-st-water { font-size: 11.5px; color: #7c8499; font-style: italic; }
+#mod-palace .pal-mini { font-size: 11.5px; padding: 5px 10px; border-radius: 7px; border: 1px solid var(--panel-edge); background: transparent; color: var(--capiz-dim); cursor: pointer; }
+#mod-palace .pal-mini:hover { border-color: var(--verdigris); color: var(--verdigris); }
+#mod-palace .pal-sync { margin-top: 22px; border: 1px solid var(--panel-edge); border-radius: 12px; padding: 14px 18px; background: var(--night-2); }
+#mod-palace .pal-sync summary { cursor: pointer; color: var(--brass); font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.05em; text-transform: uppercase; }
+#mod-palace .pal-sync-help { font-size: 12.5px; color: var(--capiz-dim); line-height: 1.6; margin: 12px 0; }
+#mod-palace .pal-sync-row { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; align-items: center; }
+#mod-palace .pal-sync-row .sel { width: auto; }
+#mod-palace .pal-sync-text { min-height: 120px; font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; white-space: pre; }
+#mod-palace .pal-sync-msg { font-size: 12px; color: var(--verdigris); min-height: 18px; margin: 8px 0 0; }
+@media (max-width: 820px) {
+#mod-palace .pal-layout { grid-template-columns: 1fr; }
+#mod-palace .pal-list { position: static; flex-direction: row; flex-wrap: wrap; }
+#mod-palace .pal-loc { flex: 1 1 140px; }
+#mod-palace .pal-grid2 { grid-template-columns: 1fr; }
+}
+#mod-wheels .wrap { max-width: 1180px; margin: 0 auto; padding: 40px 24px 80px; }
+#mod-wheels .hero { text-align: center; padding: 40px 20px 30px; border-radius: 16px; border: 1px solid var(--panel-edge);
+  background: linear-gradient(180deg, #131c33 0%, #0d1526 100%); margin-bottom: 26px; }
+#mod-wheels .eyebrow { font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--brass); margin: 0 0 12px; }
+#mod-wheels h1.title { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-style: italic; font-size: clamp(2rem, 5vw, 3rem); margin: 0 0 12px; color: var(--capiz); }
+#mod-wheels .sub { max-width: 620px; margin: 0 auto; color: var(--capiz-dim); font-size: 14.5px; line-height: 1.65; }
+#mod-wheels .field-label { font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--capiz-dim); display: block; margin: 0 0 5px; }
+#mod-wheels .text-input,
+  #mod-wheels .sel { width: 100%; background: rgba(10,16,28,0.4); border: 1px solid var(--panel-edge); border-radius: 7px; color: var(--capiz);
+  font-family: 'Inter', sans-serif; font-size: 13.5px; padding: 9px 11px; }
+#mod-wheels textarea.text-input { resize: vertical; min-height: 56px; line-height: 1.5; }
+#mod-wheels .text-input:focus,
+  #mod-wheels .sel:focus { border-color: var(--brass); }
+#mod-wheels .btn { font-family: 'Inter', sans-serif; font-size: 12.5px; padding: 8px 14px; border-radius: 8px; cursor: pointer; border: 1px solid var(--panel-edge); background: transparent; color: var(--capiz-dim); }
+#mod-wheels .btn:hover { border-color: var(--brass); color: var(--capiz); }
+#mod-wheels .btn.primary { background: var(--brass); border-color: var(--brass); color: var(--night); font-weight: 500; }
+#mod-wheels .btn.primary:hover { background: var(--brass-bright); border-color: var(--brass-bright); color: var(--night); }
+#mod-wheels .btn:disabled { opacity: 0.4; cursor: default; }
+#mod-wheels .save-note { text-align: center; font-family: 'IBM Plex Mono', monospace; font-size: 10.5px; color: #5a6478; margin-top: 26px; }
+@media (prefers-reduced-motion: reduce) {
+#mod-wheels * { transition: none !important; }
+}
+#mod-wheels .whl-modes { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; margin-bottom: 22px; }
+#mod-wheels .whl-mode { font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; padding: 7px 18px; border-radius: 999px;
+  border: 1px solid var(--panel-edge); background: transparent; color: var(--capiz-dim); cursor: pointer; transition: all 0.2s; }
+#mod-wheels .whl-mode.active { background: var(--brass); border-color: var(--brass); color: var(--night); }
+#mod-wheels .whl-mode:not(.active):hover { border-color: var(--brass); color: var(--capiz); }
+#mod-wheels .whl-pane { display: none; }
+#mod-wheels .whl-pane.active { display: block; }
+#mod-wheels .whl-card { background: var(--panel); border: 1px solid var(--panel-edge); border-top: 2px solid var(--brass); border-radius: 12px; padding: 20px; }
+#mod-wheels .whl-spin-grid { display: grid; grid-template-columns: 360px 1fr; gap: 22px; align-items: start; }
+#mod-wheels .whl-wheel-card { text-align: center; }
+#mod-wheels .whl-wheel-hint { font-size: 11.5px; color: #7c8499; line-height: 1.5; margin: 6px 0 0; }
+#mod-wheels svg.whl-svg { width: 100%; max-width: 320px; height: auto; }
+#mod-wheels .whl-arc { fill: var(--night-2); stroke: var(--panel-edge); stroke-width: 1; cursor: pointer; transition: fill 0.2s; }
+#mod-wheels .whl-arc:hover { fill: #1d2a47; }
+#mod-wheels .whl-arc.on-aspect { fill: var(--brass); }
+#mod-wheels .whl-arc.on-focus { fill: var(--verdigris); }
+#mod-wheels .whl-arc.off { opacity: 0.28; cursor: default; }
+#mod-wheels .whl-arc.off:hover { fill: var(--night-2); }
+#mod-wheels .whl-arc-label { fill: var(--capiz-dim); font-family: 'Inter', sans-serif; font-size: 10.5px; pointer-events: none; }
+#mod-wheels .whl-arc-label.on { fill: var(--night); font-weight: 600; }
+#mod-wheels .whl-arc-label.off { opacity: 0.4; }
+#mod-wheels .whl-hub { fill: var(--night); stroke: var(--panel-edge); }
+#mod-wheels .whl-hub-root { fill: var(--capiz); font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 600; font-size: 26px; text-anchor: middle; }
+#mod-wheels .whl-hub-en { fill: var(--capiz-dim); font-family: 'Inter', sans-serif; font-size: 9.5px; text-anchor: middle; }
+#mod-wheels .whl-controls { display: flex; flex-direction: column; gap: 14px; }
+#mod-wheels .whl-row { display: flex; gap: 8px; }
+#mod-wheels .whl-row .sel { flex: 1; }
+#mod-wheels .whl-grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+#mod-wheels .whl-out { margin-top: 20px; border-top: 1px solid var(--panel-edge); padding-top: 18px; }
+#mod-wheels .whl-form { font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 600; font-size: 2.6rem; color: var(--brass-bright); line-height: 1.1; }
+#mod-wheels .whl-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 12px; }
+#mod-wheels .whl-chip { font-family: 'IBM Plex Mono', monospace; font-size: 10.5px; padding: 3px 10px; border-radius: 999px; background: rgba(198,161,91,0.15); color: var(--brass-bright); }
+#mod-wheels .whl-rule { font-size: 13px; line-height: 1.6; color: var(--capiz); margin: 0 0 8px; }
+#mod-wheels .whl-note { font-size: 12.5px; line-height: 1.55; color: var(--capiz-dim); font-style: italic; margin: 0 0 12px; }
+#mod-wheels .whl-example { border-left: 2px solid var(--verdigris); background: rgba(92,140,130,0.07); padding: 12px 14px; border-radius: 0 8px 8px 0; margin-top: 12px; }
+#mod-wheels .whl-example .tl { font-size: 16px; color: var(--capiz); font-weight: 500; }
+#mod-wheels .whl-example .en { font-size: 13px; color: var(--capiz-dim); margin-top: 3px; }
+#mod-wheels .whl-example .pat { font-family: 'IBM Plex Mono', monospace; font-size: 10.5px; color: var(--verdigris); margin-top: 8px; }
+#mod-wheels .whl-drill { max-width: 760px; margin: 0 auto; }
+#mod-wheels .whl-prompt-root { font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 600; font-size: 2.4rem; color: var(--capiz); line-height: 1.1; }
+#mod-wheels .whl-prompt-en { font-size: 13px; color: var(--capiz-dim); margin-bottom: 8px; }
+#mod-wheels .whl-answer-row { display: flex; gap: 10px; margin: 16px 0 10px; }
+#mod-wheels .whl-answer-row .text-input { font-size: 17px; }
+#mod-wheels .whl-feedback { min-height: 24px; font-size: 13.5px; line-height: 1.6; margin-top: 8px; }
+#mod-wheels .whl-feedback.ok { color: var(--verdigris); }
+#mod-wheels .whl-feedback.bad { color: var(--capiz); }
+#mod-wheels .whl-feedback .answer { font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 600; font-size: 1.5rem; color: var(--brass-bright); }
+#mod-wheels .whl-feedback .why { display: block; color: var(--capiz-dim); font-size: 12.5px; margin-top: 4px; }
+#mod-wheels .whl-score { font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: var(--capiz-dim); margin-top: 14px; }
+#mod-wheels .whl-filter { max-width: 240px; margin-bottom: 14px; }
+#mod-wheels .whl-en-prompt { font-size: 18px; color: var(--capiz); margin: 4px 0 14px; line-height: 1.4; }
+#mod-wheels .whl-en-prompt small { display: block; font-family: 'IBM Plex Mono', monospace; font-size: 10.5px; color: var(--capiz-dim); margin-top: 6px; letter-spacing: 0.03em; }
+#mod-wheels .whl-ans { min-height: 56px; border: 1px dashed var(--panel-edge); border-radius: 10px; padding: 10px; display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; align-content: flex-start; }
+#mod-wheels .whl-ans:empty::before { content: 'Tap the words in order'; color: #5a6478; font-size: 13px; }
+#mod-wheels .whl-tiles { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; min-height: 42px; }
+#mod-wheels .whl-tile { padding: 8px 14px; border-radius: 8px; border: 1px solid var(--panel-edge); background: var(--night-2); color: var(--capiz); font-size: 15px; font-family: 'Inter', sans-serif; cursor: pointer; }
+#mod-wheels .whl-tile:hover { border-color: var(--brass); }
+#mod-wheels .whl-ans .whl-tile { background: rgba(198,161,91,0.14); border-color: var(--brass); }
+#mod-wheels .whl-btns { display: flex; gap: 8px; flex-wrap: wrap; }
+#mod-wheels .whl-ref-block { margin-bottom: 26px; }
+#mod-wheels .whl-ref-block h3 { font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 600; font-size: 1.3rem; margin: 0 0 6px; color: var(--capiz); }
+#mod-wheels .whl-ref-block p { font-size: 13px; color: var(--capiz-dim); line-height: 1.6; margin: 0 0 10px; max-width: 760px; }
+#mod-wheels .whl-tablewrap { overflow-x: auto; border: 1px solid var(--panel-edge); border-radius: 10px; }
+#mod-wheels table.whl-table { width: 100%; border-collapse: collapse; font-size: 13px; min-width: 520px; }
+#mod-wheels table.whl-table th { text-align: left; font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--capiz-dim); background: var(--night-2); padding: 9px 12px; border-bottom: 1px solid var(--panel-edge); }
+#mod-wheels table.whl-table td { padding: 9px 12px; border-bottom: 1px solid var(--panel-edge); color: var(--capiz); vertical-align: top; }
+#mod-wheels table.whl-table tr:last-child td { border-bottom: none; }
+#mod-wheels table.whl-table td.mono { font-family: 'IBM Plex Mono', monospace; font-size: 12px; }
+#mod-wheels table.whl-table td.dim { color: var(--capiz-dim); }
+@media (max-width: 860px) {
+#mod-wheels .whl-spin-grid { grid-template-columns: 1fr; }
+#mod-wheels .whl-grid2 { grid-template-columns: 1fr; }
+}
+#mod-walk .station-hint { display: none; border-left: 2px solid var(--brass); background: rgba(198,161,91,0.08); padding: 12px 14px; border-radius: 0 8px 8px 0; margin: -6px 0 18px; }
+#mod-walk .station-hint .hint-tag { font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--brass); margin-bottom: 4px; }
+#mod-walk .station-hint .hint-item { font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 600; font-size: 1.3rem; color: var(--capiz); }
+#mod-walk .station-hint .hint-imago { font-size: 12.5px; color: var(--capiz-dim); line-height: 1.55; margin-top: 4px; }
+</style>
+</head>
+<body>
+
+<header class="shell-nav">
+  <div class="shell-nav-inner">
+    <span class="shell-brand">TAHANAN <span class="dot">&middot;</span> <span style="font-size:0.7rem; font-family:'IBM Plex Mono',monospace; font-style:normal; color:var(--capiz-dim); letter-spacing:0.08em; text-transform:uppercase;">Memory Palace</span></span>
+    <nav class="shell-tabs" role="tablist" aria-label="TAHANAN modules">
+    <button class="shell-tab active" data-target="mod-genii" role="tab" aria-selected="true">Genii Loci</button>
+    <button class="shell-tab" data-target="mod-walk" role="tab" aria-selected="false">Contraction Walk</button>
+    <button class="shell-tab" data-target="mod-chain" role="tab" aria-selected="false">Chain</button>
+    <button class="shell-tab" data-target="mod-palace" role="tab" aria-selected="false">Palace Builder</button>
+    <button class="shell-tab" data-target="mod-wheels" role="tab" aria-selected="false">Wheels</button>
+    <button class="shell-tab" data-target="mod-pegs" role="tab" aria-selected="false">Grammar Pegs</button>
+    </nav>
+  </div>
+</header>
+
+<main id="module-container">
+<section id="mod-genii" class="tahanan-module active">
+<div class="wrap">
+
+    <header class="hero">
+      <div class="starfield"></div>
+      <svg class="constellation" viewBox="0 0 600 260" preserveAspectRatio="xMidYMid meet">
+        <polygon points="300,30 490,110 420,230 180,230 110,110" fill="none" stroke="#e6c374" stroke-width="1"/>
+        <circle cx="300" cy="30" r="2.5" fill="#e6c374"/>
+        <circle cx="490" cy="110" r="2.5" fill="#e6c374"/>
+        <circle cx="420" cy="230" r="2.5" fill="#e6c374"/>
+        <circle cx="180" cy="230" r="2.5" fill="#e6c374"/>
+        <circle cx="110" cy="110" r="2.5" fill="#e6c374"/>
+        <circle cx="300" cy="140" r="2" fill="#5c8c82"/>
+      </svg>
+      <div class="hero-content">
+        <p class="eyebrow">Seal 15 — The Propagator &nbsp;·&nbsp; Seal 17 — The Centurion</p>
+        <h1 class="title">Genii Loci Constructor</h1>
+        <p class="sub">Six guardian spirits stand watch over the palace. Give each one a codename, a locus, a role, and a ring of closeness — no real name ever needs to enter this chamber.</p>
+        <span class="privacy-vow">🔒 Privacy vow — codenames only, always</span>
+      </div>
+    </header>
+
+    <div class="toolbar">
+      <h2>The Six Chambers</h2>
+      <div class="meta">
+        <span id="save-dot"></span>
+        <span id="save-text">changes save automatically to this browser</span>
+        <button class="reset-btn" id="genii-reset-btn" type="button">Reset all to defaults</button>
+      </div>
+    </div>
+
+    <main class="grid" id="genii-grid"></main>
+
+    <section class="legend">
+      <h3>The Ring of the Centurion</h3>
+      <div class="legend-row" id="legend-row"></div>
+      <p class="footnote">Seal 17 organizes the palace's persons into five rings of closeness, from kaibigan at the outer edge to kapwa — the shared inner self — at the center. Seal 15 constructs each guardian through its chambers: a person is produced, a head selected, a vestment given, an operation prescribed, a case perpetuated. TAHANAN extends this to six chambers, one per genius, so that no guardian's story requires the practitioner's real identity to be told.</p>
+    </section>
+
+  </div>
+</section>
+<script>
+
+(function () {
+  const GENII = [
+    { id: 'tala',   numeral: 'I',   chamberDesc: 'produces a person',        defaultFn: 'Guardian of the Pines Thread',        defaultCodename: 'TALA' },
+    { id: 'dakila', numeral: 'II',  chamberDesc: 'selects the head',         defaultFn: 'Co-guardian of the Pines Thread',     defaultCodename: 'DAKILA' },
+    { id: 'ilog',   numeral: 'III', chamberDesc: 'vestments of a body',      defaultFn: 'Guardian of Pasig, the river',        defaultCodename: 'ILOG' },
+    { id: 'lakan',  numeral: 'IV',  chamberDesc: 'prescribed operations',    defaultFn: 'Guardian of Caloocan, the inner light', defaultCodename: 'LAKAN' },
+    { id: 'kova',   numeral: 'V',   chamberDesc: 'perpetuated cases',        defaultFn: 'Guardian of Zambales, the coves',     defaultCodename: 'KOVA' },
+    { id: 'balik',  numeral: 'VI',  chamberDesc: 'standings of man',         defaultFn: 'Guardian of Tacloban, the return',    defaultCodename: 'BALIK' },
+  ];
+
+  const RINGS = [
+    { n: 1, tag: 'kaibigan', en: 'friend',              color: 'var(--ring1)' },
+    { n: 2, tag: 'kapatid',  en: 'sibling-close',        color: 'var(--ring2)' },
+    { n: 3, tag: 'tagapayo', en: 'counselor',            color: 'var(--ring3)' },
+    { n: 4, tag: 'kasama',   en: 'companion',            color: 'var(--ring4)' },
+    { n: 5, tag: 'kapwa',    en: 'kindred / shared self', color: 'var(--ring5)' },
+  ];
+
+  const STORAGE_KEY = 'genii-loci-config';
+
+  function defaultState() {
+    const state = {};
+    GENII.forEach(g => {
+      state[g.id] = { codename: g.defaultCodename, ring: 3, locus: '', role: '', notes: '' };
+    });
+    return state;
+  }
+
+  let state = defaultState();
+
+  async function loadState() {
+    try {
+      const result = await window.storage.get(STORAGE_KEY, false);
+      if (result && result.value) {
+        const parsed = JSON.parse(result.value);
+        state = Object.assign(defaultState(), parsed);
+      }
+    } catch (e) {
+      // no saved state yet — defaults stand
+    }
+    render();
+  }
+
+  let saveTimer = null;
+  function scheduleSave() {
+    if (saveTimer) clearTimeout(saveTimer);
+    saveTimer = setTimeout(async () => {
+      try {
+        const res = await window.storage.set(STORAGE_KEY, JSON.stringify(state), false);
+        if (res) pulseSaveDot();
+      } catch (e) {
+        console.error('Storage error:', e);
+      }
+    }, 450);
+  }
+
+  function pulseSaveDot() {
+    const dot = document.getElementById('save-dot');
+    dot.classList.add('pulse');
+    setTimeout(() => dot.classList.remove('pulse'), 700);
+  }
+
+  function ringDialSVG(genusId, level) {
+    const radii = [46, 37, 28, 19, 10]; // level 1..5, outer to inner
+    let circles = '';
+    radii.forEach((r, idx) => {
+      const lvl = idx + 1;
+      const ring = RINGS[idx];
+      const lit = lvl <= level;
+      circles += `<circle data-genus="${genusId}" data-ring="${lvl}" cx="52" cy="52" r="${r}"
+        fill="${ring.color}" opacity="${lit ? 1 : 0.16}" style="cursor:pointer"></circle>`;
+    });
+    return `<svg class="ring-dial-svg" width="104" height="104" viewBox="0 0 104 104" role="img" aria-label="Ring selector">${circles}</svg>`;
+  }
+
+  function chipsHTML(genusId, level) {
+    return RINGS.map(r => `
+      <button type="button" class="ring-chip" data-genus="${genusId}" data-ring="${r.n}"
+        aria-pressed="${r.n === level}" aria-label="Set ring ${r.n}, ${r.tag}">${r.n}</button>
+    `).join('');
+  }
+
+  function cardHTML(g) {
+    const s = state[g.id];
+    const ring = RINGS[s.ring - 1];
+    return `
+      <article class="genii-card" data-id="${g.id}">
+        <div class="chamber-tag">Chamber ${g.numeral} · ${g.chamberDesc}</div>
+
+        <div class="codename-row">
+          <input class="text-input codename-input" data-field="codename" value="${escapeAttr(s.codename)}" aria-label="Codename" />
+        </div>
+        <div class="default-function">${g.defaultFn}</div>
+
+        <div class="ring-block">
+          ${ringDialSVG(g.id, s.ring)}
+          <div class="ring-info">
+            <div class="ring-label">Ring ${s.ring} — <span class="term">${ring.tag}</span> (${ring.en})</div>
+            <div class="ring-chips">${chipsHTML(g.id, s.ring)}</div>
+          </div>
+        </div>
+
+        <div>
+          <label class="field-label">Locus</label>
+          <input class="text-input" data-field="locus" placeholder="e.g. a river, a threshold, a route you walk" value="${escapeAttr(s.locus)}" />
+        </div>
+
+        <div>
+          <label class="field-label">Role — operations</label>
+          <textarea class="text-input" data-field="role" placeholder="What does this guardian do within the palace?">${escapeHTML(s.role)}</textarea>
+        </div>
+
+        <div>
+          <label class="field-label">Notes — perpetuation</label>
+          <textarea class="text-input" data-field="notes" placeholder="What keeps this guardian's story alive?">${escapeHTML(s.notes)}</textarea>
+        </div>
+      </article>
+    `;
+  }
+
+  function escapeAttr(str) {
+    return String(str || '').replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
+  }
+  function escapeHTML(str) {
+    return String(str || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  }
+
+  function render() {
+    const grid = document.getElementById('genii-grid');
+    grid.innerHTML = GENII.map(cardHTML).join('');
+    attachHandlers();
+  }
+
+  function attachHandlers() {
+    document.querySelectorAll('.genii-card').forEach(card => {
+      const id = card.dataset.id;
+
+      card.querySelectorAll('[data-field]').forEach(el => {
+        el.addEventListener('input', () => {
+          state[id][el.dataset.field] = el.value;
+          scheduleSave();
+        });
+      });
+
+      card.querySelectorAll('[data-ring]').forEach(el => {
+        el.addEventListener('click', () => {
+          const lvl = parseInt(el.dataset.ring, 10);
+          state[id].ring = lvl;
+          scheduleSave();
+          updateCardRingUI(card, id, lvl);
+        });
+      });
+    });
+  }
+
+  function updateCardRingUI(card, id, level) {
+    const ring = RINGS[level - 1];
+    card.querySelector('.ring-block').innerHTML = `
+      ${ringDialSVG(id, level)}
+      <div class="ring-info">
+        <div class="ring-label">Ring ${level} — <span class="term">${ring.tag}</span> (${ring.en})</div>
+        <div class="ring-chips">${chipsHTML(id, level)}</div>
+      </div>
+    `;
+    attachRingBlockHandlers(card, id);
+  }
+
+  function attachRingBlockHandlers(card, id) {
+    card.querySelectorAll('[data-ring]').forEach(el => {
+      el.addEventListener('click', () => {
+        const lvl = parseInt(el.dataset.ring, 10);
+        state[id].ring = lvl;
+        scheduleSave();
+        updateCardRingUI(card, id, lvl);
+      });
+    });
+  }
+
+  function legendHTML() {
+    const row = document.getElementById('legend-row');
+    row.innerHTML = RINGS.map(r => `
+      <div class="legend-item">
+        <span class="legend-dot" style="background:${r.color}"></span>
+        <span class="legend-text">Ring ${r.n} — <span class="term">${r.tag}</span> · ${r.en}</span>
+      </div>
+    `).join('');
+  }
+
+  document.getElementById('genii-reset-btn').addEventListener('click', () => {
+    if (confirm('Reset all six guardians to their default codenames and clear loci, roles, and notes?')) {
+      state = defaultState();
+      render();
+      scheduleSave();
+    }
+  });
+
+  legendHTML();
+  loadState();
+})();
+
+</script>
+<section id="mod-walk" class="tahanan-module">
+<div class="wrap">
+
+  <header class="hero">
+    <p class="eyebrow">Seal 6 — The Stairs &nbsp;·&nbsp; Seal 22 — The Fountain &amp; Mirror</p>
+    <h1 class="title">Contraction Walk</h1>
+    <p class="sub">Seven steps ascend toward one mirror. Walk them in order, or return to any step whenever you like — nothing here is timed, and nothing here is graded.</p>
+    <details class="ethos">
+      <summary>On the walk's ethos</summary>
+      <p>The Fifteen Species of Contraction include several warnings — obsessive recall, corrupted memory, contraction against nature. This walk is built against those. It is never nagging. It always returns to the hearth.</p>
+    </details>
+  </header>
+
+  <div class="stairs-wrap">
+    <div class="stairs" id="stairs"></div>
+  </div>
+  <p class="stair-caption" id="stair-caption"></p>
+
+  <main class="panel" id="panel"></main>
+
+  <div class="toolbar-bottom">
+    <button class="reset-btn" id="walk-reset-btn" type="button">Clear this walk and start over</button>
+  </div>
+  <p id="walk-save-note">changes save automatically to this browser</p>
+
+</div>
+</section>
+<script>
+
+(function () {
+  const STEPS = [
+    { roman: 'I',   term: 'To Be',         prompt: 'Before anything is built, something simply is. Name the place, and let that be enough.' },
+    { roman: 'II',  term: 'To Live',       prompt: 'Where does this place still breathe — what in it moves, grows, or changes with the seasons?' },
+    { roman: 'III', term: 'To Think',      prompt: 'What does this place make you consider, weigh, or turn over in your mind?' },
+    { roman: 'IV',  term: 'To Imagine',    prompt: 'What image rises here — a shape, a color, a face you can almost see?' },
+    { roman: 'V',   term: 'To Reason',     prompt: 'What connects this place to another? Follow the thread; do not force it.' },
+    { roman: 'VI',  term: 'To Understand', prompt: 'What do you know now about this place that you did not know before?' },
+    { roman: 'VII', term: 'To Intend',     prompt: 'What do you mean to do with this, the next time you are here — in mind or in body?' },
+  ];
+
+  const STORAGE_KEY = 'contraction-walk-state';
+  const MIRROR = 7; // sentinel index for the closing mirror screen
+
+  function defaultState() {
+    return {
+      current: 0,
+      steps: STEPS.map(() => ({ locus: '', reflection: '' })),
+      mirrorReflection: ''
+    };
+  }
+
+  let state = defaultState();
+
+  async function loadState() {
+    try {
+      const res = await window.storage.get(STORAGE_KEY, false);
+      if (res && res.value) {
+        const parsed = JSON.parse(res.value);
+        state = Object.assign(defaultState(), parsed);
+        if (!Array.isArray(state.steps) || state.steps.length !== 7) state.steps = defaultState().steps;
+      }
+    } catch (e) { /* no saved walk yet */ }
+    renderAll();
+  }
+
+  let saveTimer = null;
+  function scheduleSave() {
+    if (saveTimer) clearTimeout(saveTimer);
+    saveTimer = setTimeout(async () => {
+      try { await window.storage.set(STORAGE_KEY, JSON.stringify(state), false); }
+      catch (e) { console.error('Storage error:', e); }
+    }, 400);
+  }
+
+  function escapeAttr(s) { return String(s || '').replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;'); }
+  function escapeHTML(s) { return String(s || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+
+  function renderStairs() {
+    const stairs = document.getElementById('stairs');
+    let html = '';
+    STEPS.forEach((s, i) => {
+      const height = 30 + i * 12;
+      const filled = state.steps[i].locus || state.steps[i].reflection;
+      const active = state.current === i;
+      html += `<button type="button" class="stair-btn ${filled ? 'filled' : ''} ${active ? 'active' : ''}"
+        style="height:${height}px" data-step="${i}" aria-label="Step ${s.roman}, ${s.term}">${s.roman}</button>`;
+    });
+    stairs.innerHTML = html;
+    const mirrorActive = state.current === MIRROR;
+    stairs.innerHTML += `<button type="button" class="mirror-btn ${mirrorActive ? 'active' : ''}" id="mirror-nav" aria-label="The Mirror">◎</button>`;
+
+    stairs.querySelectorAll('[data-step]').forEach(btn => {
+      btn.addEventListener('click', () => { state.current = parseInt(btn.dataset.step, 10); renderAll(); });
+    });
+    document.getElementById('mirror-nav').addEventListener('click', () => { state.current = MIRROR; renderAll(); });
+
+    const caption = document.getElementById('stair-caption');
+    caption.textContent = state.current === MIRROR
+      ? 'The landing — Fountain & Mirror'
+      : `Step ${STEPS[state.current].roman} of VII — ${STEPS[state.current].term}`;
+  }
+
+  function renderPanel() {
+    const panel = document.getElementById('panel');
+
+    if (state.current === MIRROR) {
+      panel.className = 'panel mirror-panel';
+      panel.innerHTML = `
+        <div class="step-tag">The Landing</div>
+        <h2 class="step-term">Fountain &amp; Mirror</h2>
+        <blockquote class="bruno-quote">
+          "To have this ability is to see all visible things uniformly with the eye, as if all were drawn from one fount, or to have one mirror showing everything."
+          <cite>— Bruno, Seal 22</cite>
+        </blockquote>
+        <label class="field-label">Looking back across this walk, what pattern do you see?</label>
+        <textarea class="text-input" id="mirror-input" placeholder="A single mirror, showing everything at once…">${escapeHTML(state.mirrorReflection)}</textarea>
+        <p class="horizon-note">Bruno calls the most laudable contraction a fiery spirit that holds steady under any weight — the fifteenth and last of his species. That is not today's task. It is simply the horizon this walk walks toward, one step at a time.</p>
+        <div class="nav-row">
+          <button class="nav-btn" id="prev-btn">← Back to Step VII</button>
+          <span></span>
+        </div>
+      `;
+      document.getElementById('mirror-input').addEventListener('input', (e) => {
+        state.mirrorReflection = e.target.value;
+        scheduleSave();
+      });
+      document.getElementById('prev-btn').addEventListener('click', () => { state.current = 6; renderAll(); });
+      return;
+    }
+
+    const i = state.current;
+    const s = STEPS[i];
+    const data = state.steps[i];
+    panel.className = 'panel';
+    panel.innerHTML = `
+      <div class="step-tag">Step ${s.roman} of VII</div>
+      <h2 class="step-term">${s.term}</h2>
+      <p class="step-prompt">${s.prompt}</p>
+      <label class="field-label">Which place holds this step today?</label>
+      <input class="text-input" id="locus-input" placeholder="Name a locus…" value="${escapeAttr(data.locus)}" />
+      <div class="station-hint" id="walk-station-hint"></div>
+      <label class="field-label">Reflection</label>
+      <textarea class="text-input" id="reflection-input" placeholder="Write whatever this step brings up…">${escapeHTML(data.reflection)}</textarea>
+      <div class="nav-row">
+        <button class="nav-btn" id="prev-btn" ${i === 0 ? 'disabled' : ''}>← Back</button>
+        <button class="nav-btn primary ${i === 6 ? 'mirror' : ''}" id="next-btn">${i === 6 ? 'Continue to the Mirror →' : 'Next →'}</button>
+      </div>
+    `;
+
+    document.getElementById('locus-input').addEventListener('input', (e) => {
+      state.steps[i].locus = e.target.value;
+      scheduleSave();
+      syncStairFill(i);
+      updateStationHint(i);
+    });
+    document.getElementById('reflection-input').addEventListener('input', (e) => {
+      state.steps[i].reflection = e.target.value;
+      scheduleSave();
+      syncStairFill(i);
+    });
+    document.getElementById('prev-btn').addEventListener('click', () => {
+      if (i > 0) { state.current = i - 1; renderAll(); }
+    });
+    document.getElementById('next-btn').addEventListener('click', () => {
+      state.current = i === 6 ? MIRROR : i + 1;
+      renderAll();
+    });
+    updateStationHint(i);
+  }
+
+  function palaceStation(locusName, i) {
+    const P = window.TAHANAN && window.TAHANAN.palace;
+    if (!P || !P.loci || !locusName) return null;
+    const key = Object.keys(P.loci).find(function (k) { return k.toLowerCase() === String(locusName).trim().toLowerCase(); });
+    if (!key) return null;
+    return { locus: key, station: P.loci[key].stations[i] };
+  }
+
+  function updateStationHint(i) {
+    const el = document.getElementById('walk-station-hint');
+    if (!el) return;
+    const hit = palaceStation(state.steps[i].locus, i);
+    if (!hit || !hit.station || !hit.station.item) { el.style.display = 'none'; el.innerHTML = ''; return; }
+    const s = hit.station;
+    el.style.display = 'block';
+    el.innerHTML = '<div class="hint-tag">Station ' + STEPS[i].roman + ' in ' + escapeHTML(hit.locus) + '</div>' +
+      '<div class="hint-item">' + escapeHTML(s.item) + (s.meaning ? ' \u2014 ' + escapeHTML(s.meaning) : '') + '</div>' +
+      (s.imago ? '<div class="hint-imago">' + escapeHTML(s.imago) + '</div>' : '');
+  }
+
+  window.addEventListener('tahanan:tab', function (e) {
+    if (e.detail === 'mod-walk' && state.current !== MIRROR) updateStationHint(state.current);
+  });
+  window.addEventListener('tahanan:walk-locus', function (e) {
+    const name = e.detail && e.detail.locus;
+    if (!name) return;
+    state.steps.forEach(function (s) { s.locus = name; });
+    state.current = 0;
+    scheduleSave();
+    renderAll();
+  });
+
+  function syncStairFill(i) {
+    const filled = state.steps[i].locus || state.steps[i].reflection;
+    const btn = document.querySelector(`.stair-btn[data-step="${i}"]`);
+    if (btn) btn.classList.toggle('filled', !!filled);
+  }
+
+  function renderAll() {
+    renderStairs();
+    renderPanel();
+  }
+
+  document.getElementById('walk-reset-btn').addEventListener('click', () => {
+    if (confirm('Clear every step and reflection in this walk? This cannot be undone.')) {
+      state = defaultState();
+      renderAll();
+      scheduleSave();
+    }
+  });
+
+  loadState();
+})();
+
+</script>
+<section id="mod-chain" class="tahanan-module">
+<div class="wrap">
+
+  <header class="hero">
+    <p class="eyebrow">Seal 3 — The Chain &nbsp;·&nbsp; Seal 29 — The Combination</p>
+    <h1 class="title">The Chain</h1>
+    <p class="sub">Every locus in the palace is held to another by similitudo — a likeness, a resonance, a reason one place calls up another. Click a place or a thread to read it; add your own below.</p>
+    <details class="info">
+      <summary>What is similitudo?</summary>
+      <p>Bruno and his commentators describe similitudo working at three levels: as plain resemblance between an image and its subject, as the old principle that <em>like attracts like</em>, and as the bridge a mind builds between an abstract idea and a concrete memory. The Chain module works at all three at once.</p>
+      <ul>
+        <li><strong>Fixed</strong> — a bond that always precedes, the same direction every time (the Pines Thread).</li>
+        <li><strong>Reversed</strong> — the same bond, retraced in the opposite order (the Return Thread).</li>
+        <li><strong>Fluid</strong> — a likeness discovered rather than declared; it can run either way.</li>
+      </ul>
+    </details>
+  </header>
+
+  <div class="mode-toggle" role="tablist" aria-label="Chain mode">
+    <button type="button" class="mode-btn active" id="mode-palace-btn" role="tab" aria-selected="true">Palace</button>
+    <button type="button" class="mode-btn" id="mode-grammar-btn" role="tab" aria-selected="false">Grammar</button>
+  </div>
+  <p class="mode-desc" id="mode-desc">Showing the palace's loci, linked by similitudo.</p>
+
+  <div class="layout">
+    <section class="graph-card">
+      <svg id="chain-svg" viewBox="0 0 640 640"></svg>
+      <div class="legend-row">
+        <div class="legend-item"><span class="legend-swatch" style="border-top-color:var(--brass)"></span>fixed</div>
+        <div class="legend-item"><span class="legend-swatch" style="border-top-color:var(--verdigris); border-top-style:dashed;"></span>reversed</div>
+        <div class="legend-item"><span class="legend-swatch" style="border-top-color:var(--ember); border-top-style:dotted;"></span>fluid</div>
+      </div>
+    </section>
+
+    <aside class="side-card">
+      <h3 id="side-heading">Select a thread</h3>
+      <div id="side-content"><p class="empty-hint">Click any node or line in the chain to see its similitudo — the resonance that binds those two places together.</p></div>
+
+      <div id="add-form-card">
+        <hr class="divider" />
+
+        <h3>Add a connection</h3>
+        <form id="add-form">
+          <label class="field-label">From</label>
+          <select id="from-select"></select>
+          <input class="text-input" id="from-new" placeholder="New place name…" style="display:none; margin-top:6px;" />
+
+          <label class="field-label">To</label>
+          <select id="to-select"></select>
+          <input class="text-input" id="to-new" placeholder="New place name…" style="display:none; margin-top:6px;" />
+
+          <label class="field-label">Resonance</label>
+          <input class="text-input" id="resonance-input" placeholder="e.g. pines, water, hearth…" />
+
+          <label class="field-label">Type</label>
+          <div class="type-radios">
+            <label class="type-radio"><input type="radio" name="type" value="fixed" checked />
+              <span><span class="type-name">Fixed</span><span class="type-gloss">always precedes, in this order</span></span></label>
+            <label class="type-radio"><input type="radio" name="type" value="reversed" />
+              <span><span class="type-name">Reversed</span><span class="type-gloss">retraced, contrary to the usual order</span></span></label>
+            <label class="type-radio"><input type="radio" name="type" value="fluid" />
+              <span><span class="type-name">Fluid</span><span class="type-gloss">discovered, either direction</span></span></label>
+          </div>
+
+          <button type="submit" class="add-btn">Add to the chain</button>
+        </form>
+      </div>
+    </aside>
+  </div>
+
+  <p id="chain-save-note">changes save automatically to this browser</p>
+
+</div>
+</section>
+<script>
+
+(function () {
+  const STORAGE_KEY = 'chain-similitudo-links';
+
+  const DEFAULT_LINKS = [
+    { id: 'l1', from: 'Pinellas Park', to: 'Baguio',        resonance: 'pino \u00b7 pines',           type: 'fixed' },
+    { id: 'l2', from: 'Baguio',        to: 'Pinellas Park', resonance: 'uwi \u00b7 return',           type: 'reversed' },
+    { id: 'l5', from: 'Pasig',         to: 'Zambales',      resonance: 'tubig \u00b7 water',          type: 'fluid' },
+    { id: 'l6', from: 'Caloocan',      to: 'Pasig',         resonance: 'apoy \u00b7 hearth',          type: 'fluid' },
+    { id: 'l7', from: 'Boracay',       to: 'Bohol',         resonance: 'salo-salo \u00b7 fellowship', type: 'fluid' },
+    { id: 'l8', from: 'Balikbayan',    to: 'Philippines',   resonance: 'tahanan \u00b7 home',         type: 'fixed' },
+  ];
+
+  // Grammar mode: the 30 subject–verb agreement rules, linked by shared logic rather than shared place.
+  // Read-only reference — not persisted, not user-editable.
+  const GRAMMAR_LINKS = [
+    { id: 'g1',  from: '1 Singular',       to: '2 Plural',          resonance: 'the base pair',                type: 'reversed' },
+    { id: 'g2',  from: '23 A Number Of',   to: '24 The Number Of',  resonance: 'mirror pair',                   type: 'reversed' },
+    { id: 'g3',  from: '19 One Of',        to: '30 Only One Of',    resonance: 'one of vs. the only one',       type: 'reversed' },
+    { id: 'g4',  from: '6 None',           to: '7 Collective',      resonance: 'context decides',               type: 'fluid' },
+    { id: 'g5',  from: '6 None',           to: '21 Uncountable',    resonance: 'one mass',                      type: 'fluid' },
+    { id: 'g6',  from: '5 Indefinite',     to: '16 Each/Every',     resonance: 'singular by default',           type: 'fixed' },
+    { id: 'g7',  from: '16 Each/Every',    to: '18 Either/Neither', resonance: 'one at a time',                 type: 'fixed' },
+    { id: 'g8',  from: '17 Both',          to: '3 And',             resonance: 'pairing forces plural',         type: 'fixed' },
+    { id: 'g9',  from: '20 Plural Nouns',  to: '17 Both',           resonance: 'inescapably plural',            type: 'fluid' },
+    { id: 'g10', from: '11 As Well As',    to: '22 Together With',  resonance: 'silent company',                type: 'fixed' },
+    { id: 'g11', from: '26 Words Between', to: '11 As Well As',     resonance: 'ignore the distraction',        type: 'fixed' },
+    { id: 'g12', from: '26 Words Between', to: '22 Together With',  resonance: 'ignore the distraction',        type: 'fixed' },
+    { id: 'g13', from: '8 Titles',         to: '14 News/Measles',   resonance: 'looks plural, is not',          type: 'fluid' },
+    { id: 'g14', from: '9 Amounts',        to: '13 Academic',       resonance: 'one unit',                      type: 'fluid' },
+    { id: 'g15', from: '13 Academic',      to: '25 -s Fields',      resonance: 'field of study',                type: 'fixed' },
+    { id: 'g16', from: '15 -ics Words',    to: '13 Academic',       resonance: 'field vs. practice',            type: 'fixed' },
+    { id: 'g17', from: '27 Inverted Qs',   to: '29 There Is/Are',   resonance: 'verb first, subject still rules', type: 'fixed' },
+    { id: 'g18', from: '10 Fractions',     to: '29 There Is/Are',   resonance: 'the noun after decides',        type: 'fluid' },
+    { id: 'g19', from: '12 Relative',      to: '19 One Of',         resonance: 'antecedent rules',              type: 'fixed' },
+    { id: 'g20', from: '24 The Number Of', to: '9 Amounts',         resonance: 'single tally',                  type: 'fluid' },
+    { id: 'g21', from: '28 Conditionals',  to: '1 Singular',        resonance: 'the base rule holds',           type: 'fluid' },
+    { id: 'g22', from: '4 Or/Nor',         to: '29 There Is/Are',   resonance: 'whichever is nearer decides',   type: 'fluid' },
+  ];
+
+  const TYPE_COLOR = { fixed: 'var(--brass)', reversed: 'var(--verdigris)', fluid: 'var(--ember)' };
+  const TYPE_DASH  = { fixed: 'none', reversed: '7,5', fluid: '1.5,4' };
+
+  let links = DEFAULT_LINKS.map(l => Object.assign({}, l));
+  let mode = 'palace'; // 'palace' | 'grammar'
+  let selectedId = null;
+  let nextId = 100;
+
+  function getLinks() { return mode === 'palace' ? links : GRAMMAR_LINKS; }
+
+  async function loadState() {
+    try {
+      const res = await window.storage.get(STORAGE_KEY, false);
+      if (res && res.value) {
+        const parsed = JSON.parse(res.value);
+        if (Array.isArray(parsed) && parsed.length) {
+          links = parsed.filter(function (l) { return !/yuhaaviatam/i.test(String(l.from) + ' ' + String(l.to)); });
+          if (!links.length) links = DEFAULT_LINKS.map(function (l) { return Object.assign({}, l); });
+          if (links.length !== parsed.length) scheduleSave();
+        }
+      }
+    } catch (e) { /* no saved chain yet — defaults stand */ }
+    renderAll();
+  }
+
+  let saveTimer = null;
+  function scheduleSave() {
+    if (saveTimer) clearTimeout(saveTimer);
+    saveTimer = setTimeout(async () => {
+      try { await window.storage.set(STORAGE_KEY, JSON.stringify(links), false); }
+      catch (e) { console.error('Storage error:', e); }
+    }, 400);
+  }
+
+  function uniqueLoci() {
+    const set = new Set();
+    getLinks().forEach(l => { set.add(l.from); set.add(l.to); });
+    return Array.from(set);
+  }
+
+  function computePositions() {
+    const loci = uniqueLoci();
+    const cx = mode === 'palace' ? 320 : 380;
+    const cy = mode === 'palace' ? 320 : 380;
+    const r  = mode === 'palace' ? 240 : 300;
+    const pos = {};
+    loci.forEach((name, i) => {
+      const angle = (i / loci.length) * Math.PI * 2 - Math.PI / 2;
+      pos[name] = { x: cx + r * Math.cos(angle), y: cy + r * Math.sin(angle), angle };
+    });
+    return pos;
+  }
+
+  function escapeHTML(s) { return String(s || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+
+  function renderGraph() {
+    const svg = document.getElementById('chain-svg');
+    svg.setAttribute('viewBox', mode === 'palace' ? '0 0 640 640' : '0 0 760 760');
+    svg.classList.toggle('grammar-mode', mode === 'grammar');
+    const pos = computePositions();
+    let html = '';
+
+    // links
+    getLinks().forEach(l => {
+      const a = pos[l.from], b = pos[l.to];
+      if (!a || !b) return;
+      const dim = selectedId && selectedId !== l.id;
+      const selected = selectedId === l.id;
+      html += `<line class="link-line ${dim ? 'dim' : ''} ${selected ? 'selected' : ''}"
+        x1="${a.x}" y1="${a.y}" x2="${b.x}" y2="${b.y}"
+        stroke="${TYPE_COLOR[l.type]}" stroke-width="2.2" stroke-dasharray="${TYPE_DASH[l.type]}"
+        data-link="${l.id}"></line>`;
+    });
+
+    // nodes
+    Object.keys(pos).forEach(name => {
+      const p = pos[name];
+      const isEndpoint = selectedId && getLinks().find(l => l.id === selectedId && (l.from === name || l.to === name));
+      const dim = selectedId && !isEndpoint;
+      const anchor = Math.cos(p.angle) > 0.15 ? 'start' : (Math.cos(p.angle) < -0.15 ? 'end' : 'middle');
+      const lx = p.x + Math.cos(p.angle) * 16;
+      const ly = p.y + Math.sin(p.angle) * 16 + 4;
+      html += `<circle class="node-dot ${dim ? 'dim' : ''} ${isEndpoint ? 'active' : ''}" cx="${p.x}" cy="${p.y}" r="6" data-node="${escapeHTML(name)}"></circle>`;
+      html += `<text class="node-label ${dim ? 'dim' : ''}" x="${lx}" y="${ly}" text-anchor="${anchor}">${escapeHTML(name)}</text>`;
+    });
+
+    svg.innerHTML = html;
+
+    svg.querySelectorAll('[data-link]').forEach(el => {
+      el.addEventListener('click', () => { selectedId = el.dataset.link; renderAll(); });
+    });
+    svg.querySelectorAll('[data-node]').forEach(el => {
+      el.addEventListener('click', () => {
+        const name = el.dataset.node;
+        const l = getLinks().find(x => x.from === name || x.to === name);
+        selectedId = l ? l.id : null;
+        renderSideForNode(name);
+      });
+    });
+  }
+
+  function renderSideForNode(name) {
+    const heading = document.getElementById('side-heading');
+    const content = document.getElementById('side-content');
+    const connected = getLinks().filter(l => l.from === name || l.to === name);
+    heading.textContent = name;
+    if (!connected.length) {
+      content.innerHTML = `<p class="empty-hint">No threads yet from this place.</p>`;
+      return;
+    }
+    content.innerHTML = connected.map(l => {
+      const other = l.from === name ? l.to : l.from;
+      return `<div class="link-detail">
+        <span class="resonance">${escapeHTML(l.resonance)}</span>
+        <div class="from-to">${escapeHTML(l.from)} → ${escapeHTML(l.to)}</div>
+        <span class="type-badge ${l.type}">${l.type}</span>
+      </div>`;
+    }).join('');
+  }
+
+  function renderSideForLink(id) {
+    const l = getLinks().find(x => x.id === id);
+    const heading = document.getElementById('side-heading');
+    const content = document.getElementById('side-content');
+    if (!l) { heading.textContent = 'Select a thread'; content.innerHTML = `<p class="empty-hint">Click any node or line in the chain to see its similitudo.</p>`; return; }
+    heading.textContent = 'Similitudo';
+    content.innerHTML = `
+      <div class="link-detail">
+        <span class="resonance">${escapeHTML(l.resonance)}</span>
+        <div class="from-to">${escapeHTML(l.from)} → ${escapeHTML(l.to)}</div>
+        <span class="type-badge ${l.type}">${l.type}</span>
+      </div>
+      ${mode === 'palace' ? '<button class="delete-link-btn" id="delete-link-btn">Remove this thread</button>' : ''}
+    `;
+    const del = document.getElementById('delete-link-btn');
+    if (del) del.addEventListener('click', () => {
+      links = links.filter(x => x.id !== id);
+      selectedId = null;
+      scheduleSave();
+      renderAll();
+    });
+  }
+
+  function renderSide() {
+    if (selectedId) renderSideForLink(selectedId);
+    else document.getElementById('side-content').innerHTML = `<p class="empty-hint">Click any node or line in the chain to see its similitudo — the resonance that binds those two places together.</p>`;
+  }
+
+  function renderSelects() {
+    const loci = uniqueLoci();
+    ['from-select', 'to-select'].forEach(id => {
+      const sel = document.getElementById(id);
+      const current = sel.value;
+      sel.innerHTML = loci.map(n => `<option value="${escapeHTML(n)}">${escapeHTML(n)}</option>`).join('') + `<option value="__new__">+ New place…</option>`;
+      if (loci.includes(current)) sel.value = current;
+    });
+  }
+
+  function renderAll() {
+    renderGraph();
+    renderSide();
+    renderSelects();
+  }
+
+  ['from-select', 'to-select'].forEach(id => {
+    document.getElementById(id).addEventListener('change', (e) => {
+      const newInput = document.getElementById(id === 'from-select' ? 'from-new' : 'to-new');
+      newInput.style.display = e.target.value === '__new__' ? 'block' : 'none';
+    });
+  });
+
+  function switchMode(newMode) {
+    if (mode === newMode) return;
+    mode = newMode;
+    selectedId = null;
+    document.getElementById('mode-palace-btn').classList.toggle('active', mode === 'palace');
+    document.getElementById('mode-palace-btn').setAttribute('aria-selected', mode === 'palace');
+    document.getElementById('mode-grammar-btn').classList.toggle('active', mode === 'grammar');
+    document.getElementById('mode-grammar-btn').setAttribute('aria-selected', mode === 'grammar');
+    document.getElementById('mode-desc').textContent = mode === 'palace'
+      ? "Showing the palace's loci, linked by similitudo."
+      : 'Showing the 30 grammar rules, linked by shared logic — a read-only reference.';
+    document.getElementById('add-form-card').style.display = mode === 'palace' ? 'block' : 'none';
+    renderAll();
+  }
+  document.getElementById('mode-palace-btn').addEventListener('click', () => switchMode('palace'));
+  document.getElementById('mode-grammar-btn').addEventListener('click', () => switchMode('grammar'));
+
+  document.getElementById('add-form').addEventListener('submit', (e) => {
+    e.preventDefault();
+    if (mode !== 'palace') return;
+    const fromSel = document.getElementById('from-select').value;
+    const toSel = document.getElementById('to-select').value;
+    const from = fromSel === '__new__' ? document.getElementById('from-new').value.trim() : fromSel;
+    const to = toSel === '__new__' ? document.getElementById('to-new').value.trim() : toSel;
+    const resonance = document.getElementById('resonance-input').value.trim();
+    const type = document.querySelector('input[name="type"]:checked').value;
+
+    if (!from || !to || !resonance) { alert('A connection needs a place at each end and a resonance to name what binds them.'); return; }
+
+    links.push({ id: 'l' + (nextId++), from, to, resonance, type });
+    scheduleSave();
+
+    document.getElementById('resonance-input').value = '';
+    document.getElementById('from-new').value = '';
+    document.getElementById('to-new').value = '';
+    document.getElementById('from-new').style.display = 'none';
+    document.getElementById('to-new').style.display = 'none';
+
+    renderAll();
+  });
+
+  loadState();
+})();
+
+</script>
+<section id="mod-palace" class="tahanan-module">
+<div class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Seal 1 — The Field &nbsp;·&nbsp; Seal 4 — The Tree &nbsp;·&nbsp; Seal 12 — The Painter</p>
+    <h1 class="title">Palace Builder</h1>
+    <p class="sub">Eleven loci, seven stations each. Give every station a Tagalog item and an image, and the Contraction Walk becomes your review route.</p>
+  </header>
+
+  <div class="pal-layout">
+    <nav class="pal-list" id="pal-list" aria-label="Loci"></nav>
+    <section class="pal-editor" id="pal-editor"></section>
+  </div>
+
+  <details class="pal-sync">
+    <summary>Sync with the spreadsheet</summary>
+    <p class="pal-sync-help">Prepare an export, copy it, and paste it into the spreadsheet (Stations go at cell G5 of Palace Tracker; Themes go at cell B5 of Locus Themes). To bring spreadsheet edits back, paste the same columns here and import. Imports replace what is currently stored for those fields.</p>
+    <div class="pal-sync-row">
+      <select class="sel" id="pal-sync-kind" aria-label="What to sync">
+        <option value="stations">Stations (77 rows)</option>
+        <option value="themes">Themes (11 rows)</option>
+      </select>
+      <button type="button" class="btn" id="pal-sync-export">Prepare export</button>
+      <button type="button" class="btn" id="pal-sync-copy">Copy</button>
+      <button type="button" class="btn" id="pal-sync-import">Import pasted text</button>
+    </div>
+    <textarea class="text-input pal-sync-text" id="pal-sync-text" spellcheck="false" aria-label="Sync text"></textarea>
+    <p class="pal-sync-msg" id="pal-sync-msg"></p>
+  </details>
+
+  <p class="save-note">changes save automatically to this browser</p>
+</div>
+
+</section>
+<script>
+(function () {
+  const root = document.getElementById('mod-palace');
+  const $ = (id) => document.getElementById(id);
+  const STORAGE_KEY = 'palace-builder-state';
+
+  const STAIRS = [
+    { label: 'I \u00b7 To Be',         slot: 'Existence & identity', ex: 'may, wala, ako si' },
+    { label: 'II \u00b7 To Live',       slot: 'Everyday verbs',       ex: 'kain, tulog, lakad' },
+    { label: 'III \u00b7 To Think',     slot: 'Mental verbs',         ex: 'isip, alam, gusto, alaala' },
+    { label: 'IV \u00b7 To Imagine',    slot: 'Sensory description',  ex: 'lamig, init, tahimik' },
+    { label: 'V \u00b7 To Reason',      slot: 'Connectors',           ex: 'kasi, kaya, pero, kung' },
+    { label: 'VI \u00b7 To Understand', slot: 'Question words',       ex: 'ano, saan, bakit, paano' },
+    { label: 'VII \u00b7 To Intend',    slot: 'Contemplated aspect',  ex: 'babalik ako, balak ko' },
+  ];
+
+  const LOCI = [
+    { name: 'Pinellas Park', theme: 'Origin',      seeds: 'simula, pinagmulan, isinilang, pino' },
+    { name: 'Baguio',        theme: 'Pines, cold', seeds: 'pino, lamig, hamog, bundok, ulap' },
+    { name: 'Pasig',         theme: 'River',       seeds: 'ilog, tulay, bangka, agos, pampang' },
+    { name: 'Caloocan',      theme: 'Hearth',      seeds: 'apoy, kalan, ilaw, kusina, init' },
+    { name: 'Zambales',      theme: 'Coves',       seeds: 'dalampasigan, buhangin, bato, alon, bangin' },
+    { name: 'Cabagan',       theme: '',            seeds: '' },
+    { name: 'Boracay',       theme: 'Fellowship',  seeds: 'salo-salo, kasama, kuwentuhan, tawanan' },
+    { name: 'Bohol',         theme: 'Fellowship',  seeds: 'salo-salo, kasama, kuwentuhan, tawanan' },
+    { name: 'Palawan',       theme: '',            seeds: '' },
+    { name: 'Siargao',       theme: '',            seeds: '' },
+    { name: 'Tacloban',      theme: 'Return',      seeds: 'uwi, pag-uwi, daungan, yakap, pag-asa' },
+  ];
+
+  const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  const clean = (s) => String(s == null ? '' : s).replace(/[\t\r\n]+/g, ' ').trim();
+
+  function blankStation() { return { item: '', meaning: '', sounds: '', imago: '', reviewed: '' }; }
+  function blankLocus(L) {
+    return { theme: L.theme, seeds: L.seeds, status: 'Virtual', route: '', stations: STAIRS.map(blankStation) };
+  }
+  function defaultState() {
+    const loci = {};
+    LOCI.forEach((L) => { loci[L.name] = blankLocus(L); });
+    return { selected: LOCI[0].name, loci };
+  }
+
+  let state = defaultState();
+
+  function publish() {
+    window.TAHANAN = window.TAHANAN || {};
+    window.TAHANAN.palace = state;
+  }
+
+  function mergeSaved(saved) {
+    const base = defaultState();
+    if (!saved || typeof saved !== 'object') return base;
+    LOCI.forEach((L) => {
+      const s = saved.loci && saved.loci[L.name];
+      if (!s) return;
+      const d = base.loci[L.name];
+      if (typeof s.theme === 'string') d.theme = s.theme;
+      if (typeof s.seeds === 'string') d.seeds = s.seeds;
+      if (s.status === 'Visited' || s.status === 'Virtual') d.status = s.status;
+      if (typeof s.route === 'string') d.route = s.route;
+      if (Array.isArray(s.stations)) {
+        STAIRS.forEach((_, i) => {
+          const st = s.stations[i];
+          if (st && typeof st === 'object') {
+            ['item', 'meaning', 'sounds', 'imago', 'reviewed'].forEach((f) => { if (typeof st[f] === 'string') d.stations[i][f] = st[f]; });
+          }
+        });
+      }
+    });
+    if (saved.selected && base.loci[saved.selected]) base.selected = saved.selected;
+    return base;
+  }
+
+  async function loadState() {
+    try {
+      const res = await window.storage.get(STORAGE_KEY, false);
+      if (res && res.value) state = mergeSaved(JSON.parse(res.value));
+    } catch (e) { /* nothing saved yet */ }
+    publish();
+    renderAll();
+  }
+
+  let saveTimer = null;
+  function scheduleSave() {
+    publish();
+    if (saveTimer) clearTimeout(saveTimer);
+    saveTimer = setTimeout(async () => {
+      try { await window.storage.set(STORAGE_KEY, JSON.stringify(state), false); }
+      catch (e) { console.error('Storage error:', e); }
+    }, 400);
+  }
+
+  function filled(d) { return d.stations.filter((s) => s.item.trim()).length; }
+
+  function todayISO() {
+    const t = new Date();
+    const m = String(t.getMonth() + 1).padStart(2, '0');
+    const day = String(t.getDate()).padStart(2, '0');
+    return t.getFullYear() + '-' + m + '-' + day;
+  }
+  function waterText(iso) {
+    if (!iso) return 'not yet watered';
+    const then = new Date(iso + 'T00:00:00');
+    if (isNaN(then.getTime())) return 'watered ' + iso;
+    const now = new Date(todayISO() + 'T00:00:00');
+    const days = Math.round((now - then) / 86400000);
+    if (days <= 0) return 'watered today';
+    return 'watered ' + days + (days === 1 ? ' day ago' : ' days ago');
+  }
+
+  function wordsOf(str) { return String(str || '').split(',').map((w) => w.trim()).filter(Boolean); }
+
+  function renderList() {
+    $('pal-list').innerHTML = LOCI.map((L) => {
+      const d = state.loci[L.name];
+      const n = filled(d);
+      return '<button type="button" class="pal-loc ' + (L.name === state.selected ? 'active' : '') + '" data-locus="' + esc(L.name) + '">' +
+        '<div class="name">' + esc(L.name) + '</div>' +
+        '<div class="meta"><span>' + esc(d.theme || '\u2014') + '</span><span>' + n + '/7</span></div>' +
+        '<div class="pal-bar"><span style="width:' + (n / 7 * 100) + '%"></span></div></button>';
+    }).join('');
+    root.querySelectorAll('.pal-loc').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.selected = btn.dataset.locus;
+        scheduleSave();
+        renderAll();
+      });
+    });
+  }
+
+  function datalistHTML(i, d) {
+    const words = wordsOf(d.seeds).concat(wordsOf(STAIRS[i].ex));
+    return '<datalist id="pal-dl-' + i + '">' + words.map((w) => '<option value="' + esc(w) + '"></option>').join('') + '</datalist>';
+  }
+
+  function chipsHTML(d) {
+    const words = wordsOf(d.seeds);
+    if (!words.length) return '<div class="pal-chip-hint">Add seed words above to get tappable chips.</div>';
+    return '<div class="pal-chips">' + words.map((w) => '<button type="button" class="pal-chip" data-chip="' + esc(w) + '">' + esc(w) + '</button>').join('') +
+      '</div><div class="pal-chip-hint">Tap a chip to drop it into the next empty station.</div>';
+  }
+
+  function stairsBars(d) {
+    return d.stations.map((s, i) => '<span class="' + (s.item.trim() ? 'on' : '') + '" style="height:' + (12 + i * 4) + 'px"></span>').join('');
+  }
+
+  function stationHTML(i, d) {
+    const s = d.stations[i];
+    const st = STAIRS[i];
+    return '<div class="pal-station ' + (s.item.trim() ? 'filled' : '') + '" data-station="' + i + '">' +
+      '<div class="pal-st-head"><span class="pal-st-stair">' + esc(st.label) + '</span><span class="pal-st-slot">' + esc(st.slot) + '</span></div>' +
+      '<div class="pal-grid2">' +
+        '<div><label class="field-label">Tagalog item</label>' +
+        '<input class="text-input" list="pal-dl-' + i + '" data-f="item" data-i="' + i + '" value="' + esc(s.item) + '" placeholder="e.g. ' + esc(wordsOf(st.ex)[0]) + '" autocomplete="off" />' +
+        datalistHTML(i, d) + '</div>' +
+        '<div><label class="field-label">Meaning</label>' +
+        '<input class="text-input" data-f="meaning" data-i="' + i + '" value="' + esc(s.meaning) + '" placeholder="English" /></div>' +
+      '</div>' +
+      '<div class="pal-block"><label class="field-label">Sounds like (optional)</label>' +
+        '<input class="text-input" data-f="sounds" data-i="' + i + '" value="' + esc(s.sounds) + '" placeholder="an English word it echoes" /></div>' +
+      '<div class="pal-block"><label class="field-label">Imago</label>' +
+        '<textarea class="text-input" data-f="imago" data-i="' + i + '" placeholder="The image standing at this station: sensory, specific, a little strange.">' + esc(s.imago) + '</textarea></div>' +
+      '<div class="pal-st-foot"><span class="pal-st-water" data-water="' + i + '">' + esc(waterText(s.reviewed)) + '</span>' +
+        '<button type="button" class="pal-mini" data-act="water" data-i="' + i + '">Watered today</button></div>' +
+    '</div>';
+  }
+
+  function renderEditor() {
+    const name = state.selected;
+    const d = state.loci[name];
+    $('pal-editor').innerHTML =
+      '<div class="pal-head"><div><h2>' + esc(name) + '</h2><div class="pal-count" id="pal-count">' + filled(d) + ' of 7 stations filled</div></div>' +
+      '<div class="pal-steps" id="pal-steps" aria-hidden="true">' + stairsBars(d) + '</div></div>' +
+      '<div class="pal-grid2">' +
+        '<div><label class="field-label">Theme</label><input class="text-input" id="pal-theme" value="' + esc(d.theme) + '" placeholder="e.g. river, hearth, return" /></div>' +
+        '<div><label class="field-label">Status</label><select class="sel" id="pal-status">' +
+          '<option value="Virtual"' + (d.status === 'Virtual' ? ' selected' : '') + '>Virtual (not yet walked)</option>' +
+          '<option value="Visited"' + (d.status === 'Visited' ? ' selected' : '') + '>Visited</option></select></div>' +
+      '</div>' +
+      '<div class="pal-block"><label class="field-label">Seed words (comma-separated)</label>' +
+        '<input class="text-input" id="pal-seeds" value="' + esc(d.seeds) + '" placeholder="words that belong to this place" />' +
+        '<div id="pal-chips-wrap">' + chipsHTML(d) + '</div></div>' +
+      '<div class="pal-block"><label class="field-label">Route \u2014 entrance and direction</label>' +
+        '<textarea class="text-input" id="pal-route" placeholder="Enter at the same threshold every time and walk the same way. Where, and which way?">' + esc(d.route) + '</textarea></div>' +
+      '<div class="pal-actions"><button type="button" class="btn primary" id="pal-walk-btn">Walk this locus</button></div>' +
+      '<div class="pal-stations">' + STAIRS.map((_, i) => stationHTML(i, d)).join('') + '</div>';
+  }
+
+  function renderAll() { renderList(); renderEditor(); }
+
+  function refreshProgress() {
+    const d = state.loci[state.selected];
+    const c = $('pal-count'); if (c) c.textContent = filled(d) + ' of 7 stations filled';
+    const b = $('pal-steps'); if (b) b.innerHTML = stairsBars(d);
+    root.querySelectorAll('.pal-station').forEach((el) => {
+      const i = Number(el.dataset.station);
+      el.classList.toggle('filled', !!d.stations[i].item.trim());
+    });
+    renderList();
+  }
+
+  // ---- editor events (delegated; the editor container persists across renders)
+  const editor = $('pal-editor');
+
+  editor.addEventListener('input', (e) => {
+    const t = e.target;
+    const d = state.loci[state.selected];
+    if (t.dataset && t.dataset.f) {
+      d.stations[Number(t.dataset.i)][t.dataset.f] = t.value;
+      scheduleSave();
+      if (t.dataset.f === 'item') refreshProgress();
+      return;
+    }
+    if (t.id === 'pal-theme') { d.theme = t.value; scheduleSave(); renderList(); }
+    else if (t.id === 'pal-seeds') {
+      d.seeds = t.value; scheduleSave();
+      $('pal-chips-wrap').innerHTML = chipsHTML(d);
+      STAIRS.forEach((_, i) => {
+        const dl = $('pal-dl-' + i);
+        if (dl) dl.outerHTML = datalistHTML(i, d);
+      });
+    }
+    else if (t.id === 'pal-route') { d.route = t.value; scheduleSave(); }
+  });
+
+  editor.addEventListener('change', (e) => {
+    if (e.target.id === 'pal-status') {
+      state.loci[state.selected].status = e.target.value;
+      scheduleSave();
+    }
+  });
+
+  editor.addEventListener('click', (e) => {
+    const t = e.target.closest('button');
+    if (!t) return;
+    const d = state.loci[state.selected];
+    if (t.id === 'pal-walk-btn') {
+      window.dispatchEvent(new CustomEvent('tahanan:walk-locus', { detail: { locus: state.selected } }));
+      const tab = document.querySelector('.shell-tab[data-target="mod-walk"]');
+      if (tab) tab.click();
+      return;
+    }
+    if (t.dataset.act === 'water') {
+      const i = Number(t.dataset.i);
+      d.stations[i].reviewed = todayISO();
+      const label = editor.querySelector('[data-water="' + i + '"]');
+      if (label) label.textContent = waterText(d.stations[i].reviewed);
+      scheduleSave();
+      return;
+    }
+    if (t.dataset.chip) {
+      const k = d.stations.findIndex((s) => !s.item.trim());
+      if (k === -1) return;
+      d.stations[k].item = t.dataset.chip;
+      const inp = editor.querySelector('[data-f="item"][data-i="' + k + '"]');
+      if (inp) inp.value = t.dataset.chip;
+      scheduleSave();
+      refreshProgress();
+    }
+  });
+
+  // ---- spreadsheet sync
+  function exportStations() {
+    const rows = [];
+    LOCI.forEach((L) => {
+      state.loci[L.name].stations.forEach((s) => {
+        rows.push([s.item, s.meaning, s.sounds, s.imago, s.reviewed].map(clean).join('\t'));
+      });
+    });
+    return rows.join('\n');
+  }
+  function exportThemes() {
+    return LOCI.map((L) => {
+      const d = state.loci[L.name];
+      return [d.theme, d.seeds, d.status, d.route].map(clean).join('\t');
+    }).join('\n');
+  }
+  function parseRows(text) {
+    const lines = String(text || '').replace(/\r/g, '').split('\n');
+    while (lines.length && lines[lines.length - 1] === '') lines.pop();
+    return lines.map((l) => l.split('\t'));
+  }
+  function setMsg(m, bad) {
+    const el = $('pal-sync-msg');
+    el.textContent = m;
+    el.style.color = bad ? 'var(--ember)' : 'var(--verdigris)';
+  }
+
+  $('pal-sync-export').addEventListener('click', () => {
+    const kind = $('pal-sync-kind').value;
+    $('pal-sync-text').value = kind === 'stations' ? exportStations() : exportThemes();
+    setMsg(kind === 'stations' ? 'Stations ready: paste at Palace Tracker, cell G5.' : 'Themes ready: paste at Locus Themes, cell B5.');
+  });
+
+  $('pal-sync-copy').addEventListener('click', async () => {
+    const ta = $('pal-sync-text');
+    if (!ta.value) { setMsg('Nothing to copy yet. Prepare an export first.', true); return; }
+    try {
+      await navigator.clipboard.writeText(ta.value);
+      setMsg('Copied.');
+    } catch (err) {
+      ta.focus(); ta.select();
+      let ok = false;
+      try { ok = document.execCommand('copy'); } catch (e2) { ok = false; }
+      setMsg(ok ? 'Copied.' : 'Select the text above and copy it manually.', !ok);
+    }
+  });
+
+  $('pal-sync-import').addEventListener('click', () => {
+    const kind = $('pal-sync-kind').value;
+    const rows = parseRows($('pal-sync-text').value);
+    if (kind === 'stations') {
+      const need = LOCI.length * STAIRS.length;
+      if (rows.length !== need) { setMsg('Expected ' + need + ' rows, found ' + rows.length + '. Nothing was imported.', true); return; }
+      rows.forEach((r, idx) => {
+        const L = LOCI[Math.floor(idx / STAIRS.length)];
+        const st = state.loci[L.name].stations[idx % STAIRS.length];
+        st.item = clean(r[0]); st.meaning = clean(r[1]); st.sounds = clean(r[2]); st.imago = clean(r[3]);
+        st.reviewed = /^\d{4}-\d{2}-\d{2}$/.test(clean(r[4])) ? clean(r[4]) : '';
+      });
+      setMsg('Imported ' + rows.length + ' station rows.');
+    } else {
+      if (rows.length !== LOCI.length) { setMsg('Expected ' + LOCI.length + ' rows, found ' + rows.length + '. Nothing was imported.', true); return; }
+      rows.forEach((r, idx) => {
+        const d = state.loci[LOCI[idx].name];
+        d.theme = clean(r[0]); d.seeds = clean(r[1]);
+        d.status = clean(r[2]) === 'Visited' ? 'Visited' : 'Virtual';
+        d.route = clean(r[3]);
+      });
+      setMsg('Imported ' + rows.length + ' locus rows.');
+    }
+    scheduleSave();
+    renderAll();
+  });
+
+  loadState();
+})();
+
+</script>
+<section id="mod-wheels" class="tahanan-module">
+<div class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Seal 18 — The Quadratic Wheels &nbsp;·&nbsp; Seal 20 — The Composites</p>
+    <h1 class="title">Wheels</h1>
+    <p class="sub">Turn three wheels — root, focus, aspect — and read off the form. Then drill the forms and build sentences from them. Every place name in the sentences is one of your loci.</p>
+  </header>
+
+  <div class="whl-modes" role="tablist" aria-label="Wheels mode">
+    <button type="button" class="whl-mode active" data-pane="spin" role="tab" aria-selected="true">Spin</button>
+    <button type="button" class="whl-mode" data-pane="form" role="tab" aria-selected="false">Form drill</button>
+    <button type="button" class="whl-mode" data-pane="sent" role="tab" aria-selected="false">Sentence drill</button>
+    <button type="button" class="whl-mode" data-pane="ref" role="tab" aria-selected="false">Reference</button>
+  </div>
+
+  <section class="whl-pane active" id="whl-pane-spin">
+    <div class="whl-spin-grid">
+      <div class="whl-card whl-wheel-card">
+        <div id="whl-wheel"></div>
+        <p class="whl-wheel-hint">Tap an arc: the outer ring is aspect, the inner ring is focus. Dim arcs are not stored for this verb yet.</p>
+      </div>
+      <div class="whl-card">
+        <div class="whl-controls">
+          <div>
+            <label class="field-label" for="whl-verb">Root</label>
+            <div class="whl-row">
+              <button type="button" class="btn" id="whl-prev" aria-label="Previous root">&lsaquo;</button>
+              <select class="sel" id="whl-verb"></select>
+              <button type="button" class="btn" id="whl-next" aria-label="Next root">&rsaquo;</button>
+            </div>
+          </div>
+          <div class="whl-grid2">
+            <div><label class="field-label" for="whl-pron">Pronoun</label><select class="sel" id="whl-pron"></select></div>
+            <div><label class="field-label" for="whl-comp">Complement</label><select class="sel" id="whl-comp"></select></div>
+          </div>
+          <div><button type="button" class="btn primary" id="whl-spin-btn">Spin the wheels</button></div>
+        </div>
+        <div class="whl-out" id="whl-out"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="whl-pane" id="whl-pane-form">
+    <div class="whl-card whl-drill">
+      <div id="whl-form-prompt"></div>
+      <div class="whl-answer-row">
+        <input class="text-input" id="whl-form-input" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="Type the form" aria-label="Your answer" />
+        <button type="button" class="btn primary" id="whl-form-check">Check</button>
+      </div>
+      <div class="whl-feedback" id="whl-form-feedback" aria-live="polite"></div>
+      <div class="whl-score" id="whl-form-score"></div>
+    </div>
+  </section>
+
+  <section class="whl-pane" id="whl-pane-sent">
+    <div class="whl-card whl-drill">
+      <div class="whl-filter">
+        <label class="field-label" for="whl-sent-focus">Focus</label>
+        <select class="sel" id="whl-sent-focus">
+          <option value="any">Any focus</option>
+          <option value="af">Actor focus only</option>
+          <option value="of">Object focus only</option>
+          <option value="lf">Locative focus only</option>
+        </select>
+      </div>
+      <div id="whl-sent-prompt"></div>
+      <div class="whl-ans" id="whl-sent-ans" aria-label="Your sentence"></div>
+      <div class="whl-tiles" id="whl-sent-pool" aria-label="Word tiles"></div>
+      <div class="whl-btns">
+        <button type="button" class="btn primary" id="whl-sent-check">Check</button>
+        <button type="button" class="btn" id="whl-sent-clear">Clear</button>
+        <button type="button" class="btn" id="whl-sent-hint">Hint</button>
+        <button type="button" class="btn" id="whl-sent-next">Next sentence</button>
+      </div>
+      <div class="whl-feedback" id="whl-sent-feedback" aria-live="polite"></div>
+      <div class="whl-score" id="whl-sent-score"></div>
+    </div>
+  </section>
+
+  <section class="whl-pane" id="whl-pane-ref">
+    <div id="whl-ref"></div>
+  </section>
+
+  <p class="save-note">drill scores save automatically to this browser</p>
+</div>
+
+</section>
+<script>
+(function () {
+  const root = document.getElementById('mod-wheels');
+  const $ = (id) => document.getElementById(id);
+  const DATA = {"verbs": [{"root": "kain", "en": "eat", "cls": "um", "af": ["kumain", "kumakain", "kakain"], "of": ["kinain", "kinakain", "kakainin"], "kind": "obj", "objs": ["isda", "kanin", "tinapay", "adobo"], "enf": ["ate", "{be} eating", "will eat"]}, {"root": "inom", "en": "drink", "cls": "um", "af": ["uminom", "umiinom", "iinom"], "of": ["ininom", "iniinom", "iinumin"], "kind": "obj", "objs": ["tubig", "kape", "gatas"], "enf": ["drank", "{be} drinking", "will drink"], "note": "Vowel-initial root: -um- comes before the root. Object focus shifts o to u: inumin."}, {"root": "punta", "en": "go (to)", "cls": "um", "af": ["pumunta", "pumupunta", "pupunta"], "lf": ["pinuntahan", "pinupuntahan", "pupuntahan"], "kind": "place", "prep": "to", "enf": ["went", "{be} going", "will go"], "note": "Locative focus (-an) makes the place the topic: Pinuntahan ko ang Baguio."}, {"root": "balik", "en": "return", "cls": "um", "af": ["bumalik", "bumabalik", "babalik"], "lf": ["binalikan", "binabalikan", "babalikan"], "kind": "place", "prep": "to", "enf": ["returned", "{be} returning", "will return"], "note": "Babalik ako = I will return. Babalikan ko ang Pasig = I will return to Pasig."}, {"root": "uwi", "en": "go home", "cls": "um", "af": ["umuwi", "umuuwi", "uuwi"], "kind": "none", "enf": ["went home", "{be} going home", "will go home"], "note": "Vowel-initial root: um + uwi; the repeated first vowel gives umuuwi."}, {"root": "alis", "en": "leave", "cls": "um", "af": ["umalis", "umaalis", "aalis"], "kind": "none", "enf": ["left", "{be} leaving", "will leave"]}, {"root": "pasok", "en": "go in / enter", "cls": "um", "af": ["pumasok", "pumapasok", "papasok"], "kind": "none", "enf": ["went in", "{be} going in", "will go in"]}, {"root": "kuha", "en": "get / take", "cls": "um", "af": ["kumuha", "kumukuha", "kukuha"], "of": ["kinuha", "kinukuha", "kukunin"], "kind": "obj", "objs": ["tubig", "libro", "tinapay"], "enf": ["got", "{be} getting", "will get"], "note": "Irregular object focus (contemplated): kukunin."}, {"root": "bili", "en": "buy", "cls": "um", "af": ["bumili", "bumibili", "bibili"], "of": ["binili", "binibili", "bibilhin"], "kind": "obj", "objs": ["tinapay", "libro", "isda"], "enf": ["bought", "{be} buying", "will buy"], "note": "Irregular object focus (contemplated): bibilhin."}, {"root": "tawa", "en": "laugh", "cls": "um", "af": ["tumawa", "tumatawa", "tatawa"], "kind": "none", "enf": ["laughed", "{be} laughing", "will laugh"]}, {"root": "sulat", "en": "write", "cls": "um", "af": ["sumulat", "sumusulat", "susulat"], "kind": "obj", "objs": ["liham"], "enf": ["wrote", "{be} writing", "will write"], "note": "Actor focus only here; object focus has more than one common form (sinulat, isinulat) and is left for later."}, {"root": "luto", "en": "cook", "cls": "mag", "af": ["nagluto", "nagluluto", "magluluto"], "of": ["niluto", "niluluto", "lulutuin"], "kind": "obj", "objs": ["adobo", "kanin", "isda"], "enf": ["cooked", "{be} cooking", "will cook"], "note": "Roots beginning with l take ni- for the completed object-focus form. Contemplated: lutuin (o to u)."}, {"root": "lakad", "en": "walk", "cls": "mag", "af": ["naglakad", "naglalakad", "maglalakad"], "kind": "place", "prep": "in", "places": ["Pasig", "Baguio", "Zambales"], "enf": ["walked", "{be} walking", "will walk"]}, {"root": "basa", "en": "read", "cls": "mag", "af": ["nagbasa", "nagbabasa", "magbabasa"], "of": ["binasa", "binabasa", "babasahin"], "kind": "obj", "objs": ["libro", "liham"], "enf": ["read", "{be} reading", "will read"], "note": "Vowel-final root takes -hin in the contemplated object-focus form: basahin. Bumasa also occurs."}, {"root": "aral", "en": "study", "cls": "mag", "af": ["nag-aral", "nag-aaral", "mag-aaral"], "kind": "obj", "objs": ["Tagalog"], "enf": ["studied", "{be} studying", "will study"], "note": "Vowel-initial root keeps a hyphen after mag-."}, {"root": "trabaho", "en": "work", "cls": "mag", "af": ["nagtrabaho", "nagtatrabaho", "magtatrabaho"], "kind": "place", "prep": "in", "places": ["Pasig", "Caloocan"], "enf": ["worked", "{be} working", "will work"], "note": "In a consonant cluster, only the first consonant and vowel repeat: ta-trabaho."}, {"root": "laro", "en": "play", "cls": "mag", "af": ["naglaro", "naglalaro", "maglalaro"], "kind": "obj", "objs": ["basketbol", "baraha"], "enf": ["played", "{be} playing", "will play"]}, {"root": "hanap", "en": "look for", "cls": "mag", "af": ["naghanap", "naghahanap", "maghahanap"], "of": ["hinanap", "hinahanap", "hahanapin"], "kind": "obj", "objs": ["libro", "bahay", "tinapay"], "enf": ["looked for", "{be} looking for", "will look for"]}, {"root": "tulog", "en": "sleep", "cls": "ma", "af": ["natulog", "natutulog", "matutulog"], "kind": "none", "enf": ["slept", "{be} sleeping", "will sleep"]}], "nouns": {"isda": ["fish", "the fish"], "kanin": ["rice", "the rice"], "tinapay": ["bread", "the bread"], "adobo": ["adobo", "the adobo"], "tubig": ["water", "the water"], "kape": ["coffee", "the coffee"], "gatas": ["milk", "the milk"], "libro": ["a book", "the book"], "liham": ["a letter", "the letter"], "bahay": ["a house", "the house"], "Tagalog": ["Tagalog", "Tagalog"], "basketbol": ["basketball", "basketball"], "baraha": ["cards", "the cards"]}, "places": ["Baguio", "Pasig", "Caloocan", "Zambales", "Bohol", "Palawan", "Siargao", "Tacloban", "Boracay", "Cabagan"], "pronouns": [["ako", "ko", "akin", "I", "am", "me"], ["ka", "mo", "iyo", "you", "are", "you"], ["siya", "niya", "kanya", "he/she", "is", "him/her"], ["kami", "namin", "amin", "we (not you)", "are", "us"], ["tayo", "natin", "atin", "we (with you)", "are", "us"], ["kayo", "ninyo", "inyo", "you (all)", "are", "you"], ["sila", "nila", "kanila", "they", "are", "them"]]};
+  const VERBS = DATA.verbs;
+  const NOUNS = DATA.nouns;
+  const PLACES = DATA.places;
+  const PRONOUNS = DATA.pronouns.map((p) => ({ nom: p[0], gen: p[1], obl: p[2], en: p[3], be: p[4] }));
+  const STORAGE_KEY = 'wheels-stats';
+
+  const ASPECTS = [
+    { name: 'Completed',    tl: 'perpektibo' },
+    { name: 'Incompleted',  tl: 'imperpektibo' },
+    { name: 'Contemplated', tl: 'kontemplatibo' },
+  ];
+  const FOCI = {
+    af: { name: 'Actor',    tl: 'pokus sa tagaganap' },
+    of: { name: 'Object',   tl: 'pokus sa layon' },
+    lf: { name: 'Locative', tl: 'pokus sa ganapan' },
+  };
+  const FOCUS_ORDER = ['af', 'of', 'lf'];
+  const PATTERN_NAME = { um: '-um-', mag: 'mag-', ma: 'ma-', 'in': '-in', an: '-an' };
+
+  const RULES = {
+    um: [
+      'Insert -um- after the first consonant of the root (before the root if it begins with a vowel): k-um-ain.',
+      'Insert -um-, then repeat the root\u2019s first consonant and vowel: k-um-a-kain.',
+      'Drop -um- and repeat the root\u2019s first consonant and vowel in front of the root: ka-kain.',
+    ],
+    mag: [
+      'Put nag- in front of the root: nag-luto.',
+      'nag- + the root\u2019s first consonant and vowel repeated + the root: nag-lu-luto.',
+      'mag- + the root\u2019s first consonant and vowel repeated + the root: mag-lu-luto.',
+    ],
+    ma: [
+      'Put na- in front of the root: na-tulog.',
+      'na- + the root\u2019s first consonant and vowel repeated + the root: na-tu-tulog.',
+      'ma- + the root\u2019s first consonant and vowel repeated + the root: ma-tu-tulog.',
+    ],
+    'in': [
+      'Insert -in- after the first consonant (in- before a vowel, ni- before l): k-in-ain.',
+      'The completed form with the first consonant and vowel repeated: k-in-a-kain.',
+      'Repeat the first consonant and vowel, then add -in after the root (-hin after a vowel). Some roots shift: inumin, bilhin, kunin.',
+    ],
+    an: [
+      'Insert -in- after the first consonant and add -an (-han after a vowel): p-in-unta-han.',
+      'The completed form with the first consonant and vowel repeated: p-in-u-puntahan.',
+      'Repeat the first consonant and vowel, then add -an after the root (-han after a vowel): pu-puntahan.',
+    ],
+  };
+
+  const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  const pick = (arr) => arr[Math.floor(Math.random() * arr.length)];
+  const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
+  const norm = (s) => String(s || '').toLowerCase().replace(/[\s\-]/g, '');
+  function shuffle(arr) {
+    const a = arr.slice();
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      const t = a[i]; a[i] = a[j]; a[j] = t;
+    }
+    return a;
+  }
+
+  // ---------- core engine
+  function patternOf(v, focus) { return focus === 'af' ? v.cls : (focus === 'of' ? 'in' : 'an'); }
+
+  function compsFor(v) {
+    if (v.kind === 'obj') return v.objs.map((tl) => ({ tl, kind: 'obj' }));
+    if (v.kind === 'place') return (v.places || PLACES).map((tl) => ({ tl, kind: 'place' }));
+    return [];
+  }
+
+  function buildSentence(v, focus, aspect, pron, comp) {
+    const toks = [v[focus][aspect], focus === 'af' ? pron.nom : pron.gen];
+    if (comp) {
+      if (focus === 'af') toks.push(comp.kind === 'obj' ? 'ng' : 'sa', comp.tl);
+      else toks.push('ang', comp.tl);
+    }
+    const vp = v.enf[aspect].replace('{be}', pron.be);
+    let en = cap(pron.en) + ' ' + vp;
+    if (comp) {
+      if (comp.kind === 'obj') {
+        const n = NOUNS[comp.tl];
+        en += ' ' + (focus === 'af' ? n[0] : n[1]);
+      } else {
+        en += ' ' + v.prep + ' ' + comp.tl;
+      }
+    }
+    return { tokens: toks, tl: cap(toks.join(' ')) + '.', en: en + '.' };
+  }
+
+  function patternLine(focus, comp) {
+    if (focus === 'af') return 'Actor focus: verb \u00b7 actor (ang-pronoun) \u00b7 ' + (comp ? (comp.kind === 'obj' ? 'ng + object' : 'sa + place') : 'no complement');
+    if (focus === 'of') return 'Object focus: verb \u00b7 actor (ng-pronoun) \u00b7 ang + object';
+    return 'Locative focus: verb \u00b7 actor (ng-pronoun) \u00b7 ang + place';
+  }
+
+  // ---------- stats
+  let stats = { verbs: {}, sent: { a: 0, c: 0 } };
+  async function loadStats() {
+    try {
+      const res = await window.storage.get(STORAGE_KEY, false);
+      if (res && res.value) {
+        const p = JSON.parse(res.value);
+        if (p && typeof p === 'object') {
+          stats = { verbs: p.verbs || {}, sent: p.sent || { a: 0, c: 0 } };
+        }
+      }
+    } catch (e) { /* nothing yet */ }
+    renderScores();
+  }
+  let saveTimer = null;
+  function saveStats() {
+    if (saveTimer) clearTimeout(saveTimer);
+    saveTimer = setTimeout(async () => {
+      try { await window.storage.set(STORAGE_KEY, JSON.stringify(stats), false); }
+      catch (e) { console.error('Storage error:', e); }
+    }, 400);
+  }
+  function verbStat(root) {
+    if (!stats.verbs[root]) stats.verbs[root] = { a: 0, c: 0 };
+    return stats.verbs[root];
+  }
+
+  // ---------- mode tabs
+  root.querySelectorAll('.whl-mode').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      root.querySelectorAll('.whl-mode').forEach((b) => {
+        b.classList.toggle('active', b === btn);
+        b.setAttribute('aria-selected', b === btn ? 'true' : 'false');
+      });
+      root.querySelectorAll('.whl-pane').forEach((p) => p.classList.toggle('active', p.id === 'whl-pane-' + btn.dataset.pane));
+    });
+  });
+
+  // ---------- SPIN
+  const spin = { vi: 0, focus: 'af', aspect: 2, pi: 0, ci: 0 };
+
+  function arc(cx, cy, r0, r1, a0, a1) {
+    const p = (r, a) => [cx + r * Math.cos(a * Math.PI / 180), cy + r * Math.sin(a * Math.PI / 180)];
+    const o0 = p(r1, a0), o1 = p(r1, a1), i1 = p(r0, a1), i0 = p(r0, a0);
+    const large = (a1 - a0) > 180 ? 1 : 0;
+    return 'M' + o0[0].toFixed(2) + ' ' + o0[1].toFixed(2) + ' A' + r1 + ' ' + r1 + ' 0 ' + large + ' 1 ' + o1[0].toFixed(2) + ' ' + o1[1].toFixed(2) +
+      ' L' + i1[0].toFixed(2) + ' ' + i1[1].toFixed(2) + ' A' + r0 + ' ' + r0 + ' 0 ' + large + ' 0 ' + i0[0].toFixed(2) + ' ' + i0[1].toFixed(2) + ' Z';
+  }
+
+  function wheelSVG(v) {
+    const cx = 160, cy = 160;
+    let out = '<svg class="whl-svg" viewBox="0 0 320 320" role="img" aria-label="Aspect and focus wheels">';
+    ASPECTS.forEach((a, k) => {
+      const a0 = -90 + 120 * k + 2, a1 = -90 + 120 * (k + 1) - 2;
+      const on = spin.aspect === k;
+      const m = (a0 + a1) / 2 * Math.PI / 180;
+      out += '<path class="whl-arc ' + (on ? 'on-aspect' : '') + '" data-aspect="' + k + '" d="' + arc(cx, cy, 108, 152, a0, a1) + '"></path>';
+      out += '<text class="whl-arc-label ' + (on ? 'on' : '') + '" x="' + (cx + 130 * Math.cos(m)).toFixed(1) + '" y="' + (cy + 130 * Math.sin(m) + 4).toFixed(1) + '" text-anchor="middle">' + a.name + '</text>';
+    });
+    FOCUS_ORDER.forEach((f, k) => {
+      const a0 = -90 + 120 * k + 2, a1 = -90 + 120 * (k + 1) - 2;
+      const avail = !!v[f];
+      const on = spin.focus === f;
+      const m = (a0 + a1) / 2 * Math.PI / 180;
+      out += '<path class="whl-arc ' + (on ? 'on-focus' : '') + ' ' + (avail ? '' : 'off') + '" data-focus="' + f + '" d="' + arc(cx, cy, 62, 100, a0, a1) + '"></path>';
+      out += '<text class="whl-arc-label ' + (on ? 'on' : '') + ' ' + (avail ? '' : 'off') + '" x="' + (cx + 81 * Math.cos(m)).toFixed(1) + '" y="' + (cy + 81 * Math.sin(m) + 4).toFixed(1) + '" text-anchor="middle">' + FOCI[f].name + '</text>';
+    });
+    out += '<circle class="whl-hub" cx="160" cy="160" r="54"></circle>';
+    out += '<text class="whl-hub-root" x="160" y="163">' + esc(v.root) + '</text>';
+    out += '<text class="whl-hub-en" x="160" y="182">' + esc(v.en) + '</text>';
+    out += '</svg>';
+    return out;
+  }
+
+  function initSpinControls() {
+    $('whl-verb').innerHTML = VERBS.map((v, i) => '<option value="' + i + '">' + esc(v.root) + ' \u2014 ' + esc(v.en) + '</option>').join('');
+    $('whl-pron').innerHTML = PRONOUNS.map((p, i) => '<option value="' + i + '">' + esc(p.nom) + ' / ' + esc(p.gen) + ' (' + esc(p.en) + ')</option>').join('');
+    $('whl-verb').addEventListener('change', (e) => { spin.vi = Number(e.target.value); spin.ci = 0; renderSpin(); });
+    $('whl-pron').addEventListener('change', (e) => { spin.pi = Number(e.target.value); renderSpin(); });
+    $('whl-comp').addEventListener('change', (e) => { spin.ci = Number(e.target.value); renderSpin(); });
+    $('whl-prev').addEventListener('click', () => { spin.vi = (spin.vi + VERBS.length - 1) % VERBS.length; spin.ci = 0; renderSpin(); });
+    $('whl-next').addEventListener('click', () => { spin.vi = (spin.vi + 1) % VERBS.length; spin.ci = 0; renderSpin(); });
+    $('whl-spin-btn').addEventListener('click', () => {
+      spin.vi = Math.floor(Math.random() * VERBS.length);
+      const v = VERBS[spin.vi];
+      spin.focus = pick(FOCUS_ORDER.filter((f) => v[f]));
+      spin.aspect = Math.floor(Math.random() * 3);
+      spin.pi = Math.floor(Math.random() * PRONOUNS.length);
+      const comps = compsFor(v);
+      spin.ci = spin.focus === 'af' ? (comps.length ? Math.floor(Math.random() * comps.length) : -1) : 0;
+      renderSpin();
+    });
+    $('whl-wheel').addEventListener('click', (e) => {
+      const t = e.target.closest('path');
+      if (!t) return;
+      if (t.dataset.aspect !== undefined) { spin.aspect = Number(t.dataset.aspect); renderSpin(); }
+      else if (t.dataset.focus && VERBS[spin.vi][t.dataset.focus]) {
+        spin.focus = t.dataset.focus;
+        spin.ci = spin.focus === 'af' ? (compsFor(VERBS[spin.vi]).length ? 0 : -1) : 0;
+        renderSpin();
+      }
+    });
+  }
+
+  function renderSpin() {
+    const v = VERBS[spin.vi];
+    if (!v[spin.focus]) spin.focus = 'af';
+    const comps = compsFor(v);
+    if (spin.focus === 'af') { if (spin.ci >= comps.length) spin.ci = comps.length ? 0 : -1; }
+    else { if (spin.ci < 0 || spin.ci >= comps.length) spin.ci = 0; }
+
+    $('whl-wheel').innerHTML = wheelSVG(v);
+    $('whl-verb').value = String(spin.vi);
+    $('whl-pron').value = String(spin.pi);
+
+    let opts = '';
+    if (spin.focus === 'af') opts += '<option value="-1">(none)</option>';
+    opts += comps.map((c, i) => '<option value="' + i + '">' + (c.kind === 'obj' ? 'ng ' : 'sa ') + esc(c.tl) + '</option>').join('');
+    if (!comps.length) opts = '<option value="-1">(none for this verb)</option>';
+    $('whl-comp').innerHTML = opts;
+    $('whl-comp').value = String(spin.ci);
+    $('whl-comp').disabled = !comps.length;
+
+    const form = v[spin.focus][spin.aspect];
+    const pat = patternOf(v, spin.focus);
+    const comp = spin.ci >= 0 ? comps[spin.ci] : null;
+    const s = buildSentence(v, spin.focus, spin.aspect, PRONOUNS[spin.pi], comp);
+    $('whl-out').innerHTML =
+      '<div class="whl-form">' + esc(form) + '</div>' +
+      '<div class="whl-chips"><span class="whl-chip">' + esc(v.root) + ' \u00b7 ' + esc(v.en) + '</span>' +
+      '<span class="whl-chip">' + PATTERN_NAME[pat] + ' \u00b7 ' + FOCI[spin.focus].name.toLowerCase() + ' focus</span>' +
+      '<span class="whl-chip">' + ASPECTS[spin.aspect].name.toLowerCase() + ' (' + ASPECTS[spin.aspect].tl + ')</span></div>' +
+      '<p class="whl-rule">' + esc(RULES[pat][spin.aspect]) + '</p>' +
+      (v.note ? '<p class="whl-note">' + esc(v.note) + '</p>' : '') +
+      '<div class="whl-example"><div class="tl">' + esc(s.tl) + '</div><div class="en">' + esc(s.en) + '</div><div class="pat">' + esc(patternLine(spin.focus, comp)) + '</div></div>';
+  }
+
+  // ---------- FORM DRILL
+  const fd = { cur: null, answered: false, ok: 0, tot: 0 };
+
+  function allCombos() {
+    const list = [];
+    VERBS.forEach((v, vi) => FOCUS_ORDER.forEach((f) => { if (v[f]) for (let a = 0; a < 3; a++) list.push({ vi, focus: f, aspect: a }); }));
+    return list;
+  }
+
+  function nextForm() {
+    const all = allCombos();
+    const weights = all.map((c) => { const s = verbStat(VERBS[c.vi].root); return 1 + 3 * ((s.a - s.c) / (s.a + 1)); });
+    let r = Math.random() * weights.reduce((x, y) => x + y, 0);
+    let chosen = all[all.length - 1];
+    for (let i = 0; i < all.length; i++) { r -= weights[i]; if (r <= 0) { chosen = all[i]; break; } }
+    fd.cur = chosen;
+    fd.answered = false;
+    renderForm();
+  }
+
+  function renderForm() {
+    const c = fd.cur;
+    const v = VERBS[c.vi];
+    $('whl-form-prompt').innerHTML =
+      '<div class="whl-prompt-root">' + esc(v.root) + '</div><div class="whl-prompt-en">' + esc(v.en) + '</div>' +
+      '<div class="whl-chips"><span class="whl-chip">' + FOCI[c.focus].name.toLowerCase() + ' focus (' + FOCI[c.focus].tl + ')</span>' +
+      '<span class="whl-chip">' + ASPECTS[c.aspect].name.toLowerCase() + ' (' + ASPECTS[c.aspect].tl + ')</span></div>';
+    $('whl-form-input').value = '';
+    $('whl-form-input').disabled = false;
+    $('whl-form-feedback').innerHTML = '';
+    $('whl-form-feedback').className = 'whl-feedback';
+    $('whl-form-check').textContent = 'Check';
+    renderScores();
+  }
+
+  function checkForm() {
+    if (!fd.cur) return;
+    if (fd.answered) { nextForm(); $('whl-form-input').focus(); return; }
+    const c = fd.cur;
+    const v = VERBS[c.vi];
+    const target = v[c.focus][c.aspect];
+    const given = $('whl-form-input').value;
+    if (!given.trim()) return;
+    const ok = norm(given) === norm(target);
+    const s = verbStat(v.root);
+    s.a++; if (ok) s.c++;
+    fd.tot++; if (ok) fd.ok++;
+    saveStats();
+    fd.answered = true;
+    const pat = patternOf(v, c.focus);
+    const fb = $('whl-form-feedback');
+    fb.className = 'whl-feedback ' + (ok ? 'ok' : 'bad');
+    fb.innerHTML = (ok ? 'Tama! ' : 'Not quite. ') + '<span class="answer">' + esc(target) + '</span>' +
+      '<span class="why">' + esc(RULES[pat][c.aspect]) + (v.note ? ' ' + esc(v.note) : '') + '</span>';
+    $('whl-form-input').disabled = true;
+    $('whl-form-check').textContent = 'Next';
+    renderScores();
+  }
+
+  // ---------- SENTENCE DRILL
+  const sd = { cur: null, pool: [], ans: [], checked: false, ok: 0, tot: 0 };
+
+  function newSentence() {
+    const filter = $('whl-sent-focus').value;
+    const eligible = VERBS.filter((v) => FOCUS_ORDER.some((f) => v[f] && (filter === 'any' || filter === f)));
+    const v = pick(eligible);
+    const focus = pick(FOCUS_ORDER.filter((f) => v[f] && (filter === 'any' || filter === f)));
+    const aspect = Math.floor(Math.random() * 3);
+    const pron = pick(PRONOUNS);
+    const comps = compsFor(v);
+    let comp = null;
+    if (focus !== 'af') comp = pick(comps);
+    else if (comps.length && Math.random() < 0.7) comp = pick(comps);
+    const s = buildSentence(v, focus, aspect, pron, comp);
+    let tiles = s.tokens.map((t, i) => ({ id: i, t }));
+    if (tiles.length > 1) {
+      let tries = 0;
+      do { tiles = shuffle(tiles); tries++; } while (tiles.every((x, i) => x.id === i) && tries < 10);
+    }
+    sd.cur = { s, focus, comp, pron };
+    sd.pool = tiles;
+    sd.ans = [];
+    sd.checked = false;
+    renderSentence();
+  }
+
+  function renderSentence() {
+    const c = sd.cur;
+    let hint = FOCI[c.focus].name.toLowerCase() + ' focus';
+    if (c.pron.nom === 'kami') hint += ' \u00b7 kami = we without you';
+    if (c.pron.nom === 'tayo') hint += ' \u00b7 tayo = we with you';
+    $('whl-sent-prompt').innerHTML = '<div class="whl-en-prompt">' + esc(c.s.en) + '<small>' + esc(hint) + '</small></div>';
+    $('whl-sent-ans').innerHTML = sd.ans.map((x) => '<button type="button" class="whl-tile" data-ans="' + x.id + '">' + esc(x.t) + '</button>').join('');
+    $('whl-sent-pool').innerHTML = sd.pool.map((x) => '<button type="button" class="whl-tile" data-pool="' + x.id + '">' + esc(x.t) + '</button>').join('');
+    const fb = $('whl-sent-feedback');
+    if (!sd.checked) { fb.innerHTML = ''; fb.className = 'whl-feedback'; }
+    renderScores();
+  }
+
+  $('whl-sent-pool').addEventListener('click', (e) => {
+    const b = e.target.closest('[data-pool]');
+    if (!b || sd.checked) return;
+    const id = Number(b.dataset.pool);
+    const k = sd.pool.findIndex((x) => x.id === id);
+    if (k === -1) return;
+    sd.ans.push(sd.pool.splice(k, 1)[0]);
+    renderSentence();
+  });
+  $('whl-sent-ans').addEventListener('click', (e) => {
+    const b = e.target.closest('[data-ans]');
+    if (!b || sd.checked) return;
+    const id = Number(b.dataset.ans);
+    const k = sd.ans.findIndex((x) => x.id === id);
+    if (k === -1) return;
+    sd.pool.push(sd.ans.splice(k, 1)[0]);
+    renderSentence();
+  });
+  $('whl-sent-clear').addEventListener('click', () => {
+    if (sd.checked) return;
+    sd.pool = sd.pool.concat(sd.ans);
+    sd.ans = [];
+    renderSentence();
+  });
+  $('whl-sent-hint').addEventListener('click', () => {
+    if (!sd.cur || sd.checked) return;
+    const fb = $('whl-sent-feedback');
+    fb.className = 'whl-feedback';
+    fb.innerHTML = 'The sentence starts with <span class="answer">' + esc(sd.cur.s.tokens[0]) + '</span>';
+  });
+  $('whl-sent-check').addEventListener('click', () => {
+    if (!sd.cur || sd.checked) return;
+    if (sd.pool.length) {
+      const fb = $('whl-sent-feedback');
+      fb.className = 'whl-feedback';
+      fb.textContent = 'Place every tile first.';
+      return;
+    }
+    const given = sd.ans.map((x) => x.t).join(' ').toLowerCase();
+    const target = sd.cur.s.tokens.join(' ').toLowerCase();
+    const ok = given === target;
+    sd.checked = true;
+    sd.tot++; if (ok) sd.ok++;
+    stats.sent.a++; if (ok) stats.sent.c++;
+    saveStats();
+    const fb = $('whl-sent-feedback');
+    fb.className = 'whl-feedback ' + (ok ? 'ok' : 'bad');
+    fb.innerHTML = (ok ? 'Tama! ' : 'Not quite. The order is ') + '<span class="answer">' + esc(sd.cur.s.tl) + '</span>' +
+      '<span class="why">' + esc(patternLine(sd.cur.focus, sd.cur.comp)) + '</span>';
+    renderScores();
+  });
+  $('whl-sent-next').addEventListener('click', newSentence);
+  $('whl-sent-focus').addEventListener('change', newSentence);
+
+  function pct(c, a) { return a ? Math.round(100 * c / a) + '%' : '\u2014'; }
+  function renderScores() {
+    const fa = Object.keys(stats.verbs).reduce((x, k) => x + stats.verbs[k].a, 0);
+    const fc = Object.keys(stats.verbs).reduce((x, k) => x + stats.verbs[k].c, 0);
+    $('whl-form-score').textContent = 'This session ' + fd.ok + '/' + fd.tot + '  \u00b7  all time ' + fc + '/' + fa + ' (' + pct(fc, fa) + ')';
+    $('whl-sent-score').textContent = 'This session ' + sd.ok + '/' + sd.tot + '  \u00b7  all time ' + stats.sent.c + '/' + stats.sent.a + ' (' + pct(stats.sent.c, stats.sent.a) + ')';
+  }
+
+  $('whl-form-check').addEventListener('click', checkForm);
+  $('whl-form-input').addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); checkForm(); } });
+
+  // ---------- REFERENCE
+  function renderRef() {
+    const pronRows = PRONOUNS.map((p) =>
+      '<tr><td class="mono">' + esc(p.nom === 'ka' ? 'ka (ikaw)' : p.nom) + '</td><td class="mono">' + esc(p.gen) + '</td><td class="mono">' + esc(p.obl) + '</td><td class="dim">' + esc(p.en) + '</td></tr>').join('');
+    const aspectRows = ['um', 'mag', 'ma', 'in', 'an'].map((k) =>
+      '<tr><td class="mono">' + PATTERN_NAME[k] + '</td><td>' + esc(RULES[k][0]) + '</td><td>' + esc(RULES[k][1]) + '</td><td>' + esc(RULES[k][2]) + '</td></tr>').join('');
+    const verbRows = VERBS.map((v) =>
+      '<tr><td class="mono">' + esc(v.root) + '</td><td class="dim">' + esc(v.en) + '</td><td class="mono">' + esc(v.cls) + '</td>' +
+      '<td class="mono">' + v.af.map(esc).join(' \u00b7 ') + '</td>' +
+      '<td class="mono">' + (v.of ? v.of.map(esc).join(' \u00b7 ') : '') + '</td>' +
+      '<td class="mono">' + (v.lf ? v.lf.map(esc).join(' \u00b7 ') : '') + '</td></tr>').join('');
+    $('whl-ref').innerHTML =
+      '<div class="whl-ref-block"><h3>Markers</h3><p><b>ang</b> marks the topic, the participant the verb\u2019s focus points at. <b>ng</b> (said \u201cnang\u201d) marks a non-topic actor or object. <b>sa</b> marks a place, direction, or recipient. <b>mga</b> (said \u201cma-NGA\u201d) marks a plural.</p></div>' +
+      '<div class="whl-ref-block"><h3>Pronouns</h3><p>After the verb, the <b>ang</b> set is the actor in actor focus. The <b>ng</b> set is the actor in object and locative focus.</p>' +
+      '<div class="whl-tablewrap"><table class="whl-table"><thead><tr><th>ang</th><th>ng</th><th>sa</th><th>English</th></tr></thead><tbody>' + pronRows + '</tbody></table></div></div>' +
+      '<div class="whl-ref-block"><h3>Particle placement</h3><p>Short pronouns (ka, ko, mo) come before particles such as na, pa, ba. Longer pronouns come after them. <i>Kumain ka na.</i> (You already ate.) <i>Kumain na ako.</i> (I already ate.) <i>Kumain na sila.</i> (They already ate.)</p></div>' +
+      '<div class="whl-ref-block"><h3>How each pattern builds its three aspects</h3>' +
+      '<div class="whl-tablewrap"><table class="whl-table"><thead><tr><th>Pattern</th><th>Completed</th><th>Incompleted</th><th>Contemplated</th></tr></thead><tbody>' + aspectRows + '</tbody></table></div></div>' +
+      '<div class="whl-ref-block"><h3>Verb library</h3><p>Forms are listed completed \u00b7 incompleted \u00b7 contemplated.</p>' +
+      '<div class="whl-tablewrap"><table class="whl-table"><thead><tr><th>Root</th><th>Meaning</th><th>Class</th><th>Actor</th><th>Object</th><th>Locative</th></tr></thead><tbody>' + verbRows + '</tbody></table></div></div>';
+  }
+
+  // ---------- init
+  initSpinControls();
+  renderSpin();
+  renderRef();
+  nextForm();
+  newSentence();
+  loadStats();
+})();
+
+</script>
+<section id="mod-pegs" class="tahanan-module">
+<div class="wrap">
+
+  <header class="hero">
+    <p class="eyebrow">The Major System &nbsp;·&nbsp; Seal 11 — The Flag</p>
+    <h1 class="title">Grammar Pegs</h1>
+    <p class="sub">Thirty rules, thirty peg words. Each scene makes the peg's object act out its rule, so the number itself hands you the meaning. Filter by banner to study one family of rules at a time, or switch on quiz mode to test recall.</p>
+  </header>
+
+  <div class="controls">
+    <button class="filter-btn active" data-filter="all" type="button">All 30</button>
+    <button class="filter-btn" data-filter="singular" type="button">Singular</button>
+    <button class="filter-btn" data-filter="plural" type="button">Plural</button>
+    <button class="filter-btn" data-filter="context" type="button">Context Decides</button>
+    <button class="filter-btn" data-filter="ignore" type="button">Ignore the Distraction</button>
+    <label class="quiz-toggle"><input type="checkbox" id="quiz-check" /> Quiz mode</label>
+  </div>
+
+  <p class="progress-note" id="progress-note"></p>
+
+  <main class="grid" id="pegs-grid"></main>
+
+  <p id="pegs-save-note">progress saves automatically to this browser</p>
+
+</div>
+</section>
+<script>
+
+(function () {
+  const STORAGE_KEY = 'grammar-pegs-progress';
+
+  // banner: singular | plural | context | ignore
+  const PEGS = [
+    { n: 1,  peg: 'Tie',   rule: 'Singular subject → singular verb', banner: 'singular',
+      scene: 'One tie hangs alone on the hook — nothing plural anywhere in the frame.' },
+    { n: 2,  peg: 'Noah',  rule: 'Plural subject → plural verb', banner: 'plural',
+      scene: "Noah loads the ark two-by-two — every animal boards in pairs, and the verbs pair up right along with them." },
+    { n: 3,  peg: 'Ham',   rule: '"And" joins subjects → plural verb', banner: 'plural',
+      scene: 'Ham and eggs share one plate. Once you say "and," the two become a single plural order.' },
+    { n: 4,  peg: 'Rye',   rule: '"Or" / "nor" → verb agrees with the nearer subject', banner: 'context',
+      scene: 'A loaf of rye or two rolls sit on the counter — whichever is nearer your hand decides whether you say "is" or "are."' },
+    { n: 5,  peg: 'Owl',   rule: 'Indefinite pronouns → singular verb', banner: 'singular',
+      scene: 'The owl calls "who" to everyone in the forest, one at a time — each answer comes back singular, however many are listening.' },
+    { n: 6,  peg: 'Shoe',  rule: '"None" → singular or plural, by meaning', banner: 'context',
+      scene: 'One shoe stands by the door. Is it none of a pair, or none of a whole closet? The shoe will not say — you have to look at what is missing around it.' },
+    { n: 7,  peg: 'Cow',   rule: 'Collective nouns → singular as a unit, plural as individuals', banner: 'context',
+      scene: 'The cow herd moves as one dark shape across the field — until a single cow breaks off and the rest scatter, running in every direction.' },
+    { n: 8,  peg: 'Ivy',   rule: 'Titles → always singular', banner: 'singular',
+      scene: 'One long vine of ivy grows over a sign — count only the leaves and you would swear there were hundreds of separate plants, but there is only ever one ivy, one title.' },
+    { n: 9,  peg: 'Pie',   rule: 'Amounts of money, time, distance → singular, as one unit', banner: 'singular',
+      scene: 'The pie is cut into nine slices for the party, but on the table there is still only one pie — the amount stays a single dish, however you divide it.' },
+    { n: 10, peg: 'Toes',  rule: 'Fractions & percentages → agree with the noun that follows', banner: 'context',
+      scene: 'Count your ten toes, then look up at the whole foot — whether you say "is" or "are" depends entirely on which one you decided to count.' },
+    { n: 11, peg: 'Toad',  rule: '"As well as" → does not change the subject\u2019s number', banner: 'ignore',
+      scene: 'A toad sits on the lily pad, as well as three frogs beside it — but the sentence still speaks only of the toad. The frogs are just company.' },
+    { n: 12, peg: 'Tuna',  rule: 'Relative pronouns → agree with the antecedent', banner: 'context',
+      scene: 'The tuna is one of the fish that swim in tight schools — "swim" stays plural, because the pronoun points back to the whole school, not the lone tuna.' },
+    { n: 13, peg: 'Dime',  rule: 'Academic subjects → always singular', banner: 'singular',
+      scene: 'A single dime buys one seat in the economics lecture — the subject itself is one dime\u2019s worth of class, singular no matter how many topics it covers.' },
+    { n: 14, peg: 'Tire',  rule: '"News," "measles," etc. → singular despite the look of it', banner: 'singular',
+      scene: 'The tire looks like it should be plural — round, repeating tread all the way around — but there is only one tire on this wheel, just like there is only one "news," however plural it sounds.' },
+    { n: 15, peg: 'Towel', rule: 'Words ending in "-ics" → singular for the field, plural for the practical', banner: 'context',
+      scene: 'One towel folds neatly onto the shelf — the whole cloth, singular, like the field of physics. Shake it out, though, and the loose threads fly off in every direction — the practical physics of how it moves, plural.' },
+    { n: 16, peg: 'Dish',  rule: '"Each" and "every" → singular verb', banner: 'singular',
+      scene: 'You touch each dish once, one at a time — never a sweep across all of them together.' },
+    { n: 17, peg: 'Duck',  rule: '"Both" → plural verb', banner: 'plural',
+      scene: 'Two ducks paddle side by side — both are swimming, always a pair, always plural.' },
+    { n: 18, peg: 'Dove',  rule: '"Either" / "neither" alone → singular verb', banner: 'singular',
+      scene: 'A single dove sits on the wire. Neither branch nearby holds a second bird — the dove stays alone, and the verb stays alone with it.' },
+    { n: 19, peg: 'Tub',   rule: '"One of" + plural clause → verb agrees with the larger group', banner: 'context',
+      scene: 'The tub is one of the rooms that flood every winter — "flood" stays plural, because it is the whole set of rooms doing the flooding, not the tub alone.' },
+    { n: 20, peg: 'Nose',  rule: 'Always-plural nouns (police, people, cattle) → plural verb', banner: 'plural',
+      scene: 'Follow your nose to where the police are gathered — plural, always, no matter how singular the smell that led you there.' },
+    { n: 21, peg: 'Net',   rule: 'Uncountable nouns → singular verb', banner: 'singular',
+      scene: 'The net catches water, and water cannot be counted in drops — so the verb stays singular, just like the one net that held it.' },
+    { n: 22, peg: 'Nun',   rule: '"Together with" / "in addition to" → does not change the subject\u2019s number', banner: 'ignore',
+      scene: 'A nun walks together with three sisters behind her, but the sentence still follows the nun alone. The others are company, not co-subjects.' },
+    { n: 23, peg: 'Gnome', rule: '"A number of" → plural verb', banner: 'plural',
+      scene: 'A number of gnomes are marching through the garden — unmistakably many.' },
+    { n: 24, peg: 'Nero',  rule: '"The number of" → singular verb', banner: 'singular',
+      scene: 'Nero counts the number of guards outside his door — the number itself is one figure, one tally, singular even though it counts many guards.' },
+    { n: 25, peg: 'Nail',  rule: '"-s" nouns naming a field → singular', banner: 'singular',
+      scene: 'One nail holds up a sign that reads "Genetics" — the field looks plural with that trailing s, but it hangs from a single nail, singular.' },
+    { n: 26, peg: 'Notch', rule: 'Words between subject and verb → do not affect agreement', banner: 'ignore',
+      scene: 'A single notch is carved into the post, and no matter how many decorations get hung between the notch and the ground, the notch itself never changes what it marks.' },
+    { n: 27, peg: 'Neck',  rule: 'Inverted questions → verb still agrees with the true subject', banner: 'context',
+      scene: 'Turn your neck around backward to look behind you — the words reverse, but it is still the same head giving the orders.' },
+    { n: 28, peg: 'Knife', rule: 'Conditional sentences → agreement stays consistent', banner: 'context',
+      scene: 'If the knife were sharper, it would cut clean through — the mood shifts into imagination, but the knife still behaves by the same rule it always would.' },
+    { n: 29, peg: 'Nap',   rule: '"There is" / "there are" → agrees with the noun that follows', banner: 'context',
+      scene: 'There is one nap scheduled for the afternoon — or there are three naps, depending on how many the schedule actually lists after "there."' },
+    { n: 30, peg: 'Mice',  rule: '"The only one of" → singular verb', banner: 'singular',
+      scene: 'Of all the mice in the maze, only one mouse actually finds the cheese.' },
+  ];
+
+  let known = {};
+  let activeFilter = 'all';
+  let quizMode = false;
+
+  async function loadState() {
+    try {
+      const res = await window.storage.get(STORAGE_KEY, false);
+      if (res && res.value) known = JSON.parse(res.value);
+    } catch (e) { /* no saved progress yet */ }
+    render();
+  }
+
+  let saveTimer = null;
+  function scheduleSave() {
+    if (saveTimer) clearTimeout(saveTimer);
+    saveTimer = setTimeout(async () => {
+      try { await window.storage.set(STORAGE_KEY, JSON.stringify(known), false); }
+      catch (e) { console.error('Storage error:', e); }
+    }, 300);
+  }
+
+  function cardHTML(p) {
+    const isKnown = !!known[p.n];
+    return `
+      <article class="pegs-card ${isKnown ? 'known' : ''}" data-n="${p.n}" data-banner="${p.banner}">
+        <div class="card-top">
+          <div class="num-peg">
+            <span class="num">${p.n}</span>
+            <span class="peg-word">${p.peg}</span>
+          </div>
+          <button class="know-check ${isKnown ? 'checked' : ''}" data-know="${p.n}" aria-label="Mark rule ${p.n} as known" aria-pressed="${isKnown}"></button>
+        </div>
+        <span class="banner-chip ${p.banner}">${bannerLabel(p.banner)}</span>
+        <div class="rule-name">${p.rule}</div>
+        <div class="scene">${p.scene}</div>
+      </article>
+    `;
+  }
+
+  function bannerLabel(b) {
+    return { singular: 'Singular', plural: 'Plural', context: 'Context Decides', ignore: 'Ignore the Distraction' }[b];
+  }
+
+  function render() {
+    const grid = document.getElementById('pegs-grid');
+    grid.innerHTML = PEGS.map(cardHTML).join('');
+    grid.querySelectorAll('[data-know]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const n = btn.dataset.know;
+        known[n] = !known[n];
+        scheduleSave();
+        render();
+        applyFilter();
+        updateProgress();
+      });
+    });
+    applyFilter();
+    updateProgress();
+    document.body.classList.toggle('quiz-mode', quizMode);
+  }
+
+  function applyFilter() {
+    document.querySelectorAll('.pegs-card').forEach(card => {
+      const show = activeFilter === 'all' || card.dataset.banner === activeFilter;
+      card.classList.toggle('filtered-out', !show);
+    });
+  }
+
+  function updateProgress() {
+    const count = Object.values(known).filter(Boolean).length;
+    document.getElementById('progress-note').innerHTML = `<strong>${count}</strong> of 30 marked known`;
+  }
+
+  document.querySelectorAll('.filter-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      activeFilter = btn.dataset.filter;
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.toggle('active', b === btn));
+      applyFilter();
+    });
+  });
+
+  document.getElementById('quiz-check').addEventListener('change', (e) => {
+    quizMode = e.target.checked;
+    document.body.classList.toggle('quiz-mode', quizMode);
+  });
+
+  loadState();
+})();
+
+</script>
+</main>
+
+<script>
+
+(function () {
+  document.querySelectorAll('.shell-tab').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.shell-tab').forEach(b => {
+        b.classList.toggle('active', b === btn);
+        b.setAttribute('aria-selected', b === btn ? 'true' : 'false');
+      });
+      document.querySelectorAll('.tahanan-module').forEach(sec => {
+        sec.classList.toggle('active', sec.id === btn.dataset.target);
+      });
+      window.scrollTo({ top: 0, behavior: 'instant' });
+      window.dispatchEvent(new CustomEvent('tahanan:tab', { detail: btn.dataset.target }));
+    });
+  });
+})();
+
+</script>
+
+</body>
+</html>
