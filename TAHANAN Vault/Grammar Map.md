@@ -44,6 +44,8 @@ Every grammar note, grouped by color. Open the graph view to see how they connec
 - [[counting]]
 - [[intensive-doubling]]
 - [[plural-questions]]
+- [[position-words]]
+- [[possession]]
 
 ## 🟨 Marker
 
@@ -66,6 +68,7 @@ Every grammar note, grouped by color. Open the graph view to see how they connec
 - [[kami-ni]]
 - [[respect-pronouns]]
 - [[demonstratives]]
+- [[alin-ano]]
 
 ## 🟪 Affix / pattern
 
@@ -85,6 +88,8 @@ Every grammar note, grouped by color. Open the graph view to see how they connec
 - [[occupation-words]]
 - [[ma-involuntary]]
 - [[pag-upon]]
+- [[an-place-nouns]]
+- [[mang-verbs]]
 
 ## 🟥 Particle
 
