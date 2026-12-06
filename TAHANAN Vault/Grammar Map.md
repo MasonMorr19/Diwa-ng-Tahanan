@@ -64,6 +64,8 @@ Every grammar note, grouped by color. Open the graph view to see how they connec
 - [[question-words]]
 - [[kita]]
 - [[kami-ni]]
+- [[respect-pronouns]]
+- [[demonstratives]]
 
 ## 🟪 Affix / pattern
 
@@ -80,6 +82,9 @@ Every grammar note, grouped by color. Open the graph view to see how they connec
 - [[magka-pairs]]
 - [[mag-an-reciprocal]]
 - [[ability-verbs]]
+- [[occupation-words]]
+- [[ma-involuntary]]
+- [[pag-upon]]
 
 ## 🟥 Particle
 

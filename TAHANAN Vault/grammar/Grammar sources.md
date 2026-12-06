@@ -15,8 +15,8 @@ verified: "no"
 
 | Book | Best for | Notes in the vault that lean on it |
 |---|---|---|
-| Fiona De Vos, *Essential Tagalog Grammar* (2nd ed., 2011) | clear everyday explanations; the POD/News idea | [[recently-completed]], [[paki-requests]], [[huwag]], [[perception-verbs]], [[kami-ni]], [[sound-changes]], [[sana]], [[connectors]], [[negation]], [[tara-tayo]], [[opinion-words]], [[if-sentences]], [[magka-pairs]], [[sequence-words]], [[plural-questions]] |
-| Paul Schachter & Fe T. Otanes, *Tagalog Reference Grammar* (UC Press) | the full reference: comparison, enclitic order, *maging* | [[comparison]], [[maging]], [[particle-placement]], [[exclamations]] (the *ang/kay* + root cry and *ubod ng*, *talaga*, *masyado*), [[quantity-words]], [[i-pattern]], [[time-markers]], [[plural-adjectives]] (§4.11), [[counting]], [[ipag-benefactive]], [[intensive-doubling]] (§4.24), [[mag-an-reciprocal]], [[ability-verbs]] |
+| Fiona De Vos, *Essential Tagalog Grammar* (2nd ed., 2011) | clear everyday explanations; the POD/News idea | [[recently-completed]], [[paki-requests]], [[huwag]], [[perception-verbs]], [[kami-ni]], [[sound-changes]], [[sana]], [[connectors]], [[negation]], [[tara-tayo]], [[opinion-words]], [[if-sentences]], [[magka-pairs]], [[sequence-words]], [[plural-questions]], [[respect-pronouns]], [[pag-upon]] |
+| Paul Schachter & Fe T. Otanes, *Tagalog Reference Grammar* (UC Press) | the full reference: comparison, enclitic order, *maging* | [[comparison]], [[maging]], [[particle-placement]], [[exclamations]] (the *ang/kay* + root cry and *ubod ng*, *talaga*, *masyado*), [[quantity-words]], [[i-pattern]], [[time-markers]], [[plural-adjectives]] (§4.11), [[counting]], [[ipag-benefactive]], [[intensive-doubling]] (§4.24), [[mag-an-reciprocal]], [[ability-verbs]], [[demonstratives]], [[occupation-words]], [[ma-involuntary]] |
 | *2. Tagalog Grammar · 2.1 Phonology* (95-page chapter) | sounds, stress, the glottal stop | [[stress-and-glottal-stop]], [[sound-changes]] |
 | *A grammar of the Tagalog language, the chief native idiom of the Philippine Islands* (old grammar, scanned) | older spellings and forms; history | see the note on old spellings when it is added |
 | *A handbook and grammar of the Tagalog language* | (the text file held only the scan's cover page; the book itself did not come through) | — |
@@ -30,5 +30,5 @@ verified: "no"
 ## Relations
 
 - hub:: [[Grammar Map]]
-- practice:: [[ex-23 Requests, warnings and comparisons]], [[ex-24 Cold mountain mornings]], [[ex-25 Questions at the water's edge]], [[ex-26 Salo-salo at sunset]]
+- practice:: [[ex-23 Requests, warnings and comparisons]], [[ex-24 Cold mountain mornings]], [[ex-25 Questions at the water's edge]], [[ex-26 Salo-salo at sunset]], [[ex-27 Respect in Bohol]]
 - person:: [[Rose]]
