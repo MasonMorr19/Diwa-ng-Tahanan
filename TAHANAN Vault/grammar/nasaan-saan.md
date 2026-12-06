@@ -31,4 +31,5 @@ verified: "no"
 - sentences:: [[Nasaan na ang singsing ko]]
 - station:: [[Palawan]] VI
 - sources:: [[Grammar sources]]
+- bank:: [[Bank - nasaan-saan]] (125 Tatoeba sentences)
 - person:: [[Rose]]

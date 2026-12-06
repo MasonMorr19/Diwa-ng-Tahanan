@@ -33,3 +33,4 @@ Learn actor focus first. Add the object-focus contrast after the aspect forms fe
 - part-of:: [[focus]]
 - affixes:: [[um-pattern]], [[mag-pattern]], [[ma-pattern]]
 - actor-pronouns:: [[ang-pronouns]]
+- bank:: [[Bank - actor-focus]] (766 Tatoeba sentences)

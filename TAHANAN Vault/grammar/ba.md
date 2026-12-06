@@ -26,3 +26,4 @@ verified: "no"
 
 - part-of:: [[particle-placement]]
 - pairs-with:: [[question-words]]
+- bank:: [[Bank - ba]] (487 Tatoeba sentences)

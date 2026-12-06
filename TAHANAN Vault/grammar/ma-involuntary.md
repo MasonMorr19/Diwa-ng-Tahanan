@@ -40,4 +40,5 @@ verified: "no"
 - sentences:: [[Dahan-dahan tayo para hindi magising ang tarsier]]
 - station:: [[Bohol]] V
 - sources:: [[Grammar sources]]
+- bank:: [[Bank - ma-involuntary]] (86 Tatoeba sentences)
 - person:: [[Rose]]

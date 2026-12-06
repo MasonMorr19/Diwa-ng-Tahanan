@@ -44,4 +44,5 @@ verified: "no"
 - words:: [[tahimik]], [[sakit]], [[mataas]], [[maganda]]
 - station:: [[Marilao]] IV, [[Caloocan]] IV
 - sources:: [[Grammar sources]]
+- bank:: [[Bank - comparison]] (192 Tatoeba sentences)
 - person:: [[Rose]]

@@ -33,3 +33,4 @@ verified: "no"
 - ever-words:: [[kahit]], [[Whatever and whoever]]
 - words:: [[sino]], [[kailan]]
 - phrases:: [[Asking the way]]
+- bank:: [[Bank - question-words]] (1121 Tatoeba sentences)

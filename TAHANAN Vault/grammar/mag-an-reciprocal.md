@@ -43,4 +43,5 @@ verified: "no"
 - sentences:: [[Nagkuwentuhan at nagtawanan kami sa salo-salo]]
 - station:: [[Boracay]] II
 - sources:: [[Grammar sources]]
+- bank:: [[Bank - mag-an-reciprocal]] (40 Tatoeba sentences)
 - person:: [[Rose]]

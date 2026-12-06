@@ -28,3 +28,4 @@ verified: "no"
 - part-of:: [[particle-placement]]
 - phrases:: [[Phrase Bank]], [[Yes and no]], [[Sorry and thanks]], [[Introductions]]
 - study-guide:: [[S06 Polite and kind]]
+- bank:: [[Bank - po-opo]] (37 Tatoeba sentences)

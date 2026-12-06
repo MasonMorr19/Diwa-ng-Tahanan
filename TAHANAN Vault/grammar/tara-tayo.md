@@ -35,4 +35,5 @@ verified: "no"
 - words:: [[sayaw]]
 - station:: [[Zambales]] II
 - sources:: [[Grammar sources]]
+- bank:: [[Bank - tara-tayo]] (11 Tatoeba sentences)
 - person:: [[Rose]]

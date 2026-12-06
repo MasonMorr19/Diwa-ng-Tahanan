@@ -39,4 +39,5 @@ verified: "no"
 - sentences:: [[Magkasama kami ni Rose sa Boracay]]
 - station:: [[Boracay]] I
 - sources:: [[Grammar sources]]
+- bank:: [[Bank - magka-pairs]] (52 Tatoeba sentences)
 - person:: [[Rose]]

@@ -49,4 +49,5 @@ The trick works with *qualities* (cold, beauty, kindness, weight), not with *thi
 - sentences:: [[Ang lamig dito]]
 - station:: [[Baguio]] IV
 - sources:: [[Grammar sources]]
+- bank:: [[Bank - exclamations]] (116 Tatoeba sentences)
 - person:: [[Rose]]

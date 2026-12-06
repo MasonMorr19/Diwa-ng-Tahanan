@@ -33,4 +33,5 @@ verified: "no"
 - sentences:: [[Sino-sino ang dumating]]
 - station:: [[Boracay]] VI
 - sources:: [[Grammar sources]]
+- bank:: [[Bank - plural-questions]] (8 Tatoeba sentences)
 - person:: [[Rose]]

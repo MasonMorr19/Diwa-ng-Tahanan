@@ -43,4 +43,5 @@ The linker joins the two halves: *-ng* after a vowel, *na* after a consonant. Se
 - sentences:: [[Masayang-masaya ang limang magkakaibigan]]
 - station:: [[Boracay]] IV
 - sources:: [[Grammar sources]]
+- bank:: [[Bank - intensive-doubling]] (77 Tatoeba sentences)
 - person:: [[Rose]]

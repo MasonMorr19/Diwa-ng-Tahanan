@@ -43,4 +43,5 @@ verified: "no"
 - sentences:: [[Mamumulaklak ang mga rosas sa Abril]]
 - station:: [[Cabagan]] VII
 - sources:: [[Grammar sources]]
+- bank:: [[Bank - mang-verbs]] (204 Tatoeba sentences)
 - person:: [[Rose]]

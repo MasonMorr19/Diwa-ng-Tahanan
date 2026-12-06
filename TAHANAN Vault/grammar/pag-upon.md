@@ -35,4 +35,5 @@ verified: "no"
 - sentences:: [[Magmamano ako kay Lola pagdating ko]]
 - station:: [[Bohol]] VII
 - sources:: [[Grammar sources]]
+- bank:: [[Bank - pag-upon]] (109 Tatoeba sentences)
 - person:: [[Rose]]

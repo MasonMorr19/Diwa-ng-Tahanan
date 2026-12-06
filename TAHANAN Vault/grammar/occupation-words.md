@@ -35,4 +35,5 @@ verified: "no"
 - sentences:: [[Nagtatrabaho nang mabuti ang manlililok]]
 - station:: [[Bohol]] II
 - sources:: [[Grammar sources]]
+- bank:: [[Bank - occupation-words]] (123 Tatoeba sentences)
 - person:: [[Rose]]

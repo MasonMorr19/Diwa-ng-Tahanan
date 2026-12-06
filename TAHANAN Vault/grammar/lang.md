@@ -26,3 +26,4 @@ verified: "no"
 
 - part-of:: [[particle-placement]]
 - phrases:: [[Love language]] (*Ikaw lang*, *Nandito lang ako*)
+- bank:: [[Bank - lang]] (187 Tatoeba sentences)

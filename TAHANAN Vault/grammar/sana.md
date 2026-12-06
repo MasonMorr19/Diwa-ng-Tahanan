@@ -35,4 +35,5 @@ verified: "no"
 - sentences:: [[Gusto ko sanang bumili ng strawberry]]
 - station:: [[Baguio]] III
 - sources:: [[Grammar sources]]
+- bank:: [[Bank - sana]] (50 Tatoeba sentences)
 - person:: [[Rose]]

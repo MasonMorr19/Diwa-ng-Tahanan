@@ -25,3 +25,4 @@ verified: "no"
 ## Relations
 
 - part-of:: [[particle-placement]]
+- bank:: [[Bank - naman]] (56 Tatoeba sentences)

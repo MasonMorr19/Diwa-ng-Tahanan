@@ -27,3 +27,4 @@ aliases:
 
 - part-of:: [[aspect]]
 - built-by:: [[reduplication]], [[um-pattern]], [[mag-pattern]], [[ma-pattern]], [[in-pattern]], [[an-pattern]]
+- bank:: [[Bank - completed]] (2556 Tatoeba sentences)

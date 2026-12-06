@@ -41,4 +41,5 @@ verified: "no"
 - sentences:: [[Maraming tao sa palengke]], [[Ilang rosas ang binili mo]]
 - station:: [[Baguio]] I
 - sources:: [[Grammar sources]]
+- bank:: [[Bank - quantity-words]] (382 Tatoeba sentences)
 - person:: [[Rose]]

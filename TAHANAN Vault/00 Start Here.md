@@ -45,6 +45,8 @@ Open [[02 Learning Path]] and do the first unticked step. That is all.
 
 **Phrase Bank:** [[Phrase Bank]] (casual and polite, plus 25 phrase sets in `phrases/`) · [[Love language]] · [[Feelings]] · [[ex-17 Casual or polite]]
 
+**Sentence Bank:** [[Sentence Bank]] (9,030 Tatoeba sentences sorted by grammar, 82 banks in `sentence-bank/`)
+
 **Loanwords:** [[Spanish loanwords]] · [[Chinese loanwords]]
 
 **Rehiyon wing:** [[Kapampangan]] · [[Limbúlan]] · [[Rice in 12 languages]] · [[ex-16 Kapampangan bridge]]
