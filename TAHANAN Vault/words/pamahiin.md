@@ -1,0 +1,36 @@
+---
+type: "word"
+cat: "noun"
+tl: "pamahiin"
+en: "superstition"
+tags:
+  - g/noun
+cssclasses:
+  - g-noun
+verified: "no"
+---
+
+# pamahiin
+
+> [!noun] 🟫 Word · superstition
+> *pamahiin* — superstition. Kapampangan cousin: [[ariya (Kap)|ariya]].
+
+## Sound
+
+syllables:: pa·ma·hi·in
+
+## Rose sentence
+
+- *Hindi naniniwala si Rose sa pamahiin.* (Rose doesn't believe in superstitions.)
+
+## Relations
+
+- kapampangan:: [[ariya (Kap)]] · map [[Cousin words]]
+- see-also:: [[malas]], [[multo]], [[kilabot]]
+- person:: [[Rose]]
+
+## My palace
+
+placed-at::
+sounds-like::
+imago::
