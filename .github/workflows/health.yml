@@ -1,0 +1,49 @@
+name: Health check
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Vault health (links, Rose, stations, app shapes)
+        run: python3 tools/vault_health.py --summary health.md
+
+      - name: App builds from the vault
+        run: |
+          python3 app/build_data.py --out /tmp/app-data | tee build.txt
+          {
+            echo ""
+            echo "### App build"
+            echo '```'
+            cat build.txt
+            echo '```'
+          } >> health.md
+
+      - name: Python and JavaScript compile
+        run: |
+          python3 -m py_compile app/*.py app/tools/*.py tools/*.py
+          for f in app/web/*.js; do node --check "$f"; done
+
+      - name: Show the report
+        if: always()
+        run: test -f health.md && cat health.md >> "$GITHUB_STEP_SUMMARY" || true
+
+      - name: Post the report on the pull request
+        if: always() && github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          test -f health.md || exit 0
+          gh pr comment "$PR" --repo "$GITHUB_REPOSITORY" --body-file health.md --edit-last \
+            || gh pr comment "$PR" --repo "$GITHUB_REPOSITORY" --body-file health.md
