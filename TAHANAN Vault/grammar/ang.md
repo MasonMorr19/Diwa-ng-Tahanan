@@ -31,3 +31,4 @@ verified: "no"
 - contrasts:: [[ng]], [[sa]]
 - part-of:: [[focus]]
 - pronoun-set:: [[ang-pronouns]]
+- bank:: [[Bank - ang]] (2982 Tatoeba sentences)

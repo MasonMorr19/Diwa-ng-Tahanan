@@ -33,4 +33,5 @@ verified: "no"
 - sentences:: [[Hatiin natin ang buko matamis ang sabaw nito]]
 - station:: [[Siargao]] IV
 - sources:: [[Grammar sources]]
+- bank:: [[Bank - commands]] (23 Tatoeba sentences)
 - person:: [[Rose]]

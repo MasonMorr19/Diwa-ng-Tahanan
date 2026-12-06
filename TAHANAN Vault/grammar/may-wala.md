@@ -29,3 +29,4 @@ verified: "no"
 
 - contrasts:: [[nasa]]
 - uses:: [[linker]]
+- bank:: [[Bank - may-wala]] (810 Tatoeba sentences)

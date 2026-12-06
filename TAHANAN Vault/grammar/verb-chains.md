@@ -36,4 +36,5 @@ first verb (any aspect) + pronoun + **-ng/na** + second verb (basic form)
 - sentences:: [[Susubukan kong mag-surf bukas]]
 - station:: [[Siargao]] VII
 - sources:: [[Grammar sources]]
+- bank:: [[Bank - verb-chains]] (267 Tatoeba sentences)
 - person:: [[Rose]]

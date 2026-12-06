@@ -44,4 +44,5 @@ The cheatsheet covers *ang / ng / sa* but not names. Rose is a name, so almost e
 
 - parallels:: [[ang]], [[ng]], [[sa]]
 - part-of:: [[focus]]
+- bank:: [[Bank - si-ni-kay]] (1072 Tatoeba sentences)
 - person:: [[Rose]]

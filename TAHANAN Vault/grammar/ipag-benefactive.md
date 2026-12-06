@@ -46,4 +46,5 @@ Most *mag-* verbs can turn around with **ipag-** so that the person who gains be
 - sentences:: [[Ipagluluto kita ng adobo mamayang gabi]]
 - station:: [[Zambales]] VII
 - sources:: [[Grammar sources]]
+- bank:: [[Bank - ipag-benefactive]] (29 Tatoeba sentences)
 - person:: [[Rose]]

@@ -34,4 +34,5 @@ The **ma-** verbs mean the perception simply *happened* (you didn't try). *Tumin
 - words:: [[amoy]], [[alaala]], [[limot]], [[ngiti]]
 - station:: [[Caloocan]] III
 - sources:: [[Grammar sources]]
+- bank:: [[Bank - perception-verbs]] (135 Tatoeba sentences)
 - person:: [[Rose]]

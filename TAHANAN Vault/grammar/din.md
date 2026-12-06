@@ -47,3 +47,4 @@ verified: "no"
 - swap:: [[nandito]], [[daan]]
 - practice:: [[ex-19 DIN or RIN]]
 - sound-twin:: [[Sound twins]]
+- bank:: [[Bank - din]] (84 Tatoeba sentences)

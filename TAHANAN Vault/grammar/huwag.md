@@ -36,4 +36,5 @@ verified: "no"
 - words:: [[iyak]], [[limot]], [[ingay]]
 - station:: [[Marilao]] III (*Huwag kang mag-alala*)
 - sources:: [[Grammar sources]]
+- bank:: [[Bank - huwag]] (194 Tatoeba sentences)
 - person:: [[Rose]]

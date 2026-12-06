@@ -33,3 +33,4 @@ The doubled first syllable is what makes *right now*. When the root starts with 
 - phrases:: [[Feelings]]
 - practice:: [[ex-20 Feelings and flavours]]
 - locus:: [[Caloocan]]
+- bank:: [[Bank - feeling-words]] (99 Tatoeba sentences)

@@ -34,4 +34,5 @@ verified: "no"
 - sentences:: [[Kumain na po ba kayo]]
 - station:: [[Bohol]] I
 - sources:: [[Grammar sources]]
+- bank:: [[Bank - respect-pronouns]] (6 Tatoeba sentences)
 - person:: [[Rose]]

@@ -34,4 +34,5 @@ verified: "no"
 - person:: [[Belle]]
 - station:: [[Pasig]] (walking the river together)
 - sources:: [[Grammar sources]]
+- bank:: [[Bank - kami-ni]] (8 Tatoeba sentences)
 - person:: [[Rose]]

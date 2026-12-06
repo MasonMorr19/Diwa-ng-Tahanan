@@ -33,3 +33,4 @@ Not the same as the particle *na* (already): see [[na]].
 - not-to-confuse:: [[na]]
 - see-also:: [[mga]]
 - see-also:: [[nang]], [[kahit]], [[gusto-ayaw]]
+- bank:: [[Bank - linker]] (3548 Tatoeba sentences)

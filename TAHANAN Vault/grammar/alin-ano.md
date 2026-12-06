@@ -31,4 +31,5 @@ verified: "no"
 - sentences:: [[Alin ang bangka mo]]
 - station:: [[Cabagan]] VI
 - sources:: [[Grammar sources]]
+- bank:: [[Bank - alin-ano]] (334 Tatoeba sentences)
 - person:: [[Rose]]

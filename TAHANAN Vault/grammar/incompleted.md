@@ -28,3 +28,4 @@ aliases:
 - part-of:: [[aspect]]
 - built-by:: [[reduplication]], [[um-pattern]], [[mag-pattern]], [[ma-pattern]], [[in-pattern]], [[an-pattern]]
 - phrases:: [[What I'm doing now]]
+- bank:: [[Bank - incompleted]] (1171 Tatoeba sentences)

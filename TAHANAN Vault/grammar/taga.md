@@ -36,3 +36,4 @@ Keep the hyphen before a capitalised place name: *taga-Pasig*.
 - phrases:: [[Introductions]]
 - places:: [[Pasig]], [[Bulacan]]
 - see-also:: [[saan]], [[luto]], [[linis]]
+- bank:: [[Bank - taga]] (29 Tatoeba sentences)

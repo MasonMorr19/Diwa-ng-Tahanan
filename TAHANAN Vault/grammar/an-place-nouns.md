@@ -34,4 +34,5 @@ verified: "no"
 - sentences:: [[Nagtatanim si Rose ng mga rosas sa taniman]]
 - station:: [[Cabagan]] II
 - sources:: [[Grammar sources]]
+- bank:: [[Bank - an-place-nouns]] (82 Tatoeba sentences)
 - person:: [[Rose]]

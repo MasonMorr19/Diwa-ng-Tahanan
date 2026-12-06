@@ -45,4 +45,5 @@ This form has no *ang* doer. The person who just did it is a *ng* word: *ko, mo,
 - needs:: [[lang]], [[ng-pronouns]]
 - station:: [[Caloocan]] (Rose just got home and left the lamp on)
 - sources:: [[Grammar sources]]
+- bank:: [[Bank - recently-completed]] (17 Tatoeba sentences)
 - person:: [[Rose]]

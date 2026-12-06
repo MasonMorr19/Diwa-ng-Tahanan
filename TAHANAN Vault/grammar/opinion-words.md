@@ -36,4 +36,5 @@ verified: "no"
 - sentences:: [[Akala ko walang tao rito]]
 - station:: [[Zambales]] III
 - sources:: [[Grammar sources]]
+- bank:: [[Bank - opinion-words]] (125 Tatoeba sentences)
 - person:: [[Rose]]

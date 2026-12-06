@@ -37,4 +37,5 @@ verified: "no"
 - sentences:: [[Maaalat ang mga daing sa buhangin]]
 - station:: [[Zambales]] IV
 - sources:: [[Grammar sources]]
+- bank:: [[Bank - plural-adjectives]] (20 Tatoeba sentences)
 - person:: [[Rose]]

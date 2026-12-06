@@ -34,3 +34,4 @@ verified: "no"
 - weather:: [[Weather]]
 - size:: [[Long high tall]]
 - study-guide:: [[S05 Feelings flavours weather]]
+- bank:: [[Bank - ma-pattern]] (86 Tatoeba sentences)

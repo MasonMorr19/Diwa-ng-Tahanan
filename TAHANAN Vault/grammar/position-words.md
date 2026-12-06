@@ -37,4 +37,5 @@ verified: "no"
 - sentences:: [[May upuan sa gitna ng hardin]]
 - station:: [[Cabagan]] I, [[Palawan]] I
 - sources:: [[Grammar sources]]
+- bank:: [[Bank - position-words]] (102 Tatoeba sentences)
 - person:: [[Rose]]

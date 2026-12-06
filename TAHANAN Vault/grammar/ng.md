@@ -33,3 +33,4 @@ verified: "no"
 - not-the-same:: [[nang]]
 - practice:: [[ex-18 NG or NANG]]
 - sound-twin:: [[Sound twins]]
+- bank:: [[Bank - ng]] (1695 Tatoeba sentences)

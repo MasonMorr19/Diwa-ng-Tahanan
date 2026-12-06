@@ -12,6 +12,8 @@ verified: "no"
 
 Every grammar note, grouped by color. Open the graph view to see how they connect.
 
+Real example sentences for 82 of these notes: [[Sentence Bank]] (each note's **bank** link).
+
 ## ⬜ Rule / concept
 
 - [[focus]]

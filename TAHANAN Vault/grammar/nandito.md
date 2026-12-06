@@ -40,3 +40,4 @@ The *d → r* swap after a vowel is the same rule as [[din]] / *rin*. In speech 
 - sound:: [[din]]
 - phrases:: [[Where I am]], [[Love language]]
 - station:: [[Bulacan]]
+- bank:: [[Bank - nandito]] (43 Tatoeba sentences)
