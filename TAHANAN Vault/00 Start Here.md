@@ -35,6 +35,7 @@ Open [[02 Learning Path]] and do the first unticked step. That is all.
 | `exercises/` | drills with folded answer keys, one note per group of rules |
 | `people/` | [[Rose]], the heart of the hearth |
 | `connections/` | seven maps that link notes across folders |
+| `places/` | real places and people beyond the palace: [[Two Coasts]], Jollibee, Peter Demens |
 | `study/` | interactive study guides and their canvas maps |
 | `_templates/` | blanks for new notes |
 
