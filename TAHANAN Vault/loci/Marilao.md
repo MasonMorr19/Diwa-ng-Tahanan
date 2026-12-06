@@ -27,6 +27,7 @@ route::
 
 - part-of:: [[Bulacan]]
 - value:: MALASAKIT (Physician’s House, Seal 23)
+- culture:: [[Loob - the inner self]] · map [[Diplomacy web]]
 - person:: [[Rose]]
 
 ## Stations

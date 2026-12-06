@@ -29,6 +29,7 @@ route::
 - place:: [[Anawangin Cove]]
 - grammar:: [[negation]], [[tara-tayo]], [[opinion-words]], [[plural-adjectives]], [[if-sentences]], [[counting]], [[ipag-benefactive]]
 - practice:: [[ex-25 Questions at the water's edge]]
+- diplomacy:: [[Defence diplomacy]] · map [[Diplomacy web]]
 - person:: [[Rose]]
 
 ## Stations

@@ -30,6 +30,7 @@ route::
 - water:: [[Zambales]]
 - hearth:: [[Bulacan]]
 - study-guide:: [[S03 The river walk]]
+- diplomacy:: [[Diplomasya]] · map [[Diplomacy web]]
 
 ## Stations
 
