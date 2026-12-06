@@ -25,3 +25,17 @@ Before any public copy, leave those out. Book material is summarised in our own 
 
 Nothing in the Tagalog is teacher-checked yet: notes carry `verified: "no"`, and uncertain
 lines are marked with a warning sign.
+
+## How changes arrive
+
+Every change is pushed as soon as it is made, in small commits on a `claude/...` branch with a pull request.
+Each push runs the **Health check** (`.github/workflows/health.yml`):
+
+- `tools/vault_health.py` counts notes and links, stations filled, steps to Rose, weak notes,
+  broken links and unverified Tagalog, and lists what to link up next;
+- the app must build from the vault (`app/build_data.py`, Rose check);
+- every Python and JavaScript file must compile.
+
+The report appears on the pull request and in the Actions tab. It fails only for things that would
+break the app or Obsidian; everything else is friendly feedback. Run it yourself any time:
+`python tools/vault_health.py`.
