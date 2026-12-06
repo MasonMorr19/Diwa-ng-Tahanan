@@ -136,7 +136,7 @@ Rose image: Rose planting roses. Cabagan is farm country in Isabela, by the Caga
 
 ## 71–77 · [[Palawan]] · Found again (my suggestion; yours to change)
 
-Rose image: Rose finding what was lost. Look up El Nido lagoons and the Puerto Princesa underground river.
+Rose image: Rose finding what was lost. Look up El Nido lagoons and the Puerto Princesa underground river. 💡 **Seals proposed 2026-12-06**: see [[Palawan]] and [[Puerto Princesa Underground River]].
 
 | # | Stair | Peg picture | Scene to picture | Word that could live here |
 |---|---|---|---|---|
@@ -180,5 +180,5 @@ Rose image: the yakap when Rose comes home. Look up the San Juanico Bridge and t
 
 - hub:: [[Rose]]
 - pegs:: [[Peg words]], [[Major System]]
-- filled:: [[Pinellas Park]], [[Bulacan]], [[Marilao]], [[Caloocan]], [[Pasig]], [[Baguio]], [[Zambales]], [[Boracay]], [[Bohol]], [[Cabagan]]
+- filled:: [[Pinellas Park]], [[Bulacan]], [[Marilao]], [[Caloocan]], [[Pasig]], [[Baguio]], [[Zambales]], [[Boracay]], [[Bohol]], [[Cabagan]], [[Palawan]]
 - loci:: [[Pinellas Park]], [[Marilao]], [[Caloocan]], [[Baguio]], [[Zambales]], [[Boracay]], [[Bohol]], [[Cabagan]], [[Palawan]], [[Siargao]], [[Tacloban]]
