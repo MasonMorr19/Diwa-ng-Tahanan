@@ -1,0 +1,146 @@
+{
+ "nodes": [
+  {
+   "id": "n0",
+   "type": "file",
+   "file": "grammar/po-opo.md",
+   "x": -150,
+   "y": -90,
+   "width": 300,
+   "height": 180,
+   "color": "6"
+  },
+  {
+   "id": "n1",
+   "type": "file",
+   "file": "Phrase Bank.md",
+   "x": -150,
+   "y": -610,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n2",
+   "type": "file",
+   "file": "phrases/Yes and no.md",
+   "x": 217,
+   "y": -457,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n3",
+   "type": "file",
+   "file": "phrases/Sorry and thanks.md",
+   "x": 370,
+   "y": -90,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n4",
+   "type": "file",
+   "file": "phrases/Introductions.md",
+   "x": 217,
+   "y": 277,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n5",
+   "type": "file",
+   "file": "grammar/particle-placement.md",
+   "x": -150,
+   "y": 430,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n6",
+   "type": "file",
+   "file": "phrases/Family words.md",
+   "x": -517,
+   "y": 277,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n7",
+   "type": "file",
+   "file": "loci/Bohol.md",
+   "x": -670,
+   "y": -90,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n8",
+   "type": "file",
+   "file": "exercises/ex-17 Casual or polite.md",
+   "x": -517,
+   "y": -457,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "title",
+   "type": "text",
+   "text": "## S06 Polite and kind\nSpeak politely without thinking: *po*, *opo*, *kayo*, and the phrases where they live.\n\nGuide: [[S06 Polite and kind]]",
+   "x": -300,
+   "y": -850,
+   "width": 600,
+   "height": 160,
+   "color": "4"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e0",
+   "fromNode": "n0",
+   "toNode": "n1",
+   "label": "hub"
+  },
+  {
+   "id": "e1",
+   "fromNode": "n0",
+   "toNode": "n2",
+   "label": "opo"
+  },
+  {
+   "id": "e2",
+   "fromNode": "n0",
+   "toNode": "n3",
+   "label": "salamat po"
+  },
+  {
+   "id": "e3",
+   "fromNode": "n0",
+   "toNode": "n4",
+   "label": "po kayo"
+  },
+  {
+   "id": "e4",
+   "fromNode": "n0",
+   "toNode": "n5",
+   "label": "where it goes"
+  },
+  {
+   "id": "e5",
+   "fromNode": "n6",
+   "toNode": "n0",
+   "label": "lola, lolo"
+  },
+  {
+   "id": "e6",
+   "fromNode": "n0",
+   "toNode": "n7",
+   "label": "locus"
+  },
+  {
+   "id": "e7",
+   "fromNode": "n0",
+   "toNode": "n8",
+   "label": "drill"
+  }
+ ]
+}

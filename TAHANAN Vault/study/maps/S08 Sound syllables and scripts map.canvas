@@ -1,0 +1,146 @@
+{
+ "nodes": [
+  {
+   "id": "n0",
+   "type": "file",
+   "file": "grammar/stress-and-glottal-stop.md",
+   "x": -150,
+   "y": -90,
+   "width": 300,
+   "height": 180,
+   "color": "6"
+  },
+  {
+   "id": "n1",
+   "type": "file",
+   "file": "connections/Sound twins.md",
+   "x": -150,
+   "y": -610,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n2",
+   "type": "file",
+   "file": "grammar/reduplication.md",
+   "x": 217,
+   "y": -457,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n3",
+   "type": "file",
+   "file": "baybayin/Baybayin.md",
+   "x": 370,
+   "y": -90,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n4",
+   "type": "file",
+   "file": "pegs/Major System.md",
+   "x": 217,
+   "y": 277,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n5",
+   "type": "file",
+   "file": "connections/Peg words.md",
+   "x": -150,
+   "y": 430,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n6",
+   "type": "file",
+   "file": "baybayin/Baybayin practice.md",
+   "x": -517,
+   "y": 277,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n7",
+   "type": "file",
+   "file": "words/alaala.md",
+   "x": -670,
+   "y": -90,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n8",
+   "type": "file",
+   "file": "00 Script Check.md",
+   "x": -517,
+   "y": -457,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "title",
+   "type": "text",
+   "text": "## S08 Sound syllables and scripts\nHear Tagalog the way it's built: one vowel per beat. Then see the same beats in Baybayin and in the number pegs.\n\nGuide: [[S08 Sound syllables and scripts]]",
+   "x": -300,
+   "y": -850,
+   "width": 600,
+   "height": 160,
+   "color": "4"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e0",
+   "fromNode": "n0",
+   "toNode": "n1",
+   "label": "pairs"
+  },
+  {
+   "id": "e1",
+   "fromNode": "n0",
+   "toNode": "n2",
+   "label": "doubled beats"
+  },
+  {
+   "id": "e2",
+   "fromNode": "n3",
+   "toNode": "n0",
+   "label": "one letter per beat"
+  },
+  {
+   "id": "e3",
+   "fromNode": "n3",
+   "toNode": "n4",
+   "label": "same consonants"
+  },
+  {
+   "id": "e4",
+   "fromNode": "n4",
+   "toNode": "n5",
+   "label": "every word is a number"
+  },
+  {
+   "id": "e5",
+   "fromNode": "n3",
+   "toNode": "n6",
+   "label": "write"
+  },
+  {
+   "id": "e6",
+   "fromNode": "n1",
+   "toNode": "n7",
+   "label": "a·la·a·la"
+  },
+  {
+   "id": "e7",
+   "fromNode": "n8",
+   "toNode": "n3",
+   "label": "fonts"
+  }
+ ]
+}

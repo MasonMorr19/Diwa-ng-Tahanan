@@ -1,0 +1,146 @@
+{
+ "nodes": [
+  {
+   "id": "n0",
+   "type": "file",
+   "file": "connections/Connections.md",
+   "x": -150,
+   "y": -90,
+   "width": 300,
+   "height": 180,
+   "color": "6"
+  },
+  {
+   "id": "n1",
+   "type": "file",
+   "file": "connections/Opposites.md",
+   "x": -150,
+   "y": -610,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n2",
+   "type": "file",
+   "file": "connections/Root families.md",
+   "x": 217,
+   "y": -457,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n3",
+   "type": "file",
+   "file": "connections/Sound twins.md",
+   "x": 370,
+   "y": -90,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n4",
+   "type": "file",
+   "file": "connections/Peg words.md",
+   "x": 217,
+   "y": 277,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n5",
+   "type": "file",
+   "file": "connections/Cousin words.md",
+   "x": -150,
+   "y": 430,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n6",
+   "type": "file",
+   "file": "connections/Landscape words.md",
+   "x": -517,
+   "y": 277,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n7",
+   "type": "file",
+   "file": "connections/Peace thread.md",
+   "x": -670,
+   "y": -90,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n8",
+   "type": "file",
+   "file": "words/kapayapaan.md",
+   "x": -517,
+   "y": -457,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "title",
+   "type": "text",
+   "text": "## S09 Connection games\nPlay with the seven connection maps until links feel like your own memory.\n\nGuide: [[S09 Connection games]]",
+   "x": -300,
+   "y": -850,
+   "width": 600,
+   "height": 160,
+   "color": "4"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e0",
+   "fromNode": "n0",
+   "toNode": "n1",
+   "label": "pairs"
+  },
+  {
+   "id": "e1",
+   "fromNode": "n0",
+   "toNode": "n2",
+   "label": "roots"
+  },
+  {
+   "id": "e2",
+   "fromNode": "n0",
+   "toNode": "n3",
+   "label": "beats"
+  },
+  {
+   "id": "e3",
+   "fromNode": "n0",
+   "toNode": "n4",
+   "label": "numbers"
+  },
+  {
+   "id": "e4",
+   "fromNode": "n0",
+   "toNode": "n5",
+   "label": "Kapampangan"
+  },
+  {
+   "id": "e5",
+   "fromNode": "n0",
+   "toNode": "n6",
+   "label": "places"
+  },
+  {
+   "id": "e6",
+   "fromNode": "n0",
+   "toNode": "n7",
+   "label": "war → peace"
+  },
+  {
+   "id": "e7",
+   "fromNode": "n7",
+   "toNode": "n8",
+   "label": "ends on"
+  }
+ ]
+}
