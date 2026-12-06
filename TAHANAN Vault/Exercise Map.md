@@ -40,6 +40,7 @@ Twenty-two exercise notes, one per group of rules, each tied to a locus and to [
 | 24 | [[ex-24 Cold mountain mornings]] | [[quantity-words]] · [[time-markers]] · [[sana]] · [[exclamations]] · [[connectors]] · [[i-pattern]] | [[Baguio]] | any |
 | 25 | [[ex-25 Questions at the water's edge]] | [[negation]] · [[tara-tayo]] · [[opinion-words]] · [[plural-adjectives]] · [[if-sentences]] · [[counting]] · [[ipag-benefactive]] | [[Zambales]] | any |
 | 26 | [[ex-26 Salo-salo at sunset]] | [[magka-pairs]] · [[mag-an-reciprocal]] · [[ability-verbs]] · [[intensive-doubling]] · [[sequence-words]] · [[plural-questions]] | [[Boracay]] | any |
+| 27 | [[ex-27 Respect in Bohol]] | [[respect-pronouns]] · [[occupation-words]] · [[demonstratives]] · [[ma-involuntary]] · [[pag-upon]] | [[Bohol]] | any |
 
 ## Also new
 
