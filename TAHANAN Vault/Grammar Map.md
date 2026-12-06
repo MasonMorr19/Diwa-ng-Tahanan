@@ -46,6 +46,8 @@ Every grammar note, grouped by color. Open the graph view to see how they connec
 - [[plural-questions]]
 - [[position-words]]
 - [[possession]]
+- [[commands]]
+- [[verb-chains]]
 
 ## 🟨 Marker
 
