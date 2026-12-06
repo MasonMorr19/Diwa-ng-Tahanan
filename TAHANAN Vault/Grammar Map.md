@@ -35,6 +35,8 @@ Every grammar note, grouped by color. Open the graph view to see how they connec
 - [[perception-verbs]]
 - [[comparison]]
 - [[Grammar sources]]
+- [[exclamations]]
+- [[quantity-words]]
 
 ## 🟨 Marker
 
@@ -66,6 +68,7 @@ Every grammar note, grouped by color. Open the graph view to see how they connec
 - [[taga]]
 - [[feeling-words]]
 - [[paki-requests]]
+- [[i-pattern]]
 
 ## 🟥 Particle
 
@@ -77,10 +80,13 @@ Every grammar note, grouped by color. Open the graph view to see how they connec
 - [[ba]]
 - [[po-opo]]
 - [[huwag]]
+- [[sana]]
 
 ## 🟧 Linker / connector
 
 - [[linker]]
 - [[nang]]
 - [[kahit]]
+- [[connectors]]
+- [[time-markers]]
 
