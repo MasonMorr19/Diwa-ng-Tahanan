@@ -41,6 +41,7 @@ Twenty-two exercise notes, one per group of rules, each tied to a locus and to [
 | 25 | [[ex-25 Questions at the water's edge]] | [[negation]] · [[tara-tayo]] · [[opinion-words]] · [[plural-adjectives]] · [[if-sentences]] · [[counting]] · [[ipag-benefactive]] | [[Zambales]] | any |
 | 26 | [[ex-26 Salo-salo at sunset]] | [[magka-pairs]] · [[mag-an-reciprocal]] · [[ability-verbs]] · [[intensive-doubling]] · [[sequence-words]] · [[plural-questions]] | [[Boracay]] | any |
 | 27 | [[ex-27 Respect in Bohol]] | [[respect-pronouns]] · [[occupation-words]] · [[demonstratives]] · [[ma-involuntary]] · [[pag-upon]] | [[Bohol]] | any |
+| 28 | [[ex-28 Rose's garden]] | [[position-words]] · [[an-place-nouns]] · [[possession]] · [[alin-ano]] · [[mang-verbs]] | [[Cabagan]] | any |
 
 ## Also new
 
