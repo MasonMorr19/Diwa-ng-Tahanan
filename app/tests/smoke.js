@@ -6,7 +6,7 @@ const { chromium } = require('playwright');
 
 const INDEX = 'file://' + path.resolve(__dirname, '..', 'web', 'index.html');
 const ROUTES = ['', 'drill', 'forge', 'voice', 'study', 'exercises', 'nest', 'map', 'pegs', 'baybayin',
-  'phrases', 'rehiyon', 'kultura', 'grammar', 'words', 'rose', 'phrases?quiz=1', 'rehiyon?quiz=1', 'forge?quiz=1'];
+  'phrases', 'rehiyon', 'kultura', 'grammar', 'words', 'rose', 'search?q=kain', 'search?q=rose', 'phrases?quiz=1', 'rehiyon?quiz=1', 'forge?quiz=1'];
 
 (async () => {
   const browser = await chromium.launch(process.env.CHROMIUM ? { executablePath: process.env.CHROMIUM } : {});

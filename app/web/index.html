@@ -185,12 +185,12 @@ const ROOMS = window.DIWA_ROOMS || {};
 const TABS = [['', 'Tahanan', 'palace'], ['drill', 'Pagsasanay', 'drill']]
   .concat(Object.entries(ROOMS).filter(([, r]) => r.primary).map(([k, r]) => [k, r.label, r.tl]))
   .concat([['exercises', 'Exercises', 'mga gawain']]);
-const TABS2 = Object.entries(ROOMS).filter(([, r]) => !r.primary).map(([k, r]) => [k, r.label])
+const TABS2 = Object.entries(ROOMS).filter(([, r]) => !r.primary && !r.hidden).map(([k, r]) => [k, r.label])
   .concat([['grammar', 'Balarila'], ['words', 'Salita'], ['rose', 'Rose check']]);
 function renderTabs(cur) {
   $('#tabs').innerHTML = TABS.map(([k, label, tl]) => `<a href="#/${k}" class="${k === cur ? 'on' : ''}">${label}<span class="tl">${tl}</span></a>`).join('');
   $('#tabs2').innerHTML = TABS2.map(([k, label]) => `<a href="#/${k}" class="${k === cur ? 'on' : ''}">${label}</a>`).join('')
-    + '<a href="tahanan-app.html">Six modules</a>';
+    + '<a href="tahanan-app.html">Six modules</a><a href="#/search" class="' + (cur === 'search' ? 'on' : '') + '" title="Search (press /)">🔎 Hanap</a>';
 }
 const H = (s, k) => (s.html && s.html[k]) || esc(s[k] || '');
 const speak = (t) => (window.DIWA_SPEAK ? window.DIWA_SPEAK(t) : null);
@@ -405,6 +405,7 @@ function grade(g, msg) {
   else { drill.i++; showCard(); }
 }
 document.addEventListener('keydown', (e) => {
+  if (e.key === '/' && !/INPUT|TEXTAREA|SELECT/.test((document.activeElement || {}).tagName || '')) { e.preventDefault(); location.hash = '#/search'; return; }
   if (!drill || !location.hash.startsWith('#/drill') || $('#noteDlg').open || /INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName)) return;
   if (drill.f.mode === 'build') return;
   if (e.key === ' ' && !drill.shown && drill.reveal) { e.preventDefault(); drill.reveal(); }
