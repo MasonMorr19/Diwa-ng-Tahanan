@@ -326,22 +326,39 @@ function dueCards(list) {
   return (list || D.sentences).filter((s) => { const c2 = cardState(s); return !c2.due || c2.due <= t; });
 }
 let drill = null;
+let CARDS = null;
+function drillCards() {
+  if (CARDS) return CARDS;
+  const peaceRe = /kapayapaan|payapa|malasakit|kapwa|pag-ibig|mahal/i;
+  const phrases = (D.phrases || []).flatMap((ps) => ps.phrases.filter((ph) => ph.en).map((ph) => ({
+    key: 'ph:' + ph.tl.trim().toLowerCase(), tl: ph.tl, en: ph.en, rules: [ps.name], locus: ps.locus, rose: /\bRose\b/.test(ph.tl),
+    peace: peaceRe.test(ph.tl), note: ps.name, src: 'phrases' }))).filter((c, i, a) => a.findIndex((x) => x.key === c.key) === i);
+  const words = (D.words || []).filter((w) => w.en).map((w) => ({
+    key: 'w:' + w.name, tl: w.tl, en: w.en, rules: w.cat ? [w.cat] : [], locus: '', rose: false, peace: peaceRe.test(w.tl), note: w.name, src: 'words' }));
+  const sentences = D.sentences.map((x) => Object.assign({ src: 'sentences' }, x));
+  CARDS = { sentences, phrases, words, all: sentences.concat(phrases, words) };
+  return CARDS;
+}
 function viewDrill(q) {
-  const rules = [...new Set(D.sentences.flatMap((s) => s.rules))].sort();
+  const src = q.get('src') || 'sentences';
+  const cards = drillCards()[src] || drillCards().sentences;
+  const rules = [...new Set(cards.flatMap((s) => s.rules))].sort();
   const loci = D.loci.map((l) => l.name);
-  const f = { rule: q.get('rule') || '', locus: q.get('locus') || '', rose: q.get('rose') === '1', peace: q.get('peace') === '1', mode: q.get('mode') || 'tl', all: q.get('all') === '1' };
-  let pool = D.sentences.filter((s) => (!f.rule || s.rules.includes(f.rule)) && (!f.locus || s.locus === f.locus) && (!f.rose || s.rose) && (!f.peace || s.peace) && s.en);
+  const f = { src, rule: q.get('rule') || '', locus: q.get('locus') || '', rose: q.get('rose') === '1', peace: q.get('peace') === '1', mode: q.get('mode') || 'tl', all: q.get('all') === '1' };
+  if (f.mode === 'build' && src === 'words') f.mode = 'tl';
+  let pool = cards.filter((s) => (!f.rule || s.rules.includes(f.rule)) && (!f.locus || s.locus === f.locus) && (!f.rose || s.rose) && (!f.peace || s.peace) && s.en);
   const queue = f.all ? pool.slice() : dueCards(pool);
   queue.sort((a, b) => cardState(a).box - cardState(b).box || Math.random() - 0.5);
   drill = { f, queue, i: 0, shown: false, right: 0, done: 0 };
   view.innerHTML = `
-  <p class="eyebrow">Pagsasanay · sentence drill</p>
+  <p class="eyebrow">Pagsasanay · ${f.src === 'all' ? 'everything' : esc(f.src)} drill</p>
   <h1>Say it, then check it</h1>
-  <p class="sub">Each sentence lives in a box from 1 to 5. Get it right and it moves up and waits longer; miss it and it comes back tomorrow. Filter by rule or by place in the palace.</p>
+  <p class="sub">Each card lives in a box from 1 to 5. Get it right and it moves up and waits longer; miss it and it comes back tomorrow. Drill sentences, phrases from the phrase bank, single words, or all of them together.</p>
   <div class="panel" style="margin-bottom:14px"><div class="row">
-    <select id="fRule"><option value="">All rules</option>${rules.map((r) => `<option ${r === f.rule ? 'selected' : ''}>${esc(r)}</option>`).join('')}</select>
+    <select id="fSrc">${[['sentences', 'Sentences'], ['phrases', 'Phrases'], ['words', 'Words'], ['all', 'Everything']].map(([k, l]) => `<option value="${k}" ${k === f.src ? 'selected' : ''}>${l} (${drillCards()[k].length})</option>`).join('')}</select>
+    <select id="fRule"><option value="">${f.src === 'phrases' ? 'All phrase sets' : f.src === 'words' ? 'All word kinds' : 'All rules'}</option>${rules.map((r) => `<option ${r === f.rule ? 'selected' : ''}>${esc(r)}</option>`).join('')}</select>
     <select id="fLocus"><option value="">All loci</option>${loci.map((r) => `<option ${r === f.locus ? 'selected' : ''}>${esc(r)}</option>`).join('')}</select>
-    <select id="fMode"><option value="tl" ${f.mode === 'tl' ? 'selected' : ''}>Tagalog → English</option><option value="en" ${f.mode === 'en' ? 'selected' : ''}>English → Tagalog</option><option value="build" ${f.mode === 'build' ? 'selected' : ''}>Build the sentence</option></select>
+    <select id="fMode"><option value="tl" ${f.mode === 'tl' ? 'selected' : ''}>Tagalog → English</option><option value="en" ${f.mode === 'en' ? 'selected' : ''}>English → Tagalog</option>${f.src !== 'words' ? `<option value="build" ${f.mode === 'build' ? 'selected' : ''}>Build the sentence</option>` : ''}</select>
     <label class="chk"><input type="checkbox" id="fRose" ${f.rose ? 'checked' : ''}> with Rose</label>
     <label class="chk"><input type="checkbox" id="fPeace" ${f.peace ? 'checked' : ''}> peace words</label>
     <label class="chk"><input type="checkbox" id="fAll" ${f.all ? 'checked' : ''}> include not-yet-due</label>
@@ -351,12 +368,12 @@ function viewDrill(q) {
   <div class="boxes" id="boxes"></div>`;
   const upd = () => {
     const p = new URLSearchParams();
-    const v = { rule: $('#fRule').value, locus: $('#fLocus').value, mode: $('#fMode').value };
-    Object.entries(v).forEach(([k, x]) => { if (x && !(k === 'mode' && x === 'tl')) p.set(k, x); });
+    const v = { src: $('#fSrc').value, rule: $('#fSrc').value === f.src ? $('#fRule').value : '', locus: $('#fLocus').value, mode: $('#fMode').value };
+    Object.entries(v).forEach(([k, x]) => { if (x && !(k === 'mode' && x === 'tl') && !(k === 'src' && x === 'sentences')) p.set(k, x); });
     if ($('#fRose').checked) p.set('rose', '1'); if ($('#fPeace').checked) p.set('peace', '1'); if ($('#fAll').checked) p.set('all', '1');
     location.hash = '#/drill' + (p.toString() ? '?' + p : '');
   };
-  ['#fRule', '#fLocus', '#fMode', '#fRose', '#fPeace', '#fAll'].forEach((id) => { $(id).onchange = upd; });
+  ['#fSrc', '#fRule', '#fLocus', '#fMode', '#fRose', '#fPeace', '#fAll'].forEach((id) => { $(id).onchange = upd; });
   showCard(); renderBoxes(pool);
 }
 function renderBoxes(pool) {
@@ -388,7 +405,7 @@ function showCard() {
   el.innerHTML = `${counter}<div class="prompt">${esc(front)} ${m === 'tl' ? spk(s.tl) : ''}</div><div class="answer" id="ans"></div>
     <div class="row" id="acts" style="justify-content:center;margin-top:12px"><button class="btn primary" id="show">Show (space)</button></div>${tags}`;
   const reveal = () => {
-    $('#ans').innerHTML = esc(back) + (m === 'en' ? ' ' + spk(s.tl) : '') + (s.note && NOTES[s.note] ? ` <a class="small" data-note="${esc(s.note)}">word by word</a>` : '');
+    $('#ans').innerHTML = esc(back) + (m === 'en' ? ' ' + spk(s.tl) : '') + (s.note && NOTES[s.note] ? ` <a class="small" data-note="${esc(s.note)}">${s.src === 'words' ? 'open the word' : s.src === 'phrases' ? 'open the set' : 'word by word'}</a>` : '');
     $('#acts').innerHTML = `<button class="btn again" id="g0">Again (1)</button><button class="btn good" id="g1">Good (2)</button><button class="btn" id="g2">Easy (3)</button>`;
     $('#g0').onclick = () => grade(0); $('#g1').onclick = () => grade(1); $('#g2').onclick = () => grade(2);
     drill.shown = true;

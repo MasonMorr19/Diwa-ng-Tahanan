@@ -184,10 +184,32 @@ def page_palace():
             st.info(f"Exercise that lives here: {L['exercise']}")
 
 
+PEACE_RE = re.compile(r"kapayapaan|payapa|malasakit|kapwa|pag-ibig|mahal", re.I)
+
+
+def drill_cards():
+    """Sentences, phrase-bank phrases and words, with the same keys as the browser app so progress is shared."""
+    phrases, seen = [], set()
+    for ps in D.get("phrases", []):
+        for ph in ps["phrases"]:
+            k = "ph:" + ph["tl"].strip().lower()
+            if ph["en"] and k not in seen:
+                seen.add(k)
+                phrases.append({"key": k, "tl": ph["tl"], "en": ph["en"], "rules": [ps["name"]], "locus": ps["locus"],
+                                "rose": bool(re.search(r"\bRose\b", ph["tl"])), "peace": bool(PEACE_RE.search(ph["tl"]))})
+    words = [{"key": "w:" + w["name"], "tl": w["tl"], "en": w["en"], "rules": [w["cat"]] if w["cat"] else [], "locus": "",
+              "rose": False, "peace": bool(PEACE_RE.search(w["tl"]))} for w in D["words"] if w["en"]]
+    return {"Sentences": D["sentences"], "Phrases": phrases, "Words": words,
+            "Everything": D["sentences"] + phrases + words}
+
+
 def page_drill():
-    st.caption("PAGSASANAY · SENTENCE DRILL")
+    st.caption("PAGSASANAY · DRILL")
     st.title("Say it, then check it")
-    rules = sorted({r for s in D["sentences"] for r in s["rules"]})
+    decks = drill_cards()
+    src = st.radio("Drill", list(decks), horizontal=True, format_func=lambda k: f"{k} ({len(decks[k])})")
+    cards = decks[src]
+    rules = sorted({r for s in cards for r in s["rules"]})
     a, b, cc, d = st.columns(4)
     rule = a.selectbox("Rule", ["All"] + rules)
     locus = b.selectbox("Locus", ["All"] + [L["name"] for L in D["loci"]])
@@ -196,17 +218,17 @@ def page_drill():
         only_rose = st.checkbox("with Rose")
         only_peace = st.checkbox("peace words")
         everything = st.checkbox("include not-yet-due")
-    pool = [s for s in D["sentences"] if s["en"]
+    pool = [s for s in cards if s["en"]
             and (rule == "All" or rule in s["rules"]) and (locus == "All" or s["locus"] == locus)
             and (not only_rose or s["rose"]) and (not only_peace or s["peace"])]
     queue = [s for s in pool if everything or is_due(s)]
-    sig = (rule, locus, only_rose, only_peace, everything)
+    sig = (src, rule, locus, only_rose, only_peace, everything)
     if st.session_state.get("drill_sig") != sig:
         random.shuffle(queue)
         queue.sort(key=lambda s: card(s).get("box", 0))
         st.session_state.update(drill_sig=sig, drill_q=[s["key"] for s in queue], drill_i=0, shown=False, right=0)
     keys = st.session_state.drill_q
-    by_key = {s["key"]: s for s in D["sentences"]}
+    by_key = {s["key"]: s for s in cards}
     i = st.session_state.drill_i
     st.caption(f"{len(queue)} due of {len(pool)} in this set")
     if i >= len(keys):
@@ -221,7 +243,7 @@ def page_drill():
     st.caption(f"{i + 1} / {len(keys)} · box {card(s).get('box') or 'new'}")
     st.markdown(f'<div class="prompt">{front}</div>', unsafe_allow_html=True)
     tags = s["rules"] + ([s["locus"]] if s["locus"] else []) + (["Rose"] if s["rose"] else []) + (["kapayapaan"] if s["peace"] else [])
-    st.caption(" · ".join(tags) + ("  ⚠️ check with a teacher" if s["unsure"] else ""))
+    st.caption(" · ".join(tags) + ("  ⚠️ check with a teacher" if s.get("unsure") else ""))
     if not st.session_state.shown:
         if st.button("Show", type="primary"):
             st.session_state.shown = True
