@@ -29,6 +29,7 @@ route::
 - place:: [[Chocolate Hills]]
 - grammar:: [[respect-pronouns]], [[occupation-words]], [[demonstratives]], [[ma-involuntary]], [[pag-upon]]
 - practice:: [[ex-27 Respect in Bohol]]
+- culture:: [[Sandugo]] · map [[Diplomacy web]]
 - person:: [[Rose]]
 
 ## Stations

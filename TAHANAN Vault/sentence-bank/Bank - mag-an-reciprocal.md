@@ -26,7 +26,7 @@ verified: "no"
 | 5 | Nagpalakpakan kami. | We applauded. | · | [#8635636](https://tatoeba.org/en/sentences/show/8635636) |
 | 6 | Nagsayawan sila. | They danced. | · | [#5214467](https://tatoeba.org/en/sentences/show/5214467) |
 | 7 | Nagyakapan sila. | They hugged. | · | [#5214460](https://tatoeba.org/en/sentences/show/5214460) |
-| 8 | Kapwa silang naghahangaan. | They admire each other. | · | [#1669538](https://tatoeba.org/en/sentences/show/1669538) |
+| 8 | Kapwa silang naghahangaan. | They admire each other. | [[kapwa]] | [#1669538](https://tatoeba.org/en/sentences/show/1669538) |
 | 9 | Nagsusuman si Oswaldo. | Oswaldo is making suman (a type of Philippine rice cake). | · | [#3784405](https://tatoeba.org/en/sentences/show/3784405) |
 | 10 | Pareho tayong naguguluhan. | I am just as confused as you are. | · | [#5995425](https://tatoeba.org/en/sentences/show/5995425) |
 | 11 | Sila'y naging magkasintahan. | They became lovers. | · | [#2888343](https://tatoeba.org/en/sentences/show/2888343) |

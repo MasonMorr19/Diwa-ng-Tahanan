@@ -26,11 +26,11 @@ verified: "no"
 | 5 | Mabilis tumakbo si Lynn. | Lynn runs fast. | [[mabilis]], [[takbo]] | [#4560127](https://tatoeba.org/en/sentences/show/4560127) |
 | 6 | Saan naglalaro si Tony? | Where is Tony playing? | [[saan]], [[laro]] | [#1073633](https://tatoeba.org/en/sentences/show/1073633) |
 | 7 | Gusto ni Tomas ng kape. | Tom would like some coffee. | [[gusto]], [[kape]] | [#2083804](https://tatoeba.org/en/sentences/show/2083804) |
-| 8 | Kumain ng adobo si Nestor. | Nestor ate adobo. | [[kain]], [[adobo]] | [#5733600](https://tatoeba.org/en/sentences/show/5733600) |
-| 9 | Malapit nang bumalik si Tom. | Tom is going to be back here soon. | [[malapit]], [[balik]] | [#5214281](https://tatoeba.org/en/sentences/show/5214281) |
-| 10 | Masarap ang kinain ni Tomas. | What Tom ate was delicious. | [[masarap]], [[kain]] | [#1838853](https://tatoeba.org/en/sentences/show/1838853) |
-| 11 | Tutulungan tayo ni Maria bukas. | Mary is going to help us tomorrow. | [[tulong]], [[bukas]] | [#1808706](https://tatoeba.org/en/sentences/show/1808706) |
-| 12 | Walang trabaho si Tomas ngayon. | Tom is currently unemployed. | [[trabaho]], [[ngayon]] | [#1623413](https://tatoeba.org/en/sentences/show/1623413) |
+| 8 | Malapit nang bumalik si Tom. | Tom is going to be back here soon. | [[malapit]], [[balik]] | [#5214281](https://tatoeba.org/en/sentences/show/5214281) |
+| 9 | Masarap ang kinain ni Tomas. | What Tom ate was delicious. | [[masarap]], [[kain]] | [#1838853](https://tatoeba.org/en/sentences/show/1838853) |
+| 10 | Tutulungan tayo ni Maria bukas. | Mary is going to help us tomorrow. | [[tulong]], [[bukas]] | [#1808706](https://tatoeba.org/en/sentences/show/1808706) |
+| 11 | Walang trabaho si Tomas ngayon. | Tom is currently unemployed. | [[trabaho]], [[ngayon]] | [#1623413](https://tatoeba.org/en/sentences/show/1623413) |
+| 12 | Parang ibon kung kumain si Tom. | Tom eats like a bird. | [[ibon]], [[kung]], [[kain]] | [#2872161](https://tatoeba.org/en/sentences/show/2872161) |
 | 13 | Hindi alam ni Tom kung nasaan iyon. | Tom doesn't know where it is. | [[alam]], [[kung]], [[nasaan]] | [#5214123](https://tatoeba.org/en/sentences/show/5214123) |
 | 14 | Aalis si Tom ng Kobe bukas ng umaga. | Tom is leaving Kobe tomorrow morning. | [[alis]], [[bukas]], [[umaga]] | [#1356192](https://tatoeba.org/en/sentences/show/1356192) |
 | 15 | Ano kaya kung imbitahin si Meg sa party? | How about inviting Meg to the party? | [[ano]], [[kaya]], [[kung]] | [#1681166](https://tatoeba.org/en/sentences/show/1681166) |

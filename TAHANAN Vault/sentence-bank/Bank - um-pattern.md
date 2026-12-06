@@ -35,8 +35,8 @@ verified: "no"
 | 14 | Gusto kong bumalik doon ngayong gabi. | I want to go back there tonight. | [[gusto]], [[balik]], [[gabi]] | [#5222191](https://tatoeba.org/en/sentences/show/5222191) |
 | 15 | Hinihingal siya dahil tumatakbo siya kanina. | He was out of breath because he had been running. | [[dahil]], [[takbo]], [[kanina]] | [#2281470](https://tatoeba.org/en/sentences/show/2281470) |
 | 16 | Kung kaya hindi ako dumating kahapon. | That's why I wasn't able to arrive yesterday. | [[kung]], [[kaya]], [[dating]], [[kahapon]] | [#2880479](https://tatoeba.org/en/sentences/show/2880479) |
-| 17 | Sino ang may gusto, pwedeng kumuha. | Whoever wants it may take it. | [[sino]], [[gusto]], [[kuha]] | [#2941193](https://tatoeba.org/en/sentences/show/2941193) |
-| 18 | Sumama ka sa amin kung gusto mo. | Come along with us if you like. | [[sama]], [[kung]], [[gusto]] | [#1945030](https://tatoeba.org/en/sentences/show/1945030) |
+| 17 | Parang ibon kung kumain si Tom. | Tom eats like a bird. | [[ibon]], [[kung]], [[kain]] | [#2872161](https://tatoeba.org/en/sentences/show/2872161) |
+| 18 | Sino ang may gusto, pwedeng kumuha. | Whoever wants it may take it. | [[sino]], [[gusto]], [[kuha]] | [#2941193](https://tatoeba.org/en/sentences/show/2941193) |
 | 19 | Sumama ka sa kanya kung gusto mo. | You may go with him if you choose. | [[sama]], [[kung]], [[gusto]] | [#1729578](https://tatoeba.org/en/sentences/show/1729578) |
 | 20 | Umiinom ka ba ng tsa, o kape? | Do you drink tea or coffee? | [[inom]], [[o]], [[kape]] | [#1754512](https://tatoeba.org/en/sentences/show/1754512) |
 

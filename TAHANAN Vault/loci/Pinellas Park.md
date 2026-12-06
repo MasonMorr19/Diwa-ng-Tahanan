@@ -28,6 +28,7 @@ route::
 - two-coasts:: [[Two Coasts]], [[St. Petersburg]], [[Jollibee]]
 - family:: [[tatay]], [[nanay]]
 - thread:: [[Baguio]]
+- diplomacy:: [[People-to-people diplomacy]] · map [[Diplomacy web]]
 
 ## Stations
 

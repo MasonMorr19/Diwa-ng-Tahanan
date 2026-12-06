@@ -23,7 +23,7 @@ verified: "no"
 | 2 | Sana mamatay ka. | I hope you die. | · | [#2824530](https://tatoeba.org/en/sentences/show/2824530) |
 | 3 | Sana mayaman ako. | I wish I were rich. | · | [#2917954](https://tatoeba.org/en/sentences/show/2917954) |
 | 4 | Sana naghintay kayo. | I wish you'd waited. | [[hintay]] | [#8638195](https://tatoeba.org/en/sentences/show/8638195) |
-| 5 | Sana'y ako'y ibon. | I wish I were a bird. | · | [#1885839](https://tatoeba.org/en/sentences/show/1885839) |
+| 5 | Sana'y ako'y ibon. | I wish I were a bird. | [[ibon]] | [#1885839](https://tatoeba.org/en/sentences/show/1885839) |
 | 6 | Sana makapunta ako sa Hapon. | I wish I could go to Japan. | [[hapon]] | [#7139432](https://tatoeba.org/en/sentences/show/7139432) |
 | 7 | Gusto ko rin iyon sana gawin. | I wish that I could do that myself. | [[gusto]] | [#8772984](https://tatoeba.org/en/sentences/show/8772984) |
 | 8 | Mabuti sana kung huwag tayo makialam. | It would be best if we stayed out of this. | [[kung]] | [#8689864](https://tatoeba.org/en/sentences/show/8689864) |
@@ -32,7 +32,7 @@ verified: "no"
 | 11 | Sana mas matangkad ako nang kaunti. | I wish I were a little taller. | [[matangkad]] | [#1122432](https://tatoeba.org/en/sentences/show/1122432) |
 | 12 | Sana sinabi mo sa akin kahapon. | You should've told me yesterday. | [[kahapon]] | [#2929854](https://tatoeba.org/en/sentences/show/2929854) |
 | 13 | Gusto ko sana ng pulang mga sapatos. | I wanted red shoes. | [[gusto]] | [#3291447](https://tatoeba.org/en/sentences/show/3291447) |
-| 14 | Gusto sana naming mangibang bansa ngayong tag-araw. | We had hoped to go abroad this summer. | [[gusto]] | [#2280974](https://tatoeba.org/en/sentences/show/2280974) |
+| 14 | Gusto sana naming mangibang bansa ngayong tag-araw. | We had hoped to go abroad this summer. | [[gusto]], [[bansa]] | [#2280974](https://tatoeba.org/en/sentences/show/2280974) |
 | 15 | Kung hindi siya pagod, aalis sana siya. | If he hadn't been tired, he would've gone. | [[kung]], [[pagod]], [[alis]] | [#2281427](https://tatoeba.org/en/sentences/show/2281427) |
 | 16 | Mahihiga na sana ako nang tumawag siya. | I was just about to go to bed when he phoned me. | [[tawag]] | [#2283043](https://tatoeba.org/en/sentences/show/2283043) |
 | 17 | Mabibigo ka sana kung hindi ka niya tinulungan. | You would have failed without his help. | [[kung]], [[tulong]] | [#2280959](https://tatoeba.org/en/sentences/show/2280959) |

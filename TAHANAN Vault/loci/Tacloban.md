@@ -29,6 +29,7 @@ route::
 - grammar:: [[gaano-ka]], [[pag-nouns]], [[intensive-doubling]], [[verb-chains]]
 - practice:: [[ex-31 Coming home]]
 - loop:: [[Pinellas Park]]
+- diplomacy:: [[Peace with Japan]] · map [[Diplomacy web]]
 - person:: [[Rose]]
 
 ## Stations

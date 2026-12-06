@@ -32,9 +32,9 @@ verified: "no"
 | 11 | Hindi pa tapos ang kwento mo. | Your story isn't over yet. | [[tapos]], [[kwento]] | [#8755645](https://tatoeba.org/en/sentences/show/8755645) |
 | 12 | Kailan lalabas ang bago niyang nobela? | When will his new novel come out? | [[kailan]], [[labas]] | [#1707331](https://tatoeba.org/en/sentences/show/1707331) |
 | 13 | Bakit hindi ka tumawag bago pumunta rito? | Why didn't you phone before coming? | [[bakit]], [[tawag]], [[punta]] | [#3033149](https://tatoeba.org/en/sentences/show/3033149) |
-| 14 | Naramdaman ko ang pagod pagkatapos ng laro. | I felt exhausted when the game was over. | [[pagod]], [[laro]] | [#746914](https://tatoeba.org/en/sentences/show/746914) |
-| 15 | Pagkatapos ng malakas na ulan, bumahang maigi. | After the heavy rain, there was a big flood. | [[malakas]], [[ulan]] | [#2034884](https://tatoeba.org/en/sentences/show/2034884) |
-| 16 | Gaano katagal bago makarating sa istasyon ng tren? | How long does it take to get to the train station? | [[gaano]], [[tren]] | [#1121913](https://tatoeba.org/en/sentences/show/1121913) |
+| 14 | Ikinasal kami pagkatapos ng anim na buwan. | Six months later we were married. | [[anim]], [[buwan]] | [#2946494](https://tatoeba.org/en/sentences/show/2946494) |
+| 15 | Naramdaman ko ang pagod pagkatapos ng laro. | I felt exhausted when the game was over. | [[pagod]], [[laro]] | [#746914](https://tatoeba.org/en/sentences/show/746914) |
+| 16 | Pagkatapos ng malakas na ulan, bumahang maigi. | After the heavy rain, there was a big flood. | [[malakas]], [[ulan]] | [#2034884](https://tatoeba.org/en/sentences/show/2034884) |
 | 17 | Natulog na ako bago pa dumating ang tatay sa bahay. | I went to bed before father could come home. | [[tulog]], [[dating]], [[tatay]], [[bahay]] | [#2759141](https://tatoeba.org/en/sentences/show/2759141) |
 | 18 | Biyernes ngayon, kahapon ay Huwebes, bukas ay Sabado, pagkatapos ay Linggo. | Today is Friday, yesterday was Thursday, tomorrow is Saturday and then comes Sunday. | [[Biyernes]], [[ngayon]], [[kahapon]], [[Huwebes]] | [#2283141](https://tatoeba.org/en/sentences/show/2283141) |
 | 19 | "Nakailang beer ka na bago ako dumating?" "Naka-lima o anim lang naman." | "How many beers did you have before I came over?" "I only had five or six." | [[dating]], [[o]], [[anim]] | [#8954447](https://tatoeba.org/en/sentences/show/8954447) |

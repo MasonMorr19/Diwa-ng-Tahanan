@@ -35,9 +35,9 @@ verified: "no"
 | 14 | Kung kaya hindi ako dumating kahapon. | That's why I wasn't able to arrive yesterday. | [[kung]], [[kaya]], [[dating]], [[kahapon]] | [#2880479](https://tatoeba.org/en/sentences/show/2880479) |
 | 15 | Mahal ang buhay sa malalaking bahay. | Large houses are expensive to live in. | [[mahal]], [[buhay]], [[bahay]] | [#2798394](https://tatoeba.org/en/sentences/show/2798394) |
 | 16 | Maraming libro siyang binasa sa Tagalog. | She has read a lot of Tagalog books. | [[libro]], [[basa]], [[Tagalog]] | [#2177367](https://tatoeba.org/en/sentences/show/2177367) |
-| 17 | Sino ang may gusto, pwedeng kumuha. | Whoever wants it may take it. | [[sino]], [[gusto]], [[kuha]] | [#2941193](https://tatoeba.org/en/sentences/show/2941193) |
-| 18 | Gusto mo ng isa pang tasang kape? | Would you like another cup of coffee? | [[gusto]], [[isa]], [[kape]] | [#1803803](https://tatoeba.org/en/sentences/show/1803803) |
-| 19 | Isip kong talagang mabait na tao ka. | I think you're a really nice guy. | [[isip]], [[mabait]], [[tao]] | [#1822081](https://tatoeba.org/en/sentences/show/1822081) |
+| 17 | Parang ibon kung kumain si Tom. | Tom eats like a bird. | [[ibon]], [[kung]], [[kain]] | [#2872161](https://tatoeba.org/en/sentences/show/2872161) |
+| 18 | Sino ang may gusto, pwedeng kumuha. | Whoever wants it may take it. | [[sino]], [[gusto]], [[kuha]] | [#2941193](https://tatoeba.org/en/sentences/show/2941193) |
+| 19 | Gusto mo ng isa pang tasang kape? | Would you like another cup of coffee? | [[gusto]], [[isa]], [[kape]] | [#1803803](https://tatoeba.org/en/sentences/show/1803803) |
 | 20 | Madaming magandang bagay ang iniwan ng hari. | The king left a large fortune behind. | [[bagay]], [[iwan]], [[hari]] | [#1020803](https://tatoeba.org/en/sentences/show/1020803) |
 
 ## Cover and recall

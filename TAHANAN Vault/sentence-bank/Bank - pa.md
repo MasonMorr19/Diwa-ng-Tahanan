@@ -33,12 +33,12 @@ verified: "no"
 | 12 | Meron bang gusto pa ng kape? | Would anybody like more coffee? | [[gusto]], [[kape]] | [#2083640](https://tatoeba.org/en/sentences/show/2083640) |
 | 13 | Di ko alam kung nasa akin pa. | I don't know if I still have it. | [[alam]], [[kung]] | [#5300843](https://tatoeba.org/en/sentences/show/5300843) |
 | 14 | Gaano katagal pa ako dito sa ospital? | How much longer will I have to stay in the hospital? | [[gaano]], [[ospital]] | [#2290902](https://tatoeba.org/en/sentences/show/2290902) |
-| 15 | Wala pa akong nakakain simula nitong umaga. | I have not had anything to eat since this morning. | [[simula]], [[umaga]] | [#747103](https://tatoeba.org/en/sentences/show/747103) |
-| 16 | Hindi pa ako kumakain ng anuman ngayong araw. | I haven't eaten anything yet today. | [[kain]], [[anuman]], [[araw]] | [#8654614](https://tatoeba.org/en/sentences/show/8654614) |
-| 17 | Hindi pa rin natin alam kung kailan ito mangyayari. | It's still not known when that's going to happen. | [[alam]], [[kung]], [[kailan]] | [#9771673](https://tatoeba.org/en/sentences/show/9771673) |
-| 18 | Wala akong brilyanteng singsing, pero masaya pa rin ako. | I'm not wearing a diamond ring, but I'm happy. | [[singsing]], [[pero]], [[masaya]] | [#746768](https://tatoeba.org/en/sentences/show/746768) |
-| 19 | Isip mo bang mahal pa niya ang mga sulat ko? | Do you think she still loves my letters? | [[isip]], [[mahal]], [[sulat]] | [#1822103](https://tatoeba.org/en/sentences/show/1822103) |
-| 20 | Natulog na ako bago pa dumating ang tatay sa bahay. | I went to bed before father could come home. | [[tulog]], [[dating]], [[tatay]], [[bahay]] | [#2759141](https://tatoeba.org/en/sentences/show/2759141) |
+| 15 | Hindi pa ako kumakain ng anuman ngayong araw. | I haven't eaten anything yet today. | [[kain]], [[anuman]], [[araw]] | [#8654614](https://tatoeba.org/en/sentences/show/8654614) |
+| 16 | Hindi pa rin natin alam kung kailan ito mangyayari. | It's still not known when that's going to happen. | [[alam]], [[kung]], [[kailan]] | [#9771673](https://tatoeba.org/en/sentences/show/9771673) |
+| 17 | Wala akong brilyanteng singsing, pero masaya pa rin ako. | I'm not wearing a diamond ring, but I'm happy. | [[singsing]], [[pero]], [[masaya]] | [#746768](https://tatoeba.org/en/sentences/show/746768) |
+| 18 | Isip mo bang mahal pa niya ang mga sulat ko? | Do you think she still loves my letters? | [[isip]], [[mahal]], [[sulat]] | [#1822103](https://tatoeba.org/en/sentences/show/1822103) |
+| 19 | Natulog na ako bago pa dumating ang tatay sa bahay. | I went to bed before father could come home. | [[tulog]], [[dating]], [[tatay]], [[bahay]] | [#2759141](https://tatoeba.org/en/sentences/show/2759141) |
+| 20 | Kahit minsan ay hindi pa nakakapunta sa ibang bansa ang tatay ko. | My father has never, ever gone abroad. | [[minsan]], [[bansa]], [[tatay]] | [#756277](https://tatoeba.org/en/sentences/show/756277) |
 
 ## Cover and recall
 

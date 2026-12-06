@@ -32,12 +32,12 @@ verified: "no"
 | 11 | Saan naglalaro si Tony? | Where is Tony playing? | [[saan]], [[laro]] | [#1073633](https://tatoeba.org/en/sentences/show/1073633) |
 | 12 | Hinihingal siya dahil tumatakbo siya kanina. | He was out of breath because he had been running. | [[dahil]], [[takbo]], [[kanina]] | [#2281470](https://tatoeba.org/en/sentences/show/2281470) |
 | 13 | Gaano kadalas ka naliligo sa isang linggo? | How often, in a week, do you take a bath? | [[gaano]], [[ligo]], [[Linggo]] | [#2782226](https://tatoeba.org/en/sentences/show/2782226) |
-| 14 | Umiinom ka ba ng tsa, o kape? | Do you drink tea or coffee? | [[inom]], [[o]], [[kape]] | [#1754512](https://tatoeba.org/en/sentences/show/1754512) |
-| 15 | Umiinom ng gamot ang lolo ko araw-araw. | My grandfather takes medicine every day. | [[inom]], [[gamot]], [[lolo]] | [#2056428](https://tatoeba.org/en/sentences/show/2056428) |
-| 16 | Hindi pa ako kumakain ng anuman ngayong araw. | I haven't eaten anything yet today. | [[kain]], [[anuman]], [[araw]] | [#8654614](https://tatoeba.org/en/sentences/show/8654614) |
-| 17 | Hinding-hindi siya umiinom ng gamot para sa sipon. | He never takes medicine for his cold. | [[inom]], [[gamot]], [[para]], [[sipon]] | [#2917752](https://tatoeba.org/en/sentences/show/2917752) |
-| 18 | Sa tubig natutunaw ang oksihenong galing sa hangin. | Oxygen from the air dissolves in water. | [[tubig]], [[galing]], [[hangin]] | [#1660242](https://tatoeba.org/en/sentences/show/1660242) |
-| 19 | Hindi alam ni Tomas kung anong hinahanap ni Maria. | Tom doesn't know what Mary is looking for. | [[alam]], [[kung]], [[hanap]] | [#1603540](https://tatoeba.org/en/sentences/show/1603540) |
+| 14 | Kumakanta ang mga ibon sa mga puno. | The birds are singing in the trees. | [[kanta]], [[ibon]], [[puno]] | [#1796262](https://tatoeba.org/en/sentences/show/1796262) |
+| 15 | Umiinom ka ba ng tsa, o kape? | Do you drink tea or coffee? | [[inom]], [[o]], [[kape]] | [#1754512](https://tatoeba.org/en/sentences/show/1754512) |
+| 16 | Umiinom ng gamot ang lolo ko araw-araw. | My grandfather takes medicine every day. | [[inom]], [[gamot]], [[lolo]] | [#2056428](https://tatoeba.org/en/sentences/show/2056428) |
+| 17 | Hindi pa ako kumakain ng anuman ngayong araw. | I haven't eaten anything yet today. | [[kain]], [[anuman]], [[araw]] | [#8654614](https://tatoeba.org/en/sentences/show/8654614) |
+| 18 | Hinding-hindi siya umiinom ng gamot para sa sipon. | He never takes medicine for his cold. | [[inom]], [[gamot]], [[para]], [[sipon]] | [#2917752](https://tatoeba.org/en/sentences/show/2917752) |
+| 19 | Sa tubig natutunaw ang oksihenong galing sa hangin. | Oxygen from the air dissolves in water. | [[tubig]], [[galing]], [[hangin]] | [#1660242](https://tatoeba.org/en/sentences/show/1660242) |
 | 20 | Kung minsan nawawalan tayo ng pasensiya para sa matatanda. | We sometimes lack patience with old people. | [[kung]], [[minsan]], [[para]] | [#1383709](https://tatoeba.org/en/sentences/show/1383709) |
 
 ## Cover and recall

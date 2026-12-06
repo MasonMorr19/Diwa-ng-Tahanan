@@ -36,8 +36,8 @@ verified: "no"
 | 15 | Itigil muna natin dito at ipagpatuloy natin bukas. | Let's quit here and continue tomorrow. | [[bukas]] | [#1073654](https://tatoeba.org/en/sentences/show/1073654) |
 | 16 | Sa palengke, ipinagbibili ng magsasaka ang magsasakang tinapay. | At the market, the farmer is selling his farmer's bread. | [[palengke]], [[tinapay]] | [#1719899](https://tatoeba.org/en/sentences/show/1719899) |
 | 17 | Ipinagpaliban namin ang pulong hanggang sa susunod na Biyernes. | We adjourned the meeting until the following Friday. | [[Biyernes]] | [#2281455](https://tatoeba.org/en/sentences/show/2281455) |
-| 18 | Mabuti pang ipagawa mo iyan sa akin para sa iyo. | You'd better let me do that for you. | [[para]] | [#2774598](https://tatoeba.org/en/sentences/show/2774598) |
-| 19 | Ang isang bagay ay hindi kailangang totoo bagamat ipinagpapatayan ng tao. | A thing is not necessarily true because a man dies for it. | [[bagay]], [[tao]] | [#1785874](https://tatoeba.org/en/sentences/show/1785874) |
+| 18 | Ang isang bagay ay hindi kailangang totoo bagamat ipinagpapatayan ng tao. | A thing is not necessarily true because a man dies for it. | [[bagay]], [[tao]] | [#1785874](https://tatoeba.org/en/sentences/show/1785874) |
+| 19 | Kailangan nating ipagtanggol ang ating bansa kahit ano pang gugulin natin. | We have to defend our country at any cost. | [[bansa]], [[ano]] | [#2763505](https://tatoeba.org/en/sentences/show/2763505) |
 | 20 | Kinailangan kong magtrabaho hanggang gabi kaya ipinagpaliban ko ang aking date. | I postponed my date because I had to work late. | [[gabi]], [[kaya]] | [#743918](https://tatoeba.org/en/sentences/show/743918) |
 
 ## Cover and recall

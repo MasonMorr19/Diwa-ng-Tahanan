@@ -9,7 +9,7 @@ verified: "no"
 # Sentence Bank
 
 > [!example] 🟨 9,000 real sentences, sorted by grammar
-> 9,030 Tagalog sentences with English, from the open Tatoeba project. A script matched each one to the grammar notes it uses (8,952 matched at least one) and to the vault words in it (4,829 use at least one word note). Each grammar note now has a **bank** link to its page here.
+> 9,030 Tagalog sentences with English, from the open Tatoeba project. A script matched each one to the grammar notes it uses (8,952 matched at least one) and to the vault words in it (4,893 use at least one word note). Each grammar note now has a **bank** link to its page here.
 
 > [!warning] ⚠️ Read with care
 > Tatoeba sentences are written by volunteers and are not teacher-checked. The grammar tags come from patterns, not a person, so a few rows are near misses. One you will notice: for *-um-* and *-in-* verbs the plain form (*umalis*, to leave) looks the same as the completed form (*umalis*, left), so some rows in [[Bank - completed]] are really plain forms after *gusto* or *kailangan*. Spotting those is good practice.
@@ -53,6 +53,7 @@ verified: "no"
 | [[Bank - incompleted]] | [[incompleted]] | 1171 |
 | [[Bank - intensive-doubling]] | [[intensive-doubling]] | 77 |
 | [[Bank - ipag-benefactive]] | [[ipag-benefactive]] | 29 |
+| [[Bank - ka-an-nouns]] | [[ka-an-nouns]] | 88 |
 | [[Bank - kahit]] | [[kahit]] | 76 |
 | [[Bank - kami-ni]] | [[kami-ni]] | 8 |
 | [[Bank - kita]] | [[kita]] | 96 |
@@ -64,6 +65,8 @@ verified: "no"
 | [[Bank - mag-pattern]] | [[mag-pattern]] | 1446 |
 | [[Bank - maging]] | [[maging]] | 66 |
 | [[Bank - magka-pairs]] | [[magka-pairs]] | 52 |
+| [[Bank - maki-pakiki]] | [[maki-pakiki]] | 5 |
+| [[Bank - makipag-]] | [[makipag-]] | 24 |
 | [[Bank - mang-verbs]] | [[mang-verbs]] | 204 |
 | [[Bank - may-wala]] | [[may-wala]] | 810 |
 | [[Bank - mga]] | [[mga]] | 660 |
@@ -82,6 +85,7 @@ verified: "no"
 | [[Bank - pa]] | [[pa]] | 208 |
 | [[Bank - pag-nouns]] | [[pag-nouns]] | 237 |
 | [[Bank - pag-upon]] | [[pag-upon]] | 109 |
+| [[Bank - pagkaka-nouns]] | [[pagkaka-nouns]] | 25 |
 | [[Bank - paki-requests]] | [[paki-requests]] | 107 |
 | [[Bank - particle-placement]] | [[particle-placement]] | 506 |
 | [[Bank - perception-verbs]] | [[perception-verbs]] | 135 |

@@ -141,3 +141,27 @@ From [[Rose Practice Sentences]], one note each.
 - [[Saan po kayo nakatira]]
 - [[Taga-Pasig si Rose]]
 - [[Tara kakain tayo mamaya]]
+
+## Culture and diplomacy (Dec 2026)
+
+From [[Kultura]] and [[Diplomasya]].
+
+- [[Hindi ako iba sa kapwa ko]]
+- [[Nakikain si Belle sa bahay ni Rose]]
+- [[May utang na loob ako sa nanay ko]]
+- [[Malakas ang loob ni Rose]]
+- [[Nag-usap ang mga matatanda sa dap-ay]]
+- [[Sa bodong nangako ang dalawang bayan na hindi na mag-aaway]]
+- [[Uminom sina Sikatuna at Legazpi ng alak na may halong dugo nila]]
+- [[Kapag dumating ang ibong kiling magtatanim na ang mga tao]]
+- [[Bigas ang binibili kanin ang kinakain]]
+- [[Inaawit ang hudhud habang nag-aani sa palayan]]
+- [[Nakipag-usap si Agoncillo sa ibang bansa para sa kalayaan]]
+- [[Ang diplomasya ay pakikipagkapwa ng mga bansa]]
+- [[Ang pagkakaunawaan ay nagsisimula sa pakikinig]]
+- [[Pinatawad ni Quirino ang mga bilanggong Hapon]]
+- [[Nagkasundo ang dalawang bansa pagkatapos ng digmaan]]
+- [[Natuto ng Tagalog ang boluntaryo para makipagkaibigan]]
+- [[Ipinakita ng mga vlogger ang ganda ng Boracay]]
+- [[Sumisid ng perlas ang mga Pilipino sa Thursday Island]]
+- [[Hindi nagtanim ng pampalasa ang sultan para hindi sila sakupin]]

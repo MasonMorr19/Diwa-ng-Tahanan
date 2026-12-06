@@ -27,6 +27,7 @@ route::
 
 - contains:: [[Marilao]]
 - hometown:: [[Pasig]]
+- culture:: [[Kapwa - shared self]], [[Bahay at silong]] · map [[Diplomacy web]]
 - person:: [[Rose]]
 - study-guide:: [[S02 The hearth walk]]
 

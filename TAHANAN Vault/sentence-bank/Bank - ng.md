@@ -31,14 +31,14 @@ verified: "no"
 | 10 | Ang tren ay puno ng tao. | The train was crowded with people. | [[tren]], [[puno]], [[tao]] | [#2798383](https://tatoeba.org/en/sentences/show/2798383) |
 | 11 | Bakit ka bumili ng isang bulaklak? | Why did you buy a flower? | [[bakit]], [[bili]], [[bulaklak]] | [#3033423](https://tatoeba.org/en/sentences/show/3033423) |
 | 12 | Nagtanim ako ng rosas sa hardin. | I planted roses in the garden. | [[tanim]], [[rosas]], [[hardin]] | [#1837927](https://tatoeba.org/en/sentences/show/1837927) |
-| 13 | Bibigyan kita ng sakay kung gusto mo. | I'll give you a lift if you like. | [[bigay]], [[kung]], [[gusto]] | [#2921293](https://tatoeba.org/en/sentences/show/2921293) |
-| 14 | Gusto ko ang amoy ng bagong tinapay. | I like the smell of fresh bread. | [[gusto]], [[amoy]], [[tinapay]] | [#3050923](https://tatoeba.org/en/sentences/show/3050923) |
-| 15 | Gusto mo ng isa pang tasang kape? | Would you like another cup of coffee? | [[gusto]], [[isa]], [[kape]] | [#1803803](https://tatoeba.org/en/sentences/show/1803803) |
-| 16 | Gutom ako kaya kukuha ako ng makakain. | I'm hungry, so I'm going to get something to eat. | [[gutom]], [[kaya]], [[kuha]] | [#2915453](https://tatoeba.org/en/sentences/show/2915453) |
-| 17 | Madaming magandang bagay ang iniwan ng hari. | The king left a large fortune behind. | [[bagay]], [[iwan]], [[hari]] | [#1020803](https://tatoeba.org/en/sentences/show/1020803) |
-| 18 | Umiinom ka ba ng tsa, o kape? | Do you drink tea or coffee? | [[inom]], [[o]], [[kape]] | [#1754512](https://tatoeba.org/en/sentences/show/1754512) |
-| 19 | Umiinom ng gamot ang lolo ko araw-araw. | My grandfather takes medicine every day. | [[inom]], [[gamot]], [[lolo]] | [#2056428](https://tatoeba.org/en/sentences/show/2056428) |
-| 20 | Mawawala ang sakit ng ulo mo sa gamot. | The medicine will cure your headache. | [[sakit]], [[ulo]], [[gamot]] | [#1125289](https://tatoeba.org/en/sentences/show/1125289) |
+| 13 | Bakit ang laki ng buwan ngayong gabi? | Why is the moon so big tonight? | [[bakit]], [[buwan]], [[gabi]] | [#2857989](https://tatoeba.org/en/sentences/show/2857989) |
+| 14 | Bibigyan kita ng sakay kung gusto mo. | I'll give you a lift if you like. | [[bigay]], [[kung]], [[gusto]] | [#2921293](https://tatoeba.org/en/sentences/show/2921293) |
+| 15 | Gusto ko ang amoy ng bagong tinapay. | I like the smell of fresh bread. | [[gusto]], [[amoy]], [[tinapay]] | [#3050923](https://tatoeba.org/en/sentences/show/3050923) |
+| 16 | Gusto mo ng isa pang tasang kape? | Would you like another cup of coffee? | [[gusto]], [[isa]], [[kape]] | [#1803803](https://tatoeba.org/en/sentences/show/1803803) |
+| 17 | Gutom ako kaya kukuha ako ng makakain. | I'm hungry, so I'm going to get something to eat. | [[gutom]], [[kaya]], [[kuha]] | [#2915453](https://tatoeba.org/en/sentences/show/2915453) |
+| 18 | Madaming magandang bagay ang iniwan ng hari. | The king left a large fortune behind. | [[bagay]], [[iwan]], [[hari]] | [#1020803](https://tatoeba.org/en/sentences/show/1020803) |
+| 19 | Umiinom ka ba ng tsa, o kape? | Do you drink tea or coffee? | [[inom]], [[o]], [[kape]] | [#1754512](https://tatoeba.org/en/sentences/show/1754512) |
+| 20 | Umiinom ng gamot ang lolo ko araw-araw. | My grandfather takes medicine every day. | [[inom]], [[gamot]], [[lolo]] | [#2056428](https://tatoeba.org/en/sentences/show/2056428) |
 
 ## Cover and recall
 

@@ -12,7 +12,7 @@ verified: "no"
 
 Every grammar note, grouped by color. Open the graph view to see how they connect.
 
-Real example sentences for 82 of these notes: [[Sentence Bank]] (each note's **bank** link).
+Real example sentences for 86 of these notes: [[Sentence Bank]] (each note's **bank** link).
 
 ## ⬜ Rule / concept
 
@@ -97,6 +97,10 @@ Real example sentences for 82 of these notes: [[Sentence Bank]] (each note's **b
 - [[an-place-nouns]]
 - [[mang-verbs]]
 - [[pag-nouns]]
+- [[maki-pakiki]]
+- [[makipag-]]
+- [[ka-an-nouns]]
+- [[pagkaka-nouns]]
 
 ## 🟥 Particle
 

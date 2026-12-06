@@ -29,6 +29,7 @@ route::
 - grammar:: [[commands]], [[verb-chains]], [[opinion-words]], [[sequence-words]]
 - practice:: [[ex-30 Arriving in Siargao]]
 - return:: [[Tacloban]]
+- diplomacy:: [[Moro diplomacy]], [[Destination image]] · map [[Diplomacy web]]
 - person:: [[Rose]]
 
 ## Stations

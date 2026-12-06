@@ -25,6 +25,10 @@ verified: "no"
 | [[chinita - tahanan]] (home) | [[Spanish loanwords]] · [[Family words]] | [[tahanan]] (home) |
 | [[chinita - malasakit]] | [[ingat]] (take care) · [[Love language]] | [[malasakit]] |
 | [[chinita - kapayapaan]] | [[kalayaan]] (freedom) · [[bahala]] (letting go) | [[kapayapaan]] |
+| [[war - kaaway]] (enemy) | [[Pakikipagkapwa ladder]] · [[tiwala]] (trust) | [[kapwa]] (fellow) |
+| [[war - digmaan]] (war) | [[Peace with Japan]] · [[patawad]] (forgive) | [[kasunduan]] (treaty) |
+| [[war - away]] (quarrel) | [[Dap-ay]] · [[Bodong]] · [[usap]] (talk) | [[pagkaka-nouns]] (*pagkakaunawaan*) |
+| [[dugo]] (blood) | [[Sandugo]] | [[kaibigan]] (friend) |
 
 ## Why it matters for learning
 
@@ -34,5 +38,5 @@ Strong feelings make strong memories. Learn *galit* next to *payapa*, and the ca
 
 - hub:: [[Connections]]
 - side-wing:: [[war - digmaan]], [[war - kaaway]], [[war - away]], [[war - manalo nang walang laban]], [[war - lumikas]], [[chinita - tsaa]], [[chinita - tahanan]], [[chinita - malasakit]], [[chinita - kapayapaan]]
-- maps:: [[Opposites]]
+- maps:: [[Opposites]], [[Diplomacy web]]
 - person:: [[Rose]]

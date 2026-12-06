@@ -19,7 +19,7 @@ verified: "no"
 
 | # | Tagalog | English | Vault words | Tatoeba |
 |---|---|---|---|---|
-| 1 | Pumunta siya sa tindahan. | He went to the store. | [[punta]], [[tindahan]] | [#2099275](https://tatoeba.org/en/sentences/show/2099275) |
+| 1 | Pasok sa loob. | Get inside. | [[pasok]], [[loob]] | [#8677493](https://tatoeba.org/en/sentences/show/8677493) |
 | 2 | Kailan ka dumating sa bahay? | When did you get home? | [[kailan]], [[dating]], [[bahay]] | [#2753860](https://tatoeba.org/en/sentences/show/2753860) |
 | 3 | Lumabas ang palaka sa tubig. | The frog came out of the water. | [[labas]], [[palaka]], [[tubig]] | [#1407160](https://tatoeba.org/en/sentences/show/1407160) |
 | 4 | Madalas akong lumangoy sa ilog. | I often go swimming in the river. | [[madalas]], [[langoy]], [[ilog]] | [#1073627](https://tatoeba.org/en/sentences/show/1073627) |
@@ -33,10 +33,10 @@ verified: "no"
 | 12 | Punta ka sa Martes, kung posible. | Come one Tuesday, if possible. | [[punta]], [[Martes]], [[kung]] | [#5213931](https://tatoeba.org/en/sentences/show/5213931) |
 | 13 | Anong oras darating itong tren sa Yokohama? | What time does this train reach Yokohama? | [[oras]], [[dating]], [[tren]] | [#2091360](https://tatoeba.org/en/sentences/show/2091360) |
 | 14 | Bakit takot ang mga tao sa iyo? | Why are people scared of you? | [[bakit]], [[takot]], [[tao]] | [#2290740](https://tatoeba.org/en/sentences/show/2290740) |
-| 15 | Gaano kadalas ka naliligo sa isang linggo? | How often, in a week, do you take a bath? | [[gaano]], [[ligo]], [[Linggo]] | [#2782226](https://tatoeba.org/en/sentences/show/2782226) |
+| 15 | Kumakanta ang mga ibon sa mga puno. | The birds are singing in the trees. | [[kanta]], [[ibon]], [[puno]] | [#1796262](https://tatoeba.org/en/sentences/show/1796262) |
 | 16 | Kung hindi dahil sa araw, walang mabubuhay. | If it were not for the sun, nothing could live. | [[kung]], [[dahil]], [[araw]] | [#2283034](https://tatoeba.org/en/sentences/show/2283034) |
 | 17 | Kung uulan, di ako aalis sa gabi. | If it is raining, I won't go out tonight. | [[kung]], [[alis]], [[gabi]] | [#1837672](https://tatoeba.org/en/sentences/show/1837672) |
-| 18 | May apat na silya malapit sa mesa. | There were four chairs by the table. | [[apat]], [[malapit]], [[mesa]] | [#2917765](https://tatoeba.org/en/sentences/show/2917765) |
+| 18 | Malayo ang aking bansa sa bansang Hapon. | My country is far away from Japan. | [[malayo]], [[bansa]], [[hapon]] | [#2782067](https://tatoeba.org/en/sentences/show/2782067) |
 | 19 | Sumama ka sa amin kung gusto mo. | Come along with us if you like. | [[sama]], [[kung]], [[gusto]] | [#1945030](https://tatoeba.org/en/sentences/show/1945030) |
 | 20 | Sumama ka sa kanya kung gusto mo. | You may go with him if you choose. | [[sama]], [[kung]], [[gusto]] | [#1729578](https://tatoeba.org/en/sentences/show/1729578) |
 
@@ -44,14 +44,14 @@ verified: "no"
 
 Say the Tagalog before you open the answers.
 
-1. He went to the store.
+1. Get inside.
 2. When did you get home?
 3. The frog came out of the water.
 4. I often go swimming in the river.
 5. We tried to come in through the kitchen.
 
 > [!success]- Answers
-> 1. Pumunta siya sa tindahan.
+> 1. Pasok sa loob.
 > 2. Kailan ka dumating sa bahay?
 > 3. Lumabas ang palaka sa tubig.
 > 4. Madalas akong lumangoy sa ilog.

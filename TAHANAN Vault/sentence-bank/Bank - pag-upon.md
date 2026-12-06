@@ -33,11 +33,11 @@ verified: "no"
 | 12 | Sa pagkaraan ng oras, maiintindihan mo. | You will understand it as time passes. | [[oras]] | [#1625414](https://tatoeba.org/en/sentences/show/1625414) |
 | 13 | Gusto mo bang magluto ng pagkaing Hapon? | Do you like to cook Japanese foods? | [[gusto]], [[hapon]] | [#1940423](https://tatoeba.org/en/sentences/show/1940423) |
 | 14 | Hindi maayos ang pagkakaputol ng aking buhok. | My hair is clumsily cut. | [[maayos]], [[buhok]] | [#2798396](https://tatoeba.org/en/sentences/show/2798396) |
-| 15 | Naramdaman ko ang pagod pagkatapos ng laro. | I felt exhausted when the game was over. | [[pagod]], [[laro]] | [#746914](https://tatoeba.org/en/sentences/show/746914) |
-| 16 | Pagkatapos ng malakas na ulan, bumahang maigi. | After the heavy rain, there was a big flood. | [[malakas]], [[ulan]] | [#2034884](https://tatoeba.org/en/sentences/show/2034884) |
-| 17 | Hindi ko alam kung tama ang pagtanggap ko. | I don't know whether I did the right thing by accepting. | [[alam]], [[kung]] | [#8636036](https://tatoeba.org/en/sentences/show/8636036) |
-| 18 | Anong ginagawa ng nanay mo pagdating mo sa bahay? | What was your mother doing when you got home? | [[nanay]], [[bahay]] | [#2281148](https://tatoeba.org/en/sentences/show/2281148) |
-| 19 | Pagod na pagod si Tom pagdating niya sa bahay. | Tom was very tired by the time he got home. | [[pagod]], [[bahay]] | [#8638198](https://tatoeba.org/en/sentences/show/8638198) |
+| 15 | Ikinasal kami pagkatapos ng anim na buwan. | Six months later we were married. | [[anim]], [[buwan]] | [#2946494](https://tatoeba.org/en/sentences/show/2946494) |
+| 16 | Naramdaman ko ang pagod pagkatapos ng laro. | I felt exhausted when the game was over. | [[pagod]], [[laro]] | [#746914](https://tatoeba.org/en/sentences/show/746914) |
+| 17 | Pagkatapos ng malakas na ulan, bumahang maigi. | After the heavy rain, there was a big flood. | [[malakas]], [[ulan]] | [#2034884](https://tatoeba.org/en/sentences/show/2034884) |
+| 18 | Hindi ko alam kung tama ang pagtanggap ko. | I don't know whether I did the right thing by accepting. | [[alam]], [[kung]] | [#8636036](https://tatoeba.org/en/sentences/show/8636036) |
+| 19 | Anong ginagawa ng nanay mo pagdating mo sa bahay? | What was your mother doing when you got home? | [[nanay]], [[bahay]] | [#2281148](https://tatoeba.org/en/sentences/show/2281148) |
 | 20 | Biyernes ngayon, kahapon ay Huwebes, bukas ay Sabado, pagkatapos ay Linggo. | Today is Friday, yesterday was Thursday, tomorrow is Saturday and then comes Sunday. | [[Biyernes]], [[ngayon]], [[kahapon]], [[Huwebes]] | [#2283141](https://tatoeba.org/en/sentences/show/2283141) |
 
 ## Cover and recall

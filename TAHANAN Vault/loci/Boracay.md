@@ -29,6 +29,7 @@ route::
 - place:: [[White Beach]]
 - grammar:: [[magka-pairs]], [[mag-an-reciprocal]], [[ability-verbs]], [[intensive-doubling]], [[sequence-words]], [[plural-questions]]
 - practice:: [[ex-26 Salo-salo at sunset]]
+- diplomacy:: [[Destination image]] · map [[Diplomacy web]]
 - person:: [[Rose]]
 
 ## Stations

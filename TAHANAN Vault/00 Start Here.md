@@ -45,7 +45,9 @@ Open [[02 Learning Path]] and do the first unticked step. That is all.
 
 **Phrase Bank:** [[Phrase Bank]] (casual and polite, plus 25 phrase sets in `phrases/`) · [[Love language]] · [[Feelings]] · [[ex-17 Casual or polite]]
 
-**Sentence Bank:** [[Sentence Bank]] (9,030 Tatoeba sentences sorted by grammar, 82 banks in `sentence-bank/`)
+**Sentence Bank:** [[Sentence Bank]] (9,030 Tatoeba sentences sorted by grammar, 86 banks in `sentence-bank/`)
+
+**Culture and diplomacy:** [[Kultura]] (kapwa, loob, peace pacts, rice, calendars) · [[Diplomasya]] · map [[Diplomacy web]] · [[ex-32 Kapwa and loob]] · [[ex-33 Talking between nations]]
 
 **Loanwords:** [[Spanish loanwords]] · [[Chinese loanwords]]
 

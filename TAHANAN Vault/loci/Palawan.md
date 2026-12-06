@@ -28,6 +28,7 @@ route::
 - place:: [[Puerto Princesa Underground River]]
 - grammar:: [[nasaan-saan]], [[hanggang]], [[position-words]], [[ma-involuntary]]
 - practice:: [[ex-29 Lost and found]]
+- diplomacy:: [[Moro diplomacy]], [[Heriverto Zarcal]], [[Destination image]] · map [[Diplomacy web]]
 - person:: [[Rose]]
 
 ## Stations
