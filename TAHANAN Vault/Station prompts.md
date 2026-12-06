@@ -24,7 +24,7 @@ The seven stairs repeat at every place: **I** who or what is here · **II** ever
 
 ## 1–7 · [[Pinellas Park]] · Origin
 
-Rose image: where you first said her name. You have real memories here, so use them: your street, your home, your school.
+Rose image: where you first said her name. ✅ **Filled 2026-12-06 from your own memories**: see [[Pinellas Park]].
 
 | # | Stair | Peg picture | Scene to picture | Word that could live here |
 |---|---|---|---|---|

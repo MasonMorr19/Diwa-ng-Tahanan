@@ -23,6 +23,7 @@ verified: "no"
 | [[Cousin words]] | Kapampangan ↔ Tagalog | listen for o ↔ u |
 | [[Landscape words]] | words ↔ palace places | walk a locus as a word list |
 | [[Peace thread]] | conflict word → peace word | end every story on peace |
+| [[Two Coasts]] | Pinellas Park ↔ Ontario: Demens, oranges, Jollibee | walk your origin out to the world |
 
 Study with them: [[Study Guides]]. Older maps: [[Grammar Map]] · [[Word Index]] · [[Locus Map]] · [[Phrase Bank]] · [[Exercise Map]].
 
