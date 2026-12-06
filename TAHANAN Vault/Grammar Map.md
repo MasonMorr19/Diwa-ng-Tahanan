@@ -72,6 +72,7 @@ Every grammar note, grouped by color. Open the graph view to see how they connec
 - [[demonstratives]]
 - [[alin-ano]]
 - [[nasaan-saan]]
+- [[gaano-ka]]
 
 ## 🟪 Affix / pattern
 
@@ -93,6 +94,7 @@ Every grammar note, grouped by color. Open the graph view to see how they connec
 - [[pag-upon]]
 - [[an-place-nouns]]
 - [[mang-verbs]]
+- [[pag-nouns]]
 
 ## 🟥 Particle
 
