@@ -44,6 +44,7 @@ Twenty-two exercise notes, one per group of rules, each tied to a locus and to [
 | 28 | [[ex-28 Rose's garden]] | [[position-words]] · [[an-place-nouns]] · [[possession]] · [[alin-ano]] · [[mang-verbs]] | [[Cabagan]] | any |
 | 29 | [[ex-29 Lost and found]] | [[nasaan-saan]] · [[hanggang]] · [[position-words]] · [[ma-involuntary]] · [[in-pattern]] | [[Palawan]] | any |
 | 30 | [[ex-30 Arriving in Siargao]] | [[commands]] · [[verb-chains]] · [[opinion-words]] · [[sequence-words]] · [[counting]] | [[Siargao]] | any |
+| 31 | [[ex-31 Coming home]] | [[gaano-ka]] · [[pag-nouns]] · [[intensive-doubling]] · [[verb-chains]] · [[connectors]] · [[nandito]] | [[Tacloban]] | any |
 
 ## Also new
 
