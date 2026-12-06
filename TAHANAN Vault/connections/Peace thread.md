@@ -20,6 +20,7 @@ verified: "no"
 | [[war - kaaway]] (enemy) | [[kilala]] (getting to know) · [[Introductions]] | [[kaibigan]] (friend) |
 | [[war - away]] (quarrel) | [[pasensya]] · [[paumanhin]] (sorry) · [[Sorry and thanks]] | [[payapa]] (calm) |
 | [[war - manalo nang walang laban]] (win without fighting) | [[nang]] · [[dahan-dahan]] (slowly) | [[malasakit]] (care) |
+| [[war - lumikas]] (flee) | [[simbahan]] · [[Baguio Cathedral]] | [[kanlungan]] (refuge) |
 | [[chinita - tsaa]] (tea) | [[Chinese loanwords]] · [[ate]] · [[kuya]] | [[salo-salo]] (the shared meal) |
 | [[chinita - tahanan]] (home) | [[Spanish loanwords]] · [[Family words]] | [[tahanan]] (home) |
 | [[chinita - malasakit]] | [[ingat]] (take care) · [[Love language]] | [[malasakit]] |
@@ -32,6 +33,6 @@ Strong feelings make strong memories. Learn *galit* next to *payapa*, and the ca
 ## Relations
 
 - hub:: [[Connections]]
-- side-wing:: [[war - digmaan]], [[war - kaaway]], [[war - away]], [[war - manalo nang walang laban]], [[chinita - tsaa]], [[chinita - tahanan]], [[chinita - malasakit]], [[chinita - kapayapaan]]
+- side-wing:: [[war - digmaan]], [[war - kaaway]], [[war - away]], [[war - manalo nang walang laban]], [[war - lumikas]], [[chinita - tsaa]], [[chinita - tahanan]], [[chinita - malasakit]], [[chinita - kapayapaan]]
 - maps:: [[Opposites]]
 - person:: [[Rose]]

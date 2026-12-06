@@ -31,8 +31,8 @@ route::
 
 ## Stations
 
-> [!tip] Seals proposed 2026-12-06
-> First suggestions, built from the station prompts and the new grammar notes. Change anything that does not feel like yours: a real hospital, a real lamp, a real face.
+> [!tip] Seals kept 2026-12-06
+> You chose to keep these and walk on. Built from the station prompts and the new grammar notes. Change anything that does not feel like yours: a real hospital, a real lamp, a real face.
 
 ### I · To Be
 slot:: Existence & identity

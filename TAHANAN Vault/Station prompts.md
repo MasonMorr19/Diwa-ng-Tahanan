@@ -38,7 +38,7 @@ Rose image: where you first said her name. ✅ **Filled 2026-12-06 from your own
 
 ## 15–21 · [[Marilao]] · Hospital (malasakit)
 
-Rose image: a hand that cares and heals. 💡 **Seals proposed 2026-12-06**: see [[Marilao]]; swap in your own hospital memory any time.
+Rose image: a hand that cares and heals. 💡 **Seals kept 2026-12-06**: see [[Marilao]]; swap in your own hospital memory any time.
 
 | # | Stair | Peg picture | Scene to picture | Word that could live here |
 |---|---|---|---|---|
@@ -52,7 +52,7 @@ Rose image: a hand that cares and heals. 💡 **Seals proposed 2026-12-06**: see
 
 ## 22–28 · [[Caloocan]] · Inner light
 
-Rose image: a lamp Rose leaves on. 💡 **Seals proposed 2026-12-06**: see [[Caloocan]].
+Rose image: a lamp Rose leaves on. 💡 **Seals kept 2026-12-06**: see [[Caloocan]].
 
 | # | Stair | Peg picture | Scene to picture | Word that could live here |
 |---|---|---|---|---|
@@ -66,7 +66,7 @@ Rose image: a lamp Rose leaves on. 💡 **Seals proposed 2026-12-06**: see [[Cal
 
 ## 36–42 · [[Baguio]] · Pines, cold
 
-Rose image: warm tsaa in Rose's hands in the fog. Look up photos of Session Road, Burnham Park, the pine forests and Kennon Road.
+Rose image: warm tsaa in Rose's hands in the fog. Look up photos of Session Road, Burnham Park, the pine forests and Kennon Road. 💡 **Seals proposed 2026-12-06**: see [[Baguio]].
 
 | # | Stair | Peg picture | Scene to picture | Word that could live here |
 |---|---|---|---|---|
@@ -180,5 +180,5 @@ Rose image: the yakap when Rose comes home. Look up the San Juanico Bridge and t
 
 - hub:: [[Rose]]
 - pegs:: [[Peg words]], [[Major System]]
-- filled:: [[Pasig]], [[Bulacan]]
+- filled:: [[Pinellas Park]], [[Bulacan]], [[Marilao]], [[Caloocan]], [[Pasig]], [[Baguio]]
 - loci:: [[Pinellas Park]], [[Marilao]], [[Caloocan]], [[Baguio]], [[Zambales]], [[Boracay]], [[Bohol]], [[Cabagan]], [[Palawan]], [[Siargao]], [[Tacloban]]
