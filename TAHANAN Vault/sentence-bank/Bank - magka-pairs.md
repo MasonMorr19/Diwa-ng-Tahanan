@@ -33,7 +33,7 @@ verified: "no"
 | 12 | Mahirap magkatotoo ang ganyang klaseng plano. | Such a plan can hardly succeed. | [[mahirap]] | [#2945104](https://tatoeba.org/en/sentences/show/2945104) |
 | 13 | Gusto mong maghapunan tayong magkasama sa wik-end? | Would you like to have supper with us on the weekend? | [[gusto]] | [#2054763](https://tatoeba.org/en/sentences/show/2054763) |
 | 14 | Susubukan kong huwag nang magkamali sa susunod. | I'll try not to make mistakes next time. | [[subok]] | [#2281139](https://tatoeba.org/en/sentences/show/2281139) |
-| 15 | Magkakaroon siya ng sanggol sa darating na buwan. | She will have a baby next month. | [[dating]] | [#2818348](https://tatoeba.org/en/sentences/show/2818348) |
+| 15 | Magkakaroon siya ng sanggol sa darating na buwan. | She will have a baby next month. | [[dating]], [[buwan]] | [#2818348](https://tatoeba.org/en/sentences/show/2818348) |
 | 16 | Sinubukan ng nanay ko na pagbatiin ang magkasintahan. | My mother tried to reconcile the couple. | [[subok]], [[nanay]] | [#743894](https://tatoeba.org/en/sentences/show/743894) |
 | 17 | Paano magkakaroon ang isdang iyon ng isang butiki sa tiyan? | How could that fish have a lizard in its stomach? | [[paano]], [[tiyan]] | [#3995617](https://tatoeba.org/en/sentences/show/3995617) |
 | 18 | Gawin mo ang kung anumang gusto mo; magkakaroon ng tsismis naman. | Do whatever you want, there will be gossiping anyhow. | [[kung]], [[gusto]] | [#1715090](https://tatoeba.org/en/sentences/show/1715090) |

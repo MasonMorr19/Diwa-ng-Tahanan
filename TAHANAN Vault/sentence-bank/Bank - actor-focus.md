@@ -31,13 +31,13 @@ verified: "no"
 | 10 | Lumabas ang palaka sa tubig. | The frog came out of the water. | [[labas]], [[palaka]], [[tubig]] | [#1407160](https://tatoeba.org/en/sentences/show/1407160) |
 | 11 | Magbidyugeym tayo o kaya ano. | Lets play video games or something. | [[o]], [[kaya]], [[ano]] | [#1947708](https://tatoeba.org/en/sentences/show/1947708) |
 | 12 | Nagtanim ako ng rosas sa hardin. | I planted roses in the garden. | [[tanim]], [[rosas]], [[hardin]] | [#1837927](https://tatoeba.org/en/sentences/show/1837927) |
-| 13 | Naghintay ako sa labas para sa kanya. | I waited outside for her. | [[hintay]], [[labas]], [[para]] | [#5361260](https://tatoeba.org/en/sentences/show/5361260) |
-| 14 | Sumama ka sa amin kung gusto mo. | Come along with us if you like. | [[sama]], [[kung]], [[gusto]] | [#1945030](https://tatoeba.org/en/sentences/show/1945030) |
-| 15 | Sumama ka sa kanya kung gusto mo. | You may go with him if you choose. | [[sama]], [[kung]], [[gusto]] | [#1729578](https://tatoeba.org/en/sentences/show/1729578) |
-| 16 | Umiinom ka ba ng tsa, o kape? | Do you drink tea or coffee? | [[inom]], [[o]], [[kape]] | [#1754512](https://tatoeba.org/en/sentences/show/1754512) |
-| 17 | Pumunta ako ng erport para magpaalam sa kaibigan. | I went to the airport to bid my friend goodbye. | [[punta]], [[para]], [[kaibigan]] | [#1617501](https://tatoeba.org/en/sentences/show/1617501) |
-| 18 | Pumunta ka na ba sa trabaho sa Linggo? | Have you ever gone to work on Sunday? | [[punta]], [[trabaho]], [[Linggo]] | [#2782116](https://tatoeba.org/en/sentences/show/2782116) |
-| 19 | Sumulat ako ng iilang kanta noong nakaraang linggo. | I wrote a couple of songs last week. | [[sulat]], [[kanta]], [[Linggo]] | [#3585877](https://tatoeba.org/en/sentences/show/3585877) |
+| 13 | Kumakanta ang mga ibon sa mga puno. | The birds are singing in the trees. | [[kanta]], [[ibon]], [[puno]] | [#1796262](https://tatoeba.org/en/sentences/show/1796262) |
+| 14 | Naghintay ako sa labas para sa kanya. | I waited outside for her. | [[hintay]], [[labas]], [[para]] | [#5361260](https://tatoeba.org/en/sentences/show/5361260) |
+| 15 | Sumama ka sa amin kung gusto mo. | Come along with us if you like. | [[sama]], [[kung]], [[gusto]] | [#1945030](https://tatoeba.org/en/sentences/show/1945030) |
+| 16 | Sumama ka sa kanya kung gusto mo. | You may go with him if you choose. | [[sama]], [[kung]], [[gusto]] | [#1729578](https://tatoeba.org/en/sentences/show/1729578) |
+| 17 | Umiinom ka ba ng tsa, o kape? | Do you drink tea or coffee? | [[inom]], [[o]], [[kape]] | [#1754512](https://tatoeba.org/en/sentences/show/1754512) |
+| 18 | Pumunta ako ng erport para magpaalam sa kaibigan. | I went to the airport to bid my friend goodbye. | [[punta]], [[para]], [[kaibigan]] | [#1617501](https://tatoeba.org/en/sentences/show/1617501) |
+| 19 | Pumunta ka na ba sa trabaho sa Linggo? | Have you ever gone to work on Sunday? | [[punta]], [[trabaho]], [[Linggo]] | [#2782116](https://tatoeba.org/en/sentences/show/2782116) |
 | 20 | Umapaw ang ilog dahil sa malakas na ulan. | The river overflowed because of the heavy rain. | [[ilog]], [[dahil]], [[malakas]], [[ulan]] | [#3233560](https://tatoeba.org/en/sentences/show/3233560) |
 
 ## Cover and recall

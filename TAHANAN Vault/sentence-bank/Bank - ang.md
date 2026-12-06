@@ -31,13 +31,13 @@ verified: "no"
 | 10 | Mahal ang buhay sa malalaking bahay. | Large houses are expensive to live in. | [[mahal]], [[buhay]], [[bahay]] | [#2798394](https://tatoeba.org/en/sentences/show/2798394) |
 | 11 | Paano mo gusto ang kape mo? | How do you like your coffee? | [[paano]], [[gusto]], [[kape]] | [#1892378](https://tatoeba.org/en/sentences/show/1892378) |
 | 12 | Sino ang may gusto, pwedeng kumuha. | Whoever wants it may take it. | [[sino]], [[gusto]], [[kuha]] | [#2941193](https://tatoeba.org/en/sentences/show/2941193) |
-| 13 | Bakit takot ang mga tao sa iyo? | Why are people scared of you? | [[bakit]], [[takot]], [[tao]] | [#2290740](https://tatoeba.org/en/sentences/show/2290740) |
-| 14 | Dati, bukas ang teatro nang sabado man. | The theater used to open up even on Saturdays. | [[dati]], [[bukas]], [[Sabado]] | [#2137497](https://tatoeba.org/en/sentences/show/2137497) |
-| 15 | Gusto ko ang amoy ng bagong tinapay. | I like the smell of fresh bread. | [[gusto]], [[amoy]], [[tinapay]] | [#3050923](https://tatoeba.org/en/sentences/show/3050923) |
-| 16 | Ito ang ospital kung saan ako ipinanganak. | This is the hospital where I was born. | [[ospital]], [[kung]], [[saan]] | [#5213908](https://tatoeba.org/en/sentences/show/5213908) |
+| 13 | Bakit ang laki ng buwan ngayong gabi? | Why is the moon so big tonight? | [[bakit]], [[buwan]], [[gabi]] | [#2857989](https://tatoeba.org/en/sentences/show/2857989) |
+| 14 | Bakit takot ang mga tao sa iyo? | Why are people scared of you? | [[bakit]], [[takot]], [[tao]] | [#2290740](https://tatoeba.org/en/sentences/show/2290740) |
+| 15 | Dati, bukas ang teatro nang sabado man. | The theater used to open up even on Saturdays. | [[dati]], [[bukas]], [[Sabado]] | [#2137497](https://tatoeba.org/en/sentences/show/2137497) |
+| 16 | Kumakanta ang mga ibon sa mga puno. | The birds are singing in the trees. | [[kanta]], [[ibon]], [[puno]] | [#1796262](https://tatoeba.org/en/sentences/show/1796262) |
 | 17 | Maasim ba o maalat ang sopas mo? | Is your soup sour or salty? | [[maasim]], [[o]], [[maalat]] | [#1399871](https://tatoeba.org/en/sentences/show/1399871) |
 | 18 | Madaming magandang bagay ang iniwan ng hari. | The king left a large fortune behind. | [[bagay]], [[iwan]], [[hari]] | [#1020803](https://tatoeba.org/en/sentences/show/1020803) |
-| 19 | Pasensya na dahil ang tagal mong naghintay. | I'm sorry I kept you waiting so long. | [[pasensya]], [[dahil]], [[hintay]] | [#3856789](https://tatoeba.org/en/sentences/show/3856789) |
+| 19 | Malayo ang aking bansa sa bansang Hapon. | My country is far away from Japan. | [[malayo]], [[bansa]], [[hapon]] | [#2782067](https://tatoeba.org/en/sentences/show/2782067) |
 | 20 | Umiinom ng gamot ang lolo ko araw-araw. | My grandfather takes medicine every day. | [[inom]], [[gamot]], [[lolo]] | [#2056428](https://tatoeba.org/en/sentences/show/2056428) |
 
 ## Cover and recall

@@ -36,9 +36,9 @@ verified: "no"
 | 15 | Handa akong gawin ang kahit ano para sa'yo. | I am ready to do anything for you. | [[ano]], [[para]] | [#3989203](https://tatoeba.org/en/sentences/show/3989203) |
 | 16 | Hindi ka dapat kumain ng kahit anong maanghang. | You shouldn't eat anything spicy. | [[kain]], [[maanghang]] | [#1125045](https://tatoeba.org/en/sentences/show/1125045) |
 | 17 | Ikaw ba ay may babasahin na kahit ano? | Do you have anything to read? | [[basa]], [[ano]] | [#2796557](https://tatoeba.org/en/sentences/show/2796557) |
-| 18 | Kahit anong laro ang nilalaro niya, palagi siyang nananalo. | No matter what game he plays, he always wins. | [[laro]], [[palagi]] | [#2765480](https://tatoeba.org/en/sentences/show/2765480) |
-| 19 | Patawad, gagawin ko ang kahit ano para makumpuni iyan. | I'm sorry, I'll do whatever it takes to repair it. | [[ano]], [[para]] | [#2929844](https://tatoeba.org/en/sentences/show/2929844) |
-| 20 | Wala akong natutunan ni kahit ano mula sa guro. | I learned nothing from the teacher. | [[ano]], [[mula]], [[guro]] | [#5101806](https://tatoeba.org/en/sentences/show/5101806) |
+| 18 | Patawad, gagawin ko ang kahit ano para makumpuni iyan. | I'm sorry, I'll do whatever it takes to repair it. | [[patawad]], [[ano]], [[para]] | [#2929844](https://tatoeba.org/en/sentences/show/2929844) |
+| 19 | Wala akong natutunan ni kahit ano mula sa guro. | I learned nothing from the teacher. | [[ano]], [[mula]], [[guro]] | [#5101806](https://tatoeba.org/en/sentences/show/5101806) |
+| 20 | Kahit minsan ay hindi pa nakakapunta sa ibang bansa ang tatay ko. | My father has never, ever gone abroad. | [[minsan]], [[bansa]], [[tatay]] | [#756277](https://tatoeba.org/en/sentences/show/756277) |
 
 ## Cover and recall
 

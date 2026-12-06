@@ -25,7 +25,7 @@ verified: "no"
 | 4 | Ang tubig ay buhay. | Water is life. | [[tubig]], [[buhay]] | [#5978190](https://tatoeba.org/en/sentences/show/5978190) |
 | 5 | Ako ay may sipon ngayon. | I have a cold now. | [[sipon]], [[ngayon]] | [#1456181](https://tatoeba.org/en/sentences/show/1456181) |
 | 6 | Ang libro ay nasa mesa. | The book is on the table. | [[libro]], [[mesa]] | [#2345987](https://tatoeba.org/en/sentences/show/2345987) |
-| 7 | Kailanman ay hindi ka ngumiti. | You never smile. | [[kailanman]], [[ngiti]] | [#8655410](https://tatoeba.org/en/sentences/show/8655410) |
+| 7 | Ang mga ibon ay pula. | The birds are red. | [[ibon]], [[pula]] | [#4022852](https://tatoeba.org/en/sentences/show/4022852) |
 | 8 | Siya ay mahirap, pero matapat. | He is poor, but honest. | [[mahirap]], [[pero]] | [#2935774](https://tatoeba.org/en/sentences/show/2935774) |
 | 9 | Siya ay nagsasalita habang tulog. | He speaks in his sleep. | [[habang]], [[tulog]] | [#2796539](https://tatoeba.org/en/sentences/show/2796539) |
 | 10 | Ang tren ay puno ng tao. | The train was crowded with people. | [[tren]], [[puno]], [[tao]] | [#2798383](https://tatoeba.org/en/sentences/show/2798383) |

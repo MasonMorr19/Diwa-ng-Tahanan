@@ -37,7 +37,7 @@ verified: "no"
 | 16 | Natutulog pa rin ang aking kapatid na lalaki. | My brother is still sleeping. | [[tulog]], [[kapatid]] | [#2912208](https://tatoeba.org/en/sentences/show/2912208) |
 | 17 | Hindi pa rin natin alam kung kailan ito mangyayari. | It's still not known when that's going to happen. | [[alam]], [[kung]], [[kailan]] | [#9771673](https://tatoeba.org/en/sentences/show/9771673) |
 | 18 | Wala akong brilyanteng singsing, pero masaya pa rin ako. | I'm not wearing a diamond ring, but I'm happy. | [[singsing]], [[pero]], [[masaya]] | [#746768](https://tatoeba.org/en/sentences/show/746768) |
-| 19 | Hindi ko alam kung may pandesal din sa ibang bansa. | I don't know if other countries have salt bread, too. | [[alam]], [[kung]] | [#2762003](https://tatoeba.org/en/sentences/show/2762003) |
+| 19 | Hindi ko alam kung may pandesal din sa ibang bansa. | I don't know if other countries have salt bread, too. | [[alam]], [[kung]], [[bansa]] | [#2762003](https://tatoeba.org/en/sentences/show/2762003) |
 | 20 | Pinakiusapan ko na siyang huwag umalis, pero umalis pa rin siya. | I asked him not to go, but he left all the same. | [[alis]], [[pero]] | [#2283074](https://tatoeba.org/en/sentences/show/2283074) |
 
 ## Cover and recall

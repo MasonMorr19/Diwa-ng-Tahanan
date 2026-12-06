@@ -36,8 +36,8 @@ verified: "no"
 | 15 | Huwag kang titingin kung saan-saan habang kausap kita. | Don't look away when I'm talking to you. | [[tingin]], [[kung]], [[habang]] | [#8658317](https://tatoeba.org/en/sentences/show/8658317) |
 | 16 | Kinakain dahan-dahan ang mga parteng metaliko ng kalawang. | Rust is gradually eating into the metal parts. | [[kain]], [[dahan-dahan]] | [#1847458](https://tatoeba.org/en/sentences/show/1847458) |
 | 17 | Ito'y isang bagay na nakikita natin pero hindi nililinis araw-araw. | It's something we see but don't clean every day. | [[bagay]], [[pero]], [[linis]] | [#2774131](https://tatoeba.org/en/sentences/show/2774131) |
-| 18 | Hindi ko alam kung bakit ang saya-saya ko sa araw na ito. | I don't know why I'm so happy today. | [[alam]], [[kung]], [[bakit]], [[araw]] | [#3079038](https://tatoeba.org/en/sentences/show/3079038) |
-| 19 | Kumakain ng hindi bababa sa tatlong mangkok ng kanin si Tom araw-araw. | Tom eats at least three bowls of rice every day. | [[kain]], [[kanin]] | [#2290761](https://tatoeba.org/en/sentences/show/2290761) |
+| 18 | Dahil sa kanyang malaking sweldo, nakakabiyahe siya sa ibang bansa taon-taon. | His large income makes it possible for him to travel overseas every year. | [[dahil]], [[bansa]] | [#2932128](https://tatoeba.org/en/sentences/show/2932128) |
+| 19 | Hindi ko alam kung bakit ang saya-saya ko sa araw na ito. | I don't know why I'm so happy today. | [[alam]], [[kung]], [[bakit]], [[araw]] | [#3079038](https://tatoeba.org/en/sentences/show/3079038) |
 | 20 | Masyado kayong mabilis magsalita. Puwede ba hong magsalita kayo nang mas dahan-dahan? | You speak a bit too fast for me. Could you speak a bit more slowly, please? | [[mabilis]], [[dahan-dahan]] | [#1830108](https://tatoeba.org/en/sentences/show/1830108) |
 
 ## Cover and recall

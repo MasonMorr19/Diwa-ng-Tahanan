@@ -19,7 +19,7 @@ verified: "no"
 
 | # | Tagalog | English | Vault words | Tatoeba |
 |---|---|---|---|---|
-| 1 | Napansin ko. | I noticed. | · | [#4560348](https://tatoeba.org/en/sentences/show/4560348) |
+| 1 | May naaamoy akong dugo. | I smell blood. | [[dugo]] | [#8660616](https://tatoeba.org/en/sentences/show/8660616) |
 | 2 | Nakikita ko ang ilaw. | I can see the light. | [[ilaw]] | [#2763636](https://tatoeba.org/en/sentences/show/2763636) |
 | 3 | Nakita ko siyang tumatakbo. | I saw him running. | [[takbo]] | [#3259101](https://tatoeba.org/en/sentences/show/3259101) |
 | 4 | Gaano kadalas mo siyang nakikita? | How often do you see her? | [[gaano]] | [#1125030](https://tatoeba.org/en/sentences/show/1125030) |
@@ -28,7 +28,7 @@ verified: "no"
 | 7 | Nakita ko na siya dati. | I've seen him before. | [[dati]] | [#8665507](https://tatoeba.org/en/sentences/show/8665507) |
 | 8 | Nakita ko si Tom kanina. | I saw Tom a while back. | [[kanina]] | [#1125056](https://tatoeba.org/en/sentences/show/1125056) |
 | 9 | Alam kong may nakita akong gumalaw. | I know I saw something move. | [[alam]] | [#3196972](https://tatoeba.org/en/sentences/show/3196972) |
-| 10 | May nakita akong pumasok sa kuwarto. | I saw a man enter the room. | [[pasok]] | [#8656522](https://tatoeba.org/en/sentences/show/8656522) |
+| 10 | May nakita akong isang magandang ibon. | I saw a beautiful bird. | [[ibon]] | [#2909205](https://tatoeba.org/en/sentences/show/2909205) |
 | 11 | Nakita ko siyang naglinis ng kuwarto. | I saw her clean the room. | [[linis]] | [#5995440](https://tatoeba.org/en/sentences/show/5995440) |
 | 12 | Wala akong napansin na kahit ano. | I didn't notice anything. | [[ano]] | [#2804944](https://tatoeba.org/en/sentences/show/2804944) |
 | 13 | Naramdaman ko ang pagod pagkatapos ng laro. | I felt exhausted when the game was over. | [[pagod]], [[laro]] | [#746914](https://tatoeba.org/en/sentences/show/746914) |
@@ -44,14 +44,14 @@ verified: "no"
 
 Say the Tagalog before you open the answers.
 
-1. I noticed.
+1. I smell blood.
 2. I can see the light.
 3. I saw him running.
 4. How often do you see her?
 5. I see a light.
 
 > [!success]- Answers
-> 1. Napansin ko.
+> 1. May naaamoy akong dugo.
 > 2. Nakikita ko ang ilaw.
 > 3. Nakita ko siyang tumatakbo.
 > 4. Gaano kadalas mo siyang nakikita?

@@ -31,12 +31,12 @@ verified: "no"
 | 10 | Ano kaya kung pumunta sa sine? | How about going to a movie? | [[ano]], [[kaya]], [[kung]], [[punta]] | [#1864790](https://tatoeba.org/en/sentences/show/1864790) |
 | 11 | Gusto ko kung paano ka ngumingiti. | I like your way of smiling. | [[gusto]], [[kung]], [[paano]], [[ngiti]] | [#1122466](https://tatoeba.org/en/sentences/show/1122466) |
 | 12 | Hindi ko alam kung magkano 'to. | I don't know how much it cost. | [[alam]], [[kung]], [[magkano]] | [#5214342](https://tatoeba.org/en/sentences/show/5214342) |
-| 13 | Hindi ko alam kung nasaan iyan. | I don't know where that is. | [[alam]], [[kung]], [[nasaan]] | [#7487662](https://tatoeba.org/en/sentences/show/7487662) |
-| 14 | Inom tayo o kung ano man. | Let's have a drink or something. | [[inom]], [[o]], [[kung]], [[ano]] | [#1122443](https://tatoeba.org/en/sentences/show/1122443) |
-| 15 | Kita ko kung paano ka nag-aaral. | I see how you study. | [[kung]], [[paano]], [[aral]] | [#1350584](https://tatoeba.org/en/sentences/show/1350584) |
-| 16 | Kung kaya hindi ako dumating kahapon. | That's why I wasn't able to arrive yesterday. | [[kung]], [[kaya]], [[dating]], [[kahapon]] | [#2880479](https://tatoeba.org/en/sentences/show/2880479) |
-| 17 | Kung saan may buhay, may pag-asa. | Where there is life, there is hope. | [[kung]], [[saan]], [[buhay]], [[pag-asa]] | [#1817700](https://tatoeba.org/en/sentences/show/1817700) |
-| 18 | Pakisabi sa akin kung kailan pupunta. | Please tell me when to go. | [[kung]], [[kailan]], [[punta]] | [#2290745](https://tatoeba.org/en/sentences/show/2290745) |
+| 13 | Inom tayo o kung ano man. | Let's have a drink or something. | [[inom]], [[o]], [[kung]], [[ano]] | [#1122443](https://tatoeba.org/en/sentences/show/1122443) |
+| 14 | Kita ko kung paano ka nag-aaral. | I see how you study. | [[kung]], [[paano]], [[aral]] | [#1350584](https://tatoeba.org/en/sentences/show/1350584) |
+| 15 | Kung kaya hindi ako dumating kahapon. | That's why I wasn't able to arrive yesterday. | [[kung]], [[kaya]], [[dating]], [[kahapon]] | [#2880479](https://tatoeba.org/en/sentences/show/2880479) |
+| 16 | Kung saan may buhay, may pag-asa. | Where there is life, there is hope. | [[kung]], [[saan]], [[buhay]], [[pag-asa]] | [#1817700](https://tatoeba.org/en/sentences/show/1817700) |
+| 17 | Pakisabi sa akin kung kailan pupunta. | Please tell me when to go. | [[kung]], [[kailan]], [[punta]] | [#2290745](https://tatoeba.org/en/sentences/show/2290745) |
+| 18 | Parang ibon kung kumain si Tom. | Tom eats like a bird. | [[ibon]], [[kung]], [[kain]] | [#2872161](https://tatoeba.org/en/sentences/show/2872161) |
 | 19 | Punta ka sa Martes, kung posible. | Come one Tuesday, if possible. | [[punta]], [[Martes]], [[kung]] | [#5213931](https://tatoeba.org/en/sentences/show/5213931) |
 | 20 | Puwede kang umuwi kung gusto mo. | You can go home if you want to. | [[uwi]], [[kung]], [[gusto]] | [#5214919](https://tatoeba.org/en/sentences/show/5214919) |
 

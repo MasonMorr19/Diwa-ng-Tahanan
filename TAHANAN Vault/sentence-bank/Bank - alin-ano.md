@@ -32,12 +32,12 @@ verified: "no"
 | 11 | Anong gusto mo, tsaa o kape? | Would you like tea or coffee? | [[gusto]], [[tsaa]], [[o]], [[kape]] | [#2772598](https://tatoeba.org/en/sentences/show/2772598) |
 | 12 | Inom tayo o kung ano man. | Let's have a drink or something. | [[inom]], [[o]], [[kung]], [[ano]] | [#1122443](https://tatoeba.org/en/sentences/show/1122443) |
 | 13 | Alin ang gusto mo, kanin o tinapay? | Which do you prefer, rice or bread? | [[alin]], [[gusto]], [[kanin]], [[o]] | [#749592](https://tatoeba.org/en/sentences/show/749592) |
-| 14 | Anong oras darating itong tren sa Yokohama? | What time does this train reach Yokohama? | [[oras]], [[dating]], [[tren]] | [#2091360](https://tatoeba.org/en/sentences/show/2091360) |
-| 15 | Ano kaya kung imbitahin si Meg sa party? | How about inviting Meg to the party? | [[ano]], [[kaya]], [[kung]] | [#1681166](https://tatoeba.org/en/sentences/show/1681166) |
-| 16 | Di ko lang talaga alam kung ano sasabihin. | I just don't know what to say. | [[alam]], [[kung]], [[ano]] | [#5299930](https://tatoeba.org/en/sentences/show/5299930) |
-| 17 | Hindi niya alam kung ano ang kanyang sasabihin. | He did not know what to say. | [[alam]], [[kung]], [[ano]] | [#2912017](https://tatoeba.org/en/sentences/show/2912017) |
-| 18 | Di alam ni Tomas kung ano pang gagawin niya. | Tom doesn't know what else to do. | [[alam]], [[kung]], [[ano]] | [#1666837](https://tatoeba.org/en/sentences/show/1666837) |
-| 19 | Hindi alam ni Tomas kung anong hinahanap ni Maria. | Tom doesn't know what Mary is looking for. | [[alam]], [[kung]], [[hanap]] | [#1603540](https://tatoeba.org/en/sentences/show/1603540) |
+| 14 | Ano ang tawag sa ibon na iyan? | What is the name of that bird? | [[ano]], [[tawag]], [[ibon]] | [#2946616](https://tatoeba.org/en/sentences/show/2946616) |
+| 15 | Anong oras darating itong tren sa Yokohama? | What time does this train reach Yokohama? | [[oras]], [[dating]], [[tren]] | [#2091360](https://tatoeba.org/en/sentences/show/2091360) |
+| 16 | Alam ko kung anong nasa loob ng kahon. | I know what's in the box. | [[alam]], [[kung]], [[loob]] | [#8649766](https://tatoeba.org/en/sentences/show/8649766) |
+| 17 | Ano kaya kung imbitahin si Meg sa party? | How about inviting Meg to the party? | [[ano]], [[kaya]], [[kung]] | [#1681166](https://tatoeba.org/en/sentences/show/1681166) |
+| 18 | Di ko lang talaga alam kung ano sasabihin. | I just don't know what to say. | [[alam]], [[kung]], [[ano]] | [#5299930](https://tatoeba.org/en/sentences/show/5299930) |
+| 19 | Hindi niya alam kung ano ang kanyang sasabihin. | He did not know what to say. | [[alam]], [[kung]], [[ano]] | [#2912017](https://tatoeba.org/en/sentences/show/2912017) |
 | 20 | Sabihin mo sa akin kung anong oras ka darating. | Tell me the time when you will come. | [[kung]], [[oras]], [[dating]] | [#1122349](https://tatoeba.org/en/sentences/show/1122349) |
 
 ## Cover and recall

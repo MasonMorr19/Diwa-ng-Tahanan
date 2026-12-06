@@ -32,13 +32,13 @@ verified: "no"
 | 11 | Sipi iyon na galing sa libro. | It's a quote from a book. | [[galing]], [[libro]] | [#1611677](https://tatoeba.org/en/sentences/show/1611677) |
 | 12 | Umalis ka na dito at mabilis. | Get out of here, and quickly. | [[alis]], [[mabilis]] | [#1341727](https://tatoeba.org/en/sentences/show/1341727) |
 | 13 | Alam mo ba kung paano ito gamitin? | Do you know how to use it? | [[alam]], [[kung]], [[paano]] | [#8654715](https://tatoeba.org/en/sentences/show/8654715) |
-| 14 | Hindi alam ni Tom kung nasaan iyon. | Tom doesn't know where it is. | [[alam]], [[kung]], [[nasaan]] | [#5214123](https://tatoeba.org/en/sentences/show/5214123) |
-| 15 | Hindi ko alam kung paano ito ipapaliwanag. | I don't know how to explain it. | [[alam]], [[kung]], [[paano]] | [#8649846](https://tatoeba.org/en/sentences/show/8649846) |
-| 16 | Ito ang ospital kung saan ako ipinanganak. | This is the hospital where I was born. | [[ospital]], [[kung]], [[saan]] | [#5213908](https://tatoeba.org/en/sentences/show/5213908) |
-| 17 | Malungkot at maganda ang kanta na ito. | This song is both sad and beautiful. | [[malungkot]], [[maganda]], [[kanta]] | [#9773192](https://tatoeba.org/en/sentences/show/9773192) |
-| 18 | Alam ko kung bakit ginusto mong gawin iyon. | I know why you wanted to do that. | [[alam]], [[kung]], [[bakit]] | [#8650133](https://tatoeba.org/en/sentences/show/8650133) |
-| 19 | Hindi ko alam kung magkano ang motorsiklong ito. | I don't know how much this motorcycle is. | [[alam]], [[kung]], [[magkano]] | [#1125333](https://tatoeba.org/en/sentences/show/1125333) |
-| 20 | Maraming mag-aaral ang hindi pumasok sa araw na ito. | A lot of students didn't go to school today. | [[aral]], [[pasok]], [[araw]] | [#2907094](https://tatoeba.org/en/sentences/show/2907094) |
+| 14 | Ano ang tawag sa ibon na iyan? | What is the name of that bird? | [[ano]], [[tawag]], [[ibon]] | [#2946616](https://tatoeba.org/en/sentences/show/2946616) |
+| 15 | Hindi alam ni Tom kung nasaan iyon. | Tom doesn't know where it is. | [[alam]], [[kung]], [[nasaan]] | [#5214123](https://tatoeba.org/en/sentences/show/5214123) |
+| 16 | Hindi ko alam kung paano ito ipapaliwanag. | I don't know how to explain it. | [[alam]], [[kung]], [[paano]] | [#8649846](https://tatoeba.org/en/sentences/show/8649846) |
+| 17 | Ito ang ospital kung saan ako ipinanganak. | This is the hospital where I was born. | [[ospital]], [[kung]], [[saan]] | [#5213908](https://tatoeba.org/en/sentences/show/5213908) |
+| 18 | Malungkot at maganda ang kanta na ito. | This song is both sad and beautiful. | [[malungkot]], [[maganda]], [[kanta]] | [#9773192](https://tatoeba.org/en/sentences/show/9773192) |
+| 19 | Alam ko kung bakit ginusto mong gawin iyon. | I know why you wanted to do that. | [[alam]], [[kung]], [[bakit]] | [#8650133](https://tatoeba.org/en/sentences/show/8650133) |
+| 20 | Hindi ko alam kung magkano ang motorsiklong ito. | I don't know how much this motorcycle is. | [[alam]], [[kung]], [[magkano]] | [#1125333](https://tatoeba.org/en/sentences/show/1125333) |
 
 ## Cover and recall
 

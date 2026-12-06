@@ -31,13 +31,13 @@ verified: "no"
 | 10 | HIndi ako pumunta sa paaralan kahapon. | I didn't go to school yesterday. | [[punta]], [[kahapon]] | [#2806444](https://tatoeba.org/en/sentences/show/2806444) |
 | 11 | Hindi ka pumunta sa paaralan kahapon. | You did not come to school yesterday. | [[punta]], [[kahapon]] | [#1593303](https://tatoeba.org/en/sentences/show/1593303) |
 | 12 | Kumuha siya ng libro sa aklatan. | He took a book off the shelf. | [[kuha]], [[libro]] | [#1122301](https://tatoeba.org/en/sentences/show/1122301) |
-| 13 | Dumating siya sa paaralan sa tamang oras. | He arrived at school exactly on time. | [[dating]], [[oras]] | [#2946615](https://tatoeba.org/en/sentences/show/2946615) |
-| 14 | Sasama ka ba sa akin sa tindahan? | Will you come with me to the store? | [[sama]], [[tindahan]] | [#747058](https://tatoeba.org/en/sentences/show/747058) |
-| 15 | Sa Hapon, lahat ng bata'y pumupunta sa paaralan. | In Japan, all children go to school. | [[hapon]], [[punta]] | [#1715201](https://tatoeba.org/en/sentences/show/1715201) |
-| 16 | Dumating kami sa paliparan tatlong oras bago ang paglipad. | We arrived at the airport three hours before our flight. | [[dating]], [[oras]] | [#743704](https://tatoeba.org/en/sentences/show/743704) |
-| 17 | Ipinakita niya sa akin ang daan papunta sa tindahan. | He showed me the way to the store. | [[daan]], [[tindahan]] | [#2298284](https://tatoeba.org/en/sentences/show/2298284) |
+| 13 | Tumingin-tingin ako sa loob ng tindahan. | I looked around the inside of the store. | [[loob]], [[tindahan]] | [#744098](https://tatoeba.org/en/sentences/show/744098) |
+| 14 | Dumating siya sa paaralan sa tamang oras. | He arrived at school exactly on time. | [[dating]], [[oras]] | [#2946615](https://tatoeba.org/en/sentences/show/2946615) |
+| 15 | Sasama ka ba sa akin sa tindahan? | Will you come with me to the store? | [[sama]], [[tindahan]] | [#747058](https://tatoeba.org/en/sentences/show/747058) |
+| 16 | Huwag gumawa ng ingay sa loob ng silid-aklatan. | Don't make a noise in the library. | [[ingay]], [[loob]] | [#2806448](https://tatoeba.org/en/sentences/show/2806448) |
+| 17 | Sa Hapon, lahat ng bata'y pumupunta sa paaralan. | In Japan, all children go to school. | [[hapon]], [[punta]] | [#1715201](https://tatoeba.org/en/sentences/show/1715201) |
 | 18 | Ang anak kong babae ay bumibili ng gatas sa tindahan. | My daughter is buying milk from the store. | [[bili]], [[gatas]], [[tindahan]] | [#2428010](https://tatoeba.org/en/sentences/show/2428010) |
-| 19 | Trabaho ng mga mag-aaral ang linisin ang kanilang mga silid-aralan. | It is the students' duty to clean their classrooms. | [[trabaho]], [[aral]] | [#2824368](https://tatoeba.org/en/sentences/show/2824368) |
+| 19 | Pumapasok sa paaralan si Hiromi ng limang araw sa isang buwan. | Hiromi goes to school five days a week. | [[pasok]], [[araw]], [[buwan]] | [#3080514](https://tatoeba.org/en/sentences/show/3080514) |
 | 20 | Maraming kabataang lalaki ang kinailangang umuwi nang maaga mula sa paaralan kahapon. | Several boys had to leave school early yesterday. | [[uwi]], [[mula]], [[kahapon]] | [#2281472](https://tatoeba.org/en/sentences/show/2281472) |
 
 ## Cover and recall

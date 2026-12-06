@@ -21,15 +21,15 @@ verified: "no"
 |---|---|---|---|---|
 | 1 | Para kanino ito? | Who is this for? | [[para]] | [#8668938](https://tatoeba.org/en/sentences/show/8668938) |
 | 2 | Ayaw ko sa iyo. | I hate you. | [[ayaw]] | [#2874124](https://tatoeba.org/en/sentences/show/2874124) |
-| 3 | Galit siya sa akin. | She is angry with me. | [[galit]] | [#749683](https://tatoeba.org/en/sentences/show/749683) |
-| 4 | punta tayo kanila mark | Let's go to Mark's place. | [[punta]] | [#3183265](https://tatoeba.org/en/sentences/show/3183265) |
-| 5 | Sasama ka sa amin? | Are you going with us? | [[sama]] | [#2903874](https://tatoeba.org/en/sentences/show/2903874) |
-| 6 | Gusto kong sumama sa iyo. | I want to come with you. | [[gusto]], [[sama]] | [#9773169](https://tatoeba.org/en/sentences/show/9773169) |
-| 7 | Naghintay kami sa iyo kahapon. | We waited for you yesterday. | [[hintay]], [[kahapon]] | [#8656519](https://tatoeba.org/en/sentences/show/8656519) |
-| 8 | Sino ang sasama sa iyo? | Who's coming with you? | [[sino]], [[sama]] | [#8668106](https://tatoeba.org/en/sentences/show/8668106) |
-| 9 | Ako ang tumawag sa kanya kahapon. | It was I that phoned him yesterday. | [[tawag]], [[kahapon]] | [#1906836](https://tatoeba.org/en/sentences/show/1906836) |
-| 10 | Alam kong galit ka sa akin. | I know you're angry with me. | [[alam]], [[galit]] | [#2796563](https://tatoeba.org/en/sentences/show/2796563) |
-| 11 | Anong magandang oras para sa iyo? | When is a good time for you? | [[oras]], [[para]] | [#2815958](https://tatoeba.org/en/sentences/show/2815958) |
+| 3 | punta tayo kanila mark | Let's go to Mark's place. | [[punta]] | [#3183265](https://tatoeba.org/en/sentences/show/3183265) |
+| 4 | Sasama ka sa amin? | Are you going with us? | [[sama]] | [#2903874](https://tatoeba.org/en/sentences/show/2903874) |
+| 5 | Gusto kong sumama sa iyo. | I want to come with you. | [[gusto]], [[sama]] | [#9773169](https://tatoeba.org/en/sentences/show/9773169) |
+| 6 | Naghintay kami sa iyo kahapon. | We waited for you yesterday. | [[hintay]], [[kahapon]] | [#8656519](https://tatoeba.org/en/sentences/show/8656519) |
+| 7 | Sino ang sasama sa iyo? | Who's coming with you? | [[sino]], [[sama]] | [#8668106](https://tatoeba.org/en/sentences/show/8668106) |
+| 8 | Ako ang tumawag sa kanya kahapon. | It was I that phoned him yesterday. | [[tawag]], [[kahapon]] | [#1906836](https://tatoeba.org/en/sentences/show/1906836) |
+| 9 | Alam kong galit ka sa akin. | I know you're angry with me. | [[alam]], [[galit]] | [#2796563](https://tatoeba.org/en/sentences/show/2796563) |
+| 10 | Anong magandang oras para sa iyo? | When is a good time for you? | [[oras]], [[para]] | [#2815958](https://tatoeba.org/en/sentences/show/2815958) |
+| 11 | Magkano ang utang ko sa iyo? | How much money do I owe you? | [[magkano]], [[utang]] | [#2930008](https://tatoeba.org/en/sentences/show/2930008) |
 | 12 | Pakisabi sa akin kung kailan pupunta. | Please tell me when to go. | [[kung]], [[kailan]], [[punta]] | [#2290745](https://tatoeba.org/en/sentences/show/2290745) |
 | 13 | Bakit takot ang mga tao sa iyo? | Why are people scared of you? | [[bakit]], [[takot]], [[tao]] | [#2290740](https://tatoeba.org/en/sentences/show/2290740) |
 | 14 | Naghintay ako sa labas para sa kanya. | I waited outside for her. | [[hintay]], [[labas]], [[para]] | [#5361260](https://tatoeba.org/en/sentences/show/5361260) |
@@ -46,16 +46,16 @@ Say the Tagalog before you open the answers.
 
 1. Who is this for?
 2. I hate you.
-3. She is angry with me.
-4. Let's go to Mark's place.
-5. Are you going with us?
+3. Let's go to Mark's place.
+4. Are you going with us?
+5. I want to come with you.
 
 > [!success]- Answers
 > 1. Para kanino ito?
 > 2. Ayaw ko sa iyo.
-> 3. Galit siya sa akin.
-> 4. punta tayo kanila mark
-> 5. Sasama ka sa amin?
+> 3. punta tayo kanila mark
+> 4. Sasama ka sa amin?
+> 5. Gusto kong sumama sa iyo.
 
 ## Make it yours
 

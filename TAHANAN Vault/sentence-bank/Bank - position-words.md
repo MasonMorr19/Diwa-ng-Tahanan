@@ -32,12 +32,12 @@ verified: "no"
 | 11 | Nakatanaw siya sa labas ng bintana. | He was looking out the window. | [[labas]] | [#2283016](https://tatoeba.org/en/sentences/show/2283016) |
 | 12 | Nasa ilalim ng mesa ang pusa. | The cat is under the table. | [[mesa]] | [#1838933](https://tatoeba.org/en/sentences/show/1838933) |
 | 13 | Naghintay ako sa labas para sa kanya. | I waited outside for her. | [[hintay]], [[labas]], [[para]] | [#5361260](https://tatoeba.org/en/sentences/show/5361260) |
-| 14 | Nanatili lang ako sa bahay dahil malamig sa labas. | It being very cold, they stayed at home. | [[bahay]], [[dahil]], [[labas]] | [#1020805](https://tatoeba.org/en/sentences/show/1020805) |
-| 15 | Tinitingnan ko ang lupa sa tabi ng kaibigan ko. | I look at the land beside my friend. | [[tingin]], [[lupa]], [[kaibigan]] | [#1821313](https://tatoeba.org/en/sentences/show/1821313) |
-| 16 | May isang maliit na hardin sa harap ng aking bahay. | There is a small garden in front of my house. | [[maliit]], [[hardin]], [[bahay]] | [#3243746](https://tatoeba.org/en/sentences/show/3243746) |
-| 17 | May lumabas na isang pusa mula sa ilalim ng mesa. | A cat came out from under the desk. | [[labas]], [[mula]], [[mesa]] | [#2912010](https://tatoeba.org/en/sentences/show/2912010) |
-| 18 | Dahil sa matinding init ng araw, nasunog ang balat ng kanyang likod. | Due to the intense sunlight, his back was sunburnt. | [[dahil]], [[init]], [[araw]] | [#2809525](https://tatoeba.org/en/sentences/show/2809525) |
-| 19 | Magaspang ang balat niya dahil sa mga taong nagtrabaho siya sa labas. | Her skin is coarse from years of working outdoors. | [[dahil]], [[trabaho]], [[labas]] | [#2068057](https://tatoeba.org/en/sentences/show/2068057) |
+| 14 | Labas at loob niyang alam ang Nuweba York. | He knows New York inside out. | [[labas]], [[loob]], [[alam]] | [#1885778](https://tatoeba.org/en/sentences/show/1885778) |
+| 15 | Nanatili lang ako sa bahay dahil malamig sa labas. | It being very cold, they stayed at home. | [[bahay]], [[dahil]], [[labas]] | [#1020805](https://tatoeba.org/en/sentences/show/1020805) |
+| 16 | Tinitingnan ko ang lupa sa tabi ng kaibigan ko. | I look at the land beside my friend. | [[tingin]], [[lupa]], [[kaibigan]] | [#1821313](https://tatoeba.org/en/sentences/show/1821313) |
+| 17 | Mas pipiliin naming kumain sa loob. Masyado malamig sa labas. | We'd rather eat indoors. It's too cold outside. | [[kain]], [[loob]], [[labas]] | [#9773186](https://tatoeba.org/en/sentences/show/9773186) |
+| 18 | May isang maliit na hardin sa harap ng aking bahay. | There is a small garden in front of my house. | [[maliit]], [[hardin]], [[bahay]] | [#3243746](https://tatoeba.org/en/sentences/show/3243746) |
+| 19 | May lumabas na isang pusa mula sa ilalim ng mesa. | A cat came out from under the desk. | [[labas]], [[mula]], [[mesa]] | [#2912010](https://tatoeba.org/en/sentences/show/2912010) |
 | 20 | Nagpunta kami sa tabi ng ilog para makita ang bulaklak ng seresa. | We went to see the cherry blossoms along the river. | [[ilog]], [[para]], [[bulaklak]] | [#1822357](https://tatoeba.org/en/sentences/show/1822357) |
 
 ## Cover and recall
