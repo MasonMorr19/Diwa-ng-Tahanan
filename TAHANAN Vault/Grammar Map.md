@@ -42,6 +42,8 @@ Every grammar note, grouped by color. Open the graph view to see how they connec
 - [[opinion-words]]
 - [[plural-adjectives]]
 - [[counting]]
+- [[intensive-doubling]]
+- [[plural-questions]]
 
 ## 🟨 Marker
 
@@ -75,6 +77,9 @@ Every grammar note, grouped by color. Open the graph view to see how they connec
 - [[paki-requests]]
 - [[i-pattern]]
 - [[ipag-benefactive]]
+- [[magka-pairs]]
+- [[mag-an-reciprocal]]
+- [[ability-verbs]]
 
 ## 🟥 Particle
 
@@ -96,4 +101,5 @@ Every grammar note, grouped by color. Open the graph view to see how they connec
 - [[connectors]]
 - [[time-markers]]
 - [[if-sentences]]
+- [[sequence-words]]
 
