@@ -108,7 +108,7 @@ Rose image: Rose at the salo-salo, everyone fed. Look up White Beach at sunset a
 
 ## 57–63 · [[Bohol]] · Fellowship (respect)
 
-Rose image: Rose greeting elders with po. Look up the Chocolate Hills, the tarsiers and the Loboc River.
+Rose image: Rose greeting elders with po. Look up the Chocolate Hills, the tarsiers and the Loboc River. 💡 **Seals proposed 2026-12-06**: see [[Bohol]] and [[Chocolate Hills]].
 
 | # | Stair | Peg picture | Scene to picture | Word that could live here |
 |---|---|---|---|---|
@@ -180,5 +180,5 @@ Rose image: the yakap when Rose comes home. Look up the San Juanico Bridge and t
 
 - hub:: [[Rose]]
 - pegs:: [[Peg words]], [[Major System]]
-- filled:: [[Pinellas Park]], [[Bulacan]], [[Marilao]], [[Caloocan]], [[Pasig]], [[Baguio]], [[Zambales]], [[Boracay]]
+- filled:: [[Pinellas Park]], [[Bulacan]], [[Marilao]], [[Caloocan]], [[Pasig]], [[Baguio]], [[Zambales]], [[Boracay]], [[Bohol]]
 - loci:: [[Pinellas Park]], [[Marilao]], [[Caloocan]], [[Baguio]], [[Zambales]], [[Boracay]], [[Bohol]], [[Cabagan]], [[Palawan]], [[Siargao]], [[Tacloban]]
