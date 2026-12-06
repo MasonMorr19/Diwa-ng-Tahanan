@@ -21,9 +21,9 @@ Thirteen loci, seven stations each. Linked loci share a resonance (see each note
 | [[Bulacan]] | Hearth |
 | [[Marilao]] | Hospital (inside Bulacan) |
 | [[Zambales]] | Coves |
-| [[Cabagan]] | (define your own) |
+| [[Cabagan]] | Garden (suggested 2026-12-06) |
 | [[Boracay]] | Fellowship |
 | [[Bohol]] | Fellowship |
-| [[Palawan]] | (define your own) |
-| [[Siargao]] | (define your own) |
+| [[Palawan]] | Found again (suggested 2026-12-06) |
+| [[Siargao]] | Arrival (suggested 2026-12-06) |
 | [[Tacloban]] | Return |
