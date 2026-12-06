@@ -38,7 +38,7 @@ Rose image: where you first said her name. ✅ **Filled 2026-12-06 from your own
 
 ## 15–21 · [[Marilao]] · Hospital (malasakit)
 
-Rose image: a hand that cares and heals. Any hospital or clinic you know can stand in until you see a Philippine one.
+Rose image: a hand that cares and heals. 💡 **Seals proposed 2026-12-06**: see [[Marilao]]; swap in your own hospital memory any time.
 
 | # | Stair | Peg picture | Scene to picture | Word that could live here |
 |---|---|---|---|---|
@@ -52,7 +52,7 @@ Rose image: a hand that cares and heals. Any hospital or clinic you know can sta
 
 ## 22–28 · [[Caloocan]] · Inner light
 
-Rose image: a lamp Rose leaves on. Think of night, candles, quiet rooms and a window with a light in it.
+Rose image: a lamp Rose leaves on. 💡 **Seals proposed 2026-12-06**: see [[Caloocan]].
 
 | # | Stair | Peg picture | Scene to picture | Word that could live here |
 |---|---|---|---|---|
