@@ -150,7 +150,7 @@ Rose image: Rose finding what was lost. Look up El Nido lagoons and the Puerto P
 
 ## 78–84 · [[Siargao]] · Arrival (my suggestion; yours to change)
 
-Rose image: Rose arriving at a place. Look up the Cloud 9 boardwalk, the palm road and island hopping boats.
+Rose image: Rose arriving at a place. Look up the Cloud 9 boardwalk, the palm road and island hopping boats. 💡 **Seals proposed 2026-12-06**: see [[Siargao]] and [[Cloud 9]].
 
 | # | Stair | Peg picture | Scene to picture | Word that could live here |
 |---|---|---|---|---|
@@ -180,5 +180,5 @@ Rose image: the yakap when Rose comes home. Look up the San Juanico Bridge and t
 
 - hub:: [[Rose]]
 - pegs:: [[Peg words]], [[Major System]]
-- filled:: [[Pinellas Park]], [[Bulacan]], [[Marilao]], [[Caloocan]], [[Pasig]], [[Baguio]], [[Zambales]], [[Boracay]], [[Bohol]], [[Cabagan]], [[Palawan]]
+- filled:: [[Pinellas Park]], [[Bulacan]], [[Marilao]], [[Caloocan]], [[Pasig]], [[Baguio]], [[Zambales]], [[Boracay]], [[Bohol]], [[Cabagan]], [[Palawan]], [[Siargao]]
 - loci:: [[Pinellas Park]], [[Marilao]], [[Caloocan]], [[Baguio]], [[Zambales]], [[Boracay]], [[Bohol]], [[Cabagan]], [[Palawan]], [[Siargao]], [[Tacloban]]
