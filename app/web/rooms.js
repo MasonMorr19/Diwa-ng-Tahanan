@@ -1,0 +1,641 @@
+/* Diwa ng Tahanan: the extra rooms carried over from the Bashkir and Tatar palaces.
+ * Each room is { label, tl, primary, render(ctx, arg, query) }. index.html adds them to the menu.
+ * The Major System and Baybayin rules mirror app/tahanan_codes.py and the vault notes
+ * pegs/Major System.md and baybayin/Baybayin.md.
+ */
+(function () {
+'use strict';
+
+/* ---------------- voice: recorded Filipino clips first, then the browser's own voice ---------------- */
+const VOICE_KEY = 'diwa-voice';
+let voices = [];
+function loadVoices() { voices = (window.speechSynthesis && speechSynthesis.getVoices()) || []; }
+if (window.speechSynthesis) { loadVoices(); speechSynthesis.onvoiceschanged = loadVoices; }
+function filVoices() {
+  const f = voices.filter((v) => /^(fil|tl)/i.test(v.lang) || /filipino|tagalog|blessica|angelo/i.test(v.name));
+  return f.sort((x, y) => (/natural|neural|online/i.test(y.name) ? 1 : 0) - (/natural|neural|online/i.test(x.name) ? 1 : 0));
+}
+function pickVoice() {
+  const saved = localStorage.getItem(VOICE_KEY);
+  return voices.find((v) => v.name === saved) || filVoices()[0] || null;
+}
+function rate() { return Number(localStorage.getItem('diwa-rate') || 0.9); }
+const AUDIO = () => (window.TAHANAN_DATA && window.TAHANAN_DATA.audio) || { files: {} };
+const audioKey = (t) => String(t).normalize('NFC').trim().toLowerCase().replace(/\s+/g, ' ');
+function clipFor(key) { const A = AUDIO(); const f = A.files && A.files[key]; return f ? A.base + '/' + f : null; }
+let playing = null;
+function stopAll() { if (playing) { playing.pause(); playing = null; } if (window.speechSynthesis) speechSynthesis.cancel(); }
+function playClip(src, r, onend) {
+  const a = new Audio(src); a.playbackRate = r; a.preservesPitch = true; playing = a;
+  a.onended = () => { if (playing === a) playing = null; if (onend) onend(); };
+  return a.play().then(() => true).catch(() => false);
+}
+function synth(text, r, onend) {
+  if (!window.speechSynthesis || !text) { if (onend) onend(); return false; }
+  const u = new SpeechSynthesisUtterance(text);
+  const v = pickVoice();
+  if (v) { u.voice = v; u.lang = v.lang; } else u.lang = 'fil-PH';
+  u.rate = r;
+  if (onend) u.onend = onend;
+  speechSynthesis.speak(u);
+  return true;
+}
+window.DIWA_SPEAK = function (text, onend, r) {
+  if (!text) return false;
+  stopAll();
+  const src = clipFor(audioKey(text)), sp = r || rate();
+  if (src) { playClip(src, sp, onend).then((ok) => { if (!ok) synth(text, sp, onend); }); return true; }
+  return synth(text, sp, onend);
+};
+window.DIWA_HAS_CLIP = (text) => !!clipFor(audioKey(text));
+
+/* Syllables: the same rules as tahanan_codes.syllables(). 'aala' -> a · a · la, a hyphen is a glottal stop. */
+const SYL_V = 'aeiouáàâéèêíìîóòôúùû';
+let SYL_GIVEN = null;
+function givenSyllables(w) {
+  if (!SYL_GIVEN) { SYL_GIVEN = {}; ((window.TAHANAN_DATA || {}).words || []).forEach((x) => { if (x.syllables && x.syllables.length) SYL_GIVEN[String(x.tl).toLowerCase()] = x.syllables.map((y) => y.toLowerCase()); }); }
+  return SYL_GIVEN[w];
+}
+function syllables(word) {
+  const w = (({ rose: 'ros', belle: 'bel' })[String(word).toLowerCase()] || String(word)).normalize('NFC').toLowerCase();
+  const given = givenSyllables(w); if (given) return given.slice();
+  const units = []; for (let i = 0; i < w.length;) { if (w.startsWith('ng', i)) { units.push('ng'); i += 2; } else { const c = w[i]; if (/[-'’]/.test(c)) units.push('-'); else if (/\p{L}/u.test(c)) units.push(c); i++; } }
+  const chunks = []; let buf = []; units.forEach((u) => { if (u === '-') { if (buf.length) chunks.push(buf); buf = []; } else buf.push(u); }); if (buf.length) chunks.push(buf);
+  const out = [];
+  chunks.forEach((ch) => {
+    const vi = ch.map((u, k) => (SYL_V.includes(u) ? k : -1)).filter((k) => k >= 0);
+    if (!vi.length) { out.push(ch.join('')); return; }
+    let start = 0;
+    vi.forEach((v, n) => { let end; if (n + 1 < vi.length) { const cons = vi[n + 1] - v - 1; end = v + 1 + (cons <= 1 ? 0 : cons - 1); } else end = ch.length; out.push(ch.slice(start, end).join('')); start = end; });
+  });
+  return out.filter(Boolean);
+}
+window.DIWA_SYLLABLES = syllables;
+document.addEventListener('click', (e) => { const b = e.target.closest && e.target.closest('[data-syl]'); if (b) { e.preventDefault(); window.DIWA_SAY_SYLLABLES(b.dataset.syl); } });
+/* Say text one syllable at a time. onStep(wordIndex, syllableIndex) lets the page light up the chip being said. */
+window.DIWA_SAY_SYLLABLES = function (text, onStep, onend) {
+  stopAll();
+  const ws = String(text).split(/\s+/).map((x) => x.replace(/^[^\p{L}]+|[^\p{L}-]+$/gu, '')).filter(Boolean);
+  const steps = []; ws.forEach((w, wi) => syllables(w).forEach((s, si, arr) => steps.push({ wi, si, s, last: si === arr.length - 1 })));
+  let k = 0, cancelled = false; const myToken = {}; window.__diwaSyl = myToken;
+  const next = () => {
+    if (window.__diwaSyl !== myToken || cancelled) return;
+    if (k >= steps.length) { if (onStep) onStep(-1, -1); if (onend) onend(); return; }
+    const st = steps[k++]; if (onStep) onStep(st.wi, st.si);
+    const gap = st.last ? 520 : 260, after = () => setTimeout(next, gap);
+    const src = clipFor('syl:' + st.s);
+    if (src) playClip(src, 0.95, after).then((ok) => { if (!ok) synth(st.s, 0.7, after); });
+    else synth(st.s, 0.7, after);
+  };
+  next();
+  return () => { cancelled = true; stopAll(); };
+};
+function voiceStatus(esc) {
+  const A = AUDIO(), n = Object.keys(A.files || {}).length;
+  if (n) return `<span class="ok small">Recorded voice: ${esc(String(A.voice).replace(/^fil-PH-|Neural$/g, ''))} · ${n} clips, plays offline</span>`;
+  const fv = filVoices();
+  return `<span class="muted small">${fv.length ? 'Using ' + esc(fv[0].name) + '. ' : 'No Filipino voice in this browser. '}For a real Filipino voice, double-click <b>make_audio.bat</b> once (internet needed while it records), or open the app in Microsoft Edge, which has the natural voices Blessica and Angelo.</span>`;
+}
+
+/* ---------------- Major System + Baybayin (same rules as tahanan_codes.py) ---------------- */
+const NAMES = { rose: 'ros', belle: 'bel' };
+const TL_DIGIT = { s: '0', z: '0', t: '1', n: '2', m: '3', d: '4', r: '4', l: '5', ng: '6', k: '7', g: '7', c: '7', q: '7', h: '8', p: '9', b: '9', f: '9', v: '9', j: '4' };
+const BAY_CONS = { k: 'ᜃ', g: 'ᜄ', ng: 'ᜅ', t: 'ᜆ', d: 'ᜇ', n: 'ᜈ', p: 'ᜉ', b: 'ᜊ', m: 'ᜋ', y: 'ᜌ', r: 'ᜍ', l: 'ᜎ', w: 'ᜏ', s: 'ᜐ', h: 'ᜑ' };
+const BAY_VOWEL = { a: 'ᜀ', e: 'ᜁ', i: 'ᜁ', o: 'ᜂ', u: 'ᜂ' };
+const KUDLIT = { a: '', e: 'ᜒ', i: 'ᜒ', o: 'ᜓ', u: 'ᜓ' };
+const VIRAMA = '᜔';
+const isV = (c) => 'aeiou'.includes(c);
+function plain(w) { return String(w).toLowerCase().normalize('NFD').replace(/ñ/g, 'ny').replace(/[̀-ͯ]/g, '').replace(/[^a-z]/g, ''); }
+function spanish(w) {
+  w = NAMES[w] || w;
+  w = w.replace(/([b-df-hj-np-tv-z])\1/g, '$1').replace(/c(?=[eiy])/g, 's');
+  return w.replace(/ch/g, 'ts').replace(/qu/g, 'k').replace(/c/g, 'k').replace(/q/g, 'k').replace(/f/g, 'p').replace(/v/g, 'b').replace(/z/g, 's').replace(/x/g, 'ks').replace(/j/g, 'h');
+}
+function tlSounds(word) { const w = spanish(plain(word)); const out = []; for (let i = 0; i < w.length;) { if (w.startsWith('ng', i)) { out.push('ng'); i += 2; } else { out.push(w[i]); i++; } } return out; }
+function majorTl(word) { return tlSounds(word).map((s) => TL_DIGIT[s] || '').join(''); }
+function majorEn(word) {
+  let w = plain(word).replace(/([a-z])\1/g, '$1'); if (w.length > 3) w = w.replace(/e$/, '');
+  const out = [];
+  for (let i = 0; i < w.length;) {
+    const two = w.slice(i, i + 2), ch = w[i], nx = w[i + 1] || '';
+    if (two === 'sh' || two === 'ch') { out.push('6'); i += 2; continue; }
+    if (two === 'th') { out.push('1'); i += 2; continue; }
+    if (two === 'ph') { out.push('8'); i += 2; continue; }
+    if (two === 'ck') { out.push('7'); i += 2; continue; }
+    if ('sz'.includes(ch)) out.push('0'); else if ('td'.includes(ch)) out.push('1'); else if (ch === 'n') out.push('2');
+    else if (ch === 'm') out.push('3'); else if (ch === 'r') out.push('4'); else if (ch === 'l') out.push('5');
+    else if (ch === 'j') out.push('6'); else if (ch === 'g') out.push(nx && 'eiy'.includes(nx) ? '6' : '7');
+    else if ('kq'.includes(ch)) out.push('7'); else if (ch === 'c') out.push(nx && 'eiy'.includes(nx) ? '0' : '7');
+    else if ('fv'.includes(ch)) out.push('8'); else if ('pb'.includes(ch)) out.push('9'); else if (ch === 'x') out.push('70');
+    i++;
+  }
+  return out.join('');
+}
+function baybayin(word, old) {
+  const s = tlSounds(word); const out = [];
+  for (let i = 0; i < s.length;) {
+    const u = s[i];
+    if (isV(u)) { out.push(BAY_VOWEL[u]); i++; continue; }
+    const g = BAY_CONS[old && u === 'r' ? 'd' : u];
+    if (!g) { i++; continue; }
+    if (i + 1 < s.length && isV(s[i + 1])) { out.push(g + KUDLIT[s[i + 1]]); i += 2; } else { if (!old) out.push(g + VIRAMA); i++; }
+  }
+  return out.join('');
+}
+const textBay = (t, old) => String(t).split(/(\s+)/).map((x) => (/\s/.test(x) ? x : baybayin(x, old))).join('');
+window.DIWA_CODES = { majorTl, majorEn, baybayin, textBay };
+
+/* ---------------- helpers ---------------- */
+const shuffle = (a) => a.map((x) => [Math.random(), x]).sort((p, q) => p[0] - q[0]).map((p) => p[1]);
+function norm(t) { return plain(String(t).replace(/\s+/g, ' ')).trim(); }
+function words(t) { return String(t).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z\s-]/g, ' ').split(/\s+/).filter(Boolean); }
+function similarity(a, b) {
+  const x = norm(a), y = norm(b); if (!x && !y) return 1;
+  const m = x.length, n = y.length; let prev = Array.from({ length: n + 1 }, (_, j) => j);
+  for (let i = 1; i <= m; i++) { const cur = [i]; for (let j = 1; j <= n; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (x[i - 1] === y[j - 1] ? 0 : 1)); prev = cur; }
+  return 1 - prev[n] / Math.max(m, n);
+}
+const Rec = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+const R = {};
+
+/* ---------------- Hurno ng Pandiwa: the verb forge ---------------- */
+R.forge = {
+  label: 'Hurno', tl: 'verb forge', primary: true,
+  render(ctx, arg, q) {
+    const { D, esc, view, spk, $ } = ctx;
+    const verbs = D.words.filter((w) => w.forms && Object.keys(w.forms).length);
+    const cur = verbs.find((w) => w.name === arg) || verbs.find((w) => w.name === 'kain') || verbs[0];
+    const quiz = q.get('quiz') === '1';
+    const ASP = ['Completed', 'Incompleted', 'Contemplated'], ASP_TL = ['naganap', 'nagaganap', 'magaganap'];
+    if (!cur) { view.innerHTML = '<div class="panel empty">No verb notes with a Forms table yet.</div>'; return; }
+    const foci = Object.keys(cur.forms);
+    const hidden = new Set(); if (quiz) foci.forEach((f, i) => ASP.forEach((_, j) => { if (Math.random() < 0.55) hidden.add(i + ':' + j); }));
+    const cell = (f, i, j) => { const form = cur.forms[f][j]; const id = i + ':' + j;
+      return hidden.has(id) ? `<td><input type="text" data-ans="${esc(form)}" placeholder="?" style="width:100%"></td>` : `<td><b>${esc(form)}</b> ${spk(form)}<div class="bay muted small">${esc(baybayin(form))}</div></td>`; };
+    const ex = D.sentences.filter((s) => s.words && s.words.some((w) => (w.links || []).includes(cur.name))).slice(0, 6);
+    const pat = (cur.relations && cur.relations.pattern) || [];
+    view.innerHTML = `<p class="eyebrow">Hurno ng Pandiwa · verb forge</p><h1>Every form of a root, in one grid</h1>
+    <p class="sub">The affix chooses the focus (who or what is the topic); the repeated first syllable marks the aspect. Tap 🔈 to hear a form. Quiz mode hides about half the forms for you to forge.</p>
+    <div class="grid" style="grid-template-columns:minmax(200px,260px) minmax(0,1fr)">
+      <div class="panel"><div class="list">${verbs.map((w) => `<button class="${w.name === cur.name ? 'on' : ''}" data-v="${esc(w.name)}">${esc(w.tl)}<small>${esc(w.en)}</small></button>`).join('')}</div></div>
+      <div class="panel"><p class="eyebrow">root · ${esc(cur.en)}</p><h2>${esc(cur.tl)} ${spk(cur.tl)} <span class="bay muted">${esc(cur.baybayin)}</span></h2>
+        <div class="row" style="margin:6px 0 12px">${pat.map((p) => `<button class="pill" data-note="${esc(p)}">${esc(p)}</button>`).join('')}
+          <a class="btn" href="#/forge/${encodeURIComponent(cur.name)}${quiz ? '' : '?quiz=1'}">${quiz ? 'Show all forms' : 'Quiz me'}</a>${quiz ? '<button class="btn primary" id="chk">Check</button><span id="score" class="small"></span>' : ''}</div>
+        <div class="note-body"><table><thead><tr><th>Focus</th>${ASP.map((a, j) => `<th>${a}<div class="muted small">${ASP_TL[j]}</div></th>`).join('')}</tr></thead>
+        <tbody>${foci.map((f, i) => `<tr><th>${esc(f)}</th>${ASP.map((_, j) => cell(f, i, j)).join('')}</tr>`).join('')}</tbody></table></div>
+        ${ex.length ? `<h3 style="margin-top:16px">In your sentences</h3><ul class="note-body">${ex.map((s) => `<li>${esc(s.tl)} ${spk(s.tl)} <span class="muted small">${esc(s.en)}</span></li>`).join('')}</ul>` : ''}
+        <p class="small muted" style="margin-top:12px">Forms come from the word note’s Forms table: <a class="wl" data-note="${esc(cur.name)}">open ${esc(cur.name)}</a>.</p></div></div>`;
+    view.querySelectorAll('[data-v]').forEach((b) => { b.onclick = () => { location.hash = '#/forge/' + encodeURIComponent(b.dataset.v) + (quiz ? '?quiz=1' : ''); }; });
+    if (quiz) $('#chk').onclick = () => { let ok = 0, n = 0; view.querySelectorAll('input[data-ans]').forEach((inp) => { n++; const good = norm(inp.value) === norm(inp.dataset.ans); if (good) ok++; inp.style.borderColor = good ? 'var(--verdigris)' : 'var(--ember)'; if (!good) inp.title = inp.dataset.ans; }); $('#score').textContent = `${ok} of ${n} right` + (ok < n ? ' · hover a red box for the answer' : ' · Magaling!'); if (ok === n) ctx.logToday('correct'); ctx.saveP(); };
+  },
+};
+
+/* ---------------- Pakinig at Salita: listen and speak ---------------- */
+R.voice = {
+  label: 'Tinig', tl: 'listen · speak', primary: true,
+  render(ctx, arg, q) {
+    const { D, esc, view, $ } = ctx;
+    const loci = D.loci.map((l) => l.name);
+    const locus = q.get('locus') || '';
+    let pool = D.sentences.filter((s) => s.en && (!locus || s.locus === locus));
+    pool = shuffle(pool);
+    let i = 0;
+    const fv = filVoices();
+    view.innerHTML = `<p class="eyebrow">Pakinig at Salita · listen and speak</p><h1>Hear it, say it, shadow it</h1>
+    <p class="sub">Listen to the sentence, then say it back. In Chrome or Edge the microphone checks how close you were. Shadowing plays the sentence and starts listening as soon as it ends, so you echo it straight away.</p>
+    <div class="panel" style="margin-bottom:14px"><div class="row">
+      <select id="vLocus"><option value="">All loci</option>${loci.map((l) => `<option ${l === locus ? 'selected' : ''}>${esc(l)}</option>`).join('')}</select>
+      <select id="vVoice">${(fv.length ? fv : voices).map((v) => `<option ${pickVoice() && pickVoice().name === v.name ? 'selected' : ''} value="${esc(v.name)}">${esc(v.name)} (${esc(v.lang)})</option>`).join('') || '<option>Default voice</option>'}</select>
+      <label class="chk">speed <input type="range" id="vRate" min="0.5" max="1.2" step="0.05" value="${rate()}"></label>
+      <span style="margin-left:auto;max-width:520px">${voiceStatus(esc)}</span>
+    </div></div>
+    <div class="panel card"><p class="eyebrow" id="vCount"></p><div class="prompt" id="vTl"></div><div class="answer" id="vEn"></div>
+      <div class="row" style="justify-content:center;margin-top:14px"><button class="btn" id="vPlay">🔈 Listen</button><button class="btn" id="vSlow">🐢 Slowly</button><button class="btn" id="vSyl">Pantig · by syllable</button><button class="btn primary" id="vSay">🎙 Say it</button><button class="btn" id="vShadow">Shadow</button><button class="btn" id="vNext">Next ›</button></div>
+      <div id="vRes" class="answer" style="min-height:3em"></div></div>
+    <div class="panel" style="margin-top:14px"><p class="eyebrow">Pantig · syllable by syllable</p><h3>Every vowel is its own beat</h3>
+      <p class="small muted">Tagalog is spoken in syllables. A doubled vowel is two beats, so <b>aala</b> (a·a·la, will remember) is longer than <b>ala</b> (a·la); a hyphen is a catch in the throat, as in pag-ibig. Type a word or sentence, then hear it beat by beat.</p>
+      <div class="row"><input type="text" id="sIn" value="aala" style="flex:1;min-width:200px"><button class="btn primary" id="sGo">Say it by syllable</button><button class="btn" id="sWhole">Say it whole</button>
+        <button class="btn" data-pair="ala">ala</button><button class="btn" data-pair="aala">aala</button><button class="btn" data-pair="maalaala">maalaala</button><button class="btn" data-pair="umuulan">umuulan</button><button class="btn" data-pair="pag-ibig">pag-ibig</button></div>
+      <div id="sChips" style="font-size:1.6rem;margin-top:12px;line-height:2.2"></div></div>`;
+    const show = () => { const s = pool[i]; if (!s) { $('#vTl').textContent = 'No sentences here yet.'; return; } $('#vCount').textContent = `${i + 1} / ${pool.length}${s.locus ? ' · ' + s.locus : ''}`; $('#vTl').textContent = s.tl; $('#vEn').textContent = s.en; $('#vRes').innerHTML = ''; };
+    const listen = () => new Promise((res) => {
+      if (!Rec) { $('#vRes').innerHTML = '<span class="muted small">This browser has no speech recognition. Open the page in Chrome or Edge to use the microphone.</span>'; res(null); return; }
+      const r = new Rec(); r.lang = 'fil-PH'; r.interimResults = false; r.maxAlternatives = 3;
+      $('#vRes').innerHTML = '<span class="muted">Nakikinig… (listening)</span>';
+      r.onresult = (e) => { const alts = Array.from(e.results[0]).map((a) => a.transcript); res(alts); };
+      r.onerror = (e) => { $('#vRes').innerHTML = `<span class="bad small">Microphone: ${esc(e.error)}. Allow the microphone for this page and try again.</span>`; res(null); };
+      r.onend = () => res(null);
+      r.start();
+    });
+    const score = async () => {
+      const s = pool[i]; const alts = await listen(); if (!alts) return;
+      const best = alts.map((a) => [a, similarity(a, s.tl)]).sort((x, y) => y[1] - x[1])[0];
+      const pct = Math.round(best[1] * 100);
+      const target = words(s.tl), heard = new Set(words(best[0]));
+      ctx.logToday('reviews'); if (pct >= 80) ctx.logToday('correct'); ctx.saveP();
+      $('#vRes').innerHTML = `<div><b class="${pct >= 80 ? 'ok' : pct >= 55 ? '' : 'bad'}">${pct}%</b> ${pct >= 90 ? 'Ang galing!' : pct >= 80 ? 'Magaling!' : pct >= 55 ? 'Malapit na (almost)' : 'Subukan ulit (try again)'}</div>
+        <div class="small">${target.map((w) => `<span class="${heard.has(w) ? 'ok' : 'bad'}">${esc(w)}</span>`).join(' ')}</div><div class="muted small">heard: “${esc(best[0])}”</div>`;
+    };
+    $('#vPlay').onclick = () => window.DIWA_SPEAK(pool[i] && pool[i].tl);
+    $('#vSlow').onclick = () => window.DIWA_SPEAK(pool[i] && pool[i].tl, null, 0.65);
+    $('#vSay').onclick = score;
+    const chips = (t) => { $('#sChips').innerHTML = String(t).split(/\s+/).filter(Boolean).map((w, wi) => `<span style="margin-right:18px;white-space:nowrap">${syllables(w).map((sy, si) => `<span class="pill" data-ch="${wi}-${si}" style="font-size:1.3rem;padding:4px 10px">${esc(sy)}</span>`).join('<span class="muted">·</span>')}</span>`).join(''); };
+    const light = (wi, si) => { view.querySelectorAll('[data-ch]').forEach((c) => { const on = c.dataset.ch === wi + '-' + si; c.style.background = on ? 'var(--brass)' : ''; c.style.color = on ? 'var(--night)' : ''; }); };
+    const bySyl = (t) => { chips(t); window.DIWA_SAY_SYLLABLES(t, light); };
+    $('#sIn').oninput = () => chips($('#sIn').value);
+    $('#sGo').onclick = () => bySyl($('#sIn').value);
+    $('#sWhole').onclick = () => window.DIWA_SPEAK($('#sIn').value, null, 0.8);
+    view.querySelectorAll('[data-pair]').forEach((b) => { b.onclick = () => { $('#sIn').value = b.dataset.pair; bySyl(b.dataset.pair); }; });
+    $('#vSyl').onclick = () => { if (pool[i]) { $('#sIn').value = pool[i].tl; bySyl(pool[i].tl); } };
+    chips($('#sIn').value);
+    $('#vShadow').onclick = () => window.DIWA_SPEAK(pool[i] && pool[i].tl, () => setTimeout(score, 150)) || score();
+    $('#vNext').onclick = () => { i = (i + 1) % Math.max(1, pool.length); show(); };
+    $('#vLocus').onchange = () => { location.hash = '#/voice' + ($('#vLocus').value ? '?locus=' + encodeURIComponent($('#vLocus').value) : ''); };
+    $('#vVoice').onchange = () => localStorage.setItem(VOICE_KEY, $('#vVoice').value);
+    $('#vRate').oninput = () => localStorage.setItem('diwa-rate', $('#vRate').value);
+    show();
+  },
+};
+
+/* ---------------- Pugad: the nested hearth ---------------- */
+R.nest = {
+  label: 'Pugad', tl: 'nested hearth',
+  render(ctx, arg, q) {
+    const { D, esc, view } = ctx;
+    const path = (q.get('p') || '').split('|').filter(Boolean);
+    const levels = ['country', 'island', 'region'];
+    const home = D.loci.find((l) => l.name === D.rose.home);
+    let items = D.loci; path.forEach((p, k) => { items = items.filter((l) => l.geo && l.geo[levels[k]] === p); });
+    const depth = path.length;
+    const crumbs = [['Mundo', '']].concat(path.map((p, k) => [p, path.slice(0, k + 1).join('|')]));
+    let groups;
+    if (depth < levels.length) {
+      const by = {}; items.forEach((l) => { const key = (l.geo && l.geo[levels[depth]]) || '—'; (by[key] = by[key] || []).push(l); });
+      groups = Object.entries(by).sort((a, b) => b[1].length - a[1].length);
+    }
+    const ringOf = (list) => list.some((l) => l.name === D.rose.home);
+    // nested circles: each group a circle sized by its loci, Rose's home circle marked
+    let svg = '';
+    if (groups) {
+      const n = groups.length, W = 760, H = 420, cx = W / 2, cy = H / 2;
+      svg = `<svg viewBox="0 0 ${W} ${H}" style="width:100%">` + `<circle cx="${cx}" cy="${cy}" r="196" fill="none" stroke="#2a3752"/>`;
+      groups.forEach(([name, list], k) => {
+        const a = -Math.PI / 2 + (k * 2 * Math.PI) / n, rr = n === 1 ? 0 : 118;
+        const x = cx + rr * Math.cos(a), y = cy + rr * Math.sin(a), r = Math.min(150, 34 + 14 * list.length) * (n === 1 ? 1.2 : 1);
+        const mine = ringOf(list);
+        svg += `<g class="locus-dot" data-p="${esc(path.concat([name]).join('|'))}" style="cursor:pointer"><circle cx="${x}" cy="${y}" r="${r}" fill="${mine ? 'rgba(217,138,154,.14)' : 'rgba(92,140,130,.10)'}" stroke="${mine ? '#d98a9a' : '#5c8c82'}" stroke-width="2"/>`
+          + `<text x="${x}" y="${y - 4}" text-anchor="middle" font-family="Tahanan PH Scripts, Cormorant Garamond" font-size="22" font-style="italic" fill="#f1ead9">${esc(name)}</text>`
+          + `<text x="${x}" y="${y + 16}" text-anchor="middle" font-size="11.5" fill="#a9a798" font-family="Tahanan PH Scripts, Inter">${list.length} ${list.length === 1 ? 'locus' : 'loci'}${mine ? ' · Rose’s home' : ''}</text></g>`;
+      });
+      svg += '</svg>';
+    }
+    view.innerHTML = `<p class="eyebrow">Pugad · the nested hearth</p><h1>Zoom in until you reach her door</h1>
+    <p class="sub">Like Bizhbulyak inside Ufa inside Bashkortostan: the world holds the islands, the islands hold the provinces, the provinces hold your loci. Click a circle to go in. ${home ? `Rose’s home, ${esc(home.name)}, sits in ${esc(home.geo.region)}, ${esc(home.geo.island)}.` : ''}</p>
+    <div class="row" style="margin-bottom:12px">${crumbs.map(([n, p], k) => `<a class="btn ${k === crumbs.length - 1 ? 'primary' : ''}" href="#/nest${p ? '?p=' + encodeURIComponent(p) : ''}">${esc(n)}</a>`).join('<span class="muted">›</span>')}</div>
+    ${groups ? `<div class="panel">${svg}</div>` : `<div class="grid g2"><div class="panel"><div class="list">${items.map((l) => `<button data-l="${esc(l.name)}">${esc(l.name)}<small>${esc(l.theme || 'theme open')} · ${l.stations.length} stairs</small></button>`).join('')}</div></div><div class="panel locus-panel" id="lp">${ctx.locusPanel(items[0] && items[0].name)}</div></div>`}`;
+    view.querySelectorAll('[data-p]').forEach((g) => { g.onclick = () => { location.hash = '#/nest?p=' + encodeURIComponent(g.dataset.p); }; });
+    view.querySelectorAll('[data-l]').forEach((b) => { b.onclick = () => { document.getElementById('lp').innerHTML = ctx.locusPanel(b.dataset.l); }; });
+  },
+};
+
+/* ---------------- Mapa: works offline (local Leaflet + bundled province shapes) ---------------- */
+function loadOnce(src, css) {
+  return new Promise((ok, bad) => {
+    if (css) { if (!document.querySelector(`link[href="${src}"]`)) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = src; document.head.appendChild(l); } ok(); return; }
+    if (document.querySelector(`script[src="${src}"]`)) { ok(); return; }
+    const sc = document.createElement('script'); sc.src = src; sc.onload = ok; sc.onerror = bad; document.head.appendChild(sc);
+  });
+}
+function inRing(pt, ring) {
+  let c = false;
+  for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+    const [xi, yi] = ring[i], [xj, yj] = ring[j];
+    if ((yi > pt[1]) !== (yj > pt[1]) && pt[0] < ((xj - xi) * (pt[1] - yi)) / (yj - yi) + xi) c = !c;
+  }
+  return c;
+}
+function inFeature(pt, f) {
+  const g = f.geometry, polys = g.type === 'Polygon' ? [g.coordinates] : g.coordinates;
+  return polys.some((poly) => inRing(pt, poly[0]) && !poly.slice(1).some((h) => inRing(pt, h)));
+}
+R.map = {
+  label: 'Mapa', tl: 'map',
+  render(ctx) {
+    const { D, esc, view } = ctx;
+    const pts = D.loci.filter((l) => l.geo && l.geo.lat != null);
+    const ph = pts.filter((l) => l.geo.country !== 'USA');
+    const away = pts.filter((l) => l.geo.country === 'USA');
+    const online = localStorage.getItem('diwa-map-tiles') === '1';
+    view.innerHTML = `<p class="eyebrow">Mapa · the palace on the map</p><h1>Where each locus really is</h1>
+    <p class="sub">The islands are drawn from a map that lives inside the app, so this works with no internet and behind any VPN. Drag to move, scroll or pinch to zoom, hover a province for its name, click a place to open it. Gold lines run home to Pasig.</p>
+    <div class="panel" style="margin-bottom:12px"><div class="row">
+      ${away.map((l) => `<button class="btn" data-fly="${esc(l.name)}">Fly to ${esc(l.name)}</button>`).join('')}<button class="btn" data-fly="">Back to the islands</button>
+      <label class="chk"><input type="checkbox" id="mTiles" ${online ? 'checked' : ''}> street map from the internet (optional)</label></div></div>
+    <div class="grid g2"><div class="panel" id="mapBox" style="min-height:640px;padding:0;overflow:hidden;background:#0b1424"></div><div class="panel locus-panel" id="lp">${ctx.locusPanel(D.rose.home)}</div></div>`;
+    const box = document.getElementById('mapBox');
+    const showLocus = (n) => { document.getElementById('lp').innerHTML = ctx.locusPanel(n); };
+    const fallback = () => {
+      if (!box.isConnected) return;
+      const lat = ph.map((l) => l.geo.lat), lon = ph.map((l) => l.geo.lon);
+      const a = Math.min(...lat) - 1, b = Math.max(...lat) + 1, c0 = Math.min(...lon) - 1, d = Math.max(...lon) + 1;
+      const X = (v) => 40 + ((v - c0) / (d - c0)) * 400, Y = (v) => 20 + ((b - v) / (b - a)) * 480;
+      box.innerHTML = `<svg viewBox="0 0 520 520" style="width:100%">${ph.map((l) => `<g data-l="${esc(l.name)}" style="cursor:pointer"><circle cx="${X(l.geo.lon)}" cy="${Y(l.geo.lat)}" r="7" fill="${l.name === D.rose.home ? '#d98a9a' : '#5c8c82'}"/><text x="${X(l.geo.lon) + 10}" y="${Y(l.geo.lat) + 4}" font-size="12" fill="#f1ead9" font-family="Inter">${esc(l.name)}</text></g>`).join('')}</svg>`;
+      box.querySelectorAll('[data-l]').forEach((g) => { g.onclick = () => showLocus(g.dataset.l); });
+    };
+    const draw = () => {
+      if (!box.isConnected) return;
+      const L = window.L, GEO = window.DIWA_GEO;
+      const map = L.map(box, { zoomSnap: 0.25, attributionControl: true, preferCanvas: false });
+      map.attributionControl.setPrefix('');
+      const islands = L.latLngBounds(ph.map((l) => [l.geo.lat, l.geo.lon])).pad(0.15);
+      map.fitBounds(islands);
+      if (online) L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 14, opacity: 0.55, attribution: '&copy; OpenStreetMap' }).addTo(map);
+      if (GEO) {
+        const lit = new Set();
+        GEO.features.forEach((f) => { if (pts.some((l) => inFeature([l.geo.lon, l.geo.lat], f))) lit.add(f.properties.name); });
+        L.geoJSON(GEO, {
+          style: (f) => ({ color: '#3d5a6c', weight: 0.8, fillColor: lit.has(f.properties.name) ? '#c6a15b' : '#1d3346', fillOpacity: lit.has(f.properties.name) ? (online ? 0.25 : 0.45) : (online ? 0.08 : 0.9) }),
+          onEachFeature: (f, layer) => {
+            layer.bindTooltip(f.properties.name + (f.properties.region ? ' · ' + f.properties.region.replace(/\s*\(.*\)/, '') : ''), { sticky: true });
+            layer.on('mouseover', () => layer.setStyle({ weight: 2, color: '#e6c98a' }));
+            layer.on('mouseout', () => layer.setStyle({ weight: 0.8, color: '#3d5a6c' }));
+          },
+        }).addTo(map);
+        map.attributionControl.addAttribution('Shapes: Natural Earth');
+      }
+      const home = pts.find((l) => l.name === D.rose.home);
+      ph.forEach((l) => { if (home && l !== home) L.polyline([[home.geo.lat, home.geo.lon], [l.geo.lat, l.geo.lon]], { color: '#c6a15b', weight: 1.2, opacity: 0.6, dashArray: '4 4', interactive: false }).addTo(map); });
+      pts.forEach((l) => {
+        const isHome = l === home;
+        const m = L.circleMarker([l.geo.lat, l.geo.lon], { radius: isHome ? 10 : 7, color: '#0b1424', weight: 2, fillColor: isHome ? '#d98a9a' : '#5cc0a8', fillOpacity: 1 }).addTo(map);
+        const dir = { Caloocan: 'left', Bulacan: 'top', Marilao: 'left' }[l.name] || 'right';
+        const off = { left: [-8, 0], top: [0, -8], right: [8, 0] }[dir];
+        m.bindTooltip(`<b>${esc(l.name)}</b>${l.baybayin ? ` <span class="bay">${esc(l.baybayin)}</span>` : ''}`, { permanent: true, direction: dir, offset: off, className: 'diwa-tip' + (dir !== 'right' ? ' near-home' : '') });
+        m.on('mouseover', () => { if (l.theme) m.getTooltip().setContent(`<b>${esc(l.name)}</b> · ${esc(l.theme)}${l.baybayin ? ` <span class="bay">${esc(l.baybayin)}</span>` : ''}`); });
+        m.on('mouseout', () => { m.getTooltip().setContent(`<b>${esc(l.name)}</b>${l.baybayin ? ` <span class="bay">${esc(l.baybayin)}</span>` : ''}`); });
+        m.on('click', () => { showLocus(l.name); map.flyTo([l.geo.lat, l.geo.lon], Math.max(map.getZoom(), 9), { duration: 0.8 }); });
+      });
+      const crowd = () => box.classList.toggle('far', map.getZoom() < 7.5);
+      map.on('zoomend', crowd); crowd();
+      view.querySelectorAll('[data-fly]').forEach((btn) => { btn.onclick = () => {
+        const l = pts.find((x) => x.name === btn.dataset.fly);
+        if (l) { map.flyTo([l.geo.lat, l.geo.lon], 8, { duration: 1.2 }); showLocus(l.name); } else map.flyToBounds(islands, { duration: 1.2 });
+      }; });
+    };
+    document.getElementById('mTiles').onchange = (e) => { localStorage.setItem('diwa-map-tiles', e.target.checked ? '1' : '0'); ctx.rerender ? ctx.rerender() : window.dispatchEvent(new HashChangeEvent('hashchange')); };
+    loadOnce('vendor/leaflet/leaflet.css', true)
+      .then(() => Promise.all([loadOnce('vendor/leaflet/leaflet.js'), loadOnce('map/ph-map.js').catch(() => null)]))
+      .then(draw)
+      .catch((e) => { console.warn('map fallback', e); fallback(); });
+  },
+};
+
+/* ---------------- Mga Peg: Major System, English and Tagalog side by side ---------------- */
+R.pegs = {
+  label: 'Mga Peg', tl: 'major system',
+  render(ctx, arg, q) {
+    const { D, esc, view, spk, $ } = ctx;
+    const w0 = q.get('w') || 'Rose';
+    const rows = D.major || [];
+    view.innerHTML = `<p class="eyebrow">Mga Peg · the Major System</p><h1>Numbers become sounds, sounds become pictures</h1>
+    <p class="sub">Type any word to get its number in both systems and its Baybayin. Type a number to find vault words that carry it. Rose is 40 in both systems.</p>
+    <div class="grid g2"><div class="panel">
+      <div class="row"><input type="text" id="enc" value="${esc(w0)}" style="flex:1;font-size:1.1rem" placeholder="a word or a number"></div>
+      <div id="encOut" style="margin-top:14px"></div></div>
+      <div class="panel"><h3>Side by side</h3><div class="note-body"><table><thead><tr><th>#</th><th>English</th><th>peg</th><th>Tagalog</th><th>Baybayin</th><th>peg</th></tr></thead><tbody>
+      ${rows.map((r) => `<tr><td><b>${esc(r.digit)}</b></td><td>${esc(r['english sounds'])}</td><td>${esc(r['english peg'])}</td><td>${esc(r['tagalog sounds'])}</td><td class="bay">${esc(r.baybayin)}</td><td>${esc(r['tagalog peg'])}</td></tr>`).join('') || '<tr><td colspan="6">Add pegs/Major System.md to the vault.</td></tr>'}
+      </tbody></table></div><p class="small"><a class="wl" data-note="Major System">Read the Major System note</a> · <a href="tahanan-app.html">the 30 Grammar Pegs</a></p></div></div>`;
+    const out = () => {
+      const v = $('#enc').value.trim();
+      if (/^\d+$/.test(v)) {
+        const tl = D.words.filter((w) => w.major_tl === v), en = D.words.filter((w) => w.major_en === v);
+        const near = D.words.filter((w) => w.major_tl && w.major_tl.startsWith(v) && w.major_tl !== v).slice(0, 12);
+        $('#encOut').innerHTML = `<h3>${esc(v)}</h3><p class="small muted">Tagalog-sound pegs in your vault:</p><div>${tl.map((w) => `<button class="pill" data-note="${esc(w.name)}">${esc(w.tl)} · ${esc(w.en)}</button>`).join('') || '<span class="muted small">none yet</span>'}</div>
+          <p class="small muted" style="margin-top:10px">English-sound pegs:</p><div>${en.map((w) => `<button class="pill" data-note="${esc(w.name)}">${esc(w.tl)}</button>`).join('') || '<span class="muted small">none yet</span>'}</div>
+          ${near.length ? `<p class="small muted" style="margin-top:10px">Longer words that start with ${esc(v)}:</p><div>${near.map((w) => `<button class="pill" data-note="${esc(w.name)}">${esc(w.tl)} ${esc(w.major_tl)}</button>`).join('')}</div>` : ''}`;
+        return;
+      }
+      const parts = v.split(/\s+/).filter(Boolean);
+      $('#encOut').innerHTML = parts.map((p) => `<div style="margin-bottom:14px"><div class="row"><b style="font-size:1.3rem">${esc(p)}</b> ${spk(p)}</div>
+        <div class="stats" style="margin:8px 0"><div class="stat"><b>${esc(majorTl(p) || '–')}</b><span>Tagalog sounds</span></div><div class="stat"><b>${esc(majorEn(p) || '–')}</b><span>English sounds</span></div>
+        <div class="stat"><b class="bay">${esc(baybayin(p))}</b><span>Baybayin</span></div><div class="stat"><b class="bay">${esc(baybayin(p, true))}</b><span>old style</span></div></div>
+        <div class="small muted">${tlSounds(p).map((s) => `${esc(s)}${TL_DIGIT[s] ? '=' + TL_DIGIT[s] : ''}`).join(' · ')}</div></div>`).join('');
+    };
+    $('#enc').oninput = out; out();
+  },
+};
+
+/* ---------------- Baybayin ---------------- */
+R.baybayin = {
+  label: 'Baybayin', tl: 'script',
+  render(ctx) {
+    const { D, esc, view, $ } = ctx;
+    const note = ((D.collections || {}).baybayin || []).find((n) => n.type === 'script') || null;
+    const pool = D.words.filter((w) => w.baybayin && w.tl.length <= 10);
+    view.innerHTML = `<p class="eyebrow">Baybayin · the native script</p><h1>One letter, one syllable</h1>
+    <div class="grid g2"><div class="panel"><h3>Write it</h3><input type="text" id="bIn" value="Rose at Belle sa Pasig" style="width:100%;font-size:1.05rem">
+      <label class="chk" style="margin-top:8px"><input type="checkbox" id="bOld"> old style (no final consonants, r written as d)</label>
+      <div class="bay" id="bOut" style="font-size:2.4rem;line-height:1.6;margin-top:10px;min-height:1.6em"></div>
+      <h3 style="margin-top:18px">Read it</h3><p class="small muted">Which word is this?</p><div class="bay" id="qBay" style="font-size:3rem;text-align:center"></div><div class="row" id="qOpts" style="justify-content:center"></div><p class="answer" id="qRes" style="text-align:center"></p>
+      <p class="small muted">The script font travels with your vault (_fonts), so this shows on any computer.</p></div>
+      <div class="panel"><div class="note-body">${note ? note.html : '<p class="muted">Add baybayin/Baybayin.md to the vault for the chart and history.</p>'}</div></div></div>`;
+    const write = () => { $('#bOut').textContent = textBay($('#bIn').value, $('#bOld').checked); };
+    $('#bIn').oninput = write; $('#bOld').onchange = write; write();
+    let right = 0, n = 0;
+    const quiz = () => {
+      if (pool.length < 4) return;
+      const opts = shuffle(pool).slice(0, 4), ans = opts[0];
+      $('#qBay').textContent = ans.baybayin; $('#qRes').textContent = n ? `${right} / ${n}` : '';
+      $('#qOpts').innerHTML = shuffle(opts).map((w) => `<button class="btn" data-w="${esc(w.name)}">${esc(w.tl)}</button>`).join('');
+      $('#qOpts').querySelectorAll('[data-w]').forEach((b) => { b.onclick = () => { n++; if (b.dataset.w === ans.name) { right++; b.classList.add('primary'); } else b.style.borderColor = 'var(--ember)'; $('#qRes').textContent = `${ans.tl} · ${ans.en} · ${right} / ${n}`; setTimeout(quiz, 1100); }; });
+    };
+    quiz();
+  },
+};
+
+/* ---------------- Aral: study guides with tick-off tasks and their canvas maps ---------------- */
+const CANVAS_COLORS = { 1: '#c75a5a', 2: '#d68a3c', 3: '#c6a15b', 4: '#5c8c6a', 5: '#4f9bb0', 6: '#9a7ac8' };
+function canvasSVG(cv, esc) {
+  if (!cv || !cv.nodes.length) return '';
+  const xs = cv.nodes.flatMap((n) => [n.x, n.x + n.width]), ys = cv.nodes.flatMap((n) => [n.y, n.y + n.height]);
+  const minX = Math.min(...xs) - 40, minY = Math.min(...ys) - 40, W = Math.max(...xs) - minX + 40, H = Math.max(...ys) - minY + 40;
+  const byId = Object.fromEntries(cv.nodes.map((n) => [n.id, n]));
+  const c = (n) => [n.x + n.width / 2, n.y + n.height / 2];
+  const edges = cv.edges.map((e) => { const a = byId[e.fromNode], b = byId[e.toNode]; if (!a || !b) return ''; const [x1, y1] = c(a), [x2, y2] = c(b);
+    return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#c6a15b" stroke-opacity=".55" stroke-width="3"/>${e.label ? `<text x="${(x1 + x2) / 2}" y="${(y1 + y2) / 2 - 6}" text-anchor="middle" font-size="22" fill="#e6c98a" font-family="Tahanan PH Scripts, Inter" paint-order="stroke" stroke="#0b1424" stroke-width="6">${esc(e.label)}</text>` : ''}`; }).join('');
+  const nodes = cv.nodes.map((n) => { const col = CANVAS_COLORS[n.color] || '#3d5a6c';
+    const body = n.type === 'text' ? (n.html || esc(n.label)) : `<b style="font-size:30px">${esc(n.label)}</b>`;
+    return `<g ${n.note ? `data-note="${esc(n.note)}" style="cursor:pointer"` : ''}><rect x="${n.x}" y="${n.y}" width="${n.width}" height="${n.height}" rx="18" fill="#132036" stroke="${col}" stroke-width="${n.note ? 4 : 2}"/>
+      <foreignObject x="${n.x + 12}" y="${n.y + 10}" width="${n.width - 24}" height="${n.height - 20}"><div xmlns="http://www.w3.org/1999/xhtml" class="cv-node" style="display:flex;align-items:center;justify-content:center;height:100%;text-align:center;color:#f1ead9;font:22px/1.3 'Tahanan PH Scripts',Inter,sans-serif;overflow:hidden">${body}</div></foreignObject></g>`; }).join('');
+  return `<svg class="canvas-map" viewBox="${minX} ${minY} ${W} ${H}" data-vb="${minX} ${minY} ${W} ${H}" style="width:100%;height:520px;background:#0b1424;border-radius:14px;touch-action:none">${edges}${nodes}</svg>`;
+}
+function panZoom(svg) {
+  if (!svg) return;
+  let [x, y, w, h] = svg.dataset.vb.split(' ').map(Number); const w0 = w;
+  const set = () => svg.setAttribute('viewBox', `${x} ${y} ${w} ${h}`);
+  svg.addEventListener('wheel', (e) => { e.preventDefault(); const k = e.deltaY > 0 ? 1.15 : 1 / 1.15; if (w * k > w0 * 3 || w * k < w0 / 6) return;
+    const r = svg.getBoundingClientRect(), px = x + ((e.clientX - r.left) / r.width) * w, py = y + ((e.clientY - r.top) / r.height) * h;
+    x = px - (px - x) * k; y = py - (py - y) * k; w *= k; h *= k; set(); }, { passive: false });
+  let drag = null;
+  svg.addEventListener('pointerdown', (e) => { if (e.target.closest('[data-note]')) return; drag = [e.clientX, e.clientY, x, y]; svg.setPointerCapture(e.pointerId); });
+  svg.addEventListener('pointermove', (e) => { if (!drag) return; const r = svg.getBoundingClientRect(); x = drag[2] - ((e.clientX - drag[0]) / r.width) * w; y = drag[3] - ((e.clientY - drag[1]) / r.height) * h; set(); });
+  svg.addEventListener('pointerup', () => { drag = null; });
+}
+R.study = {
+  label: 'Aral', tl: 'study guides', primary: true,
+  render(ctx, arg) {
+    const { D, esc, view, spk, $ } = ctx;
+    const guides = D.study || [];
+    if (!guides.length) { view.innerHTML = `<p class="eyebrow">Aral · study guides</p><h1>Guided sessions</h1><div class="panel empty">No study guides yet. Notes with <code>type: study-guide</code> show up here.</div>`; return; }
+    const P = ctx.P; P.study = P.study || {};
+    const g = guides.find((x) => x.name === arg) || guides[0];
+    const st = P.study[g.name] = P.study[g.name] || { done: {} };
+    const pct = (x) => { const s = P.study[x.name]; if (!s || !x.tasks.length) return 0; return Math.round((x.tasks.filter((t) => s.done[t.id]).length / x.tasks.length) * 100); };
+    const bySection = []; g.tasks.forEach((t) => { const last = bySection[bySection.length - 1]; if (last && last[0] === t.section) last[1].push(t); else bySection.push([t.section, [t]]); });
+    view.innerHTML = `<p class="eyebrow">Aral · study guides</p><h1>${esc(g.name)}</h1>
+      <p class="sub">${esc(g.goal || '')}${g.minutes ? ` <span class="pill">${esc(g.minutes)} min</span>` : ''}${g.center ? ` <button class="pill" data-note="${esc(g.center)}">${esc(g.center)}</button>` : ''}</p>
+      <div class="grid" style="grid-template-columns:minmax(200px,270px) minmax(0,1fr)">
+        <div class="panel"><div class="list">${guides.map((x) => `<button class="${x.name === g.name ? 'on' : ''}" data-g="${esc(x.name)}">${esc(x.name)}<small>${x.minutes ? esc(x.minutes) + ' min · ' : ''}${pct(x)}% done</small></button>`).join('')}</div></div>
+        <div>
+          ${g.canvas ? `<div class="panel" style="padding:10px;margin-bottom:14px"><div class="row" style="justify-content:space-between"><p class="eyebrow" style="margin:4px 6px">The map · drag to move, scroll to zoom, click a card to open the note</p><button class="btn" id="cvReset">Reset view</button></div>${canvasSVG(g.canvas, esc)}</div>` : ''}
+          <div class="panel" style="margin-bottom:14px"><div class="row" style="justify-content:space-between"><h3 style="margin:0">Tick as you go</h3><span id="stPct" class="pill">${pct(g)}%</span></div>
+            ${bySection.map(([sec, ts]) => `<p class="eyebrow" style="margin-top:14px">${esc(sec)}</p>${ts.map((t) => `<label class="chk note-body" style="display:flex;gap:10px;align-items:flex-start;margin:6px 0"><input type="checkbox" data-t="${esc(t.id)}" ${st.done[t.id] ? 'checked' : ''} style="margin-top:4px"><span>${t.html}</span></label>`).join('')}`).join('')}
+            <div class="row" style="margin-top:10px"><button class="btn" id="stClear">Start this guide again</button></div></div>
+          ${g.questions.length ? `<div class="panel" style="margin-bottom:14px"><h3>Check yourself</h3>${g.questions.map((qq) => `<details class="callout c-question note-body"><summary>${qq.q}</summary><p>${qq.a}</p></details>`).join('')}</div>` : ''}
+          ${g.beats.length ? `<div class="panel" style="margin-bottom:14px"><h3>Say it in beats</h3>${g.beats.map((b) => `<p class="note-body"><b>${esc(b.tl)}</b> ${spk(b.tl)} <button class="speak" data-syl="${esc(b.tl)}" title="Say it by syllable">·a·</button><br><span class="muted">${esc(b.beats)}</span></p>`).join('')}</div>` : ''}
+          <details class="panel"><summary>The whole note</summary><div class="note-body">${g.html}</div></details>
+        </div></div>`;
+    view.querySelectorAll('[data-g]').forEach((b) => { b.onclick = () => { location.hash = '#/study/' + encodeURIComponent(b.dataset.g); }; });
+    view.querySelectorAll('[data-t]').forEach((cb) => { cb.onchange = () => {
+      if (cb.checked) st.done[cb.dataset.t] = ctx.today(); else delete st.done[cb.dataset.t];
+      const was = st.finished; st.finished = pct(g) === 100 ? (st.finished || ctx.today()) : null;
+      ctx.saveP(); $('#stPct').textContent = pct(g) + '%'; const sm = view.querySelector('[data-g].on small'); if (sm) sm.textContent = (g.minutes ? g.minutes + ' min · ' : '') + pct(g) + '% done';
+      if (!was && st.finished) { ctx.logToday('exercises'); ctx.saveP(); ctx.toast('Tapos na! Guide finished.'); }
+    }; });
+    $('#stClear').onclick = () => { P.study[g.name] = { done: {} }; ctx.saveP(); window.dispatchEvent(new HashChangeEvent('hashchange')); };
+    const svg = view.querySelector('svg.canvas-map'); panZoom(svg);
+    if ($('#cvReset')) $('#cvReset').onclick = () => { svg.setAttribute('viewBox', svg.dataset.vb); window.dispatchEvent(new HashChangeEvent('hashchange')); };
+  },
+};
+
+/* ---------------- Parirala: the phrase bank ---------------- */
+R.phrases = {
+  label: 'Parirala', tl: 'phrase bank',
+  render(ctx, arg, q) {
+    const { D, esc, view, spk, $ } = ctx;
+    const sets = D.phrases || [];
+    if (!sets.length) { view.innerHTML = `<p class="eyebrow">Parirala · phrase bank</p><h1>Ready-made phrases</h1><div class="panel empty">No phrase notes yet. Notes with <code>type: phrases</code> and a “## Phrases” table show up here.</div>`; return; }
+    const all = sets.flatMap((st) => st.phrases.map((p) => ({ ...p, set: st.name, locus: st.locus })));
+    const quiz = q.get('quiz') === '1';
+    const cur = sets.find((x) => x.name === arg) || null;
+    const list = cur ? cur.phrases.map((p) => ({ ...p, set: cur.name, locus: cur.locus })) : all;
+    const sylBtn = (t) => `<button class="speak" title="Say it by syllable" data-syl="${esc(t)}">·a·</button>`;
+    const head = `<p class="eyebrow">Parirala · phrase bank</p><h1>${cur ? esc(cur.name) : 'Ready-made phrases'}</h1>
+      <p class="sub">${cur && cur.summary ? esc(cur.summary) : `${all.length} phrases in ${sets.length} sets. 🔈 says it whole, ·a· says it beat by beat. Click a linked word to open its note.`}</p>
+      <div class="panel" style="margin-bottom:14px"><div class="row"><a class="btn ${!cur ? 'primary' : ''}" href="#/phrases${quiz ? '?quiz=1' : ''}">All sets</a>
+      <a class="btn ${quiz ? 'primary' : ''}" href="#/phrases${cur ? '/' + encodeURIComponent(cur.name) : ''}${quiz ? '' : '?quiz=1'}">${quiz ? 'Back to the list' : 'Quiz me'}</a>
+      ${cur && cur.locus ? `<button class="pill" data-note="${esc(cur.locus)}">${esc(cur.locus)}</button>` : ''}${cur ? `<button class="btn" data-note="${esc(cur.name)}">Open the note</button>` : ''}</div></div>`;
+    const side = `<div class="panel"><div class="list">${sets.map((x) => `<button class="${cur && x.name === cur.name ? 'on' : ''}" data-set="${esc(x.name)}">${esc(x.name)}<small>${x.phrases.length} phrases${x.locus ? ' · ' + esc(x.locus) : ''}</small></button>`).join('')}</div></div>`;
+    let body;
+    if (quiz) {
+      const p = list[Math.floor(Math.random() * list.length)];
+      body = `<div class="panel card" style="text-align:center"><p class="eyebrow">${esc(p.set)} · say it in Tagalog</p><div class="prompt">${esc(p.en)}</div>
+        <div id="pAns" class="answer" style="min-height:3.2em"></div>
+        <div class="row" style="justify-content:center;margin-top:12px"><button class="btn primary" id="pShow">Show</button><button class="btn" id="pOk" disabled>I knew it</button><button class="btn" id="pNext">Next ›</button></div></div>`;
+      view.innerHTML = head + `<div class="grid" style="grid-template-columns:minmax(200px,280px) minmax(0,1fr)">${side}${body}</div>`;
+      $('#pShow').onclick = () => { $('#pAns').innerHTML = `${esc(p.tl)} ${spk(p.tl)} ${sylBtn(p.tl)}${p.beats ? `<div class="muted small">${esc(p.beats)}</div>` : ''}`; $('#pOk').disabled = false; ctx.logToday('reviews'); ctx.saveP(); };
+      $('#pOk').onclick = () => { ctx.logToday('correct'); ctx.saveP(); ctx.toast('Magaling!'); window.dispatchEvent(new HashChangeEvent('hashchange')); };
+      $('#pNext').onclick = () => window.dispatchEvent(new HashChangeEvent('hashchange'));
+    } else {
+      body = `<div class="panel note-body"><table><thead><tr><th>Tagalog</th><th>English</th><th>Words</th></tr></thead><tbody>${list.map((p) => `<tr><td><b>${esc(p.tl)}</b> ${spk(p.tl)} ${sylBtn(p.tl)}${p.beats ? `<div class="muted small">${esc(p.beats)}</div>` : ''}</td><td>${esc(p.en)}${!cur ? `<div class="muted small">${esc(p.set)}</div>` : ''}</td><td>${p.links.map((l) => `<a class="wl" data-note="${esc(l)}">${esc(l)}</a>`).join(' · ')}</td></tr>`).join('')}</tbody></table></div>`;
+      view.innerHTML = head + `<div class="grid" style="grid-template-columns:minmax(200px,280px) minmax(0,1fr)">${side}${body}</div>`;
+    }
+    view.querySelectorAll('[data-set]').forEach((b) => { b.onclick = () => { location.hash = '#/phrases/' + encodeURIComponent(b.dataset.set) + (quiz ? '?quiz=1' : ''); }; });
+  },
+};
+
+/* ---------------- Rehiyon: words from the other Philippine languages ---------------- */
+R.rehiyon = {
+  label: 'Rehiyon', tl: 'regional words',
+  render(ctx, arg, q) {
+    const { D, esc, view, $ } = ctx;
+    const all = D.regional || [];
+    if (!all.length) {
+      view.innerHTML = `<p class="eyebrow">Rehiyon · the other languages of the islands</p><h1>Words from beyond Manila</h1>
+      <div class="panel empty">No regional words yet. Notes with <code>type: regional-word</code> under rehiyon/ show up here, starting with Kapampangan.</div>`;
+      return;
+    }
+    const langs = [...new Set(all.map((w) => w.lang))];
+    const themes = [...new Set(all.map((w) => w.theme).filter(Boolean))].sort();
+    const seasons = [...new Set(all.map((w) => w.season).filter(Boolean))];
+    const lang = q.get('lang') || langs[0], theme = q.get('theme') || '', season = q.get('season') || '';
+    const quiz = q.get('quiz') === '1';
+    const list = all.filter((w) => w.lang === lang && (!theme || w.theme === theme) && (!season || w.season === season));
+    const href = (o) => { const p = new URLSearchParams({ lang, theme, season, quiz: quiz ? '1' : '', ...o }); [...p.keys()].forEach((k) => { if (!p.get(k)) p.delete(k); }); return '#/rehiyon' + (o.w ? '/' + encodeURIComponent(o.w) : '') + '?' + p; };
+    const sel = (id, opts, cur, blank) => `<select id="${id}">${blank ? `<option value="">${blank}</option>` : ''}${opts.map((o) => `<option ${o === cur ? 'selected' : ''}>${esc(o)}</option>`).join('')}</select>`;
+    const head = `<p class="eyebrow">Rehiyon · ${esc(lang)}</p><h1>Words from beyond Manila</h1>
+      <p class="sub">Each word with its sound, its meaning and its Tagalog bridge. Click the Tagalog to open that note in your vault. Quiz mode shows the word and asks for its meaning.</p>
+      <div class="panel" style="margin-bottom:14px"><div class="row">${sel('rLang', langs, lang)}${sel('rTheme', themes, theme, 'All themes')}${seasons.length ? sel('rSeason', seasons, season, 'All seasons') : ''}
+      <a class="btn ${quiz ? 'primary' : ''}" href="${href({ quiz: quiz ? '' : '1' })}">${quiz ? 'Back to the list' : 'Quiz me'}</a><span class="small muted">${list.length} words</span></div></div>`;
+    const card = (w) => `<p class="eyebrow">${esc([w.pos, w.theme, w.season].filter(Boolean).join(' · '))}</p>
+      <h2>${esc(w.word)} <span class="muted small">${esc(w.sounds)}</span></h2>
+      <p style="font-size:1.15rem">${esc(w.en)}</p>
+      ${w.tl ? `<p>Tagalog: ${w.tl_note ? `<a class="wl" data-note="${esc(w.tl_note)}">${esc(w.tl)}</a>` : `<b>${esc(w.tl)}</b>`} ${ctx.spk(w.tl)} <span class="bay muted">${esc(textBay(w.tl))}</span></p>` : ''}
+      ${w.root ? `<p class="small">Root: <b>${esc(w.root)}</b></p>` : ''}
+      ${w.forms.length ? `<h3>Forms</h3><ul class="note-body">${w.forms.map((f) => `<li>${esc(f)}</li>`).join('')}</ul>` : ''}
+      ${Object.keys(w.example).length ? `<h3>Example</h3><div class="note-body">${['kap', 'tag', 'eng'].filter((k) => w.example[k]).map((k) => `<p><span class="pill">${k}</span> ${esc(w.example[k])}</p>`).join('')}</div>` : ''}
+      ${w.rose_line && w.rose_line.length ? `<p class="rose-image">${esc(w.rose_line[0])} ${ctx.spk(w.rose_line[0])}<br><span class="small muted">${esc(w.rose_line[1] || '')}</span></p>` : ''}
+      ${w.note ? `<p class="small muted">${esc(w.note)}</p>` : ''}
+      ${w.image ? `<img src="${esc(w.image)}" alt="${esc(w.word)}" style="max-width:100%;max-height:340px;border-radius:12px;margin-top:10px" onerror="this.remove()">` : ''}
+      <p class="small muted" style="margin-top:10px">${esc(w.source)}${w.shot ? ' · shot ' + esc(w.shot) : ''}${w.verified === 'no' ? ' · not yet verified' : ''}</p>`;
+    if (quiz) {
+      if (list.length < 2) { view.innerHTML = head + '<div class="panel empty">Need at least two words for a quiz.</div>'; return; }
+      const ans = list[Math.floor(Math.random() * list.length)];
+      const opts = shuffle([ans, ...shuffle(list.filter((w) => w !== ans && w.en !== ans.en)).slice(0, 3)]);
+      view.innerHTML = head + `<div class="panel" style="text-align:center"><p class="eyebrow">What does this mean?</p><h1>${esc(ans.word)}</h1><p class="muted">${esc(ans.sounds)}</p>
+        <div class="row" style="justify-content:center;margin-top:12px">${opts.map((o, i) => `<button class="btn" data-i="${i}">${esc(o.en)}${o.tl ? ` <span class="muted small">(${esc(o.tl)})</span>` : ''}</button>`).join('')}</div>
+        <div id="rRes" style="margin-top:14px"></div><a class="btn primary" href="${href({ n: Date.now() })}" style="margin-top:10px">Next</a></div>`;
+      view.querySelectorAll('[data-i]').forEach((b) => { b.onclick = () => {
+        const ok = opts[+b.dataset.i] === ans;
+        ctx.logToday('reviews'); if (ok) ctx.logToday('correct'); ctx.saveP();
+        $('#rRes').innerHTML = `<p style="color:var(${ok ? '--verdigris' : '--ember'})">${ok ? 'Tama!' : 'Not quite.'}</p><div class="panel" style="text-align:left">${card(ans)}</div>`;
+        view.querySelectorAll('[data-i]').forEach((x) => { x.disabled = true; });
+      }; });
+    } else {
+      const cur = list.find((w) => w.name === arg) || list[0];
+      view.innerHTML = head + `<div class="grid" style="grid-template-columns:minmax(200px,280px) minmax(0,1fr)">
+        <div class="panel"><div class="list">${list.map((w) => `<button class="${cur && w.name === cur.name ? 'on' : ''}" data-w="${esc(w.name)}">${esc(w.word)}<small>${esc(w.en)}</small></button>`).join('')}</div></div>
+        <div class="panel">${cur ? card(cur) : '<p class="empty">No words match.</p>'}</div></div>`;
+      view.querySelectorAll('[data-w]').forEach((b) => { b.onclick = () => { location.hash = href({ w: b.dataset.w }); }; });
+    }
+    const go = (k) => (e) => { location.hash = href({ [k]: e.target.value }); };
+    $('#rLang').onchange = go('lang'); $('#rTheme').onchange = go('theme'); if ($('#rSeason')) $('#rSeason').onchange = go('season');
+  },
+};
+
+/* ---------------- Kultura: stories, culture, media and the side wings ---------------- */
+R.kultura = {
+  label: 'Kultura', tl: 'stories · culture',
+  render(ctx, arg, q) {
+    const { D, esc, view, spk } = ctx;
+    const col = D.collections || {};
+    const skip = new Set(['baybayin', 'pegs']);
+    const NAMES = { stories: 'Kuwentuhan · stories', kultura: 'Kultura', media: 'Media', 'side-wing': 'Side wings · War, Chinita, Rehiyon' };
+    const groups = Object.keys(col).filter((k) => !skip.has(k));
+    const g = q.get('g') || groups[0] || '';
+    const items = col[g] || [];
+    const cur = items.find((x) => x.name === arg) || items[0];
+    view.innerHTML = `<p class="eyebrow">Kultura · stories, culture and the side wings</p><h1>The rooms beyond the grammar</h1>
+    <p class="sub">Folktales, proverbs, the timeline, philosophy and the regional and side-wing notes. This room fills by itself as notes arrive in stories/, kultura/, media/ and side-wing/.</p>
+    <div class="row" style="margin-bottom:12px">${groups.map((k) => `<a class="btn ${k === g ? 'primary' : ''}" href="#/kultura?g=${encodeURIComponent(k)}">${esc(NAMES[k] || k)} (${col[k].length})</a>`).join('') || '<span class="muted">No story or culture notes yet.</span>'}</div>
+    ${cur ? `<div class="grid" style="grid-template-columns:minmax(220px,300px) minmax(0,1fr)"><div class="panel"><div class="list">${items.map((x) => `<button class="${x.name === cur.name ? 'on' : ''}" data-k="${esc(x.name)}">${esc(x.name)}<small>${esc(x.meta.wing || x.type)}${x.meta.locus ? ' · ' + esc(x.meta.locus) : ''}</small></button>`).join('')}</div></div>
+      <div class="panel"><p class="eyebrow">${esc(cur.type)}</p><h2>${esc(cur.name)}</h2>
+        ${cur.vocab.length ? `<details class="callout" open><summary>Vocabulary (${cur.vocab.length})</summary><div class="note-body"><table><tbody>${cur.vocab.map((v) => `<tr><td>${esc(v.tl)} ${spk(v.tl)}</td><td>${esc(v.en)}</td></tr>`).join('')}</tbody></table></div></details>` : ''}
+        <div class="note-body">${cur.html}</div></div></div>` : ''}`;
+    view.querySelectorAll('[data-k]').forEach((b) => { b.onclick = () => { location.hash = `#/kultura/${encodeURIComponent(b.dataset.k)}?g=${encodeURIComponent(g)}`; }; });
+  },
+};
+
+window.DIWA_ROOMS = R;
+})();

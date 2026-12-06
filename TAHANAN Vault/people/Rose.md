@@ -1,0 +1,82 @@
+---
+type: "person"
+cat: "noun"
+tags:
+  - g/noun
+  - rose
+cssclasses:
+  - g-noun
+verified: "no"
+---
+
+# Rose
+
+> [!noun] 🟫 The heart of the hearth
+> Rose is the person every locus, sentence and exercise in this vault leads back to. When a rule feels abstract, put Rose in the sentence: who did what, for whom, where, and when.
+
+## Rose needs no codename
+
+Rose is Rose. Every other person in this vault, and every man especially, appears only under a codename, like the six guardians ([[TALA]], [[DAKILA]], [[ILOG]], [[LAKAN]], [[KOVA]], [[BALIK]]).
+
+## Story echo: the sleeping Rose
+
+In the old tale of Briar Rose (the Sleeping Beauty), a girl named Rose sleeps until love wakes her. Use it as a memory hook for two verbs: [[tulog]] (sleep) and [[gising]] (wake).
+
+- *Natutulog pa si Rose.* Rose is still sleeping. (incompleted)
+- *Gumising si Rose.* Rose woke up. (completed)
+- Three fairies gave her gifts: that’s [[bigay]] in locative focus, *Binigyan …*
+
+Drills: [[ex-15 Rose and Belle stories]]
+
+## Rose in the grammar
+
+Rose is a personal name, so she takes the **personal markers**, not *ang / ng / sa*. See [[si-ni-kay]].
+
+| Job | Marker | Example | English |
+|---|---|---|---|
+| topic | 🟨 **si** | Nagluto **si** Rose. | Rose cooked. |
+| non-topic actor / owner | 🟨 **ni** | Niluto **ni** Rose ang adobo. | Rose cooked the adobo. |
+| to / for / at | 🟨 **kay** | Sumulat ako **kay** Rose. | I wrote to Rose. |
+
+And the pronoun that replaces her: **siya / niya / kanya** ([[ang-pronouns]], [[ng-pronouns]], [[sa-pronouns]]).
+
+## Rose threads through the palace
+
+**Rose’s home station is [[Pasig]].** Every walk through the palace starts and ends there.
+
+[[Pasig]] is her hometown, [[Bulacan]] is the hearth around it, and [[Marilao]] is the hospital inside Bulacan. Each locus gets one Rose image, so walking the palace always ends at her. These are first suggestions: change any image that doesn’t feel true.
+
+| Locus | Theme | Rose image (suggestion) | Exercise that lives here |
+|---|---|---|---|
+| [[Pinellas Park]] | Origin | where you first said her name | [[ex-01 Markers and Rose]] |
+| [[Bulacan]] | Hearth | Rose at the *kalan*, stirring pansit | [[ex-04 Actor focus]] |
+| [[Marilao]] | Hospital | Rose’s *malasakit*: a hand that cares and heals ⚠️ your image goes here | — |
+| [[Caloocan]] | Inner light | a lamp Rose leaves on | — |
+| [[Pasig]] | River · **Rose’s home** | walking the river with Rose at dusk; where every walk returns | [[ex-03 Word order]] |
+| [[Baguio]] | Pines, cold | warm *tsaa* in Rose’s hands in the fog | [[ex-10 Linkers and connectors]] |
+| [[Zambales]] | Coves | Rose asking questions at the water’s edge | [[ex-12 Question words]] |
+| [[Boracay]] | Fellowship | Rose at the *salo-salo*, everyone fed | [[ex-02 Pronouns]] |
+| [[Bohol]] | Fellowship | Rose greeting elders with *po* | [[ex-09 Particles]] |
+| [[Cabagan]] | (yours) | Rose planting roses | [[ex-05 Aspect and time]] |
+| [[Palawan]] | (yours) | Rose finding what was lost | [[ex-06 Object focus]] |
+| [[Siargao]] | (yours) | Rose arriving at a place | [[ex-07 Locative focus]] |
+| [[Tacloban]] | Return | the *yakap* when Rose comes home | [[ex-08 Focus switch]] |
+
+## Chains back to Rose
+
+[[Pasig to Bulacan]] · [[Bulacan to Marilao]] · [[Tacloban to Pasig]] · [[Caloocan to Pasig]] · [[Pasig to Zambales]] · [[Baguio to Pinellas Park]] · [[Boracay to Bohol]]
+
+## Peace, not war
+
+Rose’s home is where *walang digmaan* (there is no war). The war words in this vault ([[digmaan]]) are only there so that [[kapayapaan]] has something to stand against.
+
+## Relations
+
+- markers:: [[si-ni-kay]]
+- theme:: [[kapayapaan]], [[tahanan]]
+- practice:: [[Rose Practice Sentences]], [[Exercise Map]]
+- people:: [[Belle]], [[TALA]], [[DAKILA]], [[ILOG]], [[LAKAN]], [[KOVA]], [[BALIK]]
+- side-wing:: [[war - digmaan]], [[war - away]], [[war - kaaway]], [[war - manalo nang walang laban]], [[chinita - tsaa]], [[chinita - tahanan]], [[chinita - kapayapaan]], [[chinita - malasakit]]
+- love-lines:: [[Love language]], [[kita]]
+- seals:: [[Pasig]] (home station, seven seals), [[Bulacan]] (hearth, seven seals)
+- study-guide:: [[S01 Rose and the markers]]

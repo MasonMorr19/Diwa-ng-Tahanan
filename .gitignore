@@ -1,3 +1,10 @@
-data/
+# built or personal files that never need to be in the repo
+app/data/
 progress.json
 __pycache__/
+*.zip
+*.tgz
+_zips/
+_inbox/
+TAHANAN Vault/.obsidian/workspace*.json
+TAHANAN Vault/.trash/

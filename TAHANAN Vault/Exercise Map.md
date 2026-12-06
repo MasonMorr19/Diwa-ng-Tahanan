@@ -1,0 +1,52 @@
+---
+type: "index"
+cat: "rule"
+tags:
+  - g/rule
+cssclasses:
+  - g-rule
+verified: "no"
+---
+
+# Exercise Map
+
+Twenty-two exercise notes, one per group of rules, each tied to a locus and to [[Rose]]. Every note has a short recap, four drills, and a folded **Answer key** (click it to open). Back to [[00 Start Here]].
+
+| # | Exercise | Rules | Locus | Learning Path step |
+|---|---|---|---|---|
+| 01 | [[ex-01 Markers and Rose]] | [[ang]] · [[ng]] · [[sa]] · [[si-ni-kay]] | [[Pinellas Park]] | 2 |
+| 02 | [[ex-02 Pronouns]] | [[ang-pronouns]] · [[ng-pronouns]] · [[sa-pronouns]] | [[Boracay]] | 2 |
+| 03 | [[ex-03 Word order]] | [[word-order]] | [[Pasig]] | 3 |
+| 04 | [[ex-04 Actor focus]] | [[actor-focus]] · [[um-pattern]] · [[mag-pattern]] · [[ma-pattern]] | [[Bulacan]] | 3–4 |
+| 05 | [[ex-05 Aspect and time]] | [[aspect]] · [[reduplication]] | [[Cabagan]] | 4 |
+| 06 | [[ex-06 Object focus]] | [[object-focus]] · [[in-pattern]] | [[Palawan]] | 7 |
+| 07 | [[ex-07 Locative focus]] | [[locative-focus]] · [[an-pattern]] | [[Siargao]] | 8 |
+| 08 | [[ex-08 Focus switch]] | [[focus]] | [[Tacloban]] | 7–8 |
+| 09 | [[ex-09 Particles]] | [[particle-placement]] · [[po-opo]] | [[Bohol]] | 6 |
+| 10 | [[ex-10 Linkers and connectors]] | [[linker]] · [[kasi]] · [[pero]] · [[kaya]] | [[Baguio]] | 10 |
+| 11 | [[ex-11 May wala nasa mga]] | [[may-wala]] · [[nasa]] · [[mga]] | [[Pinellas Park]] | 8 |
+| 12 | [[ex-12 Question words]] | [[question-words]] | [[Zambales]] | 10 |
+| 13 | [[ex-13 Agreement bridge]] | English subject–verb agreement ↔ [[mga]] | [[Pinellas Park]] | any |
+| 14 | [[ex-14 Isang payapang araw ni Rose]] | everything | [[Pasig]] → [[Baguio]] | 10 |
+| 15 | [[ex-15 Rose and Belle stories]] | [[aspect]] · [[object-focus]] · [[locative-focus]] | [[Pasig]] | 7–8 |
+| 16 | [[ex-16 Kapampangan bridge]] | [[actor-focus]] · [[object-focus]] · [[aspect]] | [[Bulacan]] | any |
+| 17 | [[ex-17 Casual or polite]] | [[po-opo]] · [[particle-placement]] · [[question-words]] | [[Bulacan]] | 6 |
+| 18 | [[ex-18 NG or NANG]] | [[ng]] · [[nang]] | [[Bulacan]] | 10 |
+| 19 | [[ex-19 DIN or RIN]] | [[din]] · [[nandito]] | [[Pasig]] | 6 |
+| 20 | [[ex-20 Feelings and flavours]] | [[feeling-words]] · [[ma-pattern]] · [[stress-and-glottal-stop]] | [[Bulacan]] | 4 |
+| 21 | [[ex-21 Time days and numbers]] | [[aspect]] · [[completed]] · [[contemplated]] | [[Pasig]] | 4 |
+| 22 | [[ex-22 Love lines and compounds]] | [[kita]] · [[gusto-ayaw]] · [[compound-words]] | [[Pasig]] | any |
+
+## Also new
+
+- [[Rose]]: the hub note. Every locus has one Rose image.
+- [[si-ni-kay]]: name markers (the cheatsheet doesn’t cover these, but every Rose sentence needs them).
+- [[Rose Practice Sentences]]: 70 sentences in tables, ready for the app.
+- [[kapayapaan]] · [[digmaan]] · [[Chinese loanwords]]: the peace, war and Chinita threads.
+
+## How to practice
+
+1. Do the exercise that matches your current Learning Path step.
+2. Write answers on paper or below the drill, then open the Answer key.
+3. Any sentence you get wrong: copy it into `sentences/` with the Sentence template.
+4. When a teacher confirms a note, change `verified` to `yes`.

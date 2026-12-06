@@ -1,0 +1,176 @@
+{
+ "nodes": [
+  {
+   "id": "n0",
+   "type": "file",
+   "file": "loci/Bulacan.md",
+   "x": -150,
+   "y": -90,
+   "width": 300,
+   "height": 180,
+   "color": "6"
+  },
+  {
+   "id": "n1",
+   "type": "file",
+   "file": "grammar/nandito.md",
+   "x": -150,
+   "y": -610,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n2",
+   "type": "file",
+   "file": "words/luto.md",
+   "x": 155,
+   "y": -510,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n3",
+   "type": "file",
+   "file": "words/isip.md",
+   "x": 344,
+   "y": -250,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n4",
+   "type": "file",
+   "file": "words/masarap.md",
+   "x": 344,
+   "y": 70,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n5",
+   "type": "file",
+   "file": "grammar/nang.md",
+   "x": 155,
+   "y": 330,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n6",
+   "type": "file",
+   "file": "words/ano.md",
+   "x": -150,
+   "y": 430,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n7",
+   "type": "file",
+   "file": "words/kain.md",
+   "x": -455,
+   "y": 330,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n8",
+   "type": "file",
+   "file": "people/Rose.md",
+   "x": -644,
+   "y": 70,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n9",
+   "type": "file",
+   "file": "phrases/Flavours.md",
+   "x": -644,
+   "y": -250,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n10",
+   "type": "file",
+   "file": "exercises/ex-18 NG or NANG.md",
+   "x": -455,
+   "y": -510,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "title",
+   "type": "text",
+   "text": "## S02 The hearth walk\nWalk the seven Bulacan seals until each stair calls up its word, its picture and its sentence.\n\nGuide: [[S02 The hearth walk]]",
+   "x": -300,
+   "y": -850,
+   "width": 600,
+   "height": 160,
+   "color": "4"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e0",
+   "fromNode": "n0",
+   "toNode": "n1",
+   "label": "I · To Be"
+  },
+  {
+   "id": "e1",
+   "fromNode": "n0",
+   "toNode": "n2",
+   "label": "II · To Live"
+  },
+  {
+   "id": "e2",
+   "fromNode": "n0",
+   "toNode": "n3",
+   "label": "III · To Think"
+  },
+  {
+   "id": "e3",
+   "fromNode": "n0",
+   "toNode": "n4",
+   "label": "IV · To Imagine"
+  },
+  {
+   "id": "e4",
+   "fromNode": "n0",
+   "toNode": "n5",
+   "label": "V · To Reason"
+  },
+  {
+   "id": "e5",
+   "fromNode": "n0",
+   "toNode": "n6",
+   "label": "VI · To Understand"
+  },
+  {
+   "id": "e6",
+   "fromNode": "n0",
+   "toNode": "n7",
+   "label": "VII · To Intend"
+  },
+  {
+   "id": "e7",
+   "fromNode": "n0",
+   "toNode": "n8",
+   "label": "hearth of"
+  },
+  {
+   "id": "e8",
+   "fromNode": "n4",
+   "toNode": "n9",
+   "label": "family"
+  },
+  {
+   "id": "e9",
+   "fromNode": "n5",
+   "toNode": "n10",
+   "label": "drill"
+  }
+ ]
+}

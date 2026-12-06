@@ -1,0 +1,34 @@
+---
+type: "map"
+cat: "rule"
+tags:
+  - g/rule
+  - connections
+cssclasses:
+  - g-rule
+verified: "no"
+---
+
+# Connections
+
+> [!rule] ⬜ Start here for links
+> Seven maps that cut across the folders. Each one is a different way two notes can belong together. Every member note links back, so you can start from either end.
+
+| Map | The link it makes | Try it |
+|---|---|---|
+| [[Opposites]] | two words pulled apart | cover one side |
+| [[Root families]] | one root, many words | say every family member |
+| [[Sound twins]] | one beat, stress or letter apart | clap the beats |
+| [[Peg words]] | a word is a number | build a seal for an empty station |
+| [[Cousin words]] | Kapampangan ↔ Tagalog | listen for o ↔ u |
+| [[Landscape words]] | words ↔ palace places | walk a locus as a word list |
+| [[Peace thread]] | conflict word → peace word | end every story on peace |
+
+Study with them: [[Study Guides]]. Older maps: [[Grammar Map]] · [[Word Index]] · [[Locus Map]] · [[Phrase Bank]] · [[Exercise Map]].
+
+## Relations
+
+- hub:: [[00 Start Here]]
+- study:: [[Study Guides]]
+- person:: [[Rose]]
+- study-guide:: [[S09 Connection games]]

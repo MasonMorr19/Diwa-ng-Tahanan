@@ -1,0 +1,93 @@
+{
+  "collapse-filter": true,
+  "search": "",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "tag:#g/marker",
+      "color": {
+        "a": 1,
+        "rgb": 15123316
+      }
+    },
+    {
+      "query": "tag:#g/pronoun",
+      "color": {
+        "a": 1,
+        "rgb": 8368266
+      }
+    },
+    {
+      "query": "tag:#g/verb",
+      "color": {
+        "a": 1,
+        "rgb": 7316440
+      }
+    },
+    {
+      "query": "tag:#g/affix",
+      "color": {
+        "a": 1,
+        "rgb": 10980304
+      }
+    },
+    {
+      "query": "tag:#g/particle",
+      "color": {
+        "a": 1,
+        "rgb": 14251882
+      }
+    },
+    {
+      "query": "tag:#g/linker",
+      "color": {
+        "a": 1,
+        "rgb": 14718810
+      }
+    },
+    {
+      "query": "tag:#g/noun",
+      "color": {
+        "a": 1,
+        "rgb": 11569512
+      }
+    },
+    {
+      "query": "tag:#g/descriptor",
+      "color": {
+        "a": 1,
+        "rgb": 10134450
+      }
+    },
+    {
+      "query": "tag:#g/rule",
+      "color": {
+        "a": 1,
+        "rgb": 14209728
+      }
+    },
+    {
+      "query": "tag:#g/sentence",
+      "color": {
+        "a": 1,
+        "rgb": 14209728
+      }
+    }
+  ],
+  "collapse-display": true,
+  "showArrow": false,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": true,
+  "centerStrength": 0.5,
+  "repelStrength": 10,
+  "linkStrength": 1,
+  "linkDistance": 250,
+  "scale": 0.2755051977991335,
+  "close": true
+}

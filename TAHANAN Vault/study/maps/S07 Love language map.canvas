@@ -1,0 +1,176 @@
+{
+ "nodes": [
+  {
+   "id": "n0",
+   "type": "file",
+   "file": "phrases/Love language.md",
+   "x": -150,
+   "y": -90,
+   "width": 300,
+   "height": 180,
+   "color": "6"
+  },
+  {
+   "id": "n1",
+   "type": "file",
+   "file": "grammar/kita.md",
+   "x": -150,
+   "y": -610,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n2",
+   "type": "file",
+   "file": "grammar/ng-pronouns.md",
+   "x": 155,
+   "y": -510,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n3",
+   "type": "file",
+   "file": "words/mahal.md",
+   "x": 344,
+   "y": -250,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n4",
+   "type": "file",
+   "file": "words/gusto.md",
+   "x": 344,
+   "y": 70,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n5",
+   "type": "file",
+   "file": "words/isip.md",
+   "x": 155,
+   "y": 330,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n6",
+   "type": "file",
+   "file": "words/ingat.md",
+   "x": -150,
+   "y": 430,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n7",
+   "type": "file",
+   "file": "grammar/nandito.md",
+   "x": -455,
+   "y": 330,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n8",
+   "type": "file",
+   "file": "loci/Pasig.md",
+   "x": -644,
+   "y": 70,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n9",
+   "type": "file",
+   "file": "people/Rose.md",
+   "x": -644,
+   "y": -250,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n10",
+   "type": "file",
+   "file": "exercises/ex-22 Love lines and compounds.md",
+   "x": -455,
+   "y": -510,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "title",
+   "type": "text",
+   "text": "## S07 Love language\nLearn the lines that show love in Tagalog, and the one pronoun (*kita*) behind most of them.\n\nGuide: [[S07 Love language]]",
+   "x": -300,
+   "y": -850,
+   "width": 600,
+   "height": 160,
+   "color": "4"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e0",
+   "fromNode": "n0",
+   "toNode": "n1",
+   "label": "I → you"
+  },
+  {
+   "id": "e1",
+   "fromNode": "n1",
+   "toNode": "n2",
+   "label": "fuses"
+  },
+  {
+   "id": "e2",
+   "fromNode": "n1",
+   "toNode": "n3",
+   "label": "Mahal kita"
+  },
+  {
+   "id": "e3",
+   "fromNode": "n1",
+   "toNode": "n4",
+   "label": "Gusto kita"
+  },
+  {
+   "id": "e4",
+   "fromNode": "n1",
+   "toNode": "n5",
+   "label": "Iniisip kita"
+  },
+  {
+   "id": "e5",
+   "fromNode": "n0",
+   "toNode": "n6",
+   "label": "Ingat ka palagi"
+  },
+  {
+   "id": "e6",
+   "fromNode": "n0",
+   "toNode": "n7",
+   "label": "Nandito lang ako"
+  },
+  {
+   "id": "e7",
+   "fromNode": "n0",
+   "toNode": "n8",
+   "label": "locus"
+  },
+  {
+   "id": "e8",
+   "fromNode": "n0",
+   "toNode": "n9",
+   "label": "for"
+  },
+  {
+   "id": "e9",
+   "fromNode": "n1",
+   "toNode": "n10",
+   "label": "drill"
+  }
+ ]
+}

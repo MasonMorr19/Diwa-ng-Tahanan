@@ -1,0 +1,30 @@
+---
+type: "word"
+cat: "noun"
+tl: "rosas"
+en: "rose (the flower)"
+tags:
+  - g/noun
+cssclasses:
+  - g-noun
+verified: "no"
+---
+
+# rosas
+
+> [!noun] 🟫 Noun · rose (the flower)
+> *rosas* — rose (the flower).
+
+## Rose sentence
+
+- *Bumili si Rose ng tatlong pulang rosas.*
+
+## Relations
+
+- see-also:: [[Rose]], [[Cabagan]]
+
+## My palace
+
+placed-at::
+sounds-like::
+imago::

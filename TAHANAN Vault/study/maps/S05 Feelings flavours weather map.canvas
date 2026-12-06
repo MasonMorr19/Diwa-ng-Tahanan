@@ -1,0 +1,161 @@
+{
+ "nodes": [
+  {
+   "id": "n0",
+   "type": "file",
+   "file": "grammar/ma-pattern.md",
+   "x": -150,
+   "y": -90,
+   "width": 300,
+   "height": 180,
+   "color": "6"
+  },
+  {
+   "id": "n1",
+   "type": "file",
+   "file": "phrases/Flavours.md",
+   "x": -150,
+   "y": -610,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n2",
+   "type": "file",
+   "file": "phrases/Weather.md",
+   "x": 184,
+   "y": -488,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n3",
+   "type": "file",
+   "file": "phrases/Long high tall.md",
+   "x": 362,
+   "y": -180,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n4",
+   "type": "file",
+   "file": "grammar/feeling-words.md",
+   "x": 300,
+   "y": 169,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n5",
+   "type": "file",
+   "file": "phrases/Feelings.md",
+   "x": 27,
+   "y": 398,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n6",
+   "type": "file",
+   "file": "loci/Caloocan.md",
+   "x": -327,
+   "y": 398,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n7",
+   "type": "file",
+   "file": "loci/Bulacan.md",
+   "x": -600,
+   "y": 170,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n8",
+   "type": "file",
+   "file": "loci/Baguio.md",
+   "x": -662,
+   "y": -180,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n9",
+   "type": "file",
+   "file": "exercises/ex-20 Feelings and flavours.md",
+   "x": -484,
+   "y": -488,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "title",
+   "type": "text",
+   "text": "## S05 Feelings flavours weather\nSee how *ma-*, *na-* and *nag-* build whole families of feelings, flavours and weather.\n\nGuide: [[S05 Feelings flavours weather]]",
+   "x": -300,
+   "y": -850,
+   "width": 600,
+   "height": 160,
+   "color": "4"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e0",
+   "fromNode": "n0",
+   "toNode": "n1",
+   "label": "maalat…"
+  },
+  {
+   "id": "e1",
+   "fromNode": "n0",
+   "toNode": "n2",
+   "label": "maulan…"
+  },
+  {
+   "id": "e2",
+   "fromNode": "n0",
+   "toNode": "n3",
+   "label": "mahaba…"
+  },
+  {
+   "id": "e3",
+   "fromNode": "n4",
+   "toNode": "n5",
+   "label": "na-, nag-"
+  },
+  {
+   "id": "e4",
+   "fromNode": "n4",
+   "toNode": "n0",
+   "label": "ma- feelings"
+  },
+  {
+   "id": "e5",
+   "fromNode": "n5",
+   "toNode": "n6",
+   "label": "inner light"
+  },
+  {
+   "id": "e6",
+   "fromNode": "n1",
+   "toNode": "n7",
+   "label": "hearth"
+  },
+  {
+   "id": "e7",
+   "fromNode": "n2",
+   "toNode": "n8",
+   "label": "fog"
+  },
+  {
+   "id": "e8",
+   "fromNode": "n4",
+   "toNode": "n9",
+   "label": "drill"
+  }
+ ]
+}
