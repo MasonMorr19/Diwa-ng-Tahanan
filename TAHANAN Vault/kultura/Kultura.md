@@ -1,0 +1,53 @@
+---
+type: "hub"
+cat: "noun"
+tags:
+  - culture
+cssclasses:
+  - g-noun
+verified: "no"
+---
+
+# Kultura
+
+> [!noun] 🟫 Culture wing
+> Notes in my own words from the anthropology papers you added: how Filipinos relate to each other, settle quarrels, grow rice, count time and tell stories. Each note has Tagalog words, a sentence, a question and links to grammar, loci and diplomacy.
+
+## Relating to others
+
+| Note | Big idea | Grammar it teaches |
+|---|---|---|
+| [[Kapwa - shared self]] | the self you share with others | [[ang-pronouns]] (tayo vs kami) |
+| [[Pakikipagkapwa ladder]] | eight rungs from civility to oneness | [[maki-pakiki]] |
+| [[Loob - the inner self]] | gratitude, courage and hurt live inside | [[linker]], [[ng]] |
+
+## Making and keeping peace
+
+| Note | Big idea | Locus |
+|---|---|---|
+| [[Dap-ay]] | elders talk at the stone platform; a wrong is a debt | [[Baguio]] |
+| [[Bodong]] | the Kalinga peace pact | [[Baguio]] |
+| [[Sandugo]] | the blood compact: strangers become kin | [[Bohol]] |
+| [[Old barangay]] | datu, maharlika, timawa, alipin | · |
+
+## Land, time and story
+
+| Note | Big idea | Locus |
+|---|---|---|
+| [[Cordillera calendars]] | twelve seasons named for birds and events | [[Baguio]] |
+| [[Palay at bigas]] | three words for rice, two ways to grow it | [[Cabagan]] |
+| [[Hudhud]] | the Ifugao chanted story | [[Baguio]] |
+| [[Bahay at silong]] | houses on posts and the space beneath | [[Bulacan]] |
+
+## Where it leads
+
+Culture is how people do diplomacy without calling it that. Next: [[Diplomasya]] and the full map [[Diplomacy web]]. Sources: [[Culture sources]].
+
+## Relations
+
+- hub:: [[00 Start Here]], [[Connections]]
+- diplomacy:: [[Diplomasya]], [[Diplomacy web]]
+- grammar:: [[maki-pakiki]], [[makipag-]], [[ka-an-nouns]], [[pagkaka-nouns]]
+- practice:: [[ex-32 Kapwa and loob]], [[ex-33 Talking between nations]]
+- peace-thread:: [[Peace thread]]
+- person:: [[Rose]]
