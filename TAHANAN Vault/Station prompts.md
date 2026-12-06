@@ -11,6 +11,9 @@ verified: "no"
 
 # Station prompts
 
+> [!success] All 91 stations have seals (2026-12-06)
+> Pinellas Park holds your own memories; every other locus has proposed seals. The rows below are the original prompts, kept as a record. Change any seal by editing its locus note.
+
 > [!rule] ⬜ The 77 empty stations, and what to picture at each
 > 14 of the 91 stations already have seals ([[Bulacan]] 8–14 and [[Pasig]] 29–35). Here are the other 77, in walking order. Each row gives the station number, its stair, the **peg** (the Tagalog Major System picture for that number, see [[Peg words]]), a **scene** to look for in photos or memory, and a **word** that could live there. All of it is a suggestion: replace anything with an image that feels truer. ⚠️ marks words I am less sure of; nothing here is teacher-checked yet.
 
@@ -108,7 +111,7 @@ Rose image: Rose at the salo-salo, everyone fed. Look up White Beach at sunset a
 
 ## 57–63 · [[Bohol]] · Fellowship (respect)
 
-Rose image: Rose greeting elders with po. Look up the Chocolate Hills, the tarsiers and the Loboc River.
+Rose image: Rose greeting elders with po. Look up the Chocolate Hills, the tarsiers and the Loboc River. 💡 **Seals proposed 2026-12-06**: see [[Bohol]] and [[Chocolate Hills]].
 
 | # | Stair | Peg picture | Scene to picture | Word that could live here |
 |---|---|---|---|---|
@@ -122,7 +125,7 @@ Rose image: Rose greeting elders with po. Look up the Chocolate Hills, the tarsi
 
 ## 64–70 · [[Cabagan]] · Garden (my suggestion; yours to change)
 
-Rose image: Rose planting roses. Cabagan is farm country in Isabela, by the Cagayan River. Think of fields and gardens.
+Rose image: Rose planting roses. Cabagan is farm country in Isabela, by the Cagayan River. Think of fields and gardens. 💡 **Seals proposed 2026-12-06**: see [[Cabagan]] and [[Cagayan River]].
 
 | # | Stair | Peg picture | Scene to picture | Word that could live here |
 |---|---|---|---|---|
@@ -136,7 +139,7 @@ Rose image: Rose planting roses. Cabagan is farm country in Isabela, by the Caga
 
 ## 71–77 · [[Palawan]] · Found again (my suggestion; yours to change)
 
-Rose image: Rose finding what was lost. Look up El Nido lagoons and the Puerto Princesa underground river.
+Rose image: Rose finding what was lost. Look up El Nido lagoons and the Puerto Princesa underground river. 💡 **Seals proposed 2026-12-06**: see [[Palawan]] and [[Puerto Princesa Underground River]].
 
 | # | Stair | Peg picture | Scene to picture | Word that could live here |
 |---|---|---|---|---|
@@ -150,7 +153,7 @@ Rose image: Rose finding what was lost. Look up El Nido lagoons and the Puerto P
 
 ## 78–84 · [[Siargao]] · Arrival (my suggestion; yours to change)
 
-Rose image: Rose arriving at a place. Look up the Cloud 9 boardwalk, the palm road and island hopping boats.
+Rose image: Rose arriving at a place. Look up the Cloud 9 boardwalk, the palm road and island hopping boats. 💡 **Seals proposed 2026-12-06**: see [[Siargao]] and [[Cloud 9]].
 
 | # | Stair | Peg picture | Scene to picture | Word that could live here |
 |---|---|---|---|---|
@@ -164,7 +167,7 @@ Rose image: Rose arriving at a place. Look up the Cloud 9 boardwalk, the palm ro
 
 ## 85–91 · [[Tacloban]] · Return
 
-Rose image: the yakap when Rose comes home. Look up the San Juanico Bridge and the Tacloban waterfront.
+Rose image: the yakap when Rose comes home. Look up the San Juanico Bridge and the Tacloban waterfront. 💡 **Seals proposed 2026-12-06**: see [[Tacloban]] and [[San Juanico Bridge]].
 
 | # | Stair | Peg picture | Scene to picture | Word that could live here |
 |---|---|---|---|---|
@@ -180,5 +183,5 @@ Rose image: the yakap when Rose comes home. Look up the San Juanico Bridge and t
 
 - hub:: [[Rose]]
 - pegs:: [[Peg words]], [[Major System]]
-- filled:: [[Pinellas Park]], [[Bulacan]], [[Marilao]], [[Caloocan]], [[Pasig]], [[Baguio]], [[Zambales]], [[Boracay]]
+- filled:: [[Pinellas Park]], [[Bulacan]], [[Marilao]], [[Caloocan]], [[Pasig]], [[Baguio]], [[Zambales]], [[Boracay]], [[Bohol]], [[Cabagan]], [[Palawan]], [[Siargao]], [[Tacloban]]
 - loci:: [[Pinellas Park]], [[Marilao]], [[Caloocan]], [[Baguio]], [[Zambales]], [[Boracay]], [[Bohol]], [[Cabagan]], [[Palawan]], [[Siargao]], [[Tacloban]]

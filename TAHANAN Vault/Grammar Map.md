@@ -44,6 +44,10 @@ Every grammar note, grouped by color. Open the graph view to see how they connec
 - [[counting]]
 - [[intensive-doubling]]
 - [[plural-questions]]
+- [[position-words]]
+- [[possession]]
+- [[commands]]
+- [[verb-chains]]
 
 ## 🟨 Marker
 
@@ -64,6 +68,11 @@ Every grammar note, grouped by color. Open the graph view to see how they connec
 - [[question-words]]
 - [[kita]]
 - [[kami-ni]]
+- [[respect-pronouns]]
+- [[demonstratives]]
+- [[alin-ano]]
+- [[nasaan-saan]]
+- [[gaano-ka]]
 
 ## 🟪 Affix / pattern
 
@@ -80,6 +89,12 @@ Every grammar note, grouped by color. Open the graph view to see how they connec
 - [[magka-pairs]]
 - [[mag-an-reciprocal]]
 - [[ability-verbs]]
+- [[occupation-words]]
+- [[ma-involuntary]]
+- [[pag-upon]]
+- [[an-place-nouns]]
+- [[mang-verbs]]
+- [[pag-nouns]]
 
 ## 🟥 Particle
 
@@ -102,4 +117,4 @@ Every grammar note, grouped by color. Open the graph view to see how they connec
 - [[time-markers]]
 - [[if-sentences]]
 - [[sequence-words]]
-
+- [[hanggang]]
