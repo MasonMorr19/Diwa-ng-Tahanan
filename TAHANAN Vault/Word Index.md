@@ -28,7 +28,7 @@ verified: "no"
 
 ## 🟩 Pronoun / question word
 
-[[alin]] · [[ano]] · [[bakit]] · [[ilan]] · [[kailan]] · [[nasaan]] · [[paano]] · [[saan]] · [[sino]] 
+[[alin]] · [[ano]] · [[bakit]] · [[gaano]] · [[ilan]] · [[kailan]] · [[nasaan]] · [[paano]] · [[saan]] · [[sino]] 
 
 ## 🌾 Kapampangan (Rehiyon wing)
 
