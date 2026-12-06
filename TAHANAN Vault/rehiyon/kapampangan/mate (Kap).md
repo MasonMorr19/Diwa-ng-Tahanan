@@ -54,6 +54,7 @@ Accents in the forms come from the post; a final glottal mark (â î û) may hav
 ## Relations
 
 - wing:: [[Kapampangan]]
+- tl-note:: [[yumao]] · map [[Cousin words]]
 - season:: [[Limbúlan]]
 
 ## My palace
