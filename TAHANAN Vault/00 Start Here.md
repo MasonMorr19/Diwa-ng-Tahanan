@@ -49,6 +49,8 @@ Open [[02 Learning Path]] and do the first unticked step. That is all.
 
 **Culture and diplomacy:** [[Kultura]] (kapwa, loob, peace pacts, rice, calendars) · [[Diplomasya]] · map [[Diplomacy web]] · [[ex-32 Kapwa and loob]] · [[ex-33 Talking between nations]]
 
+**Stories:** [[Kuwentuhan]] (companion notes for 40 stories from Joi Barrios, beginning to advanced, in `kuwento/`)
+
 **Loanwords:** [[Spanish loanwords]] · [[Chinese loanwords]]
 
 **Rehiyon wing:** [[Kapampangan]] · [[Limbúlan]] · [[Rice in 12 languages]] · [[ex-16 Kapampangan bridge]]

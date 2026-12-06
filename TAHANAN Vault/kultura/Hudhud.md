@@ -36,6 +36,7 @@ The Ifugao hudhud chants are on UNESCO's list of the Intangible Cultural Heritag
 
 - words:: [[awit]], [[palay]], [[ani]], [[hagdan]]
 - culture:: [[Palay at bigas]], [[Cordillera calendars]], [[Dap-ay]]
+- stories:: [[Kuwentuhan]]
 - locus:: [[Baguio]]
 - hub:: [[Kultura]]
 - sources:: [[Culture sources]]
