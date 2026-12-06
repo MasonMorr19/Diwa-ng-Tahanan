@@ -94,7 +94,7 @@ Rose image: Rose asking questions at the water's edge. Look up Anawangin and Nag
 
 ## 50–56 · [[Boracay]] · Fellowship
 
-Rose image: Rose at the salo-salo, everyone fed. Look up White Beach at sunset and the sailboats (paraw).
+Rose image: Rose at the salo-salo, everyone fed. Look up White Beach at sunset and the sailboats (paraw). 💡 **Seals proposed 2026-12-06**: see [[Boracay]] and [[White Beach]].
 
 | # | Stair | Peg picture | Scene to picture | Word that could live here |
 |---|---|---|---|---|
@@ -180,5 +180,5 @@ Rose image: the yakap when Rose comes home. Look up the San Juanico Bridge and t
 
 - hub:: [[Rose]]
 - pegs:: [[Peg words]], [[Major System]]
-- filled:: [[Pinellas Park]], [[Bulacan]], [[Marilao]], [[Caloocan]], [[Pasig]], [[Baguio]], [[Zambales]]
+- filled:: [[Pinellas Park]], [[Bulacan]], [[Marilao]], [[Caloocan]], [[Pasig]], [[Baguio]], [[Zambales]], [[Boracay]]
 - loci:: [[Pinellas Park]], [[Marilao]], [[Caloocan]], [[Baguio]], [[Zambales]], [[Boracay]], [[Bohol]], [[Cabagan]], [[Palawan]], [[Siargao]], [[Tacloban]]
