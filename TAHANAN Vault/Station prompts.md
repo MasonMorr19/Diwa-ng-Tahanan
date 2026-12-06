@@ -122,7 +122,7 @@ Rose image: Rose greeting elders with po. Look up the Chocolate Hills, the tarsi
 
 ## 64–70 · [[Cabagan]] · Garden (my suggestion; yours to change)
 
-Rose image: Rose planting roses. Cabagan is farm country in Isabela, by the Cagayan River. Think of fields and gardens.
+Rose image: Rose planting roses. Cabagan is farm country in Isabela, by the Cagayan River. Think of fields and gardens. 💡 **Seals proposed 2026-12-06**: see [[Cabagan]] and [[Cagayan River]].
 
 | # | Stair | Peg picture | Scene to picture | Word that could live here |
 |---|---|---|---|---|
@@ -180,5 +180,5 @@ Rose image: the yakap when Rose comes home. Look up the San Juanico Bridge and t
 
 - hub:: [[Rose]]
 - pegs:: [[Peg words]], [[Major System]]
-- filled:: [[Pinellas Park]], [[Bulacan]], [[Marilao]], [[Caloocan]], [[Pasig]], [[Baguio]], [[Zambales]], [[Boracay]], [[Bohol]]
+- filled:: [[Pinellas Park]], [[Bulacan]], [[Marilao]], [[Caloocan]], [[Pasig]], [[Baguio]], [[Zambales]], [[Boracay]], [[Bohol]], [[Cabagan]]
 - loci:: [[Pinellas Park]], [[Marilao]], [[Caloocan]], [[Baguio]], [[Zambales]], [[Boracay]], [[Bohol]], [[Cabagan]], [[Palawan]], [[Siargao]], [[Tacloban]]
