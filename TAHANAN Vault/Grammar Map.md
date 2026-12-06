@@ -69,6 +69,7 @@ Every grammar note, grouped by color. Open the graph view to see how they connec
 - [[respect-pronouns]]
 - [[demonstratives]]
 - [[alin-ano]]
+- [[nasaan-saan]]
 
 ## 🟪 Affix / pattern
 
@@ -112,4 +113,4 @@ Every grammar note, grouped by color. Open the graph view to see how they connec
 - [[time-markers]]
 - [[if-sentences]]
 - [[sequence-words]]
-
+- [[hanggang]]
