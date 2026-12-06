@@ -45,6 +45,8 @@ Twenty-two exercise notes, one per group of rules, each tied to a locus and to [
 | 29 | [[ex-29 Lost and found]] | [[nasaan-saan]] · [[hanggang]] · [[position-words]] · [[ma-involuntary]] · [[in-pattern]] | [[Palawan]] | any |
 | 30 | [[ex-30 Arriving in Siargao]] | [[commands]] · [[verb-chains]] · [[opinion-words]] · [[sequence-words]] · [[counting]] | [[Siargao]] | any |
 | 31 | [[ex-31 Coming home]] | [[gaano-ka]] · [[pag-nouns]] · [[intensive-doubling]] · [[verb-chains]] · [[connectors]] · [[nandito]] | [[Tacloban]] | any |
+| 32 | [[ex-32 Kapwa and loob]] | [[maki-pakiki]] · [[ang-pronouns]] · [[kami-ni]] · [[linker]] · [[may-wala]] | [[Bulacan]] | any |
+| 33 | [[ex-33 Talking between nations]] | [[makipag-]] · [[ka-an-nouns]] · [[pagkaka-nouns]] · [[magka-pairs]] · [[mag-an-reciprocal]] | [[Pasig]] | any |
 
 ## Also new
 
