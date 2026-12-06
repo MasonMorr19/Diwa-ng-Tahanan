@@ -454,6 +454,55 @@ R.baybayin = {
   },
 };
 
+/* ---------------- Hanap: one search box across the whole vault ---------------- */
+const fold = (t) => String(t || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+let SEARCH = null;
+function searchIndex(D) {
+  if (SEARCH) return SEARCH;
+  const out = [];
+  const add = (kind, title, sub, go, extra) => { if (title) out.push({ kind, title: String(title), sub: String(sub || ''), go, hay: fold(title + ' ' + (sub || '') + ' ' + (extra || '')) }); };
+  (D.words || []).forEach((w) => add('Salita · word', w.tl, w.en, { note: w.name }, [w.major_tl, Object.values(w.forms || {}).flat().join(' ')].join(' ')));
+  (D.grammar || []).forEach((g) => add('Balarila · grammar', g.name, g.summary || g.cat, { note: g.name }));
+  (D.sentences || []).forEach((x) => add('Pangungusap · sentence', x.tl, x.en, x.note ? { note: x.note } : { say: x.tl }, (x.rules || []).join(' ') + ' ' + (x.locus || '')));
+  (D.phrases || []).forEach((ps) => ps.phrases.forEach((ph) => add('Parirala · phrase', ph.tl, ph.en + ' · ' + ps.name, { hash: '#/phrases/' + encodeURIComponent(ps.name) }, ph.beats)));
+  (D.regional || []).forEach((r) => add('Rehiyon · ' + r.lang, r.word, r.en + (r.tl ? ' · ' + r.tl : ''), { hash: '#/rehiyon/' + encodeURIComponent(r.name) }, r.name));
+  (D.study || []).forEach((g) => add('Aral · study guide', g.name, g.goal, { hash: '#/study/' + encodeURIComponent(g.name) }, g.center));
+  (D.exercises || []).forEach((e) => add('Gawain · exercise', e.name, (e.rules || []).join(', '), { hash: '#/exercises/' + encodeURIComponent(e.name) }, e.locus));
+  (D.loci || []).forEach((l) => { add('Locus', l.name, l.theme, { note: l.name }, (l.seeds || []).join(' ')); (l.stations || []).forEach((st) => { if (st.item) add('Station · ' + l.name + ' ' + st.roman, st.item, st.meaning, { note: l.name }, [st.statue, st.action, st.peg, st.sentence, st.imago].join(' ')); }); });
+  (D.people || []).forEach((p) => add('Tao · person', p.name, p.codename, { note: p.name }));
+  Object.entries(D.collections || {}).forEach(([g, list]) => list.forEach((n) => add('Kultura · ' + g, n.name, n.summary, { hash: '#/kultura/' + encodeURIComponent(n.name) + '?g=' + encodeURIComponent(g) })));
+  SEARCH = out;
+  return out;
+}
+R.search = {
+  label: 'Hanap', tl: 'search', hidden: true,
+  render(ctx, arg, q) {
+    const { D, esc, view, spk, $ } = ctx;
+    const qq = q.get('q') || '';
+    const terms = fold(qq).split(/\s+/).filter(Boolean);
+    const idx = searchIndex(D);
+    let hits = [];
+    if (terms.length) {
+      hits = idx.map((e) => {
+        if (!terms.every((t) => e.hay.includes(t))) return null;
+        const t0 = fold(e.title), full = fold(qq).trim();
+        const score = (t0 === full ? 100 : t0.startsWith(full) ? 60 : t0.includes(full) ? 40 : 10) - Math.min(e.title.length, 40) / 10;
+        return [score, e];
+      }).filter(Boolean).sort((a, b) => b[0] - a[0]).slice(0, 120).map((x) => x[1]);
+    }
+    const groups = {}; hits.forEach((h) => { (groups[h.kind.split(' · ')[0]] = groups[h.kind.split(' · ')[0]] || []).push(h); });
+    view.innerHTML = `<p class="eyebrow">Hanap · search</p><h1>${qq ? `“${esc(qq)}”` : 'Search the whole vault'}</h1>
+      <p class="sub">${qq ? `${hits.length}${hits.length === 120 ? '+' : ''} matches across words, grammar, sentences, phrases, regional words, study guides, exercises and stations.` : 'Type Tagalog or English, with or without accents. Press / anywhere to jump here.'}</p>
+      <div class="panel" style="margin-bottom:14px"><input type="search" id="sq" value="${esc(qq)}" placeholder="kain, eat, nang, Rose, 7992…" style="width:100%;font-size:1.1rem"></div>
+      ${Object.entries(groups).map(([g, list]) => `<div class="panel" style="margin-bottom:12px"><p class="eyebrow">${esc(g)} · ${list.length}</p>${list.map((h, i) => `<div class="note-body" style="padding:6px 0;border-bottom:1px solid var(--panel-edge)"><a class="wl" data-hit="${esc(g)}:${i}"><b>${esc(h.title)}</b></a> ${/sentence|phrase|word/.test(h.kind) ? spk(h.title) : ''} <span class="muted small">${esc(h.sub)}</span>${h.kind.includes(' · ') && !/^(Salita|Balarila|Pangungusap|Parirala|Aral|Gawain)/.test(h.kind) ? ` <span class="pill">${esc(h.kind.split(' · ').slice(1).join(' · '))}</span>` : ''}</div>`).join('')}</div>`).join('') || (qq ? '<div class="panel empty">Nothing found. Try fewer letters, or the English meaning.</div>' : '')}`;
+    view.querySelectorAll('[data-hit]').forEach((a) => { a.onclick = (e) => { e.preventDefault(); e.stopPropagation(); const [g, i] = a.dataset.hit.split(/:(?=\d+$)/); const h = groups[g][+i];
+      if (h.go.note && ctx.NOTES[h.go.note]) ctx.openNote(h.go.note); else if (h.go.hash) location.hash = h.go.hash; else if (h.go.say) ctx.speak(h.go.say); else if (h.go.note) ctx.openNote(h.go.note); }; });
+    const inp = $('#sq'); let tmr;
+    inp.oninput = () => { clearTimeout(tmr); tmr = setTimeout(() => { history.replaceState(null, '', '#/search?q=' + encodeURIComponent(inp.value)); R.search.render(ctx, '', new URLSearchParams('q=' + encodeURIComponent(inp.value))); const n = $('#sq'); n.focus(); n.setSelectionRange(n.value.length, n.value.length); }, 180); };
+    inp.focus(); inp.setSelectionRange(inp.value.length, inp.value.length);
+  },
+};
+
 /* ---------------- Aral: study guides with tick-off tasks and their canvas maps ---------------- */
 const CANVAS_COLORS = { 1: '#c75a5a', 2: '#d68a3c', 3: '#c6a15b', 4: '#5c8c6a', 5: '#4f9bb0', 6: '#9a7ac8' };
 function canvasSVG(cv, esc) {

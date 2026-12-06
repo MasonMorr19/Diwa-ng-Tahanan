@@ -1,0 +1,95 @@
+"""Unit tests for the app's own rules: syllables, Major System, Baybayin and the vault build.
+
+    python -m unittest discover app/tests
+"""
+import json
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+APP = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(APP))
+import build_data  # noqa: E402
+import tahanan_codes as codes  # noqa: E402
+
+VAULT = APP.parent / "TAHANAN Vault"
+
+
+class Syllables(unittest.TestCase):
+    def test_doubled_vowels_stay_apart(self):
+        self.assertEqual(codes.syllables("ala"), ["a", "la"])
+        self.assertEqual(codes.syllables("aala"), ["a", "a", "la"])
+        self.assertEqual(codes.syllables("maalaala"), ["ma", "a", "la", "a", "la"])
+
+    def test_consonant_clusters_and_ng(self):
+        self.assertEqual(codes.syllables("bundok"), ["bun", "dok"])
+        self.assertEqual(codes.syllables("ngayon"), ["nga", "yon"])
+        self.assertEqual(codes.syllables("mangga"), ["mang", "ga"])
+        self.assertEqual(codes.syllables("trabaho"), ["tra", "ba", "ho"])
+
+    def test_hyphen_is_a_glottal_break(self):
+        self.assertEqual(codes.syllables("pag-ibig"), ["pag", "i", "big"])
+
+
+class Codes(unittest.TestCase):
+    def test_rose_is_forty_in_both_systems(self):
+        self.assertEqual(codes.major_tl("Rose"), "40")
+        self.assertEqual(codes.major_en("Rose"), "40")
+
+    def test_known_values(self):
+        self.assertEqual(codes.major_tl("kapayapaan"), "7992")
+        self.assertEqual(codes.major_tl("Pasig"), "907")
+
+    def test_baybayin(self):
+        self.assertEqual(codes.baybayin("Rose"), "ᜍᜓᜐ᜔")
+        self.assertEqual(codes.baybayin("kapayapaan"), "ᜃᜉᜌᜉᜀᜈ᜔")
+
+    def test_audio_key_is_stable(self):
+        self.assertEqual(codes.audio_key("  Kumain   na Ako. "), "kumain na ako.")
+        self.assertEqual(codes.audio_file("x"), codes.audio_file("x"))
+
+
+class Inline(unittest.TestCase):
+    def test_aliased_links_and_escaping(self):
+        h = build_data.inline_html("[[Kahit kailan|Kahit kailan, nandito lang ako.]] & *ikaw* `code`")
+        self.assertIn('data-note="Kahit kailan"', h)
+        self.assertIn(">Kahit kailan, nandito lang ako.</a>", h)
+        self.assertIn("&amp;", h)
+        self.assertIn("<em>ikaw</em>", h)
+        self.assertIn("<code>code</code>", h)
+
+
+@unittest.skipUnless(VAULT.is_dir(), "vault not present")
+class VaultBuild(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.data = build_data.build(VAULT)
+
+    def test_every_room_has_data(self):
+        d = self.data
+        for key in ("loci", "sentences", "exercises", "grammar", "words", "phrases", "study", "regional", "major"):
+            self.assertTrue(d.get(key), f"{key} is empty")
+        self.assertEqual(len(d["loci"]), 13)
+        self.assertEqual(d["rose"]["home"], "Pasig")
+
+    def test_rose_check_has_no_loose_notes(self):
+        rc = self.data["rose_check"]
+        self.assertEqual(rc["score"]["tied"], rc["score"]["total"], [e["note"] for e in rc["loose"]])
+
+    def test_stations_are_plain_text(self):
+        for L in self.data["loci"]:
+            for st in L["stations"]:
+                for k in ("item", "sentence"):
+                    self.assertNotIn("[[", st.get(k, ""), f"{L['name']} {st['roman']} {k}")
+
+    def test_written_files_load_in_the_browser_shape(self):
+        with tempfile.TemporaryDirectory() as out:
+            build_data.main(["--vault", str(VAULT), "--out", out, "--quiet"])
+            js = (Path(out) / "app_data.js").read_text(encoding="utf-8")
+            self.assertTrue(js.startswith("window.TAHANAN_DATA = "))
+            json.loads(js[len("window.TAHANAN_DATA = "):].rstrip().rstrip(";"))
+
+
+if __name__ == "__main__":
+    unittest.main()

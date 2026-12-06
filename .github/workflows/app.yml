@@ -1,0 +1,29 @@
+name: App tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  app:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Unit tests (syllables, Major System, Baybayin, vault build)
+        run: python3 -m unittest discover -v app/tests
+
+      - name: Build the app data from the vault
+        run: python3 app/build_data.py
+
+      - name: Set up the browser
+        run: |
+          npm install --no-save --no-package-lock playwright@1
+          npx playwright install --with-deps chromium
+
+      - name: Open every room offline and look for errors
+        run: node app/tests/smoke.js
