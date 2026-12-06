@@ -80,7 +80,7 @@ Rose image: warm tsaa in Rose's hands in the fog. Look up photos of Session Road
 
 ## 43–49 · [[Zambales]] · Coves
 
-Rose image: Rose asking questions at the water's edge. Look up Anawangin and Nagsasa coves: pine trees right on grey sand.
+Rose image: Rose asking questions at the water's edge. Look up Anawangin and Nagsasa coves: pine trees right on grey sand. 💡 **Seals proposed 2026-12-06**: see [[Zambales]] and [[Anawangin Cove]].
 
 | # | Stair | Peg picture | Scene to picture | Word that could live here |
 |---|---|---|---|---|
@@ -180,5 +180,5 @@ Rose image: the yakap when Rose comes home. Look up the San Juanico Bridge and t
 
 - hub:: [[Rose]]
 - pegs:: [[Peg words]], [[Major System]]
-- filled:: [[Pinellas Park]], [[Bulacan]], [[Marilao]], [[Caloocan]], [[Pasig]], [[Baguio]]
+- filled:: [[Pinellas Park]], [[Bulacan]], [[Marilao]], [[Caloocan]], [[Pasig]], [[Baguio]], [[Zambales]]
 - loci:: [[Pinellas Park]], [[Marilao]], [[Caloocan]], [[Baguio]], [[Zambales]], [[Boracay]], [[Bohol]], [[Cabagan]], [[Palawan]], [[Siargao]], [[Tacloban]]

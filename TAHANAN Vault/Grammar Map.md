@@ -37,6 +37,11 @@ Every grammar note, grouped by color. Open the graph view to see how they connec
 - [[Grammar sources]]
 - [[exclamations]]
 - [[quantity-words]]
+- [[negation]]
+- [[tara-tayo]]
+- [[opinion-words]]
+- [[plural-adjectives]]
+- [[counting]]
 
 ## 🟨 Marker
 
@@ -69,6 +74,7 @@ Every grammar note, grouped by color. Open the graph view to see how they connec
 - [[feeling-words]]
 - [[paki-requests]]
 - [[i-pattern]]
+- [[ipag-benefactive]]
 
 ## 🟥 Particle
 
@@ -89,4 +95,5 @@ Every grammar note, grouped by color. Open the graph view to see how they connec
 - [[kahit]]
 - [[connectors]]
 - [[time-markers]]
+- [[if-sentences]]
 
