@@ -41,7 +41,7 @@ verified: "no"
 
 ## Where it leads
 
-Culture is how people do diplomacy without calling it that. Next: [[Diplomasya]] and the full map [[Diplomacy web]]. Sources: [[Culture sources]].
+Culture is how people do diplomacy without calling it that. Next: [[Diplomasya]] and the full map [[Diplomacy web]]. Sources: [[Culture sources]]. Stories to read with all this: [[Kuwentuhan]].
 
 ## Relations
 
