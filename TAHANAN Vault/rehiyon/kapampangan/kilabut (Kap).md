@@ -50,6 +50,7 @@ Accents in the forms come from the post; a final glottal mark (â î û) may hav
 ## Relations
 
 - wing:: [[Kapampangan]]
+- tl-note:: [[kilabot]] · map [[Cousin words]]
 
 ## My palace
 

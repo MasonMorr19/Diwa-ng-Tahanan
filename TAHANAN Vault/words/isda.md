@@ -17,6 +17,7 @@ verified: "no"
 
 ## Relations
 
+- kapampangan:: [[talang-talang (Kap)]] (goldfish) · map [[Cousin words]]
 - peg-number:: **4** · map [[Peg words]]
 - landscape:: [[Landscape words]] (water)
 
