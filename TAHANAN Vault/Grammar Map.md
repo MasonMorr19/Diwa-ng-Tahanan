@@ -29,6 +29,12 @@ Every grammar note, grouped by color. Open the graph view to see how they connec
 - [[ng-sound]]
 - [[compound-words]]
 - [[gusto-ayaw]]
+- [[sound-changes]]
+- [[recently-completed]]
+- [[maging]]
+- [[perception-verbs]]
+- [[comparison]]
+- [[Grammar sources]]
 
 ## 🟨 Marker
 
@@ -48,6 +54,7 @@ Every grammar note, grouped by color. Open the graph view to see how they connec
 - [[sa-pronouns]]
 - [[question-words]]
 - [[kita]]
+- [[kami-ni]]
 
 ## 🟪 Affix / pattern
 
@@ -58,6 +65,7 @@ Every grammar note, grouped by color. Open the graph view to see how they connec
 - [[an-pattern]]
 - [[taga]]
 - [[feeling-words]]
+- [[paki-requests]]
 
 ## 🟥 Particle
 
@@ -68,6 +76,7 @@ Every grammar note, grouped by color. Open the graph view to see how they connec
 - [[din]]
 - [[ba]]
 - [[po-opo]]
+- [[huwag]]
 
 ## 🟧 Linker / connector
 
