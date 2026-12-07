@@ -33,5 +33,5 @@ A subject-first order exists (with *ay*). It is left for later.
 
 - uses:: [[ang]], [[ng]], [[sa]]
 - see:: [[focus]]
-- bank:: [[Bank - word-order]] (658 Tatoeba sentences)
+- bank:: [[Bank - word-order]] (706 Tatoeba sentences)
 - drill:: [[Drill - word-order]]

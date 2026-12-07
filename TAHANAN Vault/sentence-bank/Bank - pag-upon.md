@@ -1,7 +1,7 @@
 ---
 type: "sentence-bank"
 grammar: "pag-upon"
-total: 109
+total: 110
 shown: 20
 source: "Tatoeba (CC BY 2.0 FR)"
 tags:
@@ -12,7 +12,7 @@ verified: "no"
 # Bank - pag-upon
 
 > [!example] 🟨 Sentence bank · [[pag-upon]]
-> 109 Tatoeba sentences matched the pattern for [[pag-upon]]. The 20 below are the shortest ones that use the most vault words.
+> 110 Tatoeba sentences matched the pattern for [[pag-upon]]. The 20 below are the shortest ones that use the most vault words.
 > ⚠️ Auto-tagged and community-written: a few may be near misses or sound stiff. Check with a speaker before you trust one.
 
 ## Sentences

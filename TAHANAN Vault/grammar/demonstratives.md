@@ -33,6 +33,6 @@ verified: "no"
 - sentences:: [[Napakaliit ng tarsier pero malalaki ang mga mata nito]]
 - station:: [[Bohol]] IV
 - sources:: [[Grammar sources]]
-- bank:: [[Bank - demonstratives]] (975 Tatoeba sentences)
+- bank:: [[Bank - demonstratives]] (1012 Tatoeba sentences)
 - drill:: [[Drill - demonstratives]]
 - person:: [[Rose]]

@@ -35,6 +35,6 @@ verified: "no"
 - sentences:: [[Naglaro kami ng volleyball at lumangoy pagkatapos]]
 - station:: [[Boracay]] V
 - sources:: [[Grammar sources]]
-- bank:: [[Bank - sequence-words]] (127 Tatoeba sentences)
+- bank:: [[Bank - sequence-words]] (128 Tatoeba sentences)
 - drill:: [[Drill - sequence-words]]
 - person:: [[Rose]]

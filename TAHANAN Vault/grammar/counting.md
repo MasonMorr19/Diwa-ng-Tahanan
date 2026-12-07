@@ -49,6 +49,6 @@ Clock time and money usually use Spanish numbers: *alas-tres* (three o'clock), *
 - sentences:: [[Ilang bangka ang nasa dalampasigan]], [[Ilang rosas ang binili mo]]
 - station:: [[Zambales]] VI
 - sources:: [[Grammar sources]]
-- bank:: [[Bank - counting]] (504 Tatoeba sentences)
+- bank:: [[Bank - counting]] (538 Tatoeba sentences)
 - drill:: [[Drill - counting]]
 - person:: [[Rose]]

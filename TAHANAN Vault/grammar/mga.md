@@ -21,5 +21,5 @@ verified: "no"
 ## Relations
 
 - see-also:: [[ng-sound]], [[linker]]
-- bank:: [[Bank - mga]] (660 Tatoeba sentences)
+- bank:: [[Bank - mga]] (684 Tatoeba sentences)
 - drill:: [[Drill - mga]]

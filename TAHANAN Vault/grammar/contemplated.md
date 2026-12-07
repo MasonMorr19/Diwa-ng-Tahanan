@@ -27,5 +27,5 @@ aliases:
 
 - part-of:: [[aspect]]
 - built-by:: [[reduplication]], [[um-pattern]], [[mag-pattern]], [[ma-pattern]], [[in-pattern]], [[an-pattern]]
-- bank:: [[Bank - contemplated]] (1015 Tatoeba sentences)
+- bank:: [[Bank - contemplated]] (1032 Tatoeba sentences)
 - drill:: [[Drill - contemplated]]

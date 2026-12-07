@@ -1,7 +1,7 @@
 ---
 type: "sentence-bank"
 grammar: "question-words"
-total: 1121
+total: 1160
 shown: 20
 source: "Tatoeba (CC BY 2.0 FR)"
 tags:
@@ -12,7 +12,7 @@ verified: "no"
 # Bank - question-words
 
 > [!example] 🟨 Sentence bank · [[question-words]]
-> 1121 Tatoeba sentences matched the pattern for [[question-words]]. The 20 below are the shortest ones that use the most vault words.
+> 1160 Tatoeba sentences matched the pattern for [[question-words]]. The 20 below are the shortest ones that use the most vault words.
 > ⚠️ Auto-tagged and community-written: a few may be near misses or sound stiff. Check with a speaker before you trust one.
 
 ## Sentences

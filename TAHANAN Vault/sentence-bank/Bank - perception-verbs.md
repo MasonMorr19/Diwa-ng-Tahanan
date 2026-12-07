@@ -1,7 +1,7 @@
 ---
 type: "sentence-bank"
 grammar: "perception-verbs"
-total: 135
+total: 140
 shown: 20
 source: "Tatoeba (CC BY 2.0 FR)"
 tags:
@@ -12,7 +12,7 @@ verified: "no"
 # Bank - perception-verbs
 
 > [!example] 🟨 Sentence bank · [[perception-verbs]]
-> 135 Tatoeba sentences matched the pattern for [[perception-verbs]]. The 20 below are the shortest ones that use the most vault words.
+> 140 Tatoeba sentences matched the pattern for [[perception-verbs]]. The 20 below are the shortest ones that use the most vault words.
 > ⚠️ Auto-tagged and community-written: a few may be near misses or sound stiff. Check with a speaker before you trust one.
 
 ## Sentences

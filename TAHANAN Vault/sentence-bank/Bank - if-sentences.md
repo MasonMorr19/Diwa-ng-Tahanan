@@ -1,7 +1,7 @@
 ---
 type: "sentence-bank"
 grammar: "if-sentences"
-total: 373
+total: 396
 shown: 20
 source: "Tatoeba (CC BY 2.0 FR)"
 tags:
@@ -12,7 +12,7 @@ verified: "no"
 # Bank - if-sentences
 
 > [!example] 🟨 Sentence bank · [[if-sentences]]
-> 373 Tatoeba sentences matched the pattern for [[if-sentences]]. The 20 below are the shortest ones that use the most vault words.
+> 396 Tatoeba sentences matched the pattern for [[if-sentences]]. The 20 below are the shortest ones that use the most vault words.
 > ⚠️ Auto-tagged and community-written: a few may be near misses or sound stiff. Check with a speaker before you trust one.
 
 ## Sentences

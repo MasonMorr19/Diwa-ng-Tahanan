@@ -44,5 +44,5 @@ Also very common: *pagkakataon* (chance) and *pagkakamali* (mistake), where *pag
 - diplomacy:: [[Diplomasya]]
 - practice:: [[ex-33 Talking between nations]]
 - sources:: [[Grammar sources]]
-- bank:: [[Bank - pagkaka-nouns]] (25 Tatoeba sentences)
+- bank:: [[Bank - pagkaka-nouns]] (26 Tatoeba sentences)
 - person:: [[Rose]]

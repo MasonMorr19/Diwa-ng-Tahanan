@@ -1,7 +1,7 @@
 ---
 type: "sentence-bank"
 grammar: "position-words"
-total: 102
+total: 103
 shown: 20
 source: "Tatoeba (CC BY 2.0 FR)"
 tags:
@@ -12,7 +12,7 @@ verified: "no"
 # Bank - position-words
 
 > [!example] 🟨 Sentence bank · [[position-words]]
-> 102 Tatoeba sentences matched the pattern for [[position-words]]. The 20 below are the shortest ones that use the most vault words.
+> 103 Tatoeba sentences matched the pattern for [[position-words]]. The 20 below are the shortest ones that use the most vault words.
 > ⚠️ Auto-tagged and community-written: a few may be near misses or sound stiff. Check with a speaker before you trust one.
 
 ## Sentences

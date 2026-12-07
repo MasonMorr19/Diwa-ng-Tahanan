@@ -1,7 +1,7 @@
 ---
 type: "sentence-bank"
 grammar: "hanggang"
-total: 33
+total: 35
 shown: 20
 source: "Tatoeba (CC BY 2.0 FR)"
 tags:
@@ -12,7 +12,7 @@ verified: "no"
 # Bank - hanggang
 
 > [!example] 🟨 Sentence bank · [[hanggang]]
-> 33 Tatoeba sentences matched the pattern for [[hanggang]]. The 20 below are the shortest ones that use the most vault words.
+> 35 Tatoeba sentences matched the pattern for [[hanggang]]. The 20 below are the shortest ones that use the most vault words.
 > ⚠️ Auto-tagged and community-written: a few may be near misses or sound stiff. Check with a speaker before you trust one.
 
 ## Sentences

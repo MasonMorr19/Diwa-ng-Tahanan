@@ -1,7 +1,7 @@
 ---
 type: "sentence-bank"
 grammar: "ng-pronouns"
-total: 2572
+total: 2672
 shown: 20
 source: "Tatoeba (CC BY 2.0 FR)"
 tags:
@@ -12,7 +12,7 @@ verified: "no"
 # Bank - ng-pronouns
 
 > [!example] 🟨 Sentence bank · [[ng-pronouns]]
-> 2572 Tatoeba sentences matched the pattern for [[ng-pronouns]]. The 20 below are the shortest ones that use the most vault words.
+> 2672 Tatoeba sentences matched the pattern for [[ng-pronouns]]. The 20 below are the shortest ones that use the most vault words.
 > ⚠️ Auto-tagged and community-written: a few may be near misses or sound stiff. Check with a speaker before you trust one.
 
 ## Sentences

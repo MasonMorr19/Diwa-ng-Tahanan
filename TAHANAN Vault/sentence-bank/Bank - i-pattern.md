@@ -1,7 +1,7 @@
 ---
 type: "sentence-bank"
 grammar: "i-pattern"
-total: 381
+total: 395
 shown: 20
 source: "Tatoeba (CC BY 2.0 FR)"
 tags:
@@ -12,7 +12,7 @@ verified: "no"
 # Bank - i-pattern
 
 > [!example] 🟨 Sentence bank · [[i-pattern]]
-> 381 Tatoeba sentences matched the pattern for [[i-pattern]]. The 20 below are the shortest ones that use the most vault words.
+> 395 Tatoeba sentences matched the pattern for [[i-pattern]]. The 20 below are the shortest ones that use the most vault words.
 > ⚠️ Auto-tagged and community-written: a few may be near misses or sound stiff. Check with a speaker before you trust one.
 
 ## Sentences

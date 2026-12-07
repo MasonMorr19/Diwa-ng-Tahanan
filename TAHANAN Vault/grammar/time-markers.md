@@ -38,6 +38,6 @@ verified: "no"
 - sentences:: [[Naglalakad kami ni Rose tuwing umaga]]
 - station:: [[Baguio]] II
 - sources:: [[Grammar sources]]
-- bank:: [[Bank - time-markers]] (340 Tatoeba sentences)
+- bank:: [[Bank - time-markers]] (359 Tatoeba sentences)
 - drill:: [[Drill - time-markers]]
 - person:: [[Rose]]

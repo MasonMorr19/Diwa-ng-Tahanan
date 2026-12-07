@@ -29,5 +29,5 @@ verified: "no"
 - see-also:: [[sa]], [[locative-focus]]
 - see-also:: [[nandito]]
 - phrases:: [[Where I am]]
-- bank:: [[Bank - nasa]] (99 Tatoeba sentences)
+- bank:: [[Bank - nasa]] (103 Tatoeba sentences)
 - drill:: [[Drill - nasa]]

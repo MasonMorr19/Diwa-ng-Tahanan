@@ -40,5 +40,5 @@ verified: "no"
 - marker:: [[ang]]
 - used-in:: [[actor-focus]]
 - pairs-with:: [[ng-pronouns]], [[sa-pronouns]]
-- bank:: [[Bank - ang-pronouns]] (2891 Tatoeba sentences)
+- bank:: [[Bank - ang-pronouns]] (3001 Tatoeba sentences)
 - drill:: [[Drill - ang-pronouns]]

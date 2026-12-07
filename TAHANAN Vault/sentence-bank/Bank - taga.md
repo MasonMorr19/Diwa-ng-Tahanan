@@ -1,7 +1,7 @@
 ---
 type: "sentence-bank"
 grammar: "taga"
-total: 29
+total: 30
 shown: 20
 source: "Tatoeba (CC BY 2.0 FR)"
 tags:
@@ -12,7 +12,7 @@ verified: "no"
 # Bank - taga
 
 > [!example] 🟨 Sentence bank · [[taga]]
-> 29 Tatoeba sentences matched the pattern for [[taga]]. The 20 below are the shortest ones that use the most vault words.
+> 30 Tatoeba sentences matched the pattern for [[taga]]. The 20 below are the shortest ones that use the most vault words.
 > ⚠️ Auto-tagged and community-written: a few may be near misses or sound stiff. Check with a speaker before you trust one.
 
 ## Sentences

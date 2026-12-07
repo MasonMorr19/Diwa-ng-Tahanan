@@ -35,6 +35,6 @@ verified: "no"
 - words:: [[pag-uwi]], [[salubong]], [[kapayapaan]]
 - station:: [[Tacloban]] IV
 - sources:: [[Grammar sources]]
-- bank:: [[Bank - pag-nouns]] (237 Tatoeba sentences)
+- bank:: [[Bank - pag-nouns]] (243 Tatoeba sentences)
 - drill:: [[Drill - pag-nouns]]
 - person:: [[Rose]]
