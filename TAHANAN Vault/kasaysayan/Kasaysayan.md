@@ -36,6 +36,7 @@ verified: "no"
 | [[Laguna Copperplate Inscription]] | 900 | [[Laguna]] | the oldest writing: a debt forgiven |
 | [[Mactan 1521]] | 1521 | [[Cebu]] | Lapulapu; the open door and the closed one |
 | [[Paglapag 1587]] | 1587 | [[Morro Bay]] | the first Filipinos on what is now US soil |
+| [[St. Louis 1904]] | 1904 | [[Baguio]] | the World's Fair: what we can learn |
 | [[Cariño 1909]] | 1909 | [[Baguio]] | Ibaloi native title in the US Supreme Court |
 | [[Unang sakada 1906]] | 1906 | [[Hawaii]] | the first sakadas land in Honolulu; Hanapēpē 1924 |
 | [[Saint Malo 1915]] | 1915 | [[Saint Malo]] | the Manilamen's marsh village, lost to a hurricane |

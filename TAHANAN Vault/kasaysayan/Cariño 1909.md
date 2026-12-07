@@ -24,7 +24,7 @@ verified: "no"
 - On **23 February 1909** the US Supreme Court (*Cariño v. Insular Government*, 212 U.S. 449; opinion by Justice Holmes) ruled that this long possession was ownership: **native title**.
 - The *Cariño doctrine* is behind the 1987 Constitution's protection of ancestral lands and the **Indigenous Peoples' Rights Act of 1997**.
 - Historian Rebecca Tinio McKenna (2019) shows the lawyers drew on Native American land cases, and the ruling later came back into fights over Native American land: one law story crossing the Pacific both ways.
-- **Locus link:** [[Baguio]]; planned locus [[St. Louis 1904]]; hub [[Planned loci]].
+- **Locus link:** [[Baguio]]; history note [[St. Louis 1904]] (what we can learn); hub [[Planned loci]].
 
 ## Words
 

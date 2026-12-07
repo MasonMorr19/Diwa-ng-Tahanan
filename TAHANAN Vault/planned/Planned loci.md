@@ -23,11 +23,10 @@ verified: "no"
 | [[Corregidor]] | former capital | Cavite (Manila Bay), Pilipinas | temporary seat of the Commonwealth government, December 1941–1942 |
 | [[Palanan]] | former capital | Isabela, Pilipinas | Aguinaldo's last headquarters, 1900–1901 |
 | [[Juneau]] | indigenous | Alaska, USA | capital of Alaska |
-| [[St. Louis 1904]] | indigenous | Missouri, USA | — |
 
 **Capital stars on loci that already exist:** [[Maynila]] · [[Cebu]] · [[Baguio]] · [[Tacloban]] · [[Bulacan]] (Malolos, San Miguel) · [[Pampanga]] (Bacolor).
 
-**Indigenous history already in the vault:** [[Cariño 1909]] (Ibaloi native title, Baguio) · [[Morro Bay]] (Chumash).
+**Indigenous history already in the vault:** [[Cariño 1909]] (Ibaloi native title, Baguio) · [[St. Louis 1904]] (the World's Fair, a history note on what we can learn) · [[Morro Bay]] (Chumash).
 
 **Rule for this wing:** only what two named sources say; anything thinner stays a question in the brainstorm doc.
 
