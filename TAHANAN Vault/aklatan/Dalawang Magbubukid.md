@@ -40,7 +40,7 @@ verified: "no"
 
 ## How to read it
 
-1913 spelling (*ng̃*, *mg̃a*). A reading lesson with line glosses will follow.
+1913 spelling (*ng̃*, *mg̃a*). Reading lesson with line glosses: [[Basahin - Dalawang Magbubukid]].
 
 ## Rights
 

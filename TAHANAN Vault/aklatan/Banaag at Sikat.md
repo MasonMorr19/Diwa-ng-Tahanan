@@ -25,7 +25,7 @@ verified: "no"
 
 - **Author:** Lope K. Santos
 - **Published:** 1906 · **Language:** Tagalog
-- **Your copy:** uploads: chapter XXX, *Dilim at Kaliwanagan* (a scan; needs text recognition before a reading lesson).
+- **Your copy:** uploads: chapter XXX, *Dilim at Kaliwanagan* (a scan; read by text recognition for the lesson).
 
 ## Key ideas, in my words
 
@@ -40,7 +40,7 @@ verified: "no"
 
 ## How to read it
 
-A reading lesson will come in the next part. Spelling is 1906 Tagalog (*ng̃*, accents), a nice window on how the language looked then.
+Reading lesson for chapter XXX: [[Basahin - Dilim at Kaliwanagan]]. Spelling is 1906 Tagalog (*ng̃*, accents), a nice window on how the language looked then.
 
 ## Rights
 

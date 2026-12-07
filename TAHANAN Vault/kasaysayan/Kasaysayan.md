@@ -30,6 +30,8 @@ verified: "no"
 | [[Reporma sa lupa]] | 1963 | [[Cabagan]] | *kasama* the tenant |
 | [[Paghihiwalay ng 1968]] | 1968 | [[Zambales]] | one root, two roads |
 | [[Kasunduan ng 1974]] | 1974 | [[Bulacan]] (the party's congresses) | laying down arms |
+| [[Basahin - Dilim at Kaliwanagan]] | 1906 | [[Pasig]] | reading lesson: *Banaag at Sikat* ch. XXX |
+| [[Basahin - Dalawang Magbubukid]] | 1913 | [[Cabagan]] | reading lesson: two farmers argue |
 | [[Usapang pangkapayapaan]] | 1986– | [[Marilao]] (*malasakit*) | talk, trust, justice |
 
 **The labour arc (1902–today):** a union of printers → the first Labour Day → a Tagalog novel and grammar → a party in Tondo → a peasant army → land laws → one root splits in two → one side lays down its arms → peace talks that are still unfinished. Every note gives both sides where sides disagree, and ends on a peace word.

@@ -45,6 +45,9 @@ Sources: Wikipedia, "Balagtasan" and "Huseng Batute" (read 2026-12-07); Inquirer
 | [[B05 Tinapay o Rosas]] | [[tinapay]] | [[rosas]] | [[at]] | [[Pinellas Park]] |
 | [[B06 Galit o Patawad]] | [[galit]] | [[patawad]] | [[katarungan]] | [[Tacloban]] |
 | [[B07 Kahapon o Bukas]] | [[kahapon]] | [[bukas]] | [[ngayon]] | [[Palawan]] |
+| [[B08 Sahod o Dangal]] | [[sahod]] | [[dangal]] | [[paggawa]] | [[Boracay]] |
+| [[B09 Lupa o Puhunan]] | [[lupa]] | [[puhunan]] | [[ani]] | [[Cabagan]] |
+| [[B10 Reporma o Rebolusyon]] | [[reporma]] | [[rebolusyon]] | [[kapayapaan]] | [[Marilao]] |
 
 ## Thesis, antithesis, synthesis
 
