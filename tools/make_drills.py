@@ -76,7 +76,7 @@ WORD_RE = re.compile(r"[\w'-]+", re.UNICODE)
 
 def load_rows():
     with TSV.open(encoding="utf-8", newline="") as f:
-        for r in csv.DictReader(f, delimiter="\t"):
+        for r in csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE):
             r["grammar"] = [g for g in r["grammar"].split(",") if g]
             r["words"] = [w for w in r["words"].split(",") if w]
             r["tokens"] = WORD_RE.findall(r["tagalog"])
@@ -138,7 +138,10 @@ def tiles(row, rnd):
 
 
 def link(row):
-    return f"[#{row['tgl_id']}](https://tatoeba.org/en/sentences/show/{row['tgl_id']})"
+    i = row['tgl_id']
+    if i.startswith("laser-"):
+        return f"[LASER {i[6:]}](https://github.com/facebookresearch/LASER/tree/main/data/tatoeba/v1)"
+    return f"[#{i}](https://tatoeba.org/en/sentences/show/{i})"
 
 
 def pick(rows, tag, seed):

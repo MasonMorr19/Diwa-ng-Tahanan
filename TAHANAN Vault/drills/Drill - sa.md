@@ -2,7 +2,7 @@
 type: "drill"
 grammar: "sa"
 seed: 1
-pool: 2248
+pool: 2346
 source: "Tatoeba (CC BY 2.0 FR)"
 tags:
   - drill
@@ -12,88 +12,88 @@ verified: "no"
 # Drill - sa
 
 > [!question] 🟨 Drill · [[sa]]
-> 10 gaps, 5 builds and 5 say-it items, drawn from 2248 Tatoeba sentences. Answers fold out below each part.
+> 10 gaps, 5 builds and 5 say-it items, drawn from 2346 Tatoeba sentences. Answers fold out below each part.
 > More sentences: [[Bank - sa]] · all drills: [[Drills]]
 
 ## Fill the gap
 
-1. May konting tubig ___ bote. *(sa)*  
-   *There is a little water in the bottle.*
-2. Sino ang naglagay ng palaka ___ aking kama? *(sa)*  
-   *Who put a frog in my bed?*
-3. Sabihin mo ___ akin kung paano niya nakuha iyon. *(sa)*  
-   *Tell me how he got it.*
-4. ___ una, hindi ko alam anong gagawin. *(sa)*  
-   *At first, I didn't know what to do.*
-5. Sino ang sasama ___ iyo? *(sa)*  
-   *Who's coming with you?*
-6. Sinong tumawag ___ kanila? *(sa)*  
-   *Who called them?*
-7. Ano ___ Tagalog ang "window"? *(sa)*  
-   *What is the Tagalog word for "window"?*
-8. Kailan inintrodyus ang patatas ___ Hapon? *(sa)*  
-   *When were potatoes introduced into Japan?*
-9. ___ tingin ko natatakot sa iyo si Tom. *(sa)*  
-   *I think Tom is afraid of you.*
-10. Sinabi niya ___ akin kung saan mamalengke. *(sa)*  
-   *He told me where to shop.*
+1. Ang isa ___ mga kabayo ay nakatakas. *(sa)*  
+   *One of the horses escaped.*
+2. Isip ko'y dapat lumayo siya ___ mga anumang droga-droga. *(sa)*  
+   *I think he should stay away from drugs of any sort.*
+3. Bumili ka ng ilang tokwa pabalik mo ___ bahay. *(sa)*  
+   *Buy some tofu on your way home.*
+4. Huwag na huwag kayong maglaro ___ daan. *(sa)*  
+   *Never play on the road.*
+5. Gaano karaming mga tao ang kakasya ___ iyong kotse? *(sa)*  
+   *How many people can fit in your car?*
+6. Kung minsan nawawalan tayo ng pasensiya para ___ matatanda. *(sa)*  
+   *We sometimes lack patience with old people.*
+7. Alam kong galit ka ___ akin. *(sa)*  
+   *I know you're angry with me.*
+8. Magpalit ng tren ___ Shinjuku. *(sa)*  
+   *Change trains at Shinjuku.*
+9. Pupunta ako ___ Paris sa taglagas. *(sa)*  
+   *I'm going to Paris in the fall.*
+10. Dalawampung sigarilyo siya ___ isang araw. *(sa)*  
+   *He smokes twenty cigarettes a day.*
 
 > [!success]- Answers
-> 1. **sa** · May konting tubig sa bote. [#1863566](https://tatoeba.org/en/sentences/show/1863566)
-> 2. **sa** · Sino ang naglagay ng palaka sa aking kama? [#4444155](https://tatoeba.org/en/sentences/show/4444155)
-> 3. **sa** · Sabihin mo sa akin kung paano niya nakuha iyon. [#2930009](https://tatoeba.org/en/sentences/show/2930009)
-> 4. **Sa** · Sa una, hindi ko alam anong gagawin. [#2824669](https://tatoeba.org/en/sentences/show/2824669)
-> 5. **sa** · Sino ang sasama sa iyo? [#8668106](https://tatoeba.org/en/sentences/show/8668106)
-> 6. **sa** · Sinong tumawag sa kanila? [#8658478](https://tatoeba.org/en/sentences/show/8658478)
-> 7. **sa** · Ano sa Tagalog ang "window"? [#2339542](https://tatoeba.org/en/sentences/show/2339542)
-> 8. **sa** · Kailan inintrodyus ang patatas sa Hapon? [#1838938](https://tatoeba.org/en/sentences/show/1838938)
-> 9. **Sa** · Sa tingin ko natatakot sa iyo si Tom. [#3311925](https://tatoeba.org/en/sentences/show/3311925)
-> 10. **sa** · Sinabi niya sa akin kung saan mamalengke. [#2083610](https://tatoeba.org/en/sentences/show/2083610)
+> 1. **sa** · Ang isa sa mga kabayo ay nakatakas. [#8768539](https://tatoeba.org/en/sentences/show/8768539)
+> 2. **sa** · Isip ko'y dapat lumayo siya sa mga anumang droga-droga. [#1906935](https://tatoeba.org/en/sentences/show/1906935)
+> 3. **sa** · Bumili ka ng ilang tokwa pabalik mo sa bahay. [#3080498](https://tatoeba.org/en/sentences/show/3080498)
+> 4. **sa** · Huwag na huwag kayong maglaro sa daan. [#2852034](https://tatoeba.org/en/sentences/show/2852034)
+> 5. **sa** · Gaano karaming mga tao ang kakasya sa iyong kotse? [#5361263](https://tatoeba.org/en/sentences/show/5361263)
+> 6. **sa** · Kung minsan nawawalan tayo ng pasensiya para sa matatanda. [#1383709](https://tatoeba.org/en/sentences/show/1383709)
+> 7. **sa** · Alam kong galit ka sa akin. [#2796563](https://tatoeba.org/en/sentences/show/2796563)
+> 8. **sa** · Magpalit ng tren sa Shinjuku. [#1654017](https://tatoeba.org/en/sentences/show/1654017)
+> 9. **sa** · Pupunta ako sa Paris sa taglagas. [#2290738](https://tatoeba.org/en/sentences/show/2290738)
+> 10. **sa** · Dalawampung sigarilyo siya sa isang araw. [#1358353](https://tatoeba.org/en/sentences/show/1358353)
 
 ## Build it
 
 Put the tiles in order.
 
-1. siya / ngayon / wala / bahay / sa  
-   *She's not at home now.*
-2. sa / kada / mennad / si / moske / pumupunta / linggo  
-   *Mennad goes to the mosque every week.*
-3. sa / inyo / espesyal / para / kaming / po / kuwan / na / meron  
-   *We have something special for you, sir.*
-4. ay / librong / sa / masyadong / basahin / mahirap / akin / ingles / yang / para  
-   *That English book is too difficult for me to read.*
-5. dadalhin / ko / ospital / siya / sa  
-   *I'll take him with me to the hospital.*
+1. pumunta / su / ako / sa / ay  
+   *I went to the zoo.*
+2. maraming / tulong / sa / salamat  
+   *Thank you so much for the help.*
+3. pamilya / para / kusinero / maraming / nang / ang / taon / sa / nagluto  
+   *The cook served the family for many years.*
+4. ba / sa / mamayang / ka / gabi / pupunta / party  
+   *Will you go to the party tonight?*
+5. sa / para / tomas / niya / sarili / inumin / nagbuhos / si / ng  
+   *Tom poured himself a drink.*
 
 > [!success]- Answers
-> 1. Wala siya sa bahay ngayon. [#1704490](https://tatoeba.org/en/sentences/show/1704490)
-> 2. Pumupunta sa moske si Mennad kada linggo. [#8280630](https://tatoeba.org/en/sentences/show/8280630)
-> 3. Meron kaming espesyal na kuwan para sa inyo, po. [#1666298](https://tatoeba.org/en/sentences/show/1666298)
-> 4. Yang librong Ingles ay masyadong mahirap basahin para sa akin. [#1765962](https://tatoeba.org/en/sentences/show/1765962)
-> 5. Dadalhin ko siya sa ospital. [#1383900](https://tatoeba.org/en/sentences/show/1383900)
+> 1. Ako ay pumunta sa su. [#2763649](https://tatoeba.org/en/sentences/show/2763649)
+> 2. Maraming salamat sa tulong. [#3033121](https://tatoeba.org/en/sentences/show/3033121)
+> 3. Nagluto ang kusinero para sa pamilya nang maraming taon. [#2927737](https://tatoeba.org/en/sentences/show/2927737)
+> 4. Pupunta ka ba sa party mamayang gabi? [#746918](https://tatoeba.org/en/sentences/show/746918)
+> 5. Nagbuhos si Tomas ng inumin para sa sarili niya. [#2135429](https://tatoeba.org/en/sentences/show/2135429)
 
 ## Say it in Tagalog
 
 Say it out loud first, then check.
 
-1. Who called me?
-2. Tell me the time when you will come.
-3. Did the driver get out of the car?
-4. Little presents keep a friendship alive.
-5. First of all, I will read this.
+1. There is a glass on the table.
+2. He took his bike to the store.
+3. She stayed at the hotel for several days.
+4. He teaches us English.
+5. She saw herself in the mirror.
 
 > [!success]- Answers
-> 1. Sinong tumawag sa akin? [#8634969](https://tatoeba.org/en/sentences/show/8634969)
-> 2. Sabihin mo sa akin kung anong oras ka darating. [#1122349](https://tatoeba.org/en/sentences/show/1122349)
-> 3. Umalis ba sa sasakyan ang drayber? [#7742040](https://tatoeba.org/en/sentences/show/7742040)
-> 4. Mga maliliit na regalo ang nakakabuhay sa kaibigan. [#1358955](https://tatoeba.org/en/sentences/show/1358955)
-> 5. Sa umpisa, babasahin ko ito. [#1912806](https://tatoeba.org/en/sentences/show/1912806)
+> 1. May baso sa mesa. [#1875990](https://tatoeba.org/en/sentences/show/1875990)
+> 2. Dinala niya ang kanyang bisikleta sa tindahan. [#1643273](https://tatoeba.org/en/sentences/show/1643273)
+> 3. Tumigil siya sa otel nang ilang araw. [#1711861](https://tatoeba.org/en/sentences/show/1711861)
+> 4. Siya ay nagtuturo sa amin ng wikang Ingles. [#2917758](https://tatoeba.org/en/sentences/show/2917758)
+> 5. Tumingin siya sa kanyang sarili sa salamin. [#2766910](https://tatoeba.org/en/sentences/show/2766910)
 
 ## Relations
 
 - grammar:: [[sa]]
 - bank:: [[Bank - sa]]
 - hub:: [[Drills]]
-- words:: [[Linggo]], [[Tagalog]], [[alam]], [[alis]], [[ano]], [[bahay]], [[basa]], [[dating]], [[hapon]], [[kaibigan]], [[kailan]], [[kung]], [[mahirap]], [[ngayon]], [[oras]], [[ospital]], [[paano]], [[palaka]], [[para]], [[punta]], [[saan]], [[sama]], [[sino]], [[tawag]], [[tingin]], [[tubig]]
+- words:: [[alam]], [[araw]], [[bahay]], [[bili]], [[daan]], [[gaano]], [[gabi]], [[galit]], [[isa]], [[isip]], [[kung]], [[luto]], [[mesa]], [[minsan]], [[para]], [[punta]], [[salamat]], [[tao]], [[tindahan]], [[tingin]], [[tren]], [[tulong]], [[turo]]
 
 *Sentences from Tatoeba (tatoeba.org), CC BY 2.0 FR. Auto-picked: a few may be near misses. ⚠️ Check with a speaker.*

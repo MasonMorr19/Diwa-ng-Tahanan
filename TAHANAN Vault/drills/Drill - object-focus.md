@@ -2,7 +2,7 @@
 type: "drill"
 grammar: "object-focus"
 seed: 1
-pool: 421
+pool: 426
 source: "Tatoeba (CC BY 2.0 FR)"
 tags:
   - drill
@@ -12,88 +12,88 @@ verified: "no"
 # Drill - object-focus
 
 > [!question] 🟨 Drill · [[object-focus]]
-> 10 gaps, 5 builds and 5 say-it items, drawn from 421 Tatoeba sentences. Answers fold out below each part.
+> 10 gaps, 5 builds and 5 say-it items, drawn from 426 Tatoeba sentences. Answers fold out below each part.
 > More sentences: [[Bank - object-focus]] · all drills: [[Drills]]
 
 ## Fill the gap
 
-1. Talaga? May paborito kang manunulat na ___ mo? *(root: basa)*  
-   *Really? You have a favorite writer you always read?*
-2. Eksaktong ito ang ___ ko. *(root: hanap)*  
-   *This is exactly what I've been looking for.*
+1. Binilisan ko ___. *(root: uwi)*  
+   *I hurried home.*
+2. Ang mga ___ ay binibigyan ng mga aklat ng paaralan. *(root: aral)*  
+   *The school supplies the students with books.*
 3. Itong-ito ang ___ niya. *(root: hanap)*  
    *He was looking for this very thing.*
-4. Ang mga ___ ay binibigyan ng mga aklat ng paaralan. *(root: aral)*  
-   *The school supplies the students with books.*
-5. Sinong ___ mo? *(root: tawag)*  
-   *Who are you calling?*
-6. Pinili ko ang hindi ___. *(root: alis)*  
-   *I chose not to leave.*
+4. ___ niya ang isang kuwentong nakakatuwa sa mga bata. *(root: basa)*  
+   *She read an amusing story to the children.*
+5. Anong ___ mo? *(root: basa)*  
+   *What are you reading?*
+6. Eksaktong ito ang ___ ko. *(root: hanap)*  
+   *This is exactly what I've been looking for.*
 7. ___ ko ang isang matandang lalaki. *(root: hanap)*  
    *I'm looking for an old man.*
-8. Anong ___ mo? *(root: basa)*  
-   *What are you reading?*
+8. Talaga? May paborito kang manunulat na ___ mo? *(root: basa)*  
+   *Really? You have a favorite writer you always read?*
 9. Ano'ng ___ mo? *(root: basa)*  
    *What are you reading?*
-10. ___ nila ang kalahati ng trigo ng buong mundo. *(root: kain)*  
-   *They eat half the world's wheat.*
+10. Nang ___ siya ng kuwarto, pinatay niya ang ilaw. *(root: alis)*  
+   *Leaving the room, he turned off the light.*
 
 > [!success]- Answers
-> 1. **binabasa** · Talaga? May paborito kang manunulat na binabasa mo? [#2766874](https://tatoeba.org/en/sentences/show/2766874)
-> 2. **hinahanap** · Eksaktong ito ang hinahanap ko. [#1607449](https://tatoeba.org/en/sentences/show/1607449)
+> 1. **umuwi** · Binilisan ko umuwi. [#4560219](https://tatoeba.org/en/sentences/show/4560219)
+> 2. **mag-aaral** · Ang mga mag-aaral ay binibigyan ng mga aklat ng paaralan. [#3462207](https://tatoeba.org/en/sentences/show/3462207)
 > 3. **hinahanap** · Itong-ito ang hinahanap niya. [#743790](https://tatoeba.org/en/sentences/show/743790)
-> 4. **mag-aaral** · Ang mga mag-aaral ay binibigyan ng mga aklat ng paaralan. [#3462207](https://tatoeba.org/en/sentences/show/3462207)
-> 5. **tinatawagan** · Sinong tinatawagan mo? [#8658607](https://tatoeba.org/en/sentences/show/8658607)
-> 6. **umalis** · Pinili ko ang hindi umalis. [#8652934](https://tatoeba.org/en/sentences/show/8652934)
+> 4. **Binabasa** · Binabasa niya ang isang kuwentong nakakatuwa sa mga bata. [#1789448](https://tatoeba.org/en/sentences/show/1789448)
+> 5. **binabasa** · Anong binabasa mo? [#1357443](https://tatoeba.org/en/sentences/show/1357443)
+> 6. **hinahanap** · Eksaktong ito ang hinahanap ko. [#1607449](https://tatoeba.org/en/sentences/show/1607449)
 > 7. **Hinahanap** · Hinahanap ko ang isang matandang lalaki. [#2915088](https://tatoeba.org/en/sentences/show/2915088)
-> 8. **binabasa** · Anong binabasa mo? [#1357443](https://tatoeba.org/en/sentences/show/1357443)
+> 8. **binabasa** · Talaga? May paborito kang manunulat na binabasa mo? [#2766874](https://tatoeba.org/en/sentences/show/2766874)
 > 9. **binabasa** · Ano'ng binabasa mo? [#747004](https://tatoeba.org/en/sentences/show/747004)
-> 10. **Kinakain** · Kinakain nila ang kalahati ng trigo ng buong mundo. [#3865061](https://tatoeba.org/en/sentences/show/3865061)
+> 10. **umalis** · Nang umalis siya ng kuwarto, pinatay niya ang ilaw. [#1728925](https://tatoeba.org/en/sentences/show/1728925)
 
 ## Build it
 
 Put the tiles in order.
 
-1. magmaneho / ko / mabilis / kanyang / huwag / nang / sa / sinabi  
-   *I asked him not to drive so fast.*
-2. ano / ginawa / doon / ang / niya  
-   *What was she doing there?*
-3. kalaliman / ang / ilog / namin / sinukat / ng  
-   *We measured the depth of the river.*
-4. isang / ang / ng / ko / lalaki / keyk / binigyan / ng / bawat / piraso  
-   *I gave each boy a piece of cake.*
-5. krimen / pinangyarihan / pumunta / ng / sa / ako  
-   *I went to the scene of the crime.*
+1. sa / tulay / buhay / nang / niya / niya / tumalon / ang / tinapos  
+   *He ended his life by jumping off a bridge.*
+2. ang / dalawa / namin / kaming / pinanood / nagaganap / tumayo / at  
+   *We stood together, watching what was going on.*
+3. ng / bawat / binigyan / isa / ang / niya / lapis  
+   *He gave each of them a pencil.*
+4. na / na / pinayagan / aso / ko / ang / kalayaan / may / tumakbo / aking  
+   *I allowed my dog to run freely.*
+5. ng / aralin / tayo / takdang / ng / binigyan / hindi / guro  
+   *The teacher didn't give us any homework.*
 
 > [!success]- Answers
-> 1. Sinabi ko sa kanyang huwag magmaneho nang mabilis. [#2794620](https://tatoeba.org/en/sentences/show/2794620)
-> 2. Ano ang ginawa niya doon? [#8667811](https://tatoeba.org/en/sentences/show/8667811)
-> 3. Sinukat namin ang kalaliman ng ilog. [#1936908](https://tatoeba.org/en/sentences/show/1936908)
-> 4. Binigyan ko ang bawat lalaki ng isang piraso ng keyk. [#9773577](https://tatoeba.org/en/sentences/show/9773577)
-> 5. Pumunta ako sa pinangyarihan ng krimen. [#3049377](https://tatoeba.org/en/sentences/show/3049377)
+> 1. Tinapos niya ang buhay niya nang tumalon sa tulay. [#1874143](https://tatoeba.org/en/sentences/show/1874143)
+> 2. Tumayo kaming dalawa, at pinanood namin ang nagaganap. [#8689830](https://tatoeba.org/en/sentences/show/8689830)
+> 3. Binigyan niya ang bawat isa ng lapis. [#1800645](https://tatoeba.org/en/sentences/show/1800645)
+> 4. Pinayagan ko ang aking aso na tumakbo na may kalayaan. [#4444165](https://tatoeba.org/en/sentences/show/4444165)
+> 5. Hindi tayo binigyan ng takdang aralin ng guro. [#4491554](https://tatoeba.org/en/sentences/show/4491554)
 
 ## Say it in Tagalog
 
 Say it out loud first, then check.
 
-1. He betrayed my confidence in him.
-2. The rain spoiled our picnic.
-3. He patted his brother on the shoulder.
-4. My mother tried to reconcile the couple.
-5. We didn't help him, so he did it off his own bat.
+1. What are you talking about?
+2. He read the poem to her.
+3. We measured the depth of the river.
+4. What does she do?
+5. She postponed her trip to Mexico.
 
 > [!success]- Answers
-> 1. Sinira niya ang tiwala ko. [#2280999](https://tatoeba.org/en/sentences/show/2280999)
-> 2. Sinira ng ulan ang piknik namin. [#746994](https://tatoeba.org/en/sentences/show/746994)
-> 3. Tinapik niya ang balikat ng kapatid niyang lalaki. [#2281162](https://tatoeba.org/en/sentences/show/2281162)
-> 4. Sinubukan ng nanay ko na pagbatiin ang magkasintahan. [#743894](https://tatoeba.org/en/sentences/show/743894)
-> 5. Hindi namin siya tinulungan, kaya ginawa niya mag-isa. [#743905](https://tatoeba.org/en/sentences/show/743905)
+> 1. Ano bang pinagsasabi mo? [#8655736](https://tatoeba.org/en/sentences/show/8655736)
+> 2. Binasa niya ang tula sa kanya. [#1358211](https://tatoeba.org/en/sentences/show/1358211)
+> 3. Sinukat namin ang kalaliman ng ilog. [#1936908](https://tatoeba.org/en/sentences/show/1936908)
+> 4. Ano ang ginagawa niya? [#746781](https://tatoeba.org/en/sentences/show/746781)
+> 5. Pinospon niya ang biyahe niya sa Meksiko. [#1922087](https://tatoeba.org/en/sentences/show/1922087)
 
 ## Relations
 
 - grammar:: [[object-focus]]
 - bank:: [[Bank - object-focus]]
 - hub:: [[Drills]]
-- words:: [[alis]], [[ano]], [[aral]], [[basa]], [[bigay]], [[hanap]], [[ilog]], [[kain]], [[kapatid]], [[kaya]], [[mabilis]], [[nanay]], [[punta]], [[subok]], [[tawag]], [[tiwala]], [[tulong]], [[ulan]]
+- words:: [[alis]], [[ano]], [[aral]], [[basa]], [[bigay]], [[biyahe]], [[buhay]], [[dalawa]], [[guro]], [[hanap]], [[ilaw]], [[ilog]], [[isa]], [[kalayaan]], [[takbo]], [[tulay]], [[uwi]]
 
 *Sentences from Tatoeba (tatoeba.org), CC BY 2.0 FR. Auto-picked: a few may be near misses. ⚠️ Check with a speaker.*

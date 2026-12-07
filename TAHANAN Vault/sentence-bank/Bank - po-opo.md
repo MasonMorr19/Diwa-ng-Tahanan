@@ -1,7 +1,7 @@
 ---
 type: "sentence-bank"
 grammar: "po-opo"
-total: 37
+total: 38
 shown: 20
 source: "Tatoeba (CC BY 2.0 FR)"
 tags:
@@ -12,7 +12,7 @@ verified: "no"
 # Bank - po-opo
 
 > [!example] 🟨 Sentence bank · [[po-opo]]
-> 37 Tatoeba sentences matched the pattern for [[po-opo]]. The 20 below are the shortest ones that use the most vault words.
+> 38 Tatoeba sentences matched the pattern for [[po-opo]]. The 20 below are the shortest ones that use the most vault words.
 > ⚠️ Auto-tagged and community-written: a few may be near misses or sound stiff. Check with a speaker before you trust one.
 
 ## Sentences

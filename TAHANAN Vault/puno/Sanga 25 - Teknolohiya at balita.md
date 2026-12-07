@@ -24,13 +24,13 @@ ocm: "200 Communication, 410 Tools"
 
 ### 25.1 Teknolohiya · Phones, computers and machines
 
-0 of 15 words · bare · 65 Tatoeba sentences touch it
+0 of 15 words · bare · 70 Tatoeba sentences touch it
 
 - dahon:: *(empty: a gap to fill)*
 
 ### 25.2 Balita at media · News and media
 
-0 of 10 words · bare · 35 Tatoeba sentences touch it
+0 of 10 words · bare · 37 Tatoeba sentences touch it
 
 - dahon:: *(empty: a gap to fill)*
 

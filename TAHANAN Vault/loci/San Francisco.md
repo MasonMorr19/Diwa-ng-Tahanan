@@ -53,6 +53,9 @@ My viewpoint: I'm writing from books and web pages, not from people who lived it
 - grammar:: [[ng]], [[gusto-ayaw]], [[ma-pattern]], [[kahit]], [[question-words]], [[um-pattern]]
 - practice:: [[ex-44 The I-Hotel]]
 - story:: [[M06 Kapit-bisig]]
+- bank:: [[Bank - Remembering and home]]
+- map:: [[Pacific crossings]]
+- chain:: [[San Francisco to Los Angeles]]
 - person:: [[Rose]]
 
 ## Stations

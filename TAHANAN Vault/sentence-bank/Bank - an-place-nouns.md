@@ -1,7 +1,7 @@
 ---
 type: "sentence-bank"
 grammar: "an-place-nouns"
-total: 82
+total: 84
 shown: 20
 source: "Tatoeba (CC BY 2.0 FR)"
 tags:
@@ -12,7 +12,7 @@ verified: "no"
 # Bank - an-place-nouns
 
 > [!example] 🟨 Sentence bank · [[an-place-nouns]]
-> 82 Tatoeba sentences matched the pattern for [[an-place-nouns]]. The 20 below are the shortest ones that use the most vault words.
+> 84 Tatoeba sentences matched the pattern for [[an-place-nouns]]. The 20 below are the shortest ones that use the most vault words.
 > ⚠️ Auto-tagged and community-written: a few may be near misses or sound stiff. Check with a speaker before you trust one.
 
 ## Sentences

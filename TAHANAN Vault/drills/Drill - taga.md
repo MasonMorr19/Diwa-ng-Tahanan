@@ -2,7 +2,7 @@
 type: "drill"
 grammar: "taga"
 seed: 1
-pool: 29
+pool: 30
 source: "Tatoeba (CC BY 2.0 FR)"
 tags:
   - drill
@@ -12,7 +12,7 @@ verified: "no"
 # Drill - taga
 
 > [!question] 🟨 Drill · [[taga]]
-> 0 gaps, 5 builds and 3 say-it items, drawn from 29 Tatoeba sentences. Answers fold out below each part.
+> 0 gaps, 5 builds and 3 say-it items, drawn from 30 Tatoeba sentences. Answers fold out below each part.
 > More sentences: [[Bank - taga]] · all drills: [[Drills]]
 
 ## Fill the gap

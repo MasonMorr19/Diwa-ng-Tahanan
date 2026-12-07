@@ -40,6 +40,6 @@ verified: "no"
 - sentences:: [[Malamig sa labas pero mainit ang tsaa ni Rose]]
 - station:: [[Baguio]] V
 - sources:: [[Grammar sources]]
-- bank:: [[Bank - connectors]] (220 Tatoeba sentences)
+- bank:: [[Bank - connectors]] (230 Tatoeba sentences)
 - drill:: [[Drill - connectors]]
 - person:: [[Rose]]

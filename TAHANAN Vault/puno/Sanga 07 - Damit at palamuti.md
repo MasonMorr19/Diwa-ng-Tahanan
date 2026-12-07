@@ -24,13 +24,13 @@ ocm: "290 Clothing, 300 Adornment"
 
 ### 07.1 Kasuotan · Clothes
 
-1 of 25 words · bare · 54 Tatoeba sentences touch it
+1 of 25 words · bare · 60 Tatoeba sentences touch it
 
 - dahon:: [[tela]]
 
 ### 07.2 Palamuti · Jewellery and adornment
 
-1 of 10 words · bare · 57 Tatoeba sentences touch it
+1 of 10 words · bare · 58 Tatoeba sentences touch it
 
 - dahon:: [[singsing]]
 

@@ -1,7 +1,7 @@
 ---
 type: "sentence-bank"
 grammar: "lang"
-total: 187
+total: 200
 shown: 20
 source: "Tatoeba (CC BY 2.0 FR)"
 tags:
@@ -12,7 +12,7 @@ verified: "no"
 # Bank - lang
 
 > [!example] 🟨 Sentence bank · [[lang]]
-> 187 Tatoeba sentences matched the pattern for [[lang]]. The 20 below are the shortest ones that use the most vault words.
+> 200 Tatoeba sentences matched the pattern for [[lang]]. The 20 below are the shortest ones that use the most vault words.
 > ⚠️ Auto-tagged and community-written: a few may be near misses or sound stiff. Check with a speaker before you trust one.
 
 ## Sentences

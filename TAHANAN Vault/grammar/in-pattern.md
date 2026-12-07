@@ -36,5 +36,5 @@ verified: "no"
 - builds:: [[object-focus]]
 - aspect:: [[completed]], [[incompleted]], [[contemplated]]
 - uses:: [[reduplication]]
-- bank:: [[Bank - in-pattern]] (2087 Tatoeba sentences)
+- bank:: [[Bank - in-pattern]] (2170 Tatoeba sentences)
 - drill:: [[Drill - in-pattern]]

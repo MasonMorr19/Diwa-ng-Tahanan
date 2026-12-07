@@ -1,7 +1,7 @@
 ---
 type: "sentence-bank"
 grammar: "sa"
-total: 2248
+total: 2346
 shown: 20
 source: "Tatoeba (CC BY 2.0 FR)"
 tags:
@@ -12,7 +12,7 @@ verified: "no"
 # Bank - sa
 
 > [!example] 🟨 Sentence bank · [[sa]]
-> 2248 Tatoeba sentences matched the pattern for [[sa]]. The 20 below are the shortest ones that use the most vault words.
+> 2346 Tatoeba sentences matched the pattern for [[sa]]. The 20 below are the shortest ones that use the most vault words.
 > ⚠️ Auto-tagged and community-written: a few may be near misses or sound stiff. Check with a speaker before you trust one.
 
 ## Sentences

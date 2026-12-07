@@ -40,6 +40,6 @@ verified: "no"
 - sentences:: [[Hindi kita makakalimutan]]
 - station:: [[Boracay]] III
 - sources:: [[Grammar sources]]
-- bank:: [[Bank - ability-verbs]] (302 Tatoeba sentences)
+- bank:: [[Bank - ability-verbs]] (305 Tatoeba sentences)
 - drill:: [[Drill - ability-verbs]]
 - person:: [[Rose]]

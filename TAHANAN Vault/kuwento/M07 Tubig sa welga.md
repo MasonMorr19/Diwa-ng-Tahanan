@@ -54,11 +54,26 @@ verified: "no"
 1. Bakit nagwelga ang mga manong?
 2. Ano ang dala ni Rose?
 3. Para kanino ang tubig?
+4. Sino ang dumating?
 
 > [!success]- Answers
 > 1. Kasi mababa ang sahod.
 > 2. Malamig na tubig.
 > 3. Para sa lahat.
+> 4. Ang mga kapatid na Mehikano.
+
+## Behind the story
+
+Larry Itliong arrived in 1929, worked summers in the Alaska salmon canneries and helped found the cannery workers' union before he settled in Stockton. In September 1965 he led Filipino grape pickers at the Filipino Hall in Delano to strike; Cesar Chavez's union joined them eight days later. Facts: [[Welga ng Delano 1965]]; the road there: [[Stockton to Delano]].
+
+## Talk about it
+
+- *Ano ang madadala mo sa laban ng iba?*
+- What can you bring to someone else's fight? Rose brings water, not a speech. *Pakikiisa* (being one with others) is the rung of the ladder where help becomes shared risk ([[Pakikipagkapwa ladder]]).
+
+## Next in the thread
+
+[[M10 Ang sulat ng sakada]] (the same fight for a fair wage, across the ocean)
 
 ## Relations
 

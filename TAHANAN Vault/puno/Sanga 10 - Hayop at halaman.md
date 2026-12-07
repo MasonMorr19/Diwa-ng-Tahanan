@@ -24,19 +24,19 @@ ocm: "130 Geography (fauna, flora), 230 Animal husbandry"
 
 ### 10.1 Alagang hayop · Farm animals and pets
 
-3 of 20 words · bare · 98 Tatoeba sentences touch it
+3 of 20 words · bare · 102 Tatoeba sentences touch it
 
 - dahon:: [[kalabaw]], [[manok]], [[baboy]]
 
 ### 10.2 Hayop sa gubat at dagat · Wild and sea creatures
 
-9 of 25 words · thin · 49 Tatoeba sentences touch it
+9 of 25 words · thin · 54 Tatoeba sentences touch it
 
 - dahon:: [[ibon]], [[isda]], [[palaka]], [[paruparo]], [[paniki]], [[dikya]], [[alimango]], [[hipon]], [[alulong]]
 
 ### 10.3 Halaman at puno · Plants, trees and flowers
 
-6 of 25 words · bare · 29 Tatoeba sentences touch it
+6 of 25 words · bare · 31 Tatoeba sentences touch it
 
 - dahon:: [[bulaklak]], [[puno]], [[rosas]], [[pino]], [[bunga]], [[palay]]
 

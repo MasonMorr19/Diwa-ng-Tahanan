@@ -24,19 +24,19 @@ ocm: "360 Settlements, 130 Geography"
 
 ### 13.1 Direksyon at posisyon · Directions and position
 
-9 of 20 words · thin · 371 Tatoeba sentences touch it
+9 of 20 words · thin · 382 Tatoeba sentences touch it
 
 - dahon:: [[kaliwa]], [[kanan]], [[malapit]], [[malayo]], [[diretso]], [[akyat]], [[baba]], [[loob]], [[labas]]
 
 ### 13.2 Bayan at lungsod · Town, city and village
 
-10 of 20 words · growing · 79 Tatoeba sentences touch it
+10 of 20 words · growing · 82 Tatoeba sentences touch it
 
 - dahon:: [[bayan]], [[lungsod]], [[nayon]], [[barangay]], [[purok]], [[sitio]], [[lalawigan]], [[pook]], [[bansa]], [[kanayunan]]
 
 ### 13.3 Mga gusali · Public buildings and places
 
-10 of 25 words · thin · 143 Tatoeba sentences touch it
+10 of 25 words · thin · 151 Tatoeba sentences touch it
 
 - dahon:: [[simbahan]], [[ospital]], [[palengke]], [[tindahan]], [[opisina]], [[gusali]], [[pabrika]], [[hardin]], [[sementeryo]], [[kainan]]
 

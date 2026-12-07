@@ -24,7 +24,7 @@ ocm: "130 Geography"
 
 ### 08.1 Anyong lupa · Landforms
 
-7 of 20 words · thin · 36 Tatoeba sentences touch it
+7 of 20 words · thin · 37 Tatoeba sentences touch it
 
 - dahon:: [[bundok]], [[burol]], [[bulkan]], [[bangin]], [[isla]], [[bukid]], [[latian]]
 
@@ -36,7 +36,7 @@ ocm: "130 Geography"
 
 ### 08.3 Bato, lupa, likas-yaman · Earth and natural resources
 
-6 of 15 words · thin · 37 Tatoeba sentences touch it
+6 of 15 words · thin · 39 Tatoeba sentences touch it
 
 - dahon:: [[bato]], [[buhangin]], [[lupa]], [[ginto]], [[kahoy]], [[apoy]]
 

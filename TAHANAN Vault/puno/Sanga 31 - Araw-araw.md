@@ -24,13 +24,13 @@ ocm: "510 Living standards and routines"
 
 ### 31.1 Gising hanggang tulog · From waking to sleeping
 
-6 of 20 words · thin · 151 Tatoeba sentences touch it
+6 of 20 words · thin · 156 Tatoeba sentences touch it
 
 - dahon:: [[gising]], [[tulog]], [[ligo]], [[almusal]], [[antok]], [[pagod]]
 
 ### 31.2 Lakad at bilin · Errands and plans
 
-2 of 15 words · bare · 53 Tatoeba sentences touch it
+2 of 15 words · bare · 56 Tatoeba sentences touch it
 
 - dahon:: [[balak]], [[lakad]]
 

@@ -34,6 +34,6 @@ verified: "no"
 - sentences:: [[Naaalala ko pa ang mga kuwento ni Lola]]
 - station:: [[Cabagan]] III
 - sources:: [[Grammar sources]]
-- bank:: [[Bank - possession]] (460 Tatoeba sentences)
+- bank:: [[Bank - possession]] (486 Tatoeba sentences)
 - drill:: [[Drill - possession]]
 - person:: [[Rose]]

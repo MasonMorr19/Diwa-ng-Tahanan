@@ -28,5 +28,5 @@ verified: "no"
 - contrasts:: [[ang]], [[ng]]
 - pronoun-set:: [[sa-pronouns]]
 - see-also:: [[nasa]], [[locative-focus]]
-- bank:: [[Bank - sa]] (2248 Tatoeba sentences)
+- bank:: [[Bank - sa]] (2346 Tatoeba sentences)
 - drill:: [[Drill - sa]]

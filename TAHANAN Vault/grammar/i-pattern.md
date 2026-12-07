@@ -48,6 +48,6 @@ verified: "no"
 - sentences:: [[Kailan itinayo ang simbahan]]
 - station:: [[Baguio]] VI
 - sources:: [[Grammar sources]]
-- bank:: [[Bank - i-pattern]] (381 Tatoeba sentences)
+- bank:: [[Bank - i-pattern]] (395 Tatoeba sentences)
 - drill:: [[Drill - i-pattern]]
 - person:: [[Rose]]

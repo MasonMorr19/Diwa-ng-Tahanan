@@ -37,6 +37,6 @@ verified: "no"
 - sentences:: [[May upuan sa gitna ng hardin]]
 - station:: [[Cabagan]] I, [[Palawan]] I
 - sources:: [[Grammar sources]]
-- bank:: [[Bank - position-words]] (102 Tatoeba sentences)
+- bank:: [[Bank - position-words]] (103 Tatoeba sentences)
 - drill:: [[Drill - position-words]]
 - person:: [[Rose]]

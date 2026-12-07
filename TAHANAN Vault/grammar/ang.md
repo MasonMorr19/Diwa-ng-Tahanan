@@ -31,5 +31,5 @@ verified: "no"
 - contrasts:: [[ng]], [[sa]]
 - part-of:: [[focus]]
 - pronoun-set:: [[ang-pronouns]]
-- bank:: [[Bank - ang]] (2982 Tatoeba sentences)
+- bank:: [[Bank - ang]] (3104 Tatoeba sentences)
 - drill:: [[Drill - ang]]

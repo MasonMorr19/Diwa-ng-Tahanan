@@ -53,6 +53,9 @@ My viewpoint: I'm writing from books and web pages, not from people who lived it
 - grammar:: [[ng]], [[um-pattern]], [[i-pattern]], [[ma-pattern]], [[connectors]], [[question-words]], [[contemplated]]
 - practice:: [[ex-46 Golden heritage]]
 - story:: [[M08 Ang larawan sa pader]]
+- bank:: [[Bank - Remembering and home]], [[Bank - Family]]
+- map:: [[Pacific crossings]]
+- chain:: [[San Francisco to Los Angeles]]
 - person:: [[Rose]]
 
 ## Stations

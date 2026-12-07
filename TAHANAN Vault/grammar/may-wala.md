@@ -29,5 +29,5 @@ verified: "no"
 
 - contrasts:: [[nasa]]
 - uses:: [[linker]]
-- bank:: [[Bank - may-wala]] (810 Tatoeba sentences)
+- bank:: [[Bank - may-wala]] (854 Tatoeba sentences)
 - drill:: [[Drill - may-wala]]

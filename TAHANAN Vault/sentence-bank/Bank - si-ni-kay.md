@@ -1,7 +1,7 @@
 ---
 type: "sentence-bank"
 grammar: "si-ni-kay"
-total: 1072
+total: 1116
 shown: 20
 source: "Tatoeba (CC BY 2.0 FR)"
 tags:
@@ -12,7 +12,7 @@ verified: "no"
 # Bank - si-ni-kay
 
 > [!example] 🟨 Sentence bank · [[si-ni-kay]]
-> 1072 Tatoeba sentences matched the pattern for [[si-ni-kay]]. The 20 below are the shortest ones that use the most vault words.
+> 1116 Tatoeba sentences matched the pattern for [[si-ni-kay]]. The 20 below are the shortest ones that use the most vault words.
 > ⚠️ Auto-tagged and community-written: a few may be near misses or sound stiff. Check with a speaker before you trust one.
 
 ## Sentences

@@ -1,7 +1,7 @@
 ---
 type: "sentence-bank"
 grammar: "sequence-words"
-total: 127
+total: 128
 shown: 20
 source: "Tatoeba (CC BY 2.0 FR)"
 tags:
@@ -12,7 +12,7 @@ verified: "no"
 # Bank - sequence-words
 
 > [!example] 🟨 Sentence bank · [[sequence-words]]
-> 127 Tatoeba sentences matched the pattern for [[sequence-words]]. The 20 below are the shortest ones that use the most vault words.
+> 128 Tatoeba sentences matched the pattern for [[sequence-words]]. The 20 below are the shortest ones that use the most vault words.
 > ⚠️ Auto-tagged and community-written: a few may be near misses or sound stiff. Check with a speaker before you trust one.
 
 ## Sentences

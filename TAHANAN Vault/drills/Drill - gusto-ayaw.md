@@ -2,7 +2,7 @@
 type: "drill"
 grammar: "gusto-ayaw"
 seed: 1
-pool: 439
+pool: 467
 source: "Tatoeba (CC BY 2.0 FR)"
 tags:
   - drill
@@ -12,88 +12,88 @@ verified: "no"
 # Drill - gusto-ayaw
 
 > [!question] 🟨 Drill · [[gusto-ayaw]]
-> 10 gaps, 5 builds and 5 say-it items, drawn from 439 Tatoeba sentences. Answers fold out below each part.
+> 10 gaps, 5 builds and 5 say-it items, drawn from 467 Tatoeba sentences. Answers fold out below each part.
 > More sentences: [[Bank - gusto-ayaw]] · all drills: [[Drills]]
 
 ## Fill the gap
 
-1. May ___ ka bang sabihin sa akin? *(gusto/ayaw/ibig)*  
-   *Do you have something that you want to say to me?*
-2. ___ pa ninyo ng kape? *(gusto/ayaw/ibig)*  
-   *How about some more coffee?*
-3. ___ ko na magyakapan kayo. *(gusto/ayaw/ibig)*  
-   *I want you to give each other a hug.*
-4. ___ niya ang mga bagong nararanasan. *(gusto/ayaw/ibig)*  
-   *She likes new experiences.*
-5. Maaari kang pumili kung alinman yung ___ mo. *(gusto/ayaw/ibig)*  
-   *You may choose whichever you want.*
-6. ___ sana naming mangibang bansa ngayong tag-araw. *(gusto/ayaw/ibig)*  
-   *We had hoped to go abroad this summer.*
-7. ___ mo ba ng isang tasang gatas? *(gusto/ayaw/ibig)*  
-   *Would you like a cup of milk?*
-8. ___ mong sumama? *(gusto/ayaw/ibig)*  
-   *Would you like to come?*
-9. Parang ___ kong maglakad-lakad. *(gusto/ayaw/ibig)*  
-   *I feel like taking a walk.*
-10. ___ ko ang asul. *(gusto/ayaw/ibig)*  
+1. Puwede muna sa amin si Tom kung ___ niya *(gusto/ayaw/ibig)*  
+   *Tom can stay with us if he wants to.*
+2. ___ niyang gisingin siya ng kanyang asawa nang maaga. *(gusto/ayaw/ibig)*  
+   *He wants his wife to wake him up early.*
+3. ___ ni Tom. *(gusto/ayaw/ibig)*  
+   *Tom is against it.*
+4. ___ mo ba ang San Francisco? *(gusto/ayaw/ibig)*  
+   *Do you like San Francisco?*
+5. ___ ko ang asul. *(gusto/ayaw/ibig)*  
    *I like blue.*
+6. ___ ko ang mga taong may mga damdamin. *(gusto/ayaw/ibig)*  
+   *I hate people who have feelings.*
+7. ___ kong mag-aral. *(gusto/ayaw/ibig)*  
+   *I don't like studying.*
+8. ___ mo ba manalo? *(gusto/ayaw/ibig)*  
+   *Don't you want to win?*
+9. ___ kong tumulong. *(gusto/ayaw/ibig)*  
+   *I'd like to help.*
+10. ___ kong malaman ni Tom ang katotohanan. *(gusto/ayaw/ibig)*  
+   *I want Tom to know the truth.*
 
 > [!success]- Answers
-> 1. **gusto** · May gusto ka bang sabihin sa akin? [#3059739](https://tatoeba.org/en/sentences/show/3059739)
-> 2. **Gusto** · Gusto pa ninyo ng kape? [#1602082](https://tatoeba.org/en/sentences/show/1602082)
-> 3. **Gusto** · Gusto ko na magyakapan kayo. [#7894350](https://tatoeba.org/en/sentences/show/7894350)
-> 4. **Gusto** · Gusto niya ang mga bagong nararanasan. [#1689183](https://tatoeba.org/en/sentences/show/1689183)
-> 5. **gusto** · Maaari kang pumili kung alinman yung gusto mo. [#4491768](https://tatoeba.org/en/sentences/show/4491768)
-> 6. **Gusto** · Gusto sana naming mangibang bansa ngayong tag-araw. [#2280974](https://tatoeba.org/en/sentences/show/2280974)
-> 7. **Gusto** · Gusto mo ba ng isang tasang gatas? [#2152621](https://tatoeba.org/en/sentences/show/2152621)
-> 8. **Gusto** · Gusto mong sumama? [#5299985](https://tatoeba.org/en/sentences/show/5299985)
-> 9. **gusto** · Parang gusto kong maglakad-lakad. [#2281075](https://tatoeba.org/en/sentences/show/2281075)
-> 10. **Gusto** · Gusto ko ang asul. [#8635128](https://tatoeba.org/en/sentences/show/8635128)
+> 1. **gusto** · Puwede muna sa amin si Tom kung gusto niya [#7894327](https://tatoeba.org/en/sentences/show/7894327)
+> 2. **Gusto** · Gusto niyang gisingin siya ng kanyang asawa nang maaga. [#2871572](https://tatoeba.org/en/sentences/show/2871572)
+> 3. **Ayaw** · Ayaw ni Tom. [#8636046](https://tatoeba.org/en/sentences/show/8636046)
+> 4. **Gusto** · Gusto mo ba ang San Francisco? [#2948434](https://tatoeba.org/en/sentences/show/2948434)
+> 5. **Gusto** · Gusto ko ang asul. [#8635128](https://tatoeba.org/en/sentences/show/8635128)
+> 6. **Ayaw** · Ayaw ko ang mga taong may mga damdamin. [#1789602](https://tatoeba.org/en/sentences/show/1789602)
+> 7. **Ayaw** · Ayaw kong mag-aral. [#3253678](https://tatoeba.org/en/sentences/show/3253678)
+> 8. **Ayaw** · Ayaw mo ba manalo? [#8653145](https://tatoeba.org/en/sentences/show/8653145)
+> 9. **Gusto** · Gusto kong tumulong. [#8751101](https://tatoeba.org/en/sentences/show/8751101)
+> 10. **Gusto** · Gusto kong malaman ni Tom ang katotohanan. [#2280912](https://tatoeba.org/en/sentences/show/2280912)
 
 ## Build it
 
 Put the tiles in order.
 
-1. ang / yun / gusto / mangyari / nyang / talaga  
-   *That was exactly what she intended.*
-2. iyan / ako / damit / gusto / ko / rin / na / ng  
-   *I want that shirt too.*
-3. mo / dito / kung / puwede / gusto / maghintay / kaming  
+1. gusto / nakita / ng / makita / ko / kong / ang / lahat  
+   *I've seen all I want to see.*
+2. gusto / mo / dito / maghintay / kung / puwede / kaming  
    *We can wait here if you want to.*
-4. ang / akin / ayaw / paraan / mo / iyong / gawin / mo / kung / sa  
-   *Do it your own way if you don't like my way.*
-5. umalis / ka / talagang / ko / ayaw  
-   *I really don't want you to go.*
+3. kang / makita / na / ko / ni / alam / tom / gusto  
+   *I know Tom wanted to meet you.*
+4. na / iyan / rin / gusto / ko / ako / damit / ng  
+   *I want that shirt too.*
+5. gusto / ang / nila / wikang / ingles  
+   *They like English.*
 
 > [!success]- Answers
-> 1. Yun talaga ang gusto nyang mangyari. [#1020808](https://tatoeba.org/en/sentences/show/1020808)
-> 2. Ako rin, gusto ko ng damit na iyan. [#2763539](https://tatoeba.org/en/sentences/show/2763539)
-> 3. Puwede kaming maghintay dito kung gusto mo. [#8638159](https://tatoeba.org/en/sentences/show/8638159)
-> 4. Gawin mo sa iyong paraan kung ayaw mo ang akin. [#1681182](https://tatoeba.org/en/sentences/show/1681182)
-> 5. Ayaw ko talagang umalis ka. [#5214343](https://tatoeba.org/en/sentences/show/5214343)
+> 1. Nakita ko ang lahat ng gusto kong makita. [#2911930](https://tatoeba.org/en/sentences/show/2911930)
+> 2. Puwede kaming maghintay dito kung gusto mo. [#8638159](https://tatoeba.org/en/sentences/show/8638159)
+> 3. Alam ko na gusto kang makita ni Tom. [#8649788](https://tatoeba.org/en/sentences/show/8649788)
+> 4. Ako rin, gusto ko ng damit na iyan. [#2763539](https://tatoeba.org/en/sentences/show/2763539)
+> 5. Gusto nila ang wikang Ingles. [#2808655](https://tatoeba.org/en/sentences/show/2808655)
 
 ## Say it in Tagalog
 
 Say it out loud first, then check.
 
-1. Why don't you want this?
-2. I just want to sleep.
-3. I want to be in your plan.
-4. What do you want?
-5. I like all of them.
+1. I like winter better than summer.
+2. I want to be certain you are who you say you are.
+3. Do you really want to know?
+4. I hate you!
+5. I like science fiction better.
 
 > [!success]- Answers
-> 1. Bakit ayaw mo nito? [#8653149](https://tatoeba.org/en/sentences/show/8653149)
-> 2. Gusto ko lang matulog. [#5995420](https://tatoeba.org/en/sentences/show/5995420)
-> 3. Gusto kong ako'y maging nasa plano mo. [#1854128](https://tatoeba.org/en/sentences/show/1854128)
-> 4. Anong gusto mo? [#5299961](https://tatoeba.org/en/sentences/show/5299961)
-> 5. Gusto ko lahat sila. [#1831339](https://tatoeba.org/en/sentences/show/1831339)
+> 1. Mas gusto ko ang tag-lamig kaysa sa tag-init. [#4491558](https://tatoeba.org/en/sentences/show/4491558)
+> 2. Gusto kong tiyakin na ikaw ang sinasabi mong ikaw. [#2774130](https://tatoeba.org/en/sentences/show/2774130)
+> 3. Gusto mo talagang malaman? [#1710550](https://tatoeba.org/en/sentences/show/1710550)
+> 4. Ayaw ko sa iyo! [#8674440](https://tatoeba.org/en/sentences/show/8674440)
+> 5. Mas gusto ko ang siyensiyang piksiyon. [#4650247](https://tatoeba.org/en/sentences/show/4650247)
 
 ## Relations
 
 - grammar:: [[gusto-ayaw]]
 - bank:: [[Bank - gusto-ayaw]]
 - hub:: [[Drills]]
-- words:: [[alis]], [[ayaw]], [[bakit]], [[bansa]], [[gatas]], [[gusto]], [[kape]], [[kung]], [[sama]]
+- words:: [[alam]], [[ayaw]], [[gusto]], [[kung]], [[tulong]]
 
 *Sentences from Tatoeba (tatoeba.org), CC BY 2.0 FR. Auto-picked: a few may be near misses. ⚠️ Check with a speaker.*

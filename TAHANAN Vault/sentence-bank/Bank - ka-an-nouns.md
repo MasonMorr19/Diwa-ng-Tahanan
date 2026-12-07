@@ -1,7 +1,7 @@
 ---
 type: "sentence-bank"
 grammar: "ka-an-nouns"
-total: 88
+total: 92
 shown: 20
 source: "Tatoeba (CC BY 2.0 FR)"
 tags:
@@ -12,7 +12,7 @@ verified: "no"
 # Bank - ka-an-nouns
 
 > [!example] 🟨 Sentence bank · [[ka-an-nouns]]
-> 88 Tatoeba sentences matched the pattern for [[ka-an-nouns]]. The 20 below are the shortest ones that use the most vault words.
+> 92 Tatoeba sentences matched the pattern for [[ka-an-nouns]]. The 20 below are the shortest ones that use the most vault words.
 > ⚠️ Auto-tagged and community-written: a few may be near misses or sound stiff. Check with a speaker before you trust one.
 
 ## Sentences

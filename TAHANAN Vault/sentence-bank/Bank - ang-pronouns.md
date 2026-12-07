@@ -1,7 +1,7 @@
 ---
 type: "sentence-bank"
 grammar: "ang-pronouns"
-total: 2891
+total: 3001
 shown: 20
 source: "Tatoeba (CC BY 2.0 FR)"
 tags:
@@ -12,7 +12,7 @@ verified: "no"
 # Bank - ang-pronouns
 
 > [!example] 🟨 Sentence bank · [[ang-pronouns]]
-> 2891 Tatoeba sentences matched the pattern for [[ang-pronouns]]. The 20 below are the shortest ones that use the most vault words.
+> 3001 Tatoeba sentences matched the pattern for [[ang-pronouns]]. The 20 below are the shortest ones that use the most vault words.
 > ⚠️ Auto-tagged and community-written: a few may be near misses or sound stiff. Check with a speaker before you trust one.
 
 ## Sentences

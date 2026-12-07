@@ -39,6 +39,6 @@ verified: "no"
 - sentences:: [[Kung may dikya huwag kang lumangoy]]
 - station:: [[Zambales]] V
 - sources:: [[Grammar sources]]
-- bank:: [[Bank - if-sentences]] (373 Tatoeba sentences)
+- bank:: [[Bank - if-sentences]] (396 Tatoeba sentences)
 - drill:: [[Drill - if-sentences]]
 - person:: [[Rose]]

@@ -1,7 +1,7 @@
 ---
 type: "sentence-bank"
 grammar: "alin-ano"
-total: 334
+total: 350
 shown: 20
 source: "Tatoeba (CC BY 2.0 FR)"
 tags:
@@ -12,7 +12,7 @@ verified: "no"
 # Bank - alin-ano
 
 > [!example] 🟨 Sentence bank · [[alin-ano]]
-> 334 Tatoeba sentences matched the pattern for [[alin-ano]]. The 20 below are the shortest ones that use the most vault words.
+> 350 Tatoeba sentences matched the pattern for [[alin-ano]]. The 20 below are the shortest ones that use the most vault words.
 > ⚠️ Auto-tagged and community-written: a few may be near misses or sound stiff. Check with a speaker before you trust one.
 
 ## Sentences

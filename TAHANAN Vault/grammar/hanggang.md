@@ -32,5 +32,6 @@ verified: "no"
 - sentences:: [[Hahanapin natin ito hanggang makita natin]]
 - station:: [[Palawan]] VII
 - sources:: [[Grammar sources]]
-- bank:: [[Bank - hanggang]] (33 Tatoeba sentences)
+- bank:: [[Bank - hanggang]] (35 Tatoeba sentences)
+- drill:: [[Drill - hanggang]]
 - person:: [[Rose]]

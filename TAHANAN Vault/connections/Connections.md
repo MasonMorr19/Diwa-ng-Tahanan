@@ -32,6 +32,7 @@ verified: "no"
 | [[Feelings compass]] | loob feelings: toward others, inside, rising, falling | inside view first, then your own words |
 | [[Two Coasts]] | Pinellas Park ↔ Ontario: Demens, oranges, Jollibee | walk your origin out to the world |
 | [[Hapag web]] | every food word as one table: meals, dishes, pantry, cooking verbs, taste | eat a whole meal in Tagalog |
+| [[Pacific crossings]] | the roads under the US loci: galleon, sakada, seasonal circuit, organisers, memory | walk one road from Manila to Rose's door |
 | [[Diplomacy web]] | every locus ↔ a diplomacy thread, war → treaty | find the envoy at each locus |
 | [[Kultura]] | kapwa, loob, peace pacts, rice, calendars | climb the pakikipagkapwa ladder |
 
@@ -41,6 +42,6 @@ Study with them: [[Study Guides]]. Older maps: [[Grammar Map]] · [[Word Index]]
 
 - hub:: [[00 Start Here]]
 - study:: [[Study Guides]]
-- maps:: [[Diplomacy web]], [[Kultura]], [[Hapag web]]
+- maps:: [[Diplomacy web]], [[Kultura]], [[Hapag web]], [[Pacific crossings]]
 - person:: [[Rose]]
 - study-guide:: [[S09 Connection games]]

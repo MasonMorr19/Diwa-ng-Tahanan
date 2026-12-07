@@ -32,5 +32,5 @@ verified: "no"
 
 - contains:: [[na]], [[pa]], [[lang]], [[naman]], [[din]], [[ba]], [[po-opo]]
 - uses:: [[ang-pronouns]], [[ng-pronouns]]
-- bank:: [[Bank - particle-placement]] (506 Tatoeba sentences)
+- bank:: [[Bank - particle-placement]] (526 Tatoeba sentences)
 - drill:: [[Drill - particle-placement]]
