@@ -126,6 +126,15 @@ footer{margin-top:40px;color:var(--capiz-dim);font-size:calc(12px*var(--fz,1));t
 .leaflet-container.leaflet-container{background:#0b1424;font-family:var(--sans)}
 .leaflet-tooltip{font-family:var(--sans)}
 #mapBox.far .near-home{display:none}
+/* Fit any screen at any text size: nothing is ever wider than the window */
+html,body{max-width:100%}body{overflow-x:clip}
+.boxes{flex-wrap:wrap}
+.grid>*,.row>*,.g2>*,.g3>*,.panel,.callout,.station>*{min-width:0}
+.panel,.callout,.note-body,.verse,.list,.tl-ev,.seal,.field,h1,h2,h3,p,li,td,th,.bay,.pill{overflow-wrap:anywhere}
+img,svg,canvas,video,iframe,input,select,textarea,.btn{max-width:100%}
+.note-body table,.panel table{display:block;max-width:100%;overflow-x:auto}
+@media (max-width:720px){.grid[style]{grid-template-columns:minmax(0,1fr)!important}.row [style*="min-width"]{min-width:0!important}}
+@media (max-width:600px){nav.tabs{flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:thin;-webkit-overflow-scrolling:touch;justify-content:flex-start!important;max-width:100%}nav.tabs a{flex:0 0 auto}}
 </style>
 </head>
 <body>

@@ -81,7 +81,7 @@ Diwa-ng-Tahanan/
 │   ├── make_audio.bat/.sh    record Filipino neural-voice audio for every word and sentence
 │   ├── requirements.txt      streamlit (only needed for the Streamlit app)
 │   ├── tools/                make_audio.py, patch_classic.py
-│   ├── tests/                test_app.py (unit) and smoke.js (Playwright, offline)
+│   ├── tests/                test_app.py (unit), smoke.js (Playwright, offline) and fit.js (screen fit)
 │   └── web/
 │       ├── index.html        the browser app (palace, drill, exercises, grammar, words, Rose check)
 │       ├── rooms.js          the extra rooms (forge, voice, nest, map, pegs, Baybayin, Rehiyon …)
@@ -417,7 +417,7 @@ Answers are saved in the browser with your other progress (`teach` in `progress.
 
 - **Baybayin and the other Philippine scripts** draw 40% larger than the Latin text around them (`size-adjust` in `_fonts/tahanan-fonts.css`, also in the Obsidian snippet), and Tagalog words in tables, bold text, tiles and lists are one step larger than English.
 - **A− / A+** in the top bar of both the main app and the six modules makes all text smaller or bigger (five steps, starting one step above normal). The choice is remembered in that browser and shared by both pages.
-- Both pages adapt to phone screens: the menus wrap, the panels stack, and nothing scrolls sideways. This was checked at iPhone 13 size.
+- **Fits any screen at any text size.** On a phone the menus become one row you swipe sideways, side-by-side panels stack, wide tables scroll inside their own box, and long words break instead of pushing the page wider. `app/tests/fit.js` checks every room and all six modules at 320, 375, 412 and 768 px wide, at the normal text size and at the largest A+ size, and fails if anything sticks out.
 - **On the phone** the app lives as a **private claude.ai artifact** that only you can open. `python3 tools/build_phone.py` builds it into `/home/user/diwa-phone` and bumps the version shown under the title (`tools/phone/VERSION`: V_1 → V_1.1 → V_1.2 …); the folder is then republished with the artifact tool. Every PR that changes the vault or app gets a new phone version. Drilling, the palace, the map, the six modules and Baybayin work there. Three things don't work in an artifact: microphone scoring, the *Export progress* download, and progress that reliably survives (the browser may clear it).
 - The vault itself is already on the phone as `Remote_Tahanan` in Obsidian, and the drill notes in `drills/` work there.
 
@@ -456,7 +456,7 @@ Hermes writes **only** to `TAHANAN Vault/_drafts/hermes/`; drafts are merged by 
 | Workflow | Runs | Fails when |
 |---|---|---|
 | **Health check** (`health.yml`) | `tools/vault_health.py`, `app/build_data.py`, `py_compile` on all Python, `node --check` on all JS. Posts the report on the PR. | front matter is left unclosed, two notes share a name, a note shape the app reads is broken, or the build or compile fails. Broken links and weak notes are reported, not failed. |
-| **App** (`app.yml`) | `python -m unittest discover app/tests`, a full build, then `node app/tests/smoke.js`: headless Chromium opens every room offline. | any test or room fails |
+| **App** (`app.yml`) | `python -m unittest discover app/tests`, a full build, then `node app/tests/smoke.js`: headless Chromium opens every room offline; then `node app/tests/fit.js`: every room fits phone and tablet screens. | any test or room fails |
 
 The health report covers:
 
@@ -475,6 +475,7 @@ python3 tools/vault_health.py                 # report in the terminal
 python3 -m unittest discover app/tests        # unit tests
 python3 app/build_data.py                     # build + Rose check
 node app/tests/smoke.js                       # needs `npm i playwright` and Chromium
+node app/tests/fit.js                         # every room fits 320–768 px screens
 ```
 
 ---

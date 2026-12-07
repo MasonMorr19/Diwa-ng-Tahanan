@@ -27,3 +27,6 @@ jobs:
 
       - name: Open every room offline and look for errors
         run: node app/tests/smoke.js
+
+      - name: Check every room fits phone and tablet screens
+        run: node app/tests/fit.js
