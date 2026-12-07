@@ -999,6 +999,7 @@ def build(vault: Path):
             "island": str(note.meta.get("island") or (g[3] if g else "")),
             "country": str(note.meta.get("country") or ("USA" if g and g[3] == "USA" else "Pilipinas")),
         }
+        L["capital"] = str(note.meta.get("capital") or "")
         L["baybayin"] = baybayin(L["name"])
         L["rose_image"] = imgs.get(L["name"], {}).get("image", "")
         L["exercise"] = imgs.get(L["name"], {}).get("exercise", "")

@@ -361,6 +361,8 @@ R.map = {
     const pooks = (D.pook || []).filter((p) => p.geo && p.geo.lat != null);
     const wantPook = q && q.get ? q.get('pook') : '';
     const pts = D.loci.filter((l) => l.geo && l.geo.lat != null);
+    // Planned loci (planned/, type planned-locus): pins with sources, no stations yet
+    const planned = ((D.collections || {}).planned || []).filter((n) => n.type === 'planned-locus' && n.meta && n.meta.lat != null && n.meta.lat !== '');
     const ph = pts.filter((l) => l.geo.country !== 'USA');
     const away = pts.filter((l) => l.geo.country === 'USA');
     const events = timelineEvents(D);
@@ -374,7 +376,7 @@ R.map = {
     if (!BASES[baseKey]) baseKey = 'none';
     const base = BASES[baseKey], online = baseKey !== 'none';
     view.innerHTML = `<p class="eyebrow">Mapa · the palace on the map</p><h1>Where each locus really is</h1>
-    <p class="sub">The islands are drawn from a map that lives inside the app, so this works with no internet and behind any VPN. Drag to move, scroll or pinch to zoom, hover a province for its name, click a place to open it. Gold lines run home to Pasig. Small gold dots are the <i>pook</i>: barangays and villages inside each locus. Zoom in close and the real barangay outlines of each locus town appear: hover one for its name, and the pook glow gold.</p>
+    <p class="sub">The islands are drawn from a map that lives inside the app, so this works with no internet and behind any VPN. Drag to move, scroll or pinch to zoom, hover a province for its name, click a place to open it. Gold lines run home to Pasig. Small gold dots are the <i>pook</i>: barangays and villages inside each locus. Zoom in close and the real barangay outlines of each locus town appear: hover one for its name, and the pook glow gold. A ★ marks a capital or former capital; hollow dashed rings are <i>planned loci</i>, places with sources whose stations come later.</p>
     <div class="panel" style="margin-bottom:12px"><div class="row">
       ${[...new Set(away.map((l) => l.geo.region))].filter((r) => away.filter((l) => l.geo.region === r).length > 1).map((r) => `<button class="btn primary" data-fly-region="${esc(r)}">Fly to ${esc(r)}</button>`).join('')}${away.map((l) => `<button class="btn" data-fly="${esc(l.name)}">Fly to ${esc(l.name)}</button>`).join('')}<button class="btn" data-fly="">Back to the islands</button>
       <label class="chk">Background <select id="mBase">${Object.entries(BASES).map(([k, b]) => `<option value="${k}" ${k === baseKey ? 'selected' : ''}>${esc(b.label)}</option>`).join('')}</select></label></div></div>
@@ -448,10 +450,17 @@ R.map = {
         const m = L.circleMarker([l.geo.lat, l.geo.lon], { radius: isHome ? 10 : 7, color: '#0b1424', weight: 2, fillColor: isHome ? '#d98a9a' : '#5cc0a8', fillOpacity: 1, pane: 'markerPane' }).addTo(map);
         const dir = { Caloocan: 'left', Bulacan: 'top', Marilao: 'left', 'San Francisco': 'left' }[l.name] || 'right';
         const off = { left: [-8, 0], top: [0, -8], right: [8, 0] }[dir];
-        m.bindTooltip(`<b>${esc(l.name)}</b>${l.baybayin ? ` <span class="bay">${esc(l.baybayin)}</span>` : ''}`, { permanent: true, direction: dir, offset: off, className: 'diwa-tip' + (dir !== 'right' ? ' near-home' : '') });
-        m.on('mouseover', () => { if (l.theme) m.getTooltip().setContent(`<b>${esc(l.name)}</b> · ${esc(l.theme)}${l.baybayin ? ` <span class="bay">${esc(l.baybayin)}</span>` : ''}`); });
-        m.on('mouseout', () => { m.getTooltip().setContent(`<b>${esc(l.name)}</b>${l.baybayin ? ` <span class="bay">${esc(l.baybayin)}</span>` : ''}`); });
+        m.bindTooltip(`${l.capital ? '★ ' : ''}<b>${esc(l.name)}</b>${l.baybayin ? ` <span class="bay">${esc(l.baybayin)}</span>` : ''}`, { permanent: true, direction: dir, offset: off, className: 'diwa-tip' + (dir !== 'right' ? ' near-home' : '') });
+        m.on('mouseover', () => { if (l.theme) m.getTooltip().setContent(`${l.capital ? '★ ' : ''}<b>${esc(l.name)}</b> · ${esc(l.theme)}${l.capital ? ' · ' + esc(l.capital) : ''}${l.baybayin ? ` <span class="bay">${esc(l.baybayin)}</span>` : ''}`); });
+        m.on('mouseout', () => { m.getTooltip().setContent(`${l.capital ? '★ ' : ''}<b>${esc(l.name)}</b>${l.baybayin ? ` <span class="bay">${esc(l.baybayin)}</span>` : ''}`); });
         m.on('click', () => { showLocus(l.name); map.flyTo([l.geo.lat, l.geo.lon], Math.max(map.getZoom(), 9), { duration: 0.8 }); });
+      });
+      // Planned loci: hollow dashed rings; click opens the note with its sources
+      planned.forEach((n) => {
+        const m = L.circleMarker([+n.meta.lat, +n.meta.lon], { radius: 7, color: '#e6c98a', weight: 2, dashArray: '3 3', fill: true, fillColor: '#0b1424', fillOpacity: 0.6, pane: 'markerPane' }).addTo(map);
+        const star = n.meta.capital ? '★ ' : '';
+        m.bindTooltip(`${star}<b>${esc(n.name)}</b> · planned${n.meta.capital ? ' · ' + esc(n.meta.capital) : ''}`, { direction: 'top', offset: [0, -6], className: 'diwa-tip' });
+        m.on('click', () => { if (ctx.openNote) ctx.openNote(n.name); });
       });
       // Pook: barangay and nayon inside each locus, as small gold diamonds
       pooks.forEach((p) => {
