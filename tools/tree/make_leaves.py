@@ -78,6 +78,11 @@ def plan():
             if twig not in m["twigs"]:
                 m["twigs"].append(twig)
             m["rx"].append(rx)
+    from verbs_data import VERBS
+    for root, cls, ven, vrx, vtwig in VERBS:
+        if root in merged:
+            merged[root]["twigs"].append(vtwig)
+            merged[root]["verb"] = (cls, ven, vrx)
     files, grown, waiting, skipped = {}, {}, {}, []
     for tl in order:
         m = merged[tl]
@@ -91,19 +96,27 @@ def plan():
                 waiting.setdefault(t, []).append(f"{tl} ({'; '.join(m['en'])})")
             continue
         grown[tl] = m["twigs"]
-        files[VAULT / "words" / f"{tl}.md"] = note(tl, m, hits[:2])
-    files[VAULT / "puno" / "Naghihintay.md"] = waiting_note(waiting)
+        extra = []
+        if "verb" in m:
+            from make_verbs import seen_forms, forms_section
+            cls, ven, vrx = m["verb"]
+            fs, seen, vex = seen_forms(rows, tl, cls, vrx)
+            if seen:
+                extra = forms_section(fs, seen) + [f"As a verb (class **{cls}**): {ven}.", ""]
+                hits = hits[:1] + [r for r in vex if r not in hits[:1]][:1]
+        files[VAULT / "words" / f"{tl}.md"] = note(tl, m, hits[:2], extra)
+    from make_verbs import plan as verb_plan
+    files[VAULT / "puno" / "Naghihintay.md"] = waiting_note(waiting, verb_plan()[3])
     return files, grown, skipped
 
 
-def note(tl, m, hits):
+def note(tl, m, hits, extra=()):
     en = "; ".join(m["en"])
     syl = "·".join(syllables(tl))
     L = ["---", 'type: "word"', 'cat: "noun"', f'tl: "{tl}"', f'en: "{en}"', "tags:", "  - g/noun", "  - tree-leaf",
          "cssclasses:", "  - g-noun", 'verified: "no"', MARK.rstrip(), "---", "",
          f"# {tl}", "", f"> [!noun] 🟫 Noun · {en}", f"> *{tl}* · {en}.", "",
-         "## Sound", "", f"syllables:: {syl}", "",
-         "## Sentence", ""]
+         "## Sound", "", f"syllables:: {syl}", ""] + list(extra) + ["## Sentence", ""]
     for r in hits:
         tid = r["tgl_id"]
         ref = f"Tatoeba, LASER test set row {tid.split('-')[1]}" if tid.startswith("laser-") else f"Tatoeba #{tid}"
@@ -119,7 +132,7 @@ def note(tl, m, hits):
     return "\n".join(L)
 
 
-def waiting_note(waiting):
+def waiting_note(waiting, verbs=()):
     L = ["---", 'type: "index"', 'cat: "noun"', "tags:", "  - tree", "cssclasses:", "  - g-noun",
          'verified: "no"', MARK.rstrip(), "---", "", "# Naghihintay · words waiting for evidence", "",
          "> [!noun] 🌱 Seeds, not leaves yet",
@@ -128,6 +141,10 @@ def waiting_note(waiting):
     for t in sorted(waiting):
         code, tw = TWIGS[t]
         L.append(f"- **{t} {tw[2]}** ([[{bname(code)}]]): " + ", ".join(waiting[t]))
+    if verbs:
+        L += ["", "## Verbs waiting", "",
+              "No built actor form (for example *nag-* or *-um-*) of these roots appears in the Tatoeba bank yet: "
+              + ", ".join(verbs) + "."]
     L += ["", "## Relations", "", "- tree:: [[Tagalog Tree]]", "- report:: [[Gap report]]", "- person:: [[Rose]]", ""]
     return "\n".join(L)
 
