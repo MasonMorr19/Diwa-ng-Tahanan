@@ -9029,3 +9029,354 @@ tgl_id	eng_id	tagalog	english	grammar	words
 2755146	349092	Lumindol kahapon.	There was an earthquake yesterday.	time-markers,um-pattern,completed	kahapon
 2877585	294982	Nakasalamin siya.	He is wearing glasses.	ang-pronouns,in-pattern	
 8635245	433730	Siyempre naman!	Of course!	naman	
+laser-3		Hindi papasok sa loob si Tom.	Tom won't get in.	sa,negation,si-ni-kay,contemplated	loob
+laser-6		Oo, pumunta ako roon 2 o 3 beses.	Yes, I've been there a couple of times.	linker,ang-pronouns,completed,um-pattern	punta,o
+laser-15		"Normal lang iyan sa Alemanya." "Talaga?"	"This is normal in Germany." "Really?"	sa,demonstratives,lang	
+laser-21		Ang tanging panahon na nakikipag-usap ka sa akin ay kapag kailangan mo ng pera.	The only time you talk to me is when you need some money.	ang,ang-pronouns,ng-pronouns,sa,ng,word-order,an-pattern,possession,sa-pronouns,if-sentences	
+laser-34		Pinatay ko ang konde.	I killed the count.	ang,ng-pronouns,completed,in-pattern	
+laser-35		Walang araw at ang buhay ay imposible.	Life is impossible without the sun.	linker,ang,may-wala,word-order	araw,buhay,at
+laser-36		Itong diksiyonaryo ay sa kapatid ko.	This dictionary is my sister's.	linker,ng-pronouns,sa,word-order	kapatid
+laser-40		Dapat tumigil ka nang pag-inom.	You need to stop drinking.	ang-pronouns,completed,um-pattern,compound-words,nang	
+laser-44		Magsayaw tayo hanggang bukang-liwayway!	Let's dance till the break of dawn!	linker,ang-pronouns,mag-pattern,hanggang	
+laser-48		Hindi ilang librong binasa mo ang importante, kundi aling librong binasa mo.	What is important is not how many books you read, but what books you read.	linker,ang,ng-pronouns,completed,in-pattern,negation,quantity-words,alin-ano	basa
+laser-49		Pakihiram ng libro mo nga, plis.	Lend me your book, please.	ng-pronouns,ng,paki-requests	libro
+laser-50		Kahapon ngayon ay bukas pa, pero bukas ngayon ay kahapon na.	Yesterday, today was still tomorrow, but tomorrow, today will already be yesterday.	word-order,time-markers,connectors,pa	kahapon,ngayon,bukas,pero
+laser-52		Martes ang Araw ng Kalayaan.	Tuesday is Independence Day.	ang,ng	Martes,araw,martes,kalayaan
+laser-55		Suot niya ang sapatos, ngunit hindi niya suot ang medyas.	He wears shoes but wears no socks.	ang,ng-pronouns,negation,connectors	
+laser-67		Mas malinaw ang paningin mo kaysa sa akin.	You have better sight than me.	ang,ng-pronouns,sa,in-pattern,possession,sa-pronouns,comparison	
+laser-68		"Pwede ko bang makita ang tiket mo?" "Oo. Eto."	"Can I see your ticket?" "Yes. Here it is."	ang,ng-pronouns,ability-verbs	
+laser-71		Gusto mong magtrabaho sa METRO?!	You want to work at METRO?!	sa,mag-pattern,gusto-ayaw	gusto
+laser-79		Walang mga demonyo sa daigdig na ito.	There are no devils in this world.	linker,sa,demonstratives,may-wala,mga	
+laser-83		Takot sila sa iyo.	They feared you.	ang-pronouns,sa,possession,sa-pronouns,feeling-words	takot
+laser-86		Nagpagupit ako ng buhok.	I got my hair cut.	ang-pronouns,ng,mag-pattern	buhok
+laser-90		Bago itong libro.	This book's new.	linker,sequence-words	libro
+laser-92		Namula ang mukha ni Tom.	Tom turned red.	ang,si-ni-kay	mukha
+laser-94		May kakayahang magsalita ang tao.	Man has the ability to speak.	linker,ang,mag-pattern,may-wala	tao
+laser-96		Nakapagsulat ka na ba ng libro?	Have you written a book?	ang-pronouns,ng,particle-placement,ba	libro
+laser-97		Wala akong alam kundi iyon.	Beyond this I know nothing.	linker,negation,demonstratives,may-wala	alam
+laser-103		Kung mamatay man ang araw, lahat ng buhay ay mamatay.	If the sun were to go out, all living things would die.	ang,ng,contemplated,word-order,quantity-words,if-sentences,mang-verbs	kung,araw,buhay
+laser-105		Pigilin ninyo ang pagsasalita sa sarili ninyo't makinig!	Stop talking with each other and listen!	ang,ng-pronouns,sa,in-pattern,pag-nouns,ma-pattern	sarili
+laser-107		Tatawagin ko sila bukas pagkabalik ko.	I'll call them tomorrow when I come back.	ang-pronouns,ng-pronouns,in-pattern,contemplated,time-markers	bukas
+laser-108		Di-kailanman kita iiwanan.	I'll never leave you.	contemplated,kita	
+laser-110		Marunong akong lumangoy.	I can swim.	linker,completed,um-pattern,ability-verbs	langoy
+laser-111		Yung ulap ay anyong isda.	That cloud is in the shape of a fish.	linker,word-order	ulap,isda
+laser-120		Hindi ka estudyante.	You are not a student.	ang-pronouns,negation,occupation-words	
+laser-129		Ang pinakamahalagang organo ng sex ay ang utak.	The most important sex organ is the brain.	linker,ang,completed,in-pattern,ng,word-order	kung
+laser-133		Biniro niya siya, ngunit hindi siya tumawa.	She told him a joke, but he didn't laugh.	ang-pronouns,ng-pronouns,completed,in-pattern,um-pattern,negation,connectors	tawa
+laser-137		Ginagamit ko ang aking guni-guni.	I used my imagination.	linker,ang,ng-pronouns,in-pattern,incompleted	
+laser-139		Ano po ang pangalan ng kalye?	What's the name of this street, please?	ang,ng,question-words,alin-ano,po-opo	ano,pangalan
+laser-141		Namumuhay nang sa harmoniya sa kalikasan ang mga tagaroon sa nayong iyon.	The people of this village live in harmony with nature.	linker,ang,sa,demonstratives,mga,possession,sa-pronouns,nang,taga	
+laser-159		Sobrang nilalamig ang aking mga paa.	My feet are freezing.	linker,ang,mga	
+laser-163		Pinatay ni Betty ang kanyang sariling ina.	Betty killed her own mother.	linker,ang,completed,in-pattern,si-ni-kay	
+laser-166		Iyon ay aking ginawa para lamang sa ikabubuti mo.	I only did it for your own good.	linker,ng-pronouns,completed,sa,in-pattern,demonstratives,word-order,lang	para
+laser-168		Nabangga ang kotse ko sa isang motorsiklo.	My car collided wih a motorbike.	linker,ang,ng-pronouns,sa,counting	
+laser-171		May bangko bang malapit dito?	Is there a bank near here?	demonstratives,may-wala	malapit
+laser-172		Si Mike ay may isang kaibigang naninirahan sa Chicago.	Mike has a friend who lives in Chicago.	linker,sa,si-ni-kay,may-wala,word-order,counting	
+laser-174		Anong sinabi nila?	What did they say?	linker,ng-pronouns,completed,in-pattern,question-words,alin-ano	
+laser-175		Siya ay hindi gutom.	He isn't hungry.	ang-pronouns,negation,word-order	gutom
+laser-183		Bakit siya ay napakasikat?	Why is he so popular?	ang-pronouns,question-words,word-order	bakit
+laser-184		Hindi na importante.	It doesn't matter anymore.	negation	
+laser-185		Ang aking utang ay malaki.	I owe a lot of money.	linker,ang,word-order	utang
+laser-186		Bibilhin ko sana kapag hindi masyadong mahal.	I would buy it if it weren't so expensive.	linker,ng-pronouns,in-pattern,negation,contemplated,if-sentences,sana	mahal
+laser-187		Kailangang sumunod sa mga patakaran.	One must observe the rules.	linker,completed,sa,um-pattern,mga	
+laser-188		Si Tom ay bumili ng dalawang kopya ng aklat na iyon.	Tom bought two copies of the book.	linker,completed,ng,um-pattern,si-ni-kay,demonstratives,word-order,counting	bili
+laser-189		Iniwan ko ang relo ko sa bahay.	I've left my watch at home.	ang,ng-pronouns,sa,in-pattern,i-pattern	iwan,bahay
+laser-190		Hindi siya masaya sa lahat ng kanyang tagumpay.	He did not feel happy for all his success.	linker,ang-pronouns,sa,ng,negation,quantity-words,feeling-words	masaya
+laser-191		Siya ay nakatira sa Nueva York.	She lives in New York.	ang-pronouns,sa,word-order	
+laser-192		Kailangan kong pakainin ang aking pusa.	I have to feed my cat.	linker,ang,in-pattern,verb-chains	
+laser-193		Nasa kusina.	It's in the kitchen.	nasa	kusina
+laser-194		Hindi siya pwedeng bumili ng isang kotse.	He isn't able to buy a car.	linker,ang-pronouns,completed,ng,um-pattern,negation,counting	bili
+laser-197		Ginawa ko ang lahat ng trabaho.	I did all the work.	ang,ng-pronouns,completed,in-pattern,ng,object-focus,quantity-words	trabaho
+laser-198		Sumang-ayon siya sa aking ideya.	She agreed with my idea.	linker,ang-pronouns,sa,um-pattern,i-pattern	
+laser-199		May ginagawa ako ngayon.	I'm busy right now.	ang-pronouns,in-pattern,incompleted,may-wala,time-markers	ngayon
+laser-200		Talagang mura.	It was really cheap.	linker	
+laser-201		Masaya siya sa bagong bestida.	She was happy with the new dress.	linker,ang-pronouns,sa,feeling-words	masaya
+laser-202		Tinulungan ninyo ako at gusto ko rin kayong tulungan.	You've helped me and I also want to help you.	linker,ang-pronouns,ng-pronouns,completed,in-pattern,particle-placement,an-pattern,gusto-ayaw,din	tulong,gusto,at
+laser-210		Sarado ang tindahan ngayon.	The shop is closed today.	ang,time-markers,an-place-nouns	tindahan,ngayon
+laser-213		May itlog kami.	We have eggs.	ang-pronouns,may-wala	itlog
+laser-220		Hindi alam ni Tom kung sasama sa kanya si Maria bukas o hindi.	Tom doesn't know if Mary will go with him tomorrow or not.	sa,negation,si-ni-kay,contemplated,possession,sa-pronouns,if-sentences,time-markers	alam,kung,sama,bukas,o
+laser-221		Nandito na sila.	They're already here.	ang-pronouns,nandito	
+laser-222		Si Tom ay nagtuturo ng Pranses sa Boston.	Tom teaches French in Boston.	sa,ng,mag-pattern,incompleted,si-ni-kay,word-order	turo
+laser-225		Interesado ka ba sa mga bulaklak?	Are you interested in flowers?	ang-pronouns,sa,mga,particle-placement,ba,i-pattern	bulaklak
+laser-226		Nang hindi dahil sa hangin at tubig, walang maaaring mabuhay.	If it were not for air and water, nothing could live.	linker,ang,sa,in-pattern,negation,contemplated,may-wala,nang,connectors	dahil,hangin,tubig,at
+laser-230		Ang pula ng itlog ay isa sa mga pangunahing pinagkukunan ng bitamina A.	Egg yolk is one of the major sources of vitamin A.	ang,completed,sa,in-pattern,ng,mga,word-order,counting	pula,isa,itlog
+laser-231		Bakit mo ba ako sinasaktan nang husto?	Why do you hurt me so much?	ang-pronouns,ng-pronouns,in-pattern,question-words,particle-placement,ba,gusto-ayaw,nang	bakit
+laser-232		Ano iyang sa kamay mo?	What's that in your hand?	linker,ng-pronouns,sa,question-words,alin-ano	ano
+laser-233		Sumulat sa akin si Jim nakalipas na linggo at sinabi niya na siya ay bumalik may dalawang buwan na.	Jim wrote to me last week and said he had come back two months before.	linker,ang-pronouns,ng-pronouns,completed,sa,in-pattern,um-pattern,si-ni-kay,may-wala,word-order,counting,possession,sa-pronouns,object-focus	sulat,Linggo,balik,buwan,linggo,at
+laser-234		Gusto kitang makalaro ng tenis balang araw.	I'd like to play tennis with you some day.	linker,ng,mag-pattern,gusto-ayaw	gusto,laro,araw
+laser-235		Ikaw ay may isang magandang ideya.	You've got a good idea.	linker,ang-pronouns,mag-pattern,may-wala,word-order,counting,i-pattern	ikaw
+laser-238		Siya'y umiinom ng isang baso ng tubig kada umaga.	He drinks a glass of water every morning.	linker,ang-pronouns,completed,ng,um-pattern,incompleted,counting	inom,tubig,umaga,baso
+laser-241		Nasaan ang museo?	Where's the museum?	ang,nasaan-saan	nasaan
+laser-242		Kaylaking aso!	What a big dog!	linker	
+laser-243		Iniligtas niya ako.	It saved me.	ang-pronouns,ng-pronouns,completed,in-pattern,i-pattern	
+laser-244		Sumusulat siya sa kanyang mga magulang isang beses sa isang buwan.	He writes to his parents once a month.	linker,ang-pronouns,sa,mag-pattern,um-pattern,mga,counting	sulat,buwan
+laser-248		Ang mga batang babaeng iyon ba ay nakapaldang puti?	Do those girls wear white skirts?	linker,ang,contemplated,demonstratives,mga,word-order,ba	
+laser-249		Alam mo ba kung paano ang buhay natin na walang kuryente?	Can you imagine what our life would be like without electricity?	linker,ang,ng-pronouns,in-pattern,question-words,may-wala,particle-placement,ba,if-sentences	alam,kung,paano,buhay
+laser-250		Huminto na ang tatay sa paninigarilyo.	My father quit smoking.	ang,sa,um-pattern	tatay
+laser-251		Si Roger ay nagtatrabaho mula umaga hanggang gabi.	Roger works from morning till night.	linker,completed,mag-pattern,um-pattern,si-ni-kay,word-order,hanggang	trabaho,mula,umaga,gabi
+laser-252		Gusto niyang makita siya muli.	She wants to meet him again.	linker,ang-pronouns,gusto-ayaw	gusto
+laser-254		Kumakain ng kahoy ang mga anay.	Termites eat wood.	ang,in-pattern,ng,um-pattern,incompleted,mga	kain,kahoy
+laser-255		Sinabi ba nila kung paano?	Did they say how?	ng-pronouns,completed,in-pattern,question-words,ba,if-sentences	kung,paano
+laser-257		Tatawagan kita pagkarating ko sa istasyon.	On my arrival at the station, I will call you.	ng-pronouns,sa,contemplated,an-pattern,kita	tawag
+laser-258		Kahit kailan hindi kami sasang-ayon.	We will never agree.	ang-pronouns,negation,question-words,kahit	kailan
+laser-259		Alam mo ba kung kanino ang kotseng iyan?	Do you know whose is this car here?	linker,ang,ng-pronouns,question-words,demonstratives,particle-placement,ba,possession,if-sentences	alam,kung,kanino
+laser-260		Gusto kitang makasama.	I want to be with you.	linker,gusto-ayaw	gusto
+laser-261		Mahal ko ang aking asawa.	I love my wife.	linker,ang,ng-pronouns	mahal
+laser-262		Pagtuturo ng ingles ang kanyang propesyon.	Teaching English is his profession.	linker,ang,ng,pag-nouns	
+laser-263		Ay! Sira ang aking kompyuter!	Aaah!! My computer is broken!	linker,ang,word-order	
+laser-264		Narito ang pagbigkas:	Here is the pronunciation:	ang,pag-nouns,nandito	
+laser-265		Pinakita sa amin ng profesora kung paano gamitin ang kompyuter.	The teacher showed us how to use a computer.	ang,completed,sa,in-pattern,ng,question-words,possession,sa-pronouns,if-sentences	kung,paano
+laser-267		Gusto kong pumunta sa Estados Unidos balang araw.	I want to go to America some day.	linker,completed,sa,um-pattern,gusto-ayaw	gusto,punta,araw
+laser-268		Ang tatay ko ay nasa ospital ngayon.	My father is in the hospital now.	ang,ng-pronouns,word-order,time-markers,nasa	tatay,ospital,ngayon
+laser-269		Maaaring basahin ang ruler na ito gamit ang dalawang paraan na magkakaiba.	This rule can be read in two different ways.	linker,ang,in-pattern,contemplated,demonstratives,counting	
+laser-270		Anong gusto niyong gawin bukas?	What do you want to do tomorrow?	linker,in-pattern,question-words,gusto-ayaw,time-markers,alin-ano	gusto,bukas
+laser-271		Mahal ko siya.	I love him.	ang-pronouns,ng-pronouns	mahal
+laser-272		Marami akong kaibigan.	I have many friends.	linker,quantity-words	kaibigan
+laser-276		Anong klaseng mga rekwerdo ang tinatago mo para sa kabataan mo?	What memories do you have of your youth?	linker,ang,ng-pronouns,sa,in-pattern,question-words,mga,alin-ano,ka-an-nouns	para,kabataan
+laser-277		Alam na niya ngayon kung ano ang ibig kong sabihin.	Now she understands what I mean.	ang,ng-pronouns,in-pattern,question-words,gusto-ayaw,if-sentences,time-markers,alin-ano	alam,ngayon,kung,ano
+laser-278		Nakahanap ka ng isang mabait na lalaki.	You've found a good man.	linker,ang-pronouns,ng,counting	mabait
+laser-279		Hindi nagkaroon ng pinsala ang aming barko sa labanan.	Our ship wasn't damaged in the battle.	linker,ang,completed,sa,ng,mag-pattern,negation	barko
+laser-290		May isdang lumilipad.	Some fish fly.	linker,um-pattern,may-wala	
+laser-292		May sakit siya, kaya matahimik sila.	He was ill, and so they were quiet.	ang-pronouns,may-wala,connectors	sakit,kaya
+laser-294		Pumili ka ng isang tao.	Please choose one person.	linker,ang-pronouns,completed,ng,um-pattern,counting	tao
+laser-297		Kung minsan, pumigil tayo para mag-isip.	We should sometimes pause to think.	ang-pronouns,completed,mag-pattern,um-pattern,compound-words,if-sentences	kung,minsan,para
+laser-300		Inaamoy ni Mary ang mga bulaklak.	Mary is smelling the flowers.	ang,in-pattern,incompleted,si-ni-kay,mga	bulaklak
+laser-303		Siguro siya'y mali.	Perhaps she is mistaken.	linker,ang-pronouns,opinion-words	
+laser-313		Ako ay naninigarilyo mula ako'y labing-siyam na taong gulang.	I have been smoking since I was nineteen.	linker,ang-pronouns,incompleted,word-order	mula
+laser-330		Hindi ko maakyat ang bundok na ito.	I cannot climb this mountain.	ang,ng-pronouns,negation,demonstratives	bundok
+laser-332		Siya ay nasa telepono.	He's talking on the telephone.	ang-pronouns,word-order,nasa	
+laser-334		Si Jim ay may sombrerong puti sa ulo.	Jim has a white hat on his head.	linker,sa,si-ni-kay,may-wala,word-order	ulo
+laser-335		Hindi ko alam paano magpasalamat.	I don't know how to express my thanks.	ng-pronouns,mag-pattern,negation,question-words	alam,paano
+laser-337		Hindi mo kailangang gawin iyan ngayon mismo.	You don't have to do it immediately.	linker,ng-pronouns,in-pattern,negation,demonstratives,time-markers	ngayon
+laser-338		Ingat! Paririto ang kotse.	Look out! There's a car coming.	ang	ingat
+laser-339		Ako ay may kapayapaan sa bahay.	I have peace at home.	ang,ang-pronouns,sa,may-wala,word-order,ka-an-nouns	kapayapaan,bahay
+laser-340		Tungkol sa arte, sang-ayon tayo.	Our tastes in art agree.	ang-pronouns,sa,compound-words	
+laser-341		Nagdesisyon siyang maging doktor.	He made up his mind to be a doctor.	linker,mag-pattern,occupation-words,maging	
+laser-346		"May bangkay sa sala?" "Wala, wala ni isang bangkay doon."	"Was there a dead body in the room?" "No, there was no body there."	linker,sa,si-ni-kay,demonstratives,may-wala,counting	sala
+laser-356		Para gumawa ng isang keyk, kailangan mong gumamit ng itlog, mantikilya at asukal.	In making a cake, you must use eggs, butter and sugar.	linker,completed,ng,um-pattern,counting	para,itlog,at,asukal
+laser-357		Nakita ko siya sa sinehan.	I saw her in the theatre.	ang-pronouns,ng-pronouns,completed,sa,in-pattern,an-pattern,perception-verbs	
+laser-365		Walang may alam sa kanyang katalinuan sa literatura.	No one was aware of her literary talent.	linker,sa,may-wala	alam
+laser-367		Bumalik ka dito, duwag.	Come back here, you coward.	ang-pronouns,completed,um-pattern,demonstratives	balik
+laser-373		Ngayon matagal nang patay ang mga dinosawro.	Dinosaurs are now extinct.	ang,in-pattern,mga,nang,time-markers	ngayon,patay
+laser-377		Ang malaking karamihan ng mga Amerikano'y alam ang Ingles nang katamtamang baytang lamang.	The vast majority of North Americans know English only at a mediocre level.	linker,ang,ng,mga,nang,lang	alam
+laser-378		Pumasok siya sa silid na nakatanggal ang sombrero.	He came into the room with his hat off.	ang,ang-pronouns,completed,sa,um-pattern	pasok,silid
+laser-383		"Nasaan si Romeo?" "Naroon! Sa libingan!"	"Where is Romeo?" "This way! To the tomb!"	sa,si-ni-kay,nasaan-saan	nasaan
+laser-386		Isang basong tubig nga, iha.	A glass of water, please.	linker,counting	tubig
+laser-387		Di alam ni Tomas kung paano igastos ang kanyang pera. Meron siyang konti.	Tom doesn't know what to do with his money. He has so much of it.	linker,ang,negation,question-words,si-ni-kay,may-wala,quantity-words,if-sentences	alam,kung,paano
+laser-388		May bulok na ngipin siya.	She has a decayed tooth.	ang-pronouns,in-pattern,may-wala	
+laser-394		Kung minsan, paramdam kong pagod nang maglakad.	Sometimes I feel tired of walking.	mag-pattern,if-sentences,nang,feeling-words	kung,minsan,pagod
+laser-396		Sinunog ang otel.	The hotel was burned down.	ang,in-pattern	
+laser-403		Hindi umiibo ang kompyuter ni Tomas.	Tom's computer is not responding.	ang,um-pattern,incompleted,negation,si-ni-kay	
+laser-405		Nang nagbabasa ako ng aklat, tumunog ang telepono.	When I was reading a book, the telephone rang.	ang,ang-pronouns,ng,mag-pattern,um-pattern,incompleted,nang	basa
+laser-411		Masaya ako at nalaman kong nasa mabuti siyang kalagayan.	I'm happy to know she's well.	linker,ang-pronouns,ng-pronouns,nasa,feeling-words	masaya,at
+laser-413		Pagkalabas ng dalawa mula sa simbahan tumunog ang kampana.	The bells chimed as the couple left the church.	ang,sa,ng,um-pattern,counting	dalawa,mula,simbahan
+laser-414		Hindi na naninigarilyo si Tom.	Tom doesn't smoke anymore.	incompleted,negation,si-ni-kay	
+laser-415		Nakahuli ako ng malaking isda kahapon.	I caught a big fish yesterday.	linker,ang-pronouns,ng,time-markers	isda,kahapon
+laser-416		Maraming tao nakapila sa linyang yan.	There went a lot of people in the line.	linker,sa,demonstratives,quantity-words	tao
+laser-417		Tahimik siya buong araw.	He kept silent all day.	linker,ang-pronouns	tahimik,araw
+laser-418		Kung di tayo mamamadali hindi natin maabutan ang huling tren.	If you don't hurry, you'll miss the last train.	linker,ang,ang-pronouns,ng-pronouns,in-pattern,negation,if-sentences	kung,para,tren
+laser-419		Mas mabigat siya kaysa sa akin ng sampung kilo.	He weighs 10 kilograms more than I do.	linker,ang-pronouns,sa,ng,possession,sa-pronouns,comparison	
+laser-420		Sinisipon daw si Tom.	It is said that Tom has a cold.	in-pattern,si-ni-kay	
+laser-421		Sandali lang. Di nakasintas ang sapatos mo.	Wait a second. My shoe is untied.	ang,ng-pronouns,negation,lang	
+laser-422		Kailangan ko ng bagong bisikleta.	I need a new bicycle.	linker,ng-pronouns,ng	
+laser-423		May pera ako pambili lang niyan.	I have enough money to buy it.	ang-pronouns,may-wala,lang	
+laser-426		Kababalik ko lamang galing sa eskuwela.	I just got back from school.	linker,ng-pronouns,sa,lang	galing
+laser-427		Ang Tiyera'y mas maliit kaysa sa Araw.	The Earth is smaller than the Sun.	ang,sa,comparison	maliit,araw
+laser-429		Gusto mo kitang magsayaw?	Would you like to dance with me?	linker,ng-pronouns,mag-pattern,gusto-ayaw	gusto
+laser-430		May diyaryo ang batang lalaki.	The boy has a newspaper.	linker,ang,may-wala	
+laser-437		Matapang siya.	He is a daredevil.	linker,ang-pronouns	
+laser-440		Halika dito. May ipapakita ako sa iyo.	Come here. I want to show you something.	ang-pronouns,sa,contemplated,demonstratives,may-wala,possession,sa-pronouns,i-pattern	
+laser-442		Gusto kong sabihin sa iyo.	I wanted to tell you.	sa,in-pattern,possession,gusto-ayaw,sa-pronouns	gusto
+laser-447		Nilalagyan ni Tomas ng masyadong asukal ang kanyang tsa.	Tom puts too much sugar in his tea.	linker,ang,ng,si-ni-kay	asukal
+laser-451		Gusto kong puntahan ang kung saan man ka pupunta.	I want to go wherever you're going.	ang,ang-pronouns,question-words,contemplated,gusto-ayaw,if-sentences,nasaan-saan	gusto,kung,saan,punta
+laser-454		Bughaw ang mata ko.	My eyes are blue.	ang,ng-pronouns	
+laser-463		Masaya ka ba?	Are you happy?	ang-pronouns,particle-placement,ba,feeling-words	masaya
+laser-465		Oo, talagang gusto ko.	Yes, I like it very much.	linker,ng-pronouns,gusto-ayaw	gusto
+laser-467		Doktor ba siya?	Is he a doctor?	ang-pronouns,ba,occupation-words	
+laser-470		Magkakaiba ang kanilang mga opinyon.	He differs in opinion from her.	linker,ang,mga	
+laser-477		Akin ito.	That belongs to me.	sa,demonstratives,possession,sa-pronouns	
+laser-480		May kumakatok sa inyong pinto.	Somebody's knocking at your door.	linker,sa,um-pattern,may-wala,i-pattern	
+laser-490		Walang maniniwala sa tsismis na iyan.	Nobody will believe that rumor.	linker,sa,demonstratives,may-wala	
+laser-492		Hindi ko siya sinisisi dahil diyan.	I don't blame her for that.	ang-pronouns,ng-pronouns,in-pattern,negation,demonstratives,connectors	dahil
+laser-502		Sumulat si Fred ng isang mahabang sulat sa kanyang nanay.	Fred wrote his mother a long letter.	linker,completed,sa,ng,um-pattern,si-ni-kay,counting	sulat,nanay
+laser-511		Di importante ang sinabi niya.	Never mind what he said.	ang,ng-pronouns,completed,in-pattern,negation,object-focus	
+laser-513		Kung matatagumpay siya o hindi ay depende sa kanyang kalusugan.	Whether he will succeed or not depends upon his health.	linker,ang,ang-pronouns,sa,negation,word-order,if-sentences,ka-an-nouns	kung,o
+laser-516		Inahit niya ang kanyang kilikili.	She shaved her armpits.	linker,ang,ng-pronouns,in-pattern,kahit	
+laser-523		May anghit si Tom.	Tom has an underarm odor.	si-ni-kay,may-wala,kahit	
+laser-526		Nais ko ang iyong pag-ibig.	I want your love.	linker,ang,ng-pronouns,compound-words,gusto-ayaw	
+laser-527		Iba ang opinyon ko kaysa sa iyo.	My idea is different from yours.	ang,ng-pronouns,sa,possession,sa-pronouns,comparison	
+laser-529		Kung alam ko yung totoo, sasabihin ko sayo.	If I knew the truth, I would tell you.	ng-pronouns,in-pattern,contemplated,if-sentences	kung,alam,totoo
+laser-541		Itinatago ni Tom ang lahat ng mga liham na sa kanya ay pinadala ng kanyang nanay.	Tom keeps every letter his mother sends him.	linker,ang,completed,sa,in-pattern,ng,si-ni-kay,mga,word-order,possession,sa-pronouns,quantity-words,i-pattern	liham,nanay
+laser-555		Ako ay isang kusinero.	I am a cook.	linker,ang-pronouns,word-order,counting	
+laser-558		Gusto ko ng servesa.	I like beer.	ng-pronouns,ng,gusto-ayaw	gusto
+laser-559		Pinapakain ni Tom ang kanyang aso dalawang beses sa isang araw.	Tom feeds his dog twice a day.	linker,ang,completed,sa,in-pattern,si-ni-kay,counting	araw
+laser-560		Humingi siya sa akin ng pahintulot para gamitin niya ang telepono.	She asked my for my permission to use the phone.	ang,ang-pronouns,ng-pronouns,completed,sa,in-pattern,ng,um-pattern,possession,sa-pronouns	para
+laser-561		Siya ba ay tinawagan mo na?	Have you called him yet?	ang-pronouns,ng-pronouns,in-pattern,word-order,particle-placement,ba	tawag
+laser-563		May isang hotel dito.	There's a hotel here.	linker,demonstratives,may-wala,counting	
+laser-564		"Gusto mo bang maging milyonaryo?" "Sinong may ayaw?"	"Do you want to be a millionaire?" "Who doesn't?"	linker,ng-pronouns,completed,in-pattern,question-words,may-wala,gusto-ayaw,maging	gusto,ayaw
+laser-565		Siya ay nakakapagsalita ng limang mga wika.	He speaks five languages.	linker,ang-pronouns,ng,mga,word-order,counting	wika
+laser-568		Andito siya!	Here he is!	ang-pronouns,nandito	
+laser-571		Ito ang unang beses na inimbitahan ko si Mary.	This is the first time I've invited Mary.	linker,ang,ng-pronouns,in-pattern,si-ni-kay,demonstratives,i-pattern	
+laser-572		Sa panahong iyon, ang aking bahay ay ginagawa pa lamang.	At that time, my house was still being built.	linker,ang,sa,in-pattern,incompleted,demonstratives,word-order,pa,lang	bahay
+laser-574		Sa kabila ng kanyang murang edad, siya ay gumawa ng isang magandang trabaho.	Despite his young age, he did a very good job.	linker,ang-pronouns,completed,sa,ng,mag-pattern,um-pattern,word-order,counting	trabaho
+laser-576		Bakit mo nililinis ang bahay linggo-linggo?	Why do you clean the house each week?	ang,ng-pronouns,question-words	bakit,bahay
+laser-578		Nais kong kunin ang pagkakataong ito upang pasalamatan ang lahat na nagbigay ng kanilang kooperasyon.	I'd like to take advantage of this opportunity to thank you all for your cooperation.	linker,ang,completed,sa,in-pattern,ng,mag-pattern,demonstratives,quantity-words	bigay
+laser-581		Napakawalang kabuluhan!	That's absolute nonsense!	linker	
+laser-582		Ibaba mo ang baril.	Put your gun down.	ang,ng-pronouns	
+laser-584		Sarado ang tindahan nang pinuntahan ko.	The shop was closed when I went there.	ang,ng-pronouns,completed,in-pattern,nang,an-place-nouns	tindahan,punta
+laser-585		Dito, talagang mainit sa tag-init.	It is very hot here in summer.	linker,sa,demonstratives,compound-words	
+laser-586		Isang bagay na kailangan mong malaman tungkol sa akin ay ayaw na ayaw kong mag-ehersisyo.	One thing you should know about me is that I hate exercising.	linker,sa,mag-pattern,word-order,compound-words,counting,possession,gusto-ayaw,sa-pronouns,verb-chains	bagay,ayaw
+laser-592		Talagang mainit ngayon, di ba?	It's very hot today, isn't it?	linker,negation,ba,time-markers	ngayon
+laser-594		Inimbitahan ko si Jane para sa hapunan.	I invited Jane to dinner.	ng-pronouns,sa,in-pattern,si-ni-kay,i-pattern	para,hapunan
+laser-595		Siya ay ipinanganak sa Aprika.	He was born in Africa.	ang-pronouns,sa,word-order,i-pattern	
+laser-596		Si Tom ay isang kilalang pintor.	Tom is a well-known painter.	linker,si-ni-kay,word-order,counting	
+laser-598		Iyan ang gusali kung saan nagtatrabaho ang aking tatay.	That's the building where my dad works.	linker,ang,completed,mag-pattern,question-words,demonstratives,if-sentences,nasaan-saan	kung,saan,trabaho,tatay,gusali
+laser-599		Kahit kailan hindi kita lolokohin!	I would never betray you.	in-pattern,negation,question-words,kita,kahit	kailan
+laser-600		Sana wala kang sinabi sa kanya tungkol sa plano.	I wish you had not told him about the plan.	completed,sa,in-pattern,may-wala,possession,sa-pronouns,sana	
+laser-601		matuloc na tai	I am going to sleep.		
+laser-604		Lilipad akong pabuwan.	I'm going to fly to the moon.	linker	
+laser-608		Ginising niya si Tom.	He woke Tom up.	ng-pronouns,in-pattern,si-ni-kay	
+laser-612		Napakatahimik.	It is too quiet.		
+laser-613		Masyado akong iyakin.	I'm such a crybaby.	linker,in-pattern	
+laser-614		Nauubos na ang panahon natin.	We're running out of time.	ang,ng-pronouns,in-pattern,incompleted	
+laser-615		Sa kabutihang-palad, walang pasahero na nasaktan.	Fortunately, no passengers were injured.	linker,sa,may-wala	
+laser-616		Bumili si Tom ng isang trak na gamit na.	Tom bought his truck used.	linker,completed,ng,um-pattern,si-ni-kay,counting	bili
+laser-617		Pagod na ako sa buhay na ito.	I'm tired of living this life.	ang-pronouns,sa,demonstratives,feeling-words	pagod,buhay
+laser-621		Ang gusto lamang naming gawin ay ang kumain.	All we want to do is eat.	linker,ang,in-pattern,um-pattern,word-order,gusto-ayaw,lang	gusto,kain
+laser-622		Magmadali ka nang dahan-dahan.	Make haste slowly.	ang-pronouns,mag-pattern,nang	dahan-dahan
+laser-623		Nahilo siya at nagsuka.	He retched and then started puking.	ang-pronouns,mag-pattern	at
+laser-627		Magandang gabi sa inyong lahat!	Good night, everyone!	linker,sa,mag-pattern,quantity-words,i-pattern	gabi
+laser-630		Gusto ko sanang makita ang iyong koleksyon ng mga selyos.	I would like to have a look at your collection of stamps.	linker,ang,ng-pronouns,ng,mga,gusto-ayaw	gusto
+laser-636		Paghatian ninyong tatlo ang keyk na iyan.	Divide the cake among you three.	linker,ang,demonstratives,counting,pag-nouns	tatlo
+laser-637		Gusto ko lamang makita kung ano ang mangyayari.	I just wanted to see what would happen.	linker,ang,ng-pronouns,question-words,contemplated,gusto-ayaw,if-sentences,alin-ano,mang-verbs,lang	gusto,kung,ano
+laser-652		Ang dami kong tanong.	I've got lots of questions.	linker,ang	
+laser-653		Bakit ka ganyang nagmamadali?	Why are you in such a hurry?	linker,ang-pronouns,mag-pattern,question-words	bakit
+laser-654		Niloloko mo ba ako?	Are you kidding me?	ang-pronouns,ng-pronouns,particle-placement,ba	
+laser-655		Ako ay magtatrabaho buong araw bukas.	I will be working all day tomorrow.	linker,ang-pronouns,mag-pattern,word-order,time-markers	araw,bukas
+laser-656		Parang palaging may magagawa.	There always seems like there is something to do.	linker,mag-pattern,contemplated,may-wala	
+laser-657		Ano ang kinain mo?	What did you eat?	ang,ng-pronouns,completed,in-pattern,question-words,alin-ano	ano,kain
+laser-659		Bakit tayo nananaginip?	Why do we dream?	ang-pronouns,question-words	bakit
+laser-660		Ang rosas na ito ay maganda.	This rose is beautiful.	ang,mag-pattern,demonstratives,word-order	rosas,maganda
+laser-662		Kumanta siya ng kantang Hapon para sa atin.	She sang a Japanese song for us.	linker,ang-pronouns,completed,sa,ng,um-pattern,possession,sa-pronouns	kanta,hapon,para
+laser-664		Si Mary ay rispetado ng lahat.	Mary is respected by everyone.	ng,si-ni-kay,word-order,quantity-words	
+laser-666		Hinugasan mo na ba ang awto?	Have you washed the car yet?	ang,ng-pronouns,in-pattern,negation,particle-placement,ba	
+laser-667		Mukhang umuulan.	It looks like rain.	linker,um-pattern,incompleted	
+laser-668		Naglakad kaming mabuti.	We walked a lot.	linker,completed,mag-pattern	lakad
+laser-669		Simbahan iyon.	That's a church.	demonstratives	simbahan
+laser-671		Gumagawa siya ng masarap na pitsa.	They bake a delicious pizza.	ang-pronouns,ng,um-pattern,incompleted	masarap
+laser-672		Ingles ang salita sa Awstralya.	In Australia, they speak English.	ang,sa	salita
+laser-673		Papuntang parti rin sila.	They'll be coming to the party too.	linker,ang-pronouns,din	
+laser-674		Lahat tayo'y tanga, tungkol sa iba-ibang bagay lamang.	We are all stupid, just on different subjects.	linker,sa,quantity-words,lang	bagay
+laser-680		Ay! Kinagat ako ng bubuyog!	Ouch!! I've been stung by a bee!!	ang-pronouns,completed,in-pattern,ng,word-order	
+laser-682		Nakakapagsalita ba siya ng Pranses?	Can he speak French?	ang-pronouns,ng,ba	
+laser-690		Sumama siya sa kanilang bahay para malaman kung saan siya nakatira.	She followed him home to find out where he lived.	linker,ang,ang-pronouns,completed,sa,um-pattern,question-words,if-sentences,nasaan-saan	sama,bahay,para,kung,saan
+laser-694		Binigyan niya ako ng tsa nang walang asukal.	He gave me tea without sugar.	linker,ang-pronouns,ng-pronouns,completed,in-pattern,ng,may-wala,an-pattern,nang	bigay,asukal
+laser-699		Masarap ang kantot.	Sex is pleasurable.	ang	masarap
+laser-704		Ang sagot ay "oo".	The answer's yes.	ang,word-order	
+laser-705		Walang lunas para sa sakit sa siko.	There is no cure for lovesickness.	linker,sa,may-wala	para,sakit,lunas
+laser-714		Mukhang isang turista ka.	You look like a tourist.	linker,ang-pronouns,counting	
+laser-715		Hinihintay ko ang isang sulat mula sa kanya.	I'm expecting a letter from her.	linker,ang,ng-pronouns,sa,in-pattern,negation,counting,possession,sa-pronouns	hintay,sulat,mula
+laser-716		Gusto kong magbakasyon sa Poland.	I want to go on a holiday in Poland.	sa,mag-pattern,gusto-ayaw	gusto
+laser-717		Kumakanta ang mga ibon sa langit.	Birds were singing in the sky.	ang,sa,um-pattern,incompleted,mga	kanta,ibon,langit
+laser-722		Saan ka pinanganak?	Where were you born?	ang-pronouns,completed,in-pattern,question-words,nasaan-saan	saan
+laser-723		Buksan ninyo ang pinto.	Open the door.	ang,ng-pronouns	
+laser-733		Sinasayang mo ang oras mo.	You are wasting your time.	linker,ang,ng-pronouns,in-pattern	oras
+laser-734		Hindi ko pa nakita ang ganyang klaseng ibon kahit kailan.	I've never seen this sort of bird.	linker,ang,ng-pronouns,negation,question-words,particle-placement,pa,perception-verbs,kahit	ibon,kailan
+laser-735		Ano ang gusto mong malaman tungkol sa aking trabaho?	What do you want to know about my job?	linker,ang,sa,question-words,gusto-ayaw,alin-ano	ano,gusto,trabaho
+laser-736		Hindi, pero nagtetenis ako.	No, but I play tennis.	ang-pronouns,mag-pattern,negation,connectors	pero
+laser-737		Kalalaman lamang ni Tom na siya ang tatay ni Mary.	Tom has just found out that he's Mary's father.	linker,ang,ang-pronouns,si-ni-kay,lang	tatay
+laser-738		Hari nga't hindi mangyari!	May it not happen!	negation,mang-verbs	hari
+laser-740		Nangisda ang tatay.	The father went fishing.	ang,mang-verbs	tatay
+laser-741		Alam ko na wala akong alam.	I know that I know nothing.	linker,ng-pronouns,may-wala,particle-placement	alam
+laser-742		Hindi marunong sumayaw si Tom.	Tom doesn't know how to dance.	linker,completed,um-pattern,negation,si-ni-kay,ability-verbs	sayaw
+laser-743		Ang pangungusap kay Eliana ay parang pangungusap sa pader.	Talking to Eliana is like talking to a wall.	linker,ang,sa,si-ni-kay,word-order	pader
+laser-744		Hindi makontrol ni Tomas ang mga emosyon niya.	Tom couldn't control his emotions.	ang,ng-pronouns,negation,si-ni-kay,mga	
+laser-746		Nasaan ang estasyon ng tren?	Where is the train station?	ang,ng,nasaan-saan	nasaan,tren
+laser-747		May nakita akong taong pumasok sa kuwarto.	I saw a man enter the room.	linker,completed,sa,um-pattern,may-wala,perception-verbs	pasok
+laser-751		Kumain ka na ba ng keyk?	Have you eaten the cake yet?	ang-pronouns,in-pattern,ng,um-pattern,particle-placement,ba	kain
+laser-752		Walang rosas na walang tinik.	No roses without thorns.	linker,in-pattern,may-wala	rosas
+laser-753		Bakit gusto mong gawin ito?	Why do you want to do this?	in-pattern,question-words,demonstratives,gusto-ayaw	bakit,gusto
+laser-756		Saan ka nag-aral ng Italyano?	Where did you learn Italian?	ang-pronouns,ng,mag-pattern,question-words,compound-words,i-pattern,nasaan-saan	saan,aral
+laser-757		Walang kasing-saya ng naglalakbay nang mag-isa.	Nothing is so pleasant as traveling alone.	linker,ng,mag-pattern,may-wala,compound-words,counting,nang	
+laser-758		Kami ay pumunta sa parke para kumuha ng mga retrato.	We went to the park to take pictures.	ang-pronouns,completed,sa,ng,um-pattern,mga,word-order	punta,para,kuha
+laser-760		Blonda ang buhok niya.	He has blond hair.	ang,ng-pronouns	buhok
+laser-763		Gutom na ako.	I am hungry.	ang-pronouns	gutom
+laser-774		Parati siyang nakaasul na syert.	He always wears blue shirts.	linker	
+laser-775		May tatlong aso si Tomas.	Tom has three dogs.	linker,si-ni-kay,may-wala,counting	
+laser-776		Oras nang pumunta.	It's time to go.	completed,um-pattern,nang	oras,punta
+laser-778		Isip niyang bagay iyon sa buhay at kamatayan.	I considered it a life or death matter.	linker,sa,demonstratives	isip,bagay,buhay,at
+laser-786		Wala akong ganang pumasyal ngayon.	I don't feel like taking a walk now.	linker,completed,um-pattern,may-wala,time-markers	ngayon
+laser-795		Sinong bumasag ng tasa?	Who broke the cup?	linker,completed,in-pattern,ng,um-pattern,question-words	
+laser-797		Siya, may problema...	Then there is a problem...	ang-pronouns,may-wala	
+laser-798		Ako rin, hindi niya naiintindihan.	She doesn't understand me, either.	ang-pronouns,ng-pronouns,incompleted,negation,din	
+laser-806		Nagtatalop ako ng dalandan para sa iyo.	I'll peel an orange for you.	ang-pronouns,sa,ng,mag-pattern,possession,sa-pronouns	dalandan,para
+laser-807		Anong paborito mong panimpla?	What's your favorite seasoning?	linker,ang,question-words,alin-ano	
+laser-815		Umakyat siya ng puno nang maigi.	He climbed up the tree without effort.	ang-pronouns,completed,ng,um-pattern,nang	akyat,puno
+laser-818		Tingnan ninyo itong litrato.	Look at that picture.	linker,ng-pronouns	
+laser-819		Tama ba ang Pranses na ito?	Is this good French?	ang,demonstratives,ba	
+laser-820		Kailangang kumain para mabuhay, at hindi mabuhay para kumain.	You have to eat to live, not to live to eat.	linker,in-pattern,um-pattern,negation	kain,para,at
+laser-821		Ang maliit na paldang iyan ay kulay rosas.	The small skirt is pink.	linker,ang,demonstratives,word-order	maliit,rosas,kulay
+laser-826		Nakita ni Tomas si Maria sa telebisyon.	Tom saw Mary on TV.	sa,si-ni-kay,perception-verbs	
+laser-829		Gusto mo ba ang Hapon, o Ingles?	Do you like Japanese or English?	ang,ng-pronouns,particle-placement,ba,gusto-ayaw	gusto,hapon,o
+laser-833		Bihira akong makinig sa radyo.	Rarely do I listen to the radio.	linker,sa,ma-pattern	bihira
+laser-836		Huwag kang makinig sa kanya.	Don't believe what she says.	sa,possession,sa-pronouns,huwag,ma-pattern	
+laser-839		Di ko masisigurado kung narito siya bukas.	I can't ensure that she will be here tomorrow.	ang-pronouns,ng-pronouns,negation,if-sentences,time-markers,nandito	kung,bukas
+laser-846		"Dumating na ba ang mga bata?" "Hindi pa, ni isa."	"Have the children arrived yet?" "No, none has come yet."	ang,completed,um-pattern,negation,si-ni-kay,mga,particle-placement,counting,ba,pa	dating,isa
+laser-850		Bakit ka nagtatanong?	Why do you ask?	linker,ang-pronouns,mag-pattern,question-words	bakit
+laser-852		Di kita iiwanan.	I will not abandon you.	negation,contemplated,kita	
+laser-870		Hindi ko mapigil tawanan ang kanyang gupit sa buhok.	I couldn't help laughing at his haircut.	linker,ang,ng-pronouns,sa,negation	buhok,tawanan
+laser-872		Nakikinig ka ba sa akin?	Are you listening to me?	ang-pronouns,completed,sa,particle-placement,ba,possession,sa-pronouns,ma-pattern	
+laser-874		Labas akong buong araw.	I was out all day.	linker,position-words	labas,araw
+laser-875		Ang munting pusa ko'y nawala nang isang linggo na.	My dear little cat disappeared a week ago.	linker,ang,ng-pronouns,counting,nang,ma-involuntary	Linggo,linggo
+laser-879		Dapat tayong matulog.	We should go to sleep.	linker,ma-pattern	
+laser-889		Sigurado ka?	Are you sure?	ang-pronouns	
+laser-890		Uy, may paruparo!	Oh, there's a butterfly!	may-wala	paruparo
+laser-893		Pagtanda ko, gusto ko maging hari.	When I grow up, I want to be a king.	linker,ng-pronouns,gusto-ayaw,pag-nouns,maging	gusto,hari
+laser-894		Gumagawa siya ng kanyang sariling mga damit.	She makes all her own clothes.	linker,ang-pronouns,ng,um-pattern,incompleted,mga	
+laser-897		Babae ka kasi.	That's because you're a girl.	ang-pronouns,connectors	kasi
+laser-898		Gano katagal ka nanatili?	How long did you stay?	ang-pronouns,gaano-ka	gaano
+laser-900		Ako si Jack.	My name is Jack.	ang-pronouns,si-ni-kay	
+laser-903		Dapat lumabas ako.	I've got to go out.	ang-pronouns,completed,um-pattern	labas
+laser-905		Taga saang bansa ka?	Which country are you from?	linker,ang-pronouns	bansa
+laser-906		Hindi ko matandaan ang kanyang pangalan sa horas na ito.	I can't recall her name at the moment.	linker,ang,ng-pronouns,sa,negation,demonstratives	pangalan
+laser-908		HIndi ba tayo dapat maging magkaibigan?	Shouldn't we be friends?	linker,ang-pronouns,negation,ba,maging	
+laser-910		Mag-isa lang siya sa bahay.	He was alone in the house.	ang-pronouns,sa,mag-pattern,compound-words,counting,lang	bahay
+laser-911		Tinaas niya ang kanyang kamay upang pumara ng taksi.	He raised his hand to stop a taxi.	linker,ang,ng-pronouns,completed,in-pattern,ng,um-pattern	
+laser-914		Parang wala nang nakikinig sa atin.	No one seems to listen to us anymore.	linker,completed,sa,may-wala,possession,sa-pronouns,nang,ma-pattern	
+laser-915		Naramdaman ko ang pawis ay tumutulo sa kilay ko.	I felt the sweat trickle down my brow.	linker,ang,ng-pronouns,sa,um-pattern,word-order	
+laser-916		Pinakanta niya ako.	He made me sing.	ang-pronouns,ng-pronouns,completed,in-pattern	
+laser-918		Binili ko ito kahapon.	I bought it yesterday.	ng-pronouns,completed,in-pattern,demonstratives,time-markers	bili,kahapon
+laser-920		Mahilig lumangoy si Tom.	Tom likes swimming.	completed,um-pattern,si-ni-kay	langoy
+laser-921		Mas matangkad ng konti sa akin si Tom.	Tom is a little taller than I am.	sa,ng,si-ni-kay,possession,sa-pronouns,quantity-words,comparison	matangkad
+laser-924		Kasi sira ang luma kong akyatan.	Because my old ladder is broken.	ang,connectors	kasi
+laser-936		Gagawin namin yun.	We will do it.	ng-pronouns,in-pattern,contemplated	
+laser-937		Asan ang aking bola?	Where is my ball?	linker,ang	
+laser-940		Kahit sa kabilang bahay siya nakatira, hindi man lang siya bumati sa amin.	Even though he lives next door, he doesn't even say hello to us.	linker,ang-pronouns,sa,um-pattern,negation,possession,sa-pronouns,lang,kahit	bahay
+laser-942		Sabihin mo sa akin kung ano ang ginawa mo sa Hawaii.	Tell me what you did in Hawaii.	ang,ng-pronouns,completed,sa,in-pattern,question-words,possession,sa-pronouns,object-focus,if-sentences,alin-ano	kung,ano
+laser-943		Pinanood mo ba yung laro?	Did you watch the game?	ng-pronouns,completed,in-pattern,particle-placement,ba	laro
+laser-948		Naniniwala sila sayo.	They believe you.	ang-pronouns,incompleted	
+laser-949		Hindi ka perpekto.	You are not perfect.	ang-pronouns,negation	
+laser-952		Mayroon akong mga paltos sa aking mga paa.	I've got blisters on my feet.	linker,sa,may-wala,mga	
+laser-953		Kita mo ba ang bahay na iyon? Iyon ang aking bahay.	Do you see that house? That's my house.	linker,ang,ng-pronouns,demonstratives,particle-placement,ba,kita	bahay
+laser-954		Alam niya kung paano magsalita at magsulat sa wikang Pranses.	She can speak and write in French.	linker,ng-pronouns,sa,mag-pattern,question-words,if-sentences	alam,kung,paano,at
+laser-957		Anong gusto mong mangyari?	What do you want to happen?	linker,question-words,gusto-ayaw,alin-ano,mang-verbs	gusto
+laser-964		Matagal mo na ba siyang kilala?	Have you known him for a long time?	linker,ng-pronouns,particle-placement,ba	kilala
+laser-965		HIndi pa nagsisimula si Mary.	Mary has not started yet.	mag-pattern,negation,si-ni-kay,pa	
+laser-966		Kasing takot ni Tom si Mary.	Tom was just as scared as Mary was.	si-ni-kay,feeling-words	takot
+laser-967		Hinangaan niya ang aking bagong kotse.	He admired my new car.	linker,ang,ng-pronouns,in-pattern,negation	
+laser-969		Inamin ni Tom ang kanyang pagkakamali.	Tom acknowledged his mistake.	linker,ang,in-pattern,si-ni-kay,pag-nouns,pag-upon,pagkaka-nouns	
+laser-972		Anong oras ka madalas lumabas ng bahay?	What time do you usually leave home?	linker,ang-pronouns,completed,ng,um-pattern,question-words,alin-ano	oras,madalas,labas,bahay
+laser-977		Yung batang lalaki na pumunta kahapon ay ang aking nakababatang kapatid.	The boy who came yesterday was my younger brother.	linker,ang,completed,um-pattern,word-order,time-markers	punta,kahapon,kapatid
+laser-978		Nakita ko yung babae.	I saw the girl.	ng-pronouns,perception-verbs	
+laser-979		Buksan mo ang iyong aklat sa ika-siyam na pahina.	Open your book on page nine.	linker,ang,ng-pronouns,sa	
+laser-980		Gusto ni Mike ang mga pusa.	Mike likes cats.	ang,si-ni-kay,mga,gusto-ayaw	gusto
+laser-981		Gawin mo kung anong pinapagawa niya sayo.	Do as he tells you.	linker,ng-pronouns,completed,in-pattern,question-words,if-sentences,alin-ano	kung
+laser-987		Kahapon, napangarap kong lahat ay salita.	Yesterday I dreamt everything was words.	word-order,quantity-words,time-markers	kahapon,salita
+laser-989		Wag mong hayaang gawin ni Tom.	Don't let Tom do it.	linker,in-pattern,si-ni-kay	
+laser-990		Walang oras si Tomas para magsalita ngayon.	Tom doesn't have time to talk to you now.	linker,mag-pattern,si-ni-kay,may-wala,time-markers	oras,para,ngayon
+laser-992		Anong tinatawanan mo?	What are you laughing at?	linker,ng-pronouns,in-pattern,question-words,alin-ano	
+laser-993		Gusto mo ba talaga ito?	Do you really want this?	ng-pronouns,demonstratives,particle-placement,ba,gusto-ayaw	gusto
+laser-994		Interesado ako sa kasaysayan ng Asya.	I am interested in Asian history.	ang-pronouns,sa,ng,i-pattern,ka-an-nouns	kasaysayan
+laser-995		Sinabi ko sayong wag silang kausapin.	I told you not to talk to them.	linker,ng-pronouns,completed,in-pattern,object-focus	
+laser-996		Alam kong hindi ka ganoon!	I know you're not like that.	ang-pronouns,negation	alam
+laser-997		Mahal ko ang aking asawa ngunit minsan kailangan kong mapag-isa.	I love my wife, but I sometimes need to be alone.	linker,ang,ng-pronouns,mag-pattern,compound-words,counting,verb-chains,connectors	mahal,minsan
