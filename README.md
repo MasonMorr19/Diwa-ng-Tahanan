@@ -140,7 +140,8 @@ To move your practice progress, use **export progress** in the browser app. That
 | `drills/` | 75 | `drill`, `hub` | One practice drill per grammar note from the sentence bank (fill the gap, build it, say it in Tagalog), made by `tools/make_drills.py` |
 | `phrases/` | 28 | `phrases` | phrase sets by situation (greetings, love language, at the table, at the carinderia …) |
 | `exercises/` | 34 | `exercise` | ex-01 … ex-34, sections A–F, answers in a folded `[!success]` callout |
-| `loci/` | 13 | `locus` | the 13 palace places, each with 7 station seals |
+| `loci/` | 17 | `locus` | the 17 palace places, each with 7 station seals |
+| `pook/` | 35 | `pook` + hub | 34 sub-loci (2 per locus: a real **barangay** or a **nayon**), 3 rooms each, plus the hub `Mga Pook` |
 | `study/` | 11 | `study-guide` | S01–S10 interactive guides + hub; canvas maps in `study/maps/`, a links PDF |
 | `kasaysayan/` | 19 | `history`, `hub` | Rizal, the Katipunan and its Kartilya, the Malolos Republic, Anakbayan, Bread and Roses (*Tinapay at rosas*), the *Bayan Ko* reading lesson and the labour arc 1902 to today (first union, first Mayo Uno, Lope K. Santos, 1930, Hukbalahap, land reform, the 1968 split, the 1974 settlement, peace talks), each with a year and a locus (they feed the Mapa timeline) and ending on a peace word |
 | `aklatan/` | 20 | `source`, `hub` | the library: Marxist classics, Filipino scholarship (Constantino, Ileto, Scott, Agoncillo), Tagalog workers' texts (Lagman), *Banaag at Sikat*, *Dalawang Magbubukid*, the 1963 Land Reform Code and the documents of two parties. Each note: who, when, my summary, Tagalog to take, how to read it, rights tier, peace word |
@@ -238,6 +239,16 @@ Each station is a `### I · To Be` heading with `item::`, `meaning::`, `sounds::
 
 Most seals outside Pinellas Park are proposals, waiting to be replaced with the learner's own images. `Station prompts.md` gives a scene and a suggested word for each station.
 
+### Pook: places inside places
+
+Every locus holds two **pook** (*place*): a real **barangay** (named from the official PSA list, with its PSGC code) or a **nayon** (a village or neighbourhood that is not an official barangay, such as Monumento or Divisoria). 34 in all, from Kapitolyo and Malinao in Pasig to Pari-an and Mactan in Cebu.
+
+- **Three stations each**, numbered after the station they hang from: Kapitolyo hangs from Pasig's station 29, so its rooms are 29.1, 29.2, 29.3. The palace keeps its 119 numbers.
+- **The stations are rooms:** the door (*pintuan*), the main room (*sala*) and the window (*bintana*). You step in, sit, and look out.
+- **Each room is a full seal** (item, meaning, sounds, image, statue, action, peg, sentence), and the **seven stairs go on inside**: a locus's first pook carries stairs I–III, its second IV–VI.
+- **Every door sentence nests the place**: *Nasa lungsod ng Pasig ang Barangay Kapitolyo.* (grammar note `place-nesting`, from Barrios's *Learning Tagalog*).
+- In a note: `type: pook`, `kind`, `locus`, `parent_station`, `unit`, `psgc`, `lat`, `lon`, a `nasa::` line, `## Facts`, and rooms as `### 29.1 · Pintuan · To Be` with `room::`, `stair::`, the seal fields and `sentence:: *Tagalog* · English`.
+
 The **Major System** (`pegs/Major System.md`) maps sounds to digits in both Tagalog and English; *Rose* = 40 in both. `connections/Peg words` gives every word note its number.
 
 ---
@@ -304,15 +315,15 @@ Everything is described in detail in **[`app/README.md`](app/README.md)**. In sh
 
 | Room | What it does |
 |---|---|
-| **Tahanan** | Rose at the centre with the 17 loci. Walk any locus's seven stations, see each seal, or auto-walk the whole palace. Each locus shows its **salawikain** (proverb seal). The counters show sentences, exercises, stations filled and **lanterns lit**: a station's lantern lights once you have practised its seal sentence, and it never goes out. |
+| **Tahanan** | Rose at the centre with the 17 loci. Each station shows its number, and a station that holds a pook shows a ⌂ button; under the stations, **Mga pook** opens each barangay or nayon with its three rooms. Walk any locus's seven stations, see each seal, or auto-walk the whole palace. Each locus shows its **salawikain** (proverb seal). The counters show sentences, exercises, stations filled and **lanterns lit**: a station's lantern lights once you have practised its seal sentence, and it never goes out. |
 | **Pagsasanay** | Sentence drill with five Leitner boxes. Three modes: Tagalog → English, English → Tagalog, and build the sentence. Filter by rule, locus, Rose or peace. **Weak links first** puts the cards whose notes sit furthest from Rose at the front. |
 | **Hurno** | Verb forge: every root as a focus × aspect grid with Baybayin; *Quiz me* hides forms. |
 | **Tinig** | Listen and speak: a recorded neural voice or the browser voice, microphone scoring, shadowing and syllable-by-syllable playback. |
 | **Aral** | The study guides with canvas maps, saved tasks and fold-out questions. |
 | **Parirala** | Every phrase set with audio, beats and an English-first quiz. |
 | **Exercises** | Write your answers (saved), open the answer key, tick *done*. |
-| **Pugad** | From the wide world to the hearth: places nested inside places, down to the loci. |
-| **Mapa** | Interactive offline map of the Philippines, with an optional Esri satellite, terrain or grey background. Below it, a **history timeline**: slide through the years and click an event to fly to its locus. |
+| **Pugad** | From the wide world to the hearth: places nested inside places, down to the loci and their pook. |
+| **Mapa** | Interactive offline map of the Philippines, with an optional Esri satellite, terrain or grey background. Small gold dots are the 34 **pook**; click one to open its rooms (or link straight to one with `#/map?pook=Kapitolyo`). Below it, a **history timeline**: slide through the years and click an event to fly to its locus. |
 | **Balagtasan** | The debates side by side, *Panig 1* and *Panig 2*, with audio. Write your synthesis, then open the lakandiwa's and note what each of you kept. Saved in your progress. |
 | **Mga Peg** | Major System encoder, Tagalog and English side by side. |
 | **Baybayin** | Live transliteration + a reading quiz from your own words. |

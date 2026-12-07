@@ -135,6 +135,14 @@ img,svg,canvas,video,iframe,input,select,textarea,.btn{max-width:100%}
 .note-body table,.panel table{display:block;max-width:100%;overflow-x:auto}
 @media (max-width:720px){.grid[style]{grid-template-columns:minmax(0,1fr)!important}.row [style*="min-width"]{min-width:0!important}}
 @media (max-width:600px){nav.tabs{flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:thin;-webkit-overflow-scrolling:touch;justify-content:flex-start!important;max-width:100%}nav.tabs a{flex:0 0 auto}}
+
+/* Pook (sub-loci) */
+.rn .stno{display:block;font-size:calc(10px*var(--fz,1));color:var(--capiz-dim,#a9a798);font-family:'IBM Plex Mono',monospace}
+details.pook{border:1px solid var(--panel-edge,#2a3752);border-radius:10px;padding:8px 12px;margin:8px 0;background:rgba(92,140,130,.06)}
+details.pook summary{cursor:pointer;list-style:revert}
+details.pook[open]{background:rgba(92,140,130,.1)}
+.pook-room .rn{font-size:calc(12px*var(--fz,1))}
+.pook-pill{margin-top:4px}
 </style>
 </head>
 <body>
@@ -200,7 +208,12 @@ function openNote(name) {
 $('#noteClose').onclick = () => $('#noteDlg').close();
 document.addEventListener('click', (ev) => {
   const a = ev.target.closest('a.wl,[data-note]');
-  if (a && a.dataset.note) { ev.preventDefault(); openNote(a.dataset.note); }
+  if (a && a.dataset.note) { ev.preventDefault(); openNote(a.dataset.note); return; }
+  const pk = ev.target.closest('[data-pook]');
+  if (pk) {
+    const d = document.getElementById('pook-' + pk.dataset.pook.replace(/[^A-Za-z0-9]/g, '-'));
+    if (d) { d.open = true; d.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+  }
 });
 
 /* ---------------- nav ---------------- */
@@ -276,7 +289,10 @@ function locusPanel(name) {
   const l = D.loci.find((x) => x.name === name) || D.loci.find((x) => x.name === D.rose.home) || D.loci[0];
   const ex = l.exercise ? `<a class="btn" data-note="${esc(l.exercise)}">Open ${esc(l.exercise)}</a>` : '';
   const sent = D.sentences.filter((s) => s.locus === l.name).length;
-  const st = l.stations.map((s, i) => `<div class="station" data-st="${i}"><div class="rn">${s.roman}</div><div><div class="st">${esc(s.stair)} · ${esc(s.slot)}</div>`
+  const base = D.loci.indexOf(l) * 7;
+  const pooks = (D.pook || []).filter((p) => p.locus === l.name);
+  const st = l.stations.map((s, i) => `<div class="station" data-st="${i}"><div class="rn">${s.roman}<span class="stno">${base + i + 1}</span></div><div><div class="st">${esc(s.stair)} · ${esc(s.slot)}</div>`
+    + pooks.filter((p) => p.parent_station === base + i + 1).map((p) => `<button class="pill pook-pill" data-pook="${esc(p.name)}" title="A pook hangs from this station">⌂ ${esc(p.name)}</button>`).join('')
     + (s.item ? `<div class="it note-body">${H(s, 'item')} ${spk(s.item)}<span class="muted small">${H(s, 'meaning')}</span></div>${s.imago ? `<div class="small note-body">${H(s, 'imago')}</div>` : ''}` : `<div class="muted small">empty: place a word here in Obsidian</div>`)
     + ['statue', 'action', 'peg', 'sentence'].filter((k) => s[k]).map((k) => `<div class="seal note-body"><b>${k}</b>${H(s, k)}${k === 'sentence' ? ' ' + spk(s[k]) : ''}</div>`).join('')
     + `</div></div>`).join('');
@@ -287,7 +303,26 @@ function locusPanel(name) {
     ${proverbFor(l.name)}
     <div>${l.seeds.map((w) => `<button class="pill" data-note="${esc(w)}">${esc(w)}</button>`).join('')}</div>
     <div class="row" style="margin-top:12px">${ex}<a class="btn" href="#/drill?locus=${encodeURIComponent(l.name)}">Drill ${sent} sentence${sent === 1 ? '' : 's'} here</a></div>
-    <div class="stations">${st}</div>`;
+    <div class="stations">${st}</div>
+    ${pookPanel(pooks)}`;
+}
+// Sub-loci: each pook (barangay or nayon) hangs from one station and has three rooms
+function pookPanel(pooks) {
+  if (!pooks.length) return '';
+  const room = (r) => `<div class="station pook-room"><div class="rn">${esc(r.num)}</div><div><div class="st">${esc(r.room_tl)} · ${esc(r.stair)}</div>`
+    + (r.item ? `<div class="it note-body">${r.html.item || esc(r.item)} ${spk(r.item)}<span class="muted small">${r.html.meaning || ''}</span></div>` : '')
+    + (r.imago ? `<div class="small note-body">${r.html.imago}</div>` : '')
+    + ['statue', 'action', 'peg'].filter((k) => r[k]).map((k) => `<div class="seal note-body"><b>${k}</b>${r.html[k]}</div>`).join('')
+    + (r.tl ? `<div class="seal note-body"><b>sentence</b><span class="tl-line">${esc(r.tl)}</span> ${spk(r.tl)} <span class="muted small">${esc(r.en)}</span></div>` : '')
+    + `</div></div>`;
+  return `<div class="pooks"><p class="eyebrow" style="margin-top:16px">Mga pook · places inside this locus</p>`
+    + pooks.map((p) => `<details class="pook" id="pook-${esc(p.name).replace(/[^A-Za-z0-9]/g, '-')}"><summary><b>${esc(p.name)}</b> <span class="pill">${esc(p.kind)}</span> <span class="muted small">station ${p.parent_station} · ${p.rooms.length} rooms</span></summary>
+      <p class="small"><span class="tl-line">${esc(p.nasa_tl)}</span> ${spk(p.nasa_tl)} <span class="muted">${esc(p.nasa_en)}</span></p>
+      <p class="small muted">${esc(p.summary)}</p>
+      <div class="small note-body">${p.facts_html}</div>
+      <div class="row"><button class="btn" data-note="${esc(p.name)}">Read the note</button>${p.geo.lat != null ? `<a class="btn" href="#/mapa?pook=${encodeURIComponent(p.name)}">On the map</a>` : ''}</div>
+      <div class="stations">${p.rooms.map(room).join('')}</div></details>`).join('')
+    + `<p class="small muted">Three rooms each: the door (<i>pintuan</i>), the main room (<i>sala</i>) and the window (<i>bintana</i>). <a href="#" data-note="Mga Pook">All pook</a> · <a href="#" data-note="place-nesting">nasa … ng</a></p></div>`;
 }
 function viewHome(q) {
   const due = dueCards().length;

@@ -618,7 +618,7 @@ def build_simple(notes, kind, fields):
     return out
 
 
-HANDLED_TYPES = {"study-guide", "phrases", "locus", "sentence", "exercise", "grammar", "rule", "word", "person", "genius", "chain", "regional-word"}
+HANDLED_TYPES = {"study-guide", "phrases", "locus", "sentence", "exercise", "grammar", "rule", "word", "person", "genius", "chain", "regional-word", "pook"}
 
 
 def _plain_meta(meta):
@@ -775,6 +775,48 @@ def build_regional(notes, vault: Path):
     return sorted(out, key=lambda w: (w["lang"], w["name"].lower()))
 
 
+POOK_FIELDS = ("room", "stair", "item", "meaning", "sounds", "imago", "statue", "action", "peg", "sentence", "reviewed")
+
+
+def build_pook(notes):
+    """Sub-loci (pook/, type "pook"): a barangay or nayon inside a locus, hanging from one
+    station, with three rooms ("### 29.1 · Pintuan · To Be") that are full seals."""
+    out = []
+    for n in notes.values():
+        if n.type != "pook":
+            continue
+        f = inline_fields(n.body)
+        m = n.meta
+        rooms = []
+        for title, text in sections(n.body, 3):
+            mm = re.match(r"^(\d+\.\d+)\s*·\s*([^·]+?)\s*·\s*(.+)$", title)
+            if not mm:
+                continue
+            sf = inline_fields(text)
+            st = {"num": mm.group(1), "room_tl": mm.group(2).strip(), "stair_name": mm.group(3).strip()}
+            st.update({k: sf.get(k, "") for k in POOK_FIELDS})
+            sent = st.get("sentence", "")
+            sm = re.match(r"^\*(.+?)\*\s*·\s*(.+)$", sent.strip())
+            st["tl"], st["en"] = (sm.group(1), sm.group(2)) if sm else (strip_md(sent), "")
+            st["html"] = {k: inline_html(v) for k, v in st.items() if isinstance(v, str) and k in POOK_FIELDS}
+            for k in POOK_FIELDS:
+                st[k] = strip_md(st[k])
+            rooms.append(st)
+        facts = dict(sections(n.body)).get("Facts", "")
+        nasa = f.get("nasa", "")
+        nm = re.match(r"^\*(.+?)\*\s*·\s*(.+)$", nasa.strip())
+        lat, lon = m.get("lat"), m.get("lon")
+        out.append({
+            "name": n.name, "locus": str(m.get("locus", "")), "kind": str(m.get("kind", "")),
+            "parent_station": int(m.get("parent_station") or 0), "unit": str(m.get("unit", "")),
+            "psgc": str(m.get("psgc", "") or ""), "summary": first_callout(n.body),
+            "nasa_tl": nm.group(1) if nm else strip_md(nasa), "nasa_en": nm.group(2) if nm else "",
+            "geo": {"lat": float(lat) if lat not in (None, "") else None, "lon": float(lon) if lon not in (None, "") else None},
+            "facts_html": md_to_html(facts), "rooms": rooms,
+        })
+    return sorted(out, key=lambda p: (p["parent_station"], p["name"]))
+
+
 def build_collections(notes):
     """Every other note, grouped by top folder: stories/, kultura/, media/, side-wing/, baybayin/, pegs/ ..."""
     col = {}
@@ -905,6 +947,7 @@ def build(vault: Path):
     check = rose_check(notes)
     collections = build_collections(notes)
     regional = build_regional(notes, vault)
+    pook = build_pook(notes)
     phrases = build_phrases(notes)
     study = build_study(notes, vault)
     audio = audio_index(vault)
@@ -921,7 +964,7 @@ def build(vault: Path):
                 "notes": len(notes), "loci": len(loci), "stations": sum(len(L["stations"]) for L in loci),
                 "stations_filled": sum(L["filled"] for L in loci), "sentences": len(sentences),
                 "exercises": len(exercises), "grammar": len(grammar), "words": len(words),
-                "people": len(people), "chains": len(chains), "bridges": len(bridges), "regional": len(regional),
+                "people": len(people), "chains": len(chains), "bridges": len(bridges), "regional": len(regional), "pook": len(pook), "pook_rooms": sum(len(p["rooms"]) for p in pook),
             },
             "rings": RINGS,
         },
@@ -929,7 +972,7 @@ def build(vault: Path):
         "loci": loci, "sentences": sentences, "exercises": exercises, "grammar": grammar,
         "words": words, "people": people, "chains": chains, "bridges": bridges,
         "guides": guides, "rose_check": check, "index": index,
-        "collections": collections, "regional": regional, "phrases": phrases, "study": study, "audio": audio, "major": major, "verbs": [w["name"] for w in verbs],
+        "collections": collections, "regional": regional, "pook": pook, "phrases": phrases, "study": study, "audio": audio, "major": major, "verbs": [w["name"] for w in verbs],
         # Drop-in replacements for the hard-coded lists in tahanan-app.html
         "app": {
             "LOCI": [{"name": L["name"], "theme": L["theme"], "seeds": ", ".join(L["seeds"])} for L in loci],

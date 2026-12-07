@@ -183,6 +183,18 @@ def page_palace():
                         st.caption(" · ".join(seal))
                 else:
                     st.caption("Empty: place a word here in Obsidian.")
+        pooks = [p for p in D.get("pook", []) if p["locus"] == pick]
+        if pooks:
+            st.markdown("**Mga pook** · places inside this locus (door, main room, window)")
+            for p in pooks:
+                with st.expander(f"⌂ {p['name']} · {p['kind']} · station {p['parent_station']}"):
+                    st.markdown(f"*{p['nasa_tl']}* {p['nasa_en']}")
+                    st.caption(p["summary"])
+                    for r in p["rooms"]:
+                        st.markdown(f"**{r['num']} · {r['room_tl']}** ({r['stair']}) · **{r['item']}** — {r['meaning']}  \n{r['imago']}")
+                        st.caption(" · ".join(f"{k}: {r[k]}" for k in ("statue", "action", "peg") if r.get(k)))
+                        if r["tl"]:
+                            st.markdown(f"> *{r['tl']}* · {r['en']}")
         if L["exercise"]:
             st.info(f"Exercise that lives here: {L['exercise']}")
 

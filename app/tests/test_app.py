@@ -77,6 +77,17 @@ class VaultBuild(unittest.TestCase):
             self.assertIsNotNone(L["geo"]["lat"], L["name"])
         self.assertEqual(d["rose"]["home"], "Pasig")
 
+    def test_pook_have_three_rooms_inside_a_locus(self):
+        d = self.data
+        names = {L["name"] for L in d["loci"]}
+        self.assertGreaterEqual(len(d["pook"]), 34)
+        for p in d["pook"]:
+            self.assertIn(p["locus"], names, p["name"])
+            self.assertEqual(len(p["rooms"]), 3, p["name"])
+            self.assertTrue(all(r["item"] and r["tl"] and r["en"] for r in p["rooms"]), p["name"])
+            self.assertTrue(p["nasa_tl"].startswith("Nasa "), p["name"])
+            self.assertIsNotNone(p["geo"]["lat"], p["name"])
+
     def test_rose_check_has_no_loose_notes(self):
         rc = self.data["rose_check"]
         self.assertEqual(rc["score"]["tied"], rc["score"]["total"], [e["note"] for e in rc["loose"]])
