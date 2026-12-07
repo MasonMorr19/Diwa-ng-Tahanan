@@ -36,26 +36,29 @@ ocm: "340 Structures, 350 Equipment of buildings, 410 Tools"
 
 ### 06.3 Gamit sa bahay · Household objects
 
-10 of 30 words · thin · 78 Tatoeba sentences touch it
+18 of 30 words · growing · 78 Tatoeba sentences touch it
 
-- dahon:: [[baso]], [[kutsara]], [[tinidor]], [[pinggan]], [[plato]], [[susi]], [[ilaw]], [[tela]], [[baraha]], [[larawan]]
+- dahon:: [[baso]], [[kutsara]], [[tinidor]], [[pinggan]], [[plato]], [[susi]], [[ilaw]], [[tela]], [[baraha]], [[larawan]], [[tasa]], [[kutsilyo]], [[kahon]], [[bote]], [[mangkok]], [[gunting]], [[lampara]], [[orasan]]
 
 ### 06.4 Gawaing bahay · Housework
 
-4 of 15 words · thin · 50 Tatoeba sentences touch it
+9 of 15 words · growing · 50 Tatoeba sentences touch it
 
-- dahon:: [[linis]], [[hugas]], [[tiklop]], [[igib]]
+- dahon:: [[linis]], [[hugas]], [[tiklop]], [[igib]], [[walis]], [[labada]], [[basura]], [[alikabok]], [[sampayan]]
 
 ## Tulay · bridge leaves
 
 These words also hang on another branch. Each one is a path across the tree.
 
 - [[baraha]] → [[Sanga 19 - Sining at libangan]]
+- [[bintana]] → [[Sanga 32 - Gawaan at enerhiya]]
+- [[hagdan]] → [[Sanga 32 - Gawaan at enerhiya]]
 - [[hugas]] → [[Sanga 01 - Katawan at kalusugan]]
 - [[ilaw]] → [[Sanga 32 - Gawaan at enerhiya]]
 - [[larawan]] → [[Sanga 19 - Sining at libangan]], [[Sanga 25 - Teknolohiya at balita]]
 - [[linis]] → [[Sanga 01 - Katawan at kalusugan]]
 - [[pader]] → [[Sanga 32 - Gawaan at enerhiya]]
+- [[pintuan]] → [[Sanga 32 - Gawaan at enerhiya]]
 - [[tela]] → [[Sanga 07 - Damit at palamuti]]
 
 ## Bunga · fruit

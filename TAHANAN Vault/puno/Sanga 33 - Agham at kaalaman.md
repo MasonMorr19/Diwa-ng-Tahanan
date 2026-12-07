@@ -30,14 +30,15 @@ ocm: "810 Sciences and humanities"
 
 ### 33.2 Kaalaman · Knowledge and ideas
 
-4 of 12 words · thin · 68 Tatoeba sentences touch it
+10 of 12 words · full · 68 Tatoeba sentences touch it
 
-- dahon:: [[isip]], [[pananaw]], [[kamalayan]], [[totoo]]
+- dahon:: [[isip]], [[pananaw]], [[kamalayan]], [[totoo]], [[ideya]], [[kaalaman]], [[katotohanan]], [[dahilan]], [[karunungan]], [[aral]]
 
 ## Tulay · bridge leaves
 
 These words also hang on another branch. Each one is a path across the tree.
 
+- [[aral]] → [[Sanga 18 - Pag-aaral at wika]], [[Sanga 27 - Isip at pananalita]]
 - [[araw]] → [[Sanga 09 - Panahon at langit]]
 - [[buwan]] → [[Sanga 09 - Panahon at langit]], [[Sanga 11 - Oras at kalendaryo]]
 - [[hangin]] → [[Sanga 09 - Panahon at langit]]

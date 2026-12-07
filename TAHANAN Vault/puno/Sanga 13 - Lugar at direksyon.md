@@ -24,9 +24,9 @@ ocm: "360 Settlements, 130 Geography"
 
 ### 13.1 Direksyon at posisyon · Directions and position
 
-9 of 20 words · thin · 382 Tatoeba sentences touch it
+15 of 20 words · growing · 382 Tatoeba sentences touch it
 
-- dahon:: [[kaliwa]], [[kanan]], [[malapit]], [[malayo]], [[diretso]], [[akyat]], [[baba]], [[loob]], [[labas]]
+- dahon:: [[kaliwa]], [[kanan]], [[malapit]], [[malayo]], [[diretso]], [[akyat]], [[baba]], [[loob]], [[labas]], [[harap]], [[gitna]], [[tabi]], [[hilaga]], [[silangan]], [[kanluran]]
 
 ### 13.2 Bayan at lungsod · Town, city and village
 
@@ -36,9 +36,9 @@ ocm: "360 Settlements, 130 Geography"
 
 ### 13.3 Mga gusali · Public buildings and places
 
-10 of 25 words · thin · 151 Tatoeba sentences touch it
+20 of 25 words · full · 151 Tatoeba sentences touch it
 
-- dahon:: [[simbahan]], [[ospital]], [[palengke]], [[tindahan]], [[opisina]], [[gusali]], [[pabrika]], [[hardin]], [[sementeryo]], [[kainan]]
+- dahon:: [[simbahan]], [[ospital]], [[palengke]], [[tindahan]], [[opisina]], [[gusali]], [[pabrika]], [[hardin]], [[sementeryo]], [[kainan]], [[estasyon]], [[istasyon]], [[parke]], [[museo]], [[munisipyo]], [[paliparan]], [[daungan]], [[otel]], [[restawran]], [[silid-aklatan]]
 
 ## Tulay · bridge leaves
 
@@ -48,12 +48,15 @@ These words also hang on another branch. Each one is a path across the tree.
 - [[baba]] → [[Sanga 26 - Galaw]]
 - [[bansa]] → [[Sanga 22 - Pamahalaan at batas]], [[Sanga 30 - Agham-tao]]
 - [[barangay]] → [[Sanga 34 - Pamayanan at kapakanan]]
-- [[bayan]] → [[Sanga 30 - Agham-tao]]
+- [[bayan]] → [[Sanga 30 - Agham-tao]], [[Sanga 34 - Pamayanan at kapakanan]]
+- [[daungan]] → [[Sanga 14 - Sasakyan at paglalakbay]]
 - [[kainan]] → [[Sanga 05 - Pagkain at inumin]]
 - [[labas]] → [[Sanga 26 - Galaw]]
 - [[loob]] → [[Sanga 02 - Damdamin at loob]], [[Sanga 30 - Agham-tao]]
+- [[nayon]] → [[Sanga 34 - Pamayanan at kapakanan]]
 - [[opisina]] → [[Sanga 15 - Trabaho at hanapbuhay]]
 - [[ospital]] → [[Sanga 01 - Katawan at kalusugan]]
+- [[pabrika]] → [[Sanga 15 - Trabaho at hanapbuhay]]
 - [[palengke]] → [[Sanga 16 - Pera at kalakalan]]
 - [[purok]] → [[Sanga 34 - Pamayanan at kapakanan]]
 - [[sementeryo]] → [[Sanga 21 - Siklo ng buhay]]

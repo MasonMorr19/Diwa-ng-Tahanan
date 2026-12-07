@@ -31,15 +31,15 @@ ocm: "590 Family, 600 Kinship"
 
 ### 03.2 Kapatid at pinsan · Siblings and cousins
 
-4 of 12 words · thin · 52 Tatoeba sentences touch it
+6 of 12 words · growing · 52 Tatoeba sentences touch it
 
-- dahon:: [[kapatid]], [[pinsan]], [[ate]], [[kuya]]
+- dahon:: [[kapatid]], [[pinsan]], [[ate]], [[kuya]], [[bunso]], [[kambal]]
 
 ### 03.3 Lolo, lola, angkan · Elders and the wider clan
 
-6 of 15 words · thin · 55 Tatoeba sentences touch it
+8 of 15 words · growing · 55 Tatoeba sentences touch it
 
-- dahon:: [[lola]], [[lolo]], [[matanda]], [[manong]], [[angkan]], [[kamag-anak]]
+- dahon:: [[lola]], [[lolo]], [[matanda]], [[manong]], [[angkan]], [[kamag-anak]], [[tiyo]], [[tiya]]
 
 ### 03.4 Ninong, ninang, kumpare · Godparents and ritual kin
 

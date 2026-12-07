@@ -41,6 +41,7 @@ Forms in **bold** appear in Tatoeba; the others are built by the rule in the pat
 ## Relations
 
 - sanga:: [[Sanga 18 - Pag-aaral at wika]]
+- sanga:: [[Sanga 19 - Sining at libangan]]
 - pattern:: [[um-pattern]]
 - focus:: [[actor-focus]]
 - aspect:: [[aspect]]

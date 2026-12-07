@@ -17,7 +17,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(HERE.parent.parent / "app"))
-from nouns_data import NOUNS
+from nouns_data import ALL
 from scheme import TWIGS, BRANCHES
 from tahanan_codes import syllables
 
@@ -26,6 +26,10 @@ MARK = 'made-by: "tree"\n'
 TOK = re.compile(r"[a-zñ'-]+")
 # Sentences on these topics are skipped as examples: this is a gentle study app, often shared.
 HEAVY = re.compile(r"\b(sex\w*|kill\w*|cancer|suicide|murder\w*|naked|drunk|guns?|rape\w*|die[sd]?|dead|death|races?|racis\w*)\b", re.I)
+
+# Single sentences skipped by id: a person described by skin colour, an animal run over,
+# and an odd first example where a plainer one exists.
+EXCLUDE = {"8635154", "2281230", "2782240"}
 
 
 def bname(code):
@@ -48,7 +52,7 @@ def forms(tl):
 def evidence(rows, tl, rx):
     p = re.compile(r"\b(" + rx + r")", re.I)
     fs = forms(tl.lower())
-    hits = [r for r, t in rows if t & fs and p.search(r["english"]) and not HEAVY.search(r["english"]) and len(r["tagalog"]) <= 140]
+    hits = [r for r, t in rows if t & fs and r["tgl_id"] not in EXCLUDE and p.search(r["english"]) and not HEAVY.search(r["english"]) and len(r["tagalog"]) <= 140]
     hits.sort(key=lambda r: (len(r["tagalog"]), r["tgl_id"]))
     return hits
 
@@ -65,11 +69,13 @@ def plan():
     have = existing()
     merged = {}   # tl -> {"en": [...], "twigs": [...], "rx": [...]}
     order = []
-    for twig, lst in NOUNS.items():
+    for twig, lst in ALL.items():
         if twig not in TWIGS:
             raise SystemExit(f"unknown twig {twig}")
-        for tl, en, rx in lst:
+        for tl, en, rx, *pos in lst:
             m = merged.setdefault(tl, {"en": [], "twigs": [], "rx": []})
+            if pos:
+                m["pos"] = pos[0]
             if tl not in order:
                 order.append(tl)
             for part in en.split("; "):
@@ -113,9 +119,11 @@ def plan():
 def note(tl, m, hits, extra=()):
     en = "; ".join(m["en"])
     syl = "·".join(syllables(tl))
-    L = ["---", 'type: "word"', 'cat: "noun"', f'tl: "{tl}"', f'en: "{en}"', "tags:", "  - g/noun", "  - tree-leaf",
-         "cssclasses:", "  - g-noun", 'verified: "no"', MARK.rstrip(), "---", "",
-         f"# {tl}", "", f"> [!noun] 🟫 Noun · {en}", f"> *{tl}* · {en}.", "",
+    cat = m.get("pos", "noun")
+    icon, label = ("⬛", "Descriptor") if cat == "descriptor" else ("🟫", "Noun")
+    L = ["---", 'type: "word"', f'cat: "{cat}"', f'tl: "{tl}"', f'en: "{en}"', "tags:", f"  - g/{cat}", "  - tree-leaf",
+         "cssclasses:", f"  - g-{cat}", 'verified: "no"', MARK.rstrip(), "---", "",
+         f"# {tl}", "", f"> [!{cat}] {icon} {label} · {en}", f"> *{tl}* · {en}.", "",
          "## Sound", "", f"syllables:: {syl}", ""] + list(extra) + ["## Sentence", ""]
     for r in hits:
         tid = r["tgl_id"]

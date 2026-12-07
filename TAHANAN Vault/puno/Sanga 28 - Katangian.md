@@ -24,9 +24,9 @@ ocm: "(linguistic)"
 
 ### 28.1 Kulay at hugis · Colour and shape
 
-4 of 15 words · thin · 133 Tatoeba sentences touch it
+13 of 15 words · full · 133 Tatoeba sentences touch it
 
-- dahon:: [[kulay]], [[pula]], [[kahel]], [[ginto]]
+- dahon:: [[kulay]], [[pula]], [[kahel]], [[ginto]], [[asul]], [[berde]], [[puti]], [[itim]], [[dilaw]], [[lila]], [[kayumanggi]], [[bilog]], [[hugis]]
 
 ### 28.2 Ugali ng bagay · Qualities of things
 
@@ -40,6 +40,7 @@ ocm: "(linguistic)"
 These words also hang on another branch. Each one is a path across the tree.
 
 - [[ginto]] → [[Sanga 08 - Lupa at tubig]]
+- [[ingay]] → [[Sanga 01 - Katawan at kalusugan]]
 - [[mahirap]] → [[Sanga 16 - Pera at kalakalan]]
 - [[maliit]] → [[Sanga 12 - Bilang at sukat]]
 - [[totoo]] → [[Sanga 33 - Agham at kaalaman]]

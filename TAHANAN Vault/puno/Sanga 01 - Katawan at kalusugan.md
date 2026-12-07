@@ -31,15 +31,15 @@ ocm: "140 Human biology, 750 Sickness"
 
 ### 01.2 Pandama · The senses
 
-5 of 15 words · thin · 188 Tatoeba sentences touch it
+8 of 15 words · growing · 188 Tatoeba sentences touch it
 
-- dahon:: [[amoy]], [[tikim]], [[tingin]], [[tunog]], [[bango]]
+- dahon:: [[amoy]], [[tikim]], [[tingin]], [[tunog]], [[bango]], [[paningin]], [[lasa]], [[ingay]]
 
 ### 01.3 Sakit at lunas · Illness and cure
 
-10 of 30 words · thin · 120 Tatoeba sentences touch it
+16 of 30 words · growing · 120 Tatoeba sentences touch it
 
-- dahon:: [[gamot]], [[galing]], [[lunas]], [[ospital]], [[sakit]], [[sipon]], [[antok]], [[pagod]], [[albularyo]], [[hilot]]
+- dahon:: [[gamot]], [[galing]], [[lunas]], [[ospital]], [[sakit]], [[sipon]], [[antok]], [[pagod]], [[albularyo]], [[hilot]], [[lagnat]], [[ubo]], [[sugat]], [[trangkaso]], [[pasyente]], [[botika]]
 - bunga:: [[agaw-buhay]], [[bungang-araw]]
 
 ### 01.4 Linis at ayos · Hygiene and grooming
@@ -55,11 +55,14 @@ These words also hang on another branch. Each one is a path across the tree.
 - [[antok]] → [[Sanga 31 - Araw-araw]]
 - [[buto]] → [[Sanga 10 - Hayop at halaman]]
 - [[hugas]] → [[Sanga 06 - Bahay at gamit]]
+- [[ingay]] → [[Sanga 28 - Katangian]]
+- [[lasa]] → [[Sanga 05 - Pagkain at inumin]]
 - [[ligo]] → [[Sanga 31 - Araw-araw]]
 - [[linis]] → [[Sanga 06 - Bahay at gamit]]
 - [[ospital]] → [[Sanga 13 - Lugar at direksyon]]
 - [[pagod]] → [[Sanga 31 - Araw-araw]]
 - [[sipilyo]] → [[Sanga 31 - Araw-araw]]
+- [[tunog]] → [[Sanga 18 - Pag-aaral at wika]]
 
 ## Bunga · fruit
 

@@ -40,10 +40,11 @@ ocm: "150 Behaviour processes, 200 Communication"
 
 These words also hang on another branch. Each one is a path across the tree.
 
-- [[aral]] → [[Sanga 18 - Pag-aaral at wika]]
+- [[aral]] → [[Sanga 18 - Pag-aaral at wika]], [[Sanga 33 - Agham at kaalaman]]
 - [[balak]] → [[Sanga 31 - Araw-araw]]
 - [[husga]] → [[Sanga 22 - Pamahalaan at batas]]
 - [[isip]] → [[Sanga 02 - Damdamin at loob]], [[Sanga 33 - Agham at kaalaman]]
+- [[kuwento]] → [[Sanga 19 - Sining at libangan]]
 - [[limot]] → [[Sanga 21 - Siklo ng buhay]]
 - [[plano]] → [[Sanga 31 - Araw-araw]]
 - [[sagot]] → [[Sanga 18 - Pag-aaral at wika]]

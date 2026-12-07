@@ -24,9 +24,9 @@ ocm: "510 Living standards and routines"
 
 ### 31.1 Gising hanggang tulog · From waking to sleeping
 
-9 of 20 words · thin · 156 Tatoeba sentences touch it
+12 of 20 words · growing · 156 Tatoeba sentences touch it
 
-- dahon:: [[gising]], [[tulog]], [[ligo]], [[almusal]], [[antok]], [[pagod]], [[suot]], [[pahinga]], [[sipilyo]]
+- dahon:: [[gising]], [[tulog]], [[ligo]], [[almusal]], [[antok]], [[pagod]], [[suot]], [[pahinga]], [[sipilyo]], [[tanghalian]], [[hapunan]], [[panaginip]]
 
 ### 31.2 Lakad at bilin · Errands and plans
 
@@ -42,11 +42,14 @@ These words also hang on another branch. Each one is a path across the tree.
 - [[antok]] → [[Sanga 01 - Katawan at kalusugan]]
 - [[balak]] → [[Sanga 27 - Isip at pananalita]]
 - [[gising]] → [[Sanga 26 - Galaw]]
+- [[hapunan]] → [[Sanga 05 - Pagkain at inumin]]
 - [[lakad]] → [[Sanga 26 - Galaw]]
 - [[ligo]] → [[Sanga 01 - Katawan at kalusugan]]
 - [[pagod]] → [[Sanga 01 - Katawan at kalusugan]]
+- [[panaginip]] → [[Sanga 02 - Damdamin at loob]]
 - [[plano]] → [[Sanga 27 - Isip at pananalita]]
 - [[sipilyo]] → [[Sanga 01 - Katawan at kalusugan]]
+- [[tanghalian]] → [[Sanga 05 - Pagkain at inumin]]
 - [[tulog]] → [[Sanga 26 - Galaw]]
 
 ## Bunga · fruit

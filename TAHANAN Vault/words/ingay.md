@@ -27,6 +27,7 @@ syllables:: i·ngay
 
 ## Relations
 
+- sanga:: [[Sanga 01 - Katawan at kalusugan]]
 - sanga:: [[Sanga 28 - Katangian]]
 - station:: [[Pinellas Park]] VI (peg 6)
 - opposite:: [[tahimik]]

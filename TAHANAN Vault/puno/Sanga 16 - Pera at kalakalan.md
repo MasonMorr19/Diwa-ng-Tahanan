@@ -24,16 +24,16 @@ ocm: "430 Exchange, 440 Marketing, 450 Finance"
 
 ### 16.1 Pera · Money
 
-7 of 15 words · thin · 100 Tatoeba sentences touch it
+11 of 15 words · growing · 100 Tatoeba sentences touch it
 
-- dahon:: [[magkano]], [[mahal]], [[halaga]], [[utang]], [[bayad]], [[ipon]], [[gastos]]
+- dahon:: [[magkano]], [[mahal]], [[halaga]], [[utang]], [[bayad]], [[ipon]], [[gastos]], [[pera]], [[dolyar]], [[barya]], [[mura]]
 - bunga:: [[butas ang bulsa]]
 
 ### 16.2 Pamimili · Shopping and the market
 
-7 of 20 words · thin · 66 Tatoeba sentences touch it
+11 of 20 words · growing · 66 Tatoeba sentences touch it
 
-- dahon:: [[bili]], [[tinda]], [[tindahan]], [[palengke]], [[tiangge]], [[kalakal]], [[benta]]
+- dahon:: [[bili]], [[tinda]], [[tindahan]], [[palengke]], [[tiangge]], [[kalakal]], [[benta]], [[pamilihan]], [[presyo]], [[sukli]], [[mamimili]]
 
 ### 16.3 Ekonomiya · Economy
 

@@ -24,9 +24,9 @@ ocm: "800 Numbers and measures (calendar)"
 
 ### 11.1 Bahagi ng araw · Parts of the day
 
-5 of 12 words · thin · 95 Tatoeba sentences touch it
+7 of 12 words · growing · 95 Tatoeba sentences touch it
 
-- dahon:: [[madaling araw]], [[umaga]], [[tanghali]], [[hapon]], [[gabi]]
+- dahon:: [[madaling araw]], [[umaga]], [[tanghali]], [[hapon]], [[gabi]], [[hatinggabi]], [[bukang-liwayway]]
 - bunga:: [[takipsilim]]
 
 ### 11.2 Araw, linggo, buwan · Days, weeks and months

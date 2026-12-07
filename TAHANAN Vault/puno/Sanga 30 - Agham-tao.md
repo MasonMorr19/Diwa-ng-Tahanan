@@ -47,7 +47,7 @@ These words also hang on another branch. Each one is a path across the tree.
 
 - [[balikbayan]] → [[Sanga 14 - Sasakyan at paglalakbay]], [[Sanga 34 - Pamayanan at kapakanan]]
 - [[bansa]] → [[Sanga 13 - Lugar at direksyon]], [[Sanga 22 - Pamahalaan at batas]]
-- [[bayan]] → [[Sanga 13 - Lugar at direksyon]]
+- [[bayan]] → [[Sanga 13 - Lugar at direksyon]], [[Sanga 34 - Pamayanan at kapakanan]]
 - [[bayanihan]] → [[Sanga 04 - Kapwa at pakikitungo]], [[Sanga 34 - Pamayanan at kapakanan]]
 - [[dangal]] → [[Sanga 02 - Damdamin at loob]]
 - [[hiya]] → [[Sanga 02 - Damdamin at loob]]

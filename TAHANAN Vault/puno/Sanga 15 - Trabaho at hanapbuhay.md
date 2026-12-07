@@ -30,16 +30,16 @@ ocm: "460 Labour, 470 Business, (occupations)"
 
 ### 15.2 Sa trabaho · At work
 
-7 of 20 words · thin · 115 Tatoeba sentences touch it
+11 of 20 words · growing · 115 Tatoeba sentences touch it
 
-- dahon:: [[lingkod]], [[trabaho]], [[hanapbuhay]], [[abala]], [[opisina]], [[sahod]], [[gawa]]
+- dahon:: [[lingkod]], [[trabaho]], [[hanapbuhay]], [[abala]], [[opisina]], [[sahod]], [[gawa]], [[pulong]], [[miting]], [[negosyo]], [[gawain]]
 - bunga:: [[mabigat ang kamay]], [[matigas ang katawan]], [[nagbibilang ng poste]]
 
 ### 15.3 Paggawa at unyon · Labour and unions
 
-4 of 15 words · thin · 3 Tatoeba sentences touch it
+8 of 15 words · growing · 3 Tatoeba sentences touch it
 
-- dahon:: [[unyon]], [[welga]], [[paggawa]], [[anakpawis]]
+- dahon:: [[unyon]], [[welga]], [[paggawa]], [[anakpawis]], [[manggagawa]], [[sahod]], [[pabrika]], [[kontrata]]
 
 ## Tulay · bridge leaves
 
@@ -51,6 +51,7 @@ These words also hang on another branch. Each one is a path across the tree.
 - [[magsasaka]] → [[Sanga 17 - Bukid at dagat]]
 - [[mangingisda]] → [[Sanga 17 - Bukid at dagat]]
 - [[opisina]] → [[Sanga 13 - Lugar at direksyon]]
+- [[pabrika]] → [[Sanga 13 - Lugar at direksyon]]
 - [[pulis]] → [[Sanga 22 - Pamahalaan at batas]]
 - [[sakada]] → [[Sanga 34 - Pamayanan at kapakanan]]
 

@@ -24,21 +24,21 @@ ocm: "130 Geography"
 
 ### 08.1 Anyong lupa · Landforms
 
-7 of 20 words · thin · 37 Tatoeba sentences touch it
+12 of 20 words · growing · 37 Tatoeba sentences touch it
 
-- dahon:: [[bundok]], [[burol]], [[bulkan]], [[bangin]], [[isla]], [[bukid]], [[latian]]
+- dahon:: [[bundok]], [[burol]], [[bulkan]], [[bangin]], [[isla]], [[bukid]], [[latian]], [[pulo]], [[kuweba]], [[lambak]], [[kapatagan]], [[disyerto]]
 
 ### 08.2 Anyong tubig · Bodies of water
 
-8 of 20 words · thin · 46 Tatoeba sentences touch it
+10 of 20 words · growing · 46 Tatoeba sentences touch it
 
-- dahon:: [[dagat]], [[ilog]], [[lawa]], [[alon]], [[agos]], [[dalampasigan]], [[pampang]], [[bukal]]
+- dahon:: [[dagat]], [[ilog]], [[lawa]], [[alon]], [[agos]], [[dalampasigan]], [[pampang]], [[bukal]], [[karagatan]], [[talon]]
 
 ### 08.3 Bato, lupa, likas-yaman · Earth and natural resources
 
-6 of 15 words · thin · 39 Tatoeba sentences touch it
+7 of 15 words · thin · 39 Tatoeba sentences touch it
 
-- dahon:: [[bato]], [[buhangin]], [[lupa]], [[ginto]], [[kahoy]], [[apoy]]
+- dahon:: [[bato]], [[buhangin]], [[lupa]], [[ginto]], [[kahoy]], [[apoy]], [[putik]]
 
 ## Tulay · bridge leaves
 
@@ -48,6 +48,7 @@ These words also hang on another branch. Each one is a path across the tree.
 - [[bukid]] → [[Sanga 17 - Bukid at dagat]]
 - [[ginto]] → [[Sanga 28 - Katangian]]
 - [[kahoy]] → [[Sanga 10 - Hayop at halaman]], [[Sanga 32 - Gawaan at enerhiya]]
+- [[talon]] → [[Sanga 26 - Galaw]]
 
 ## Bunga · fruit
 

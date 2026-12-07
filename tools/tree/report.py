@@ -18,7 +18,7 @@ from scheme import BRANCHES
 from leaves import LEAVES
 from anthro_data import WORDS as ANTHRO
 from idioms_data import IDIOMS, EXPRESSIONS
-from nouns_data import NOUNS
+from nouns_data import ALL as NOUNS
 from verbs_data import VERBS
 
 VAULT = HERE.parent.parent / "TAHANAN Vault"
@@ -36,7 +36,7 @@ def leaves_of(code):
         p = VAULT / "words" / f"{tl}.md"
         if tl not in out and p.exists():
             out.append(tl)
-    for tl, en, rx in NOUNS.get(code, []):
+    for tl, *_ in NOUNS.get(code, []):
         p = VAULT / "words" / f"{tl}.md"
         if tl not in out and p.exists():
             out.append(tl)

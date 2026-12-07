@@ -24,9 +24,9 @@ ocm: "160 Demography, 620 Community, 730 Social problems, 740 Health and welfare
 
 ### 34.1 Barangay at pamayanan · Community life
 
-6 of 15 words · thin · 24 Tatoeba sentences touch it
+8 of 15 words · growing · 24 Tatoeba sentences touch it
 
-- dahon:: [[barangay]], [[purok]], [[sitio]], [[bayanihan]], [[kapitbahay]], [[ugnayan]]
+- dahon:: [[barangay]], [[purok]], [[sitio]], [[bayanihan]], [[kapitbahay]], [[ugnayan]], [[nayon]], [[bayan]]
 
 ### 34.2 Tulong at sakuna · Welfare and disaster aid
 
@@ -36,9 +36,9 @@ ocm: "160 Demography, 620 Community, 730 Social problems, 740 Health and welfare
 
 ### 34.3 Pandarayuhan at OFW · Migration and work abroad
 
-4 of 15 words · thin · 114 Tatoeba sentences touch it
+5 of 15 words · thin · 114 Tatoeba sentences touch it
 
-- dahon:: [[balikbayan]], [[padala]], [[pasalubong]], [[sakada]]
+- dahon:: [[balikbayan]], [[padala]], [[pasalubong]], [[sakada]], [[pasaporte]]
 
 ## Tulay · bridge leaves
 
@@ -48,10 +48,12 @@ These words also hang on another branch. Each one is a path across the tree.
 - [[baha]] → [[Sanga 09 - Panahon at langit]]
 - [[balikbayan]] → [[Sanga 14 - Sasakyan at paglalakbay]], [[Sanga 30 - Agham-tao]]
 - [[barangay]] → [[Sanga 13 - Lugar at direksyon]]
+- [[bayan]] → [[Sanga 13 - Lugar at direksyon]], [[Sanga 30 - Agham-tao]]
 - [[bayanihan]] → [[Sanga 04 - Kapwa at pakikitungo]], [[Sanga 30 - Agham-tao]]
 - [[kahirapan]] → [[Sanga 16 - Pera at kalakalan]]
 - [[kanlungan]] → [[Sanga 23 - Digmaan at kapayapaan]], [[Sanga 30 - Agham-tao]]
 - [[kapitbahay]] → [[Sanga 04 - Kapwa at pakikitungo]]
+- [[nayon]] → [[Sanga 13 - Lugar at direksyon]]
 - [[padala]] → [[Sanga 04 - Kapwa at pakikitungo]]
 - [[pasalubong]] → [[Sanga 04 - Kapwa at pakikitungo]], [[Sanga 30 - Agham-tao]]
 - [[purok]] → [[Sanga 13 - Lugar at direksyon]]
