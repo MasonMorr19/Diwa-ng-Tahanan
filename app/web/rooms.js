@@ -376,7 +376,7 @@ R.map = {
     view.innerHTML = `<p class="eyebrow">Mapa · the palace on the map</p><h1>Where each locus really is</h1>
     <p class="sub">The islands are drawn from a map that lives inside the app, so this works with no internet and behind any VPN. Drag to move, scroll or pinch to zoom, hover a province for its name, click a place to open it. Gold lines run home to Pasig. Small gold dots are the <i>pook</i>: barangays and villages inside each locus. Zoom in close and the real barangay outlines of each locus town appear: hover one for its name, and the pook glow gold.</p>
     <div class="panel" style="margin-bottom:12px"><div class="row">
-      ${away.map((l) => `<button class="btn" data-fly="${esc(l.name)}">Fly to ${esc(l.name)}</button>`).join('')}<button class="btn" data-fly="">Back to the islands</button>
+      ${[...new Set(away.map((l) => l.geo.region))].filter((r) => away.filter((l) => l.geo.region === r).length > 1).map((r) => `<button class="btn primary" data-fly-region="${esc(r)}">Fly to ${esc(r)}</button>`).join('')}${away.map((l) => `<button class="btn" data-fly="${esc(l.name)}">Fly to ${esc(l.name)}</button>`).join('')}<button class="btn" data-fly="">Back to the islands</button>
       <label class="chk">Background <select id="mBase">${Object.entries(BASES).map(([k, b]) => `<option value="${k}" ${k === baseKey ? 'selected' : ''}>${esc(b.label)}</option>`).join('')}</select></label></div></div>
     <div class="grid g2"><div class="panel" id="mapBox" style="height:clamp(420px,78vh,760px);align-self:start;position:sticky;top:8px;padding:0;overflow:hidden;background:#0b1424"></div><div class="panel locus-panel" id="lp">${ctx.locusPanel(D.rose.home)}</div></div>
     ${timelineHTML(ctx, events)}`;
@@ -446,7 +446,7 @@ R.map = {
       pts.forEach((l) => {
         const isHome = l === home;
         const m = L.circleMarker([l.geo.lat, l.geo.lon], { radius: isHome ? 10 : 7, color: '#0b1424', weight: 2, fillColor: isHome ? '#d98a9a' : '#5cc0a8', fillOpacity: 1, pane: 'markerPane' }).addTo(map);
-        const dir = { Caloocan: 'left', Bulacan: 'top', Marilao: 'left' }[l.name] || 'right';
+        const dir = { Caloocan: 'left', Bulacan: 'top', Marilao: 'left', 'San Francisco': 'left' }[l.name] || 'right';
         const off = { left: [-8, 0], top: [0, -8], right: [8, 0] }[dir];
         m.bindTooltip(`<b>${esc(l.name)}</b>${l.baybayin ? ` <span class="bay">${esc(l.baybayin)}</span>` : ''}`, { permanent: true, direction: dir, offset: off, className: 'diwa-tip' + (dir !== 'right' ? ' near-home' : '') });
         m.on('mouseover', () => { if (l.theme) m.getTooltip().setContent(`<b>${esc(l.name)}</b> · ${esc(l.theme)}${l.baybayin ? ` <span class="bay">${esc(l.baybayin)}</span>` : ''}`); });
@@ -468,6 +468,11 @@ R.map = {
       view.querySelectorAll('[data-fly]').forEach((btn) => { btn.onclick = () => {
         const l = pts.find((x) => x.name === btn.dataset.fly);
         if (l) { map.flyTo([l.geo.lat, l.geo.lon], 8, { duration: 1.2 }); showLocus(l.name); } else map.flyToBounds(islands, { duration: 1.2 });
+      }; });
+      // A region with several away loci (California's third walk): fit them all in view
+      view.querySelectorAll('[data-fly-region]').forEach((btn) => { btn.onclick = () => {
+        const here = away.filter((x) => x.geo.region === btn.dataset.flyRegion);
+        if (here.length) { map.flyToBounds(L.latLngBounds(here.map((x) => [x.geo.lat, x.geo.lon])).pad(0.25), { duration: 1.2 }); showLocus(here[0].name); }
       }; });
     };
     document.getElementById('mBase').onchange = (e) => { localStorage.setItem('diwa-map-base', e.target.value); ctx.rerender ? ctx.rerender() : window.dispatchEvent(new HashChangeEvent('hashchange')); };

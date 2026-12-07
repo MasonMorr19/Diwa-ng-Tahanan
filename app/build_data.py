@@ -64,6 +64,11 @@ GEO = {
     "Pampanga": (15.034, 120.684, "Pampanga", "Luzon"),
     "Cebu": (10.316, 123.885, "Cebu", "Visayas"),
     "Pinellas Park": (27.842, -82.699, "Florida", "USA"),
+    "Morro Bay": (35.372, -120.861, "California", "USA"),
+    "Stockton": (37.950, -121.288, "California", "USA"),
+    "San Francisco": (37.796, -122.405, "California", "USA"),
+    "Delano": (35.769, -119.247, "California", "USA"),
+    "Los Angeles": (34.072, -118.273, "California", "USA"),
 }
 HUB_TYPES = {"guide", "index", "map"}  # maps link to everything, so they prove nothing
 RINGS = ["kaibigan", "kapatid", "tagapayo", "kasama", "kapwa"]
@@ -836,6 +841,8 @@ LOCUS_WIKI = {
     "Pasig": "Pasig", "Baguio": "Baguio", "Zambales": "Zambales", "Boracay": "Boracay", "Bohol": "Bohol",
     "Cabagan": "Cabagan", "Palawan": "Palawan", "Siargao": "Siargao", "Tacloban": "Tacloban",
     "Laguna": "Calamba,_Laguna", "Maynila": "Tondo,_Manila", "Pampanga": "Pampanga", "Cebu": "Cebu",
+    "Morro Bay": "First_landing_of_Filipinos_in_the_United_States", "Stockton": "Little_Manila,_Stockton,_California",
+    "San Francisco": "Manilatown,_San_Francisco", "Delano": "Delano_grape_strike", "Los Angeles": "Historic_Filipinotown,_Los_Angeles",
 }
 WIKT_LANG = {"Bisaya": ("Cebuano", "Cebuano"), "Kapampangan": ("Kapampangan", "Kapampangan")}
 SEARCH_TYPES = {"place", "history", "diplomacy", "culture", "concept"}
