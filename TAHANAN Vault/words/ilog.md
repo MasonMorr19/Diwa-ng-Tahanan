@@ -17,6 +17,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 08 - Lupa at tubig]]
 - seed-of:: [[Pasig]]
 - sentence:: [[Mahaba ang ilog Pasig]]
 - size:: [[mahaba]]

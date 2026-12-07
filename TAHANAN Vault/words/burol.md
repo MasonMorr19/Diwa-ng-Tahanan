@@ -30,6 +30,7 @@ A hill, smaller than a mountain (*bundok*). The Chocolate Hills are *mga burol*.
 
 ## Relations
 
+- sanga:: [[Sanga 08 - Lupa at tubig]]
 - locus:: [[Bohol]]
 - landscape:: [[bundok]] · map [[Landscape words]]
 - hub:: [[Mga Pook]]

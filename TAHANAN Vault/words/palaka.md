@@ -25,6 +25,7 @@ syllables:: pa·la·ka
 
 ## Relations
 
+- sanga:: [[Sanga 10 - Hayop at halaman]]
 - kapampangan:: [[tugak (Kap)]] · map [[Cousin words]]
 - see-also:: [[ulan]], [[ilog]]
 - person:: [[Rose]]

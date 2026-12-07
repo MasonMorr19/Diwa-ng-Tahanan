@@ -30,6 +30,7 @@ Spanish *huelga*. *Magwelga* = to go on strike; *welgista* = striker. The 1902 s
 
 ## Relations
 
+- sanga:: [[Sanga 15 - Trabaho at hanapbuhay]]
 - map:: [[Paggawa at puhunan]]
 - family:: [[unyon]], [[sahod]]
 - grammar:: [[mag-pattern]]

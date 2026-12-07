@@ -20,3 +20,7 @@ verified: "no"
 placed-at::
 sounds-like::
 imago::
+
+## Relations
+
+- sanga:: [[Sanga 18 - Pag-aaral at wika]]

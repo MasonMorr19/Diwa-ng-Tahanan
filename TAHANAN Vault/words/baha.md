@@ -28,6 +28,8 @@ syllables:: ba·ha
 
 ## Relations
 
+- sanga:: [[Sanga 09 - Panahon at langit]]
+- sanga:: [[Sanga 34 - Pamayanan at kapakanan]]
 - see-also:: [[bagyo]], [[ulan]], [[Buhay probinsya - province life]]
 - source:: [[Vlog sources]]
 - person:: [[Rose]]

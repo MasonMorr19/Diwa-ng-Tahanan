@@ -26,6 +26,7 @@ syllables:: mang·ga·ga·wa
 
 ## Relations
 
+- sanga:: [[Sanga 15 - Trabaho at hanapbuhay]]
 - history:: [[Kasaysayan]]
 - person:: [[Rose]]
 

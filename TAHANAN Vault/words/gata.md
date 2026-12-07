@@ -28,6 +28,7 @@ syllables:: ga·ta
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
 - see-also:: [[niyog]], [[buko]], [[sili]]
 - source:: [[Vlog sources]]
 - person:: [[Rose]]

@@ -1,0 +1,67 @@
+---
+type: "sanga"
+cat: "noun"
+tags:
+  - tree
+cssclasses:
+  - g-noun
+verified: "no"
+sanga: "19"
+ocm: "520 Recreation, 530 Arts, 540 Entertainment"
+---
+
+# Sanga 19 · Sining at libangan
+
+> [!noun] 🌳 Arts, play and sport
+> OCM 520 Recreation, 530 Arts, 540 Entertainment. One branch of the [[Tagalog Tree]].
+
+## Ugat · the root
+
+- *Sumayaw kami ni Rose sa pista.* · Rose and I danced at the fiesta.
+- person:: [[Rose]]
+
+## Mga sangay · twigs
+
+### 19.1 Musika at sayaw · Music and dance
+
+6 of 15 words · thin · 59 Tatoeba sentences touch it
+
+- dahon:: [[awit]], [[kanta]], [[sayaw]], [[tambol]], [[sipol]], [[harana]]
+
+### 19.2 Laro at palakasan · Games and sport
+
+4 of 15 words · thin · 71 Tatoeba sentences touch it
+
+- dahon:: [[laro]], [[basketbol]], [[langoy]], [[baraha]]
+
+### 19.3 Pista at handaan · Fiestas and parties
+
+5 of 15 words · thin · 54 Tatoeba sentences touch it
+
+- dahon:: [[pista]], [[handaan]], [[parol]], [[diwang]], [[lechon]]
+
+### 19.4 Kuwento at sining · Stories, film and art
+
+4 of 15 words · thin · 60 Tatoeba sentences touch it
+
+- dahon:: [[kwento]], [[kuwentuhan]], [[larawan]], [[balatkayo]]
+
+## Tulay · bridge leaves
+
+These words also hang on another branch. Each one is a path across the tree.
+
+- [[baraha]] → [[Sanga 06 - Bahay at gamit]]
+- [[handaan]] → [[Sanga 05 - Pagkain at inumin]]
+- [[harana]] → [[Sanga 02 - Damdamin at loob]], [[Sanga 04 - Kapwa at pakikitungo]]
+- [[langoy]] → [[Sanga 26 - Galaw]]
+- [[larawan]] → [[Sanga 06 - Bahay at gamit]]
+- [[lechon]] → [[Sanga 05 - Pagkain at inumin]]
+
+## Bunga · fruit
+
+- bunga:: [[Hudhud]]
+
+## Relations
+
+- tree:: [[Tagalog Tree]]
+- report:: [[Gap report]]

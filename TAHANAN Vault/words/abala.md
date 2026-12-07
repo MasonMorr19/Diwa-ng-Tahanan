@@ -30,6 +30,7 @@ syllables:: a·ba·la
 
 ## Relations
 
+- sanga:: [[Sanga 15 - Trabaho at hanapbuhay]]
 - phrases:: [[Hugot lines]]
 - see-also:: [[bigla]], [[tulong]]
 - person:: [[Rose]]

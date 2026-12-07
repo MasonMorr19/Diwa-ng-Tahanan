@@ -29,6 +29,8 @@ syllables:: ga·wa
 
 ## Relations
 
+- sanga:: [[Sanga 15 - Trabaho at hanapbuhay]]
+- sanga:: [[Sanga 32 - Gawaan at enerhiya]]
 - grammar:: [[um-pattern]]
 - balagtasan:: [[Balagtasan]]
 - person:: [[Rose]]

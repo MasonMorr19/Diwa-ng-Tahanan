@@ -29,6 +29,9 @@ syllables:: u·tang
 
 ## Relations
 
+- sanga:: [[Sanga 04 - Kapwa at pakikitungo]]
+- sanga:: [[Sanga 16 - Pera at kalakalan]]
+- sanga:: [[Sanga 30 - Agham-tao]]
 - culture:: [[Loob - the inner self]], [[Dap-ay]]
 - family:: [[loob]]
 - grammar:: [[mang-verbs]] (*mangutang*), [[may-wala]]

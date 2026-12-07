@@ -35,6 +35,7 @@ syllables:: ti·kim
 
 ## Relations
 
+- sanga:: [[Sanga 01 - Katawan at kalusugan]]
 - pattern:: [[um-pattern]], [[an-pattern]]
 - aspect:: [[aspect]]
 - table:: [[Hapag web]], [[At the table]]

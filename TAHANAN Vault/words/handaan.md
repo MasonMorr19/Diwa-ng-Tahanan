@@ -28,6 +28,8 @@ syllables:: han·da·an
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
+- sanga:: [[Sanga 19 - Sining at libangan]]
 - see-also:: [[pansit]], [[lechon]], [[salo-salo]]
 - source:: [[Vlog sources]]
 - person:: [[Rose]]

@@ -35,6 +35,7 @@ syllables:: ha·in
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
 - pattern:: [[mag-pattern]], [[i-pattern]]
 - aspect:: [[aspect]]
 - table:: [[Hapag web]], [[At the table]]

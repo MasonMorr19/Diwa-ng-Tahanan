@@ -27,6 +27,7 @@ syllables:: ba·ha·la
 
 ## Relations
 
+- sanga:: [[Sanga 04 - Kapwa at pakikitungo]]
 - phrases:: [[Survival phrases]]
 - see-also:: [[kapayapaan]], [[payapa]]
 - peace-thread:: [[Peace thread]]

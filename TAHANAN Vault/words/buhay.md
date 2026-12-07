@@ -27,6 +27,7 @@ syllables:: bu·hay
 
 ## Relations
 
+- sanga:: [[Sanga 21 - Siklo ng buhay]]
 - compound:: [[hanapbuhay]]
 - grammar:: [[compound-words]], [[stress-and-glottal-stop]]
 - family:: [[hanapbuhay]] · map [[Root families]]

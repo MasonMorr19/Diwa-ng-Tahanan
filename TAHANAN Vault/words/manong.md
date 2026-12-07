@@ -30,6 +30,7 @@ From Ilocano. In Filipino America *the manongs* are the first generation of Fili
 
 ## Relations
 
+- sanga:: [[Sanga 03 - Pamilya at kamag-anak]]
 - locus:: [[Stockton]], [[San Francisco]], [[Delano]]
 - see-also:: [[kuya]], [[lolo]]
 - person:: [[Rose]]

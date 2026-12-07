@@ -29,6 +29,8 @@ Kapampangan *maglalage* (spirits held on earth by unfinished business) has no si
 
 ## Relations
 
+- sanga:: [[Sanga 02 - Damdamin at loob]]
+- sanga:: [[Sanga 20 - Pananampalataya at paniniwala]]
 - kapampangan:: [[kaladua (Kap)]] · map [[Cousin words]]
 - kapampangan:: [[maglalage (Kap)]] · map [[Cousin words]]
 - see-also:: [[payapa]], [[panalangin]], [[multo]]

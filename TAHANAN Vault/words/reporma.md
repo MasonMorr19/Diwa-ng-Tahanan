@@ -30,6 +30,7 @@ syllables:: re·por·ma
 
 ## Relations
 
+- sanga:: [[Sanga 24 - Kasaysayan at lipunan]]
 - map:: [[Paggawa at puhunan]]
 - family:: [[rebolusyon]], [[lupa]]
 - library:: [[Aklatan]]

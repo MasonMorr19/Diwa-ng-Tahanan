@@ -31,6 +31,7 @@ Street food grilled on skewers and dipped in vinegar. The pun: *i-saw you in my 
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
 - phrases:: [[Sweets and kilig lines]]
 - see-also:: [[ihaw]], [[suka]]
 - person:: [[Rose]]

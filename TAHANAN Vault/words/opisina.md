@@ -25,6 +25,8 @@ syllables:: o·pi·si·na
 
 ## Relations
 
+- sanga:: [[Sanga 13 - Lugar at direksyon]]
+- sanga:: [[Sanga 15 - Trabaho at hanapbuhay]]
 - phrases:: [[Where I am]]
 - loanword:: [[Spanish loanwords]]
 - person:: [[Rose]]

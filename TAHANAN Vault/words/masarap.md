@@ -27,6 +27,7 @@ syllables:: ma·sa·rap
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
 - phrases:: [[Flavours]]
 - pattern:: [[ma-pattern]]
 - sound:: [[stress-and-glottal-stop]]

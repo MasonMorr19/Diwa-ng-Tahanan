@@ -27,6 +27,7 @@ syllables:: di·lim
 
 ## Relations
 
+- sanga:: [[Sanga 09 - Panahon at langit]]
 - station:: [[Palawan]] IV
 - grammar:: [[ma-pattern]], [[exclamations]]
 - opposite:: [[liwanag]]

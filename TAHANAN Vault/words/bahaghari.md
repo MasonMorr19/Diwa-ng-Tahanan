@@ -27,6 +27,7 @@ syllables:: ba·hag·ha·ri
 
 ## Relations
 
+- sanga:: [[Sanga 09 - Panahon at langit]]
 - root:: [[hari]]
 - grammar:: [[compound-words]]
 - see-also:: [[ulan]], [[araw]]

@@ -30,6 +30,7 @@ syllables:: ba·tas
 
 ## Relations
 
+- sanga:: [[Sanga 22 - Pamahalaan at batas]]
 - history:: [[Kasaysayan]]
 - family:: [[Reporma sa lupa]], [[katarungan]]
 - person:: [[Rose]]

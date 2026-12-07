@@ -29,6 +29,7 @@ These words arrived through trade and family, not war. That is the whole point o
 
 ## Relations
 
+- sanga:: [[Sanga 18 - Pag-aaral at wika]]
 - see-also:: [[kapayapaan]], [[Rose]]
 - link:: War-Studies app (hanzi deck)
 - family:: [[ate]], [[kuya]], [[Family words]]

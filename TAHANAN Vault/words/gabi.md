@@ -21,6 +21,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 11 - Oras at kalendaryo]]
 - see-also:: [[kapayapaan]]
 - phrases:: [[Greetings]], [[Time words]]
 - prev:: [[hapon]]

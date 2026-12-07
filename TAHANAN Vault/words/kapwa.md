@@ -30,6 +30,8 @@ syllables:: kap·wa
 
 ## Relations
 
+- sanga:: [[Sanga 04 - Kapwa at pakikitungo]]
+- sanga:: [[Sanga 30 - Agham-tao]]
 - culture:: [[Kapwa - shared self]], [[Pakikipagkapwa ladder]]
 - grammar:: [[makipag-]], [[maki-pakiki]]
 - family:: [[tao]], [[kasama]], [[kapatid]]

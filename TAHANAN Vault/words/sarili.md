@@ -29,6 +29,7 @@ syllables:: sa·ri·li
 
 ## Relations
 
+- sanga:: [[Sanga 02 - Damdamin at loob]]
 - grammar:: [[linker]]
 - balagtasan:: [[Balagtasan]]
 - person:: [[Rose]]

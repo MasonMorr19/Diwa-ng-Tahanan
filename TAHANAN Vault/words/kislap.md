@@ -29,6 +29,7 @@ Same word in both languages.
 
 ## Relations
 
+- sanga:: [[Sanga 09 - Panahon at langit]]
 - kapampangan:: [[kislap (Kap)]] · map [[Cousin words]]
 - see-also:: [[ilaw]], [[masaya]]
 - person:: [[Rose]]

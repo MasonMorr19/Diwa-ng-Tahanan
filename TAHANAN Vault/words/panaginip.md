@@ -29,6 +29,7 @@ syllables:: pa·na·gi·nip
 
 ## Relations
 
+- sanga:: [[Sanga 02 - Damdamin at loob]]
 - kapampangan:: [[paninap (Kap)]] · map [[Cousin words]]
 - see-also:: [[tulog]], [[gabi]]
 - person:: [[Rose]]

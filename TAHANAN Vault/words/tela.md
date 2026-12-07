@@ -30,6 +30,8 @@ From Spanish *tela*. Divisoria in Tondo is famous for its cloth stalls.
 
 ## Relations
 
+- sanga:: [[Sanga 06 - Bahay at gamit]]
+- sanga:: [[Sanga 07 - Damit at palamuti]]
 - locus:: [[Maynila]]
 - place:: [[Tondo]]
 - family:: [[tinda]], *tahi* (sew)

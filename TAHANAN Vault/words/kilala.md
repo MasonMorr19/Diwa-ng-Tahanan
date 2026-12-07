@@ -27,6 +27,7 @@ syllables:: ki·la·la
 
 ## Relations
 
+- sanga:: [[Sanga 27 - Isip at pananalita]]
 - phrases:: [[Introductions]]
 - contrasts:: [[alam]]
 - see-also:: [[galak]]

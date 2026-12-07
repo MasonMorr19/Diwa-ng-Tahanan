@@ -30,6 +30,7 @@ syllables:: la·sing
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
 - bisaya:: [[hubog (Bis)]] · map [[Bisaya cousins]]
 - see-also:: [[antok]]
 - person:: [[Rose]]

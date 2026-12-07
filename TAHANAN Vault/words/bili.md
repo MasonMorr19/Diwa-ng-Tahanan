@@ -27,6 +27,7 @@ core: "yes"
 
 ## Relations
 
+- sanga:: [[Sanga 16 - Pera at kalakalan]]
 - pattern:: [[um-pattern]], [[in-pattern]]
 - focus:: [[actor-focus]], [[object-focus]]
 - aspect:: [[aspect]]

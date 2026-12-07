@@ -30,6 +30,7 @@ A system where the means of production are privately owned and goods are made to
 
 ## Relations
 
+- sanga:: [[Sanga 24 - Kasaysayan at lipunan]]
 - map:: [[Paggawa at puhunan]]
 - family:: [[kapital]], [[sosyalismo]]
 - library:: [[Aklatan]]

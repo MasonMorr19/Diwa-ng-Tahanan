@@ -27,6 +27,8 @@ syllables:: bu·wan
 
 ## Relations
 
+- sanga:: [[Sanga 09 - Panahon at langit]]
+- sanga:: [[Sanga 11 - Oras at kalendaryo]]
 - culture:: [[Cordillera calendars]]
 - grammar:: [[time-markers]]
 - family:: [[araw]]

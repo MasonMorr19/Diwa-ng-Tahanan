@@ -28,6 +28,7 @@ syllables:: ti·ni·dor
 
 ## Relations
 
+- sanga:: [[Sanga 06 - Bahay at gamit]]
 - table:: [[Hapag web]], [[At the table]]
 - see-also:: [[kutsara]], [[plato]]
 - culture:: [[Kain tayo - food and care]]

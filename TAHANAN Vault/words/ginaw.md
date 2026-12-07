@@ -27,6 +27,7 @@ syllables:: gi·naw
 
 ## Relations
 
+- sanga:: [[Sanga 09 - Panahon at langit]]
 - phrases:: [[Weather]]
 - contrasts:: [[init]]
 - see-also:: [[lamig]]

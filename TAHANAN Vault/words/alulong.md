@@ -25,6 +25,7 @@ syllables:: a·lu·long
 
 ## Relations
 
+- sanga:: [[Sanga 10 - Hayop at halaman]]
 - kapampangan:: [[bitaul (Kap)]] · map [[Cousin words]]
 - see-also:: [[gabi]], [[sigaw]], [[kilabot]]
 - person:: [[Rose]]

@@ -29,6 +29,7 @@ Two vowels side by side are two beats with a small catch between them. Say every
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
 - phrases:: [[Flavours]]
 - pattern:: [[ma-pattern]]
 - sound:: [[stress-and-glottal-stop]]

@@ -31,6 +31,7 @@ syllables:: sa·yaw
 
 ## Relations
 
+- sanga:: [[Sanga 19 - Sining at libangan]]
 - phrases:: [[What I'm doing now]]
 - pattern:: [[um-pattern]]
 - aspect:: [[aspect]]

@@ -21,6 +21,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 04 - Kapwa at pakikitungo]]
 - see-also:: [[Rose]]
 - opposite:: [[war - kaaway]] · map [[Opposites]]
 

@@ -17,6 +17,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 09 - Panahon at langit]]
 - seed-of:: [[Caloocan]], [[Bulacan]]
 - weather:: [[Weather]] (*mainit*)
 - contrasts:: [[ginaw]]

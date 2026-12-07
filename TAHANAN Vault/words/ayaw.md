@@ -27,6 +27,7 @@ syllables:: a·yaw
 
 ## Relations
 
+- sanga:: [[Sanga 27 - Isip at pananalita]]
 - phrases:: [[Likes and wants]]
 - contrasts:: [[gusto]]
 - grammar:: [[gusto-ayaw]], [[ng-pronouns]]

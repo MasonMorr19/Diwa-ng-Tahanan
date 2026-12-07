@@ -23,6 +23,7 @@ syllables:: se·los
 
 ## Relations
 
+- sanga:: [[Sanga 02 - Damdamin at loob]]
 - phrases:: [[Feelings]]
 - grammar:: [[feeling-words]]
 - loanword:: [[Spanish loanwords]]

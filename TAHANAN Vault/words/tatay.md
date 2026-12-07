@@ -27,6 +27,7 @@ syllables:: ta·tay
 
 ## Relations
 
+- sanga:: [[Sanga 03 - Pamilya at kamag-anak]]
 - phrases:: [[Family words]]
 - pair:: [[nanay]]
 - peg:: [[Major System]]

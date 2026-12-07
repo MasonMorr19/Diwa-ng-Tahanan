@@ -25,6 +25,7 @@ syllables:: ma·la·pit
 
 ## Relations
 
+- sanga:: [[Sanga 13 - Lugar at direksyon]]
 - phrases:: [[Asking the way]]
 - contrasts:: [[malayo]]
 - pattern:: [[ma-pattern]]

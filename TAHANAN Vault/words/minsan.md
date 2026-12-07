@@ -27,6 +27,7 @@ syllables:: min·san
 
 ## Relations
 
+- sanga:: [[Sanga 11 - Oras at kalendaryo]]
 - time-river:: [[Time river]]
 - phrases:: [[How often]]
 - prev:: [[madalas]]

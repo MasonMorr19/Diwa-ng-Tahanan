@@ -36,6 +36,7 @@ syllables:: tu·ro
 
 ## Relations
 
+- sanga:: [[Sanga 18 - Pag-aaral at wika]]
 - kapampangan:: [[turu (Kap)]] · map [[Cousin words]]
 - see-also:: [[guro]], [[aral]]
 - person:: [[Rose]]

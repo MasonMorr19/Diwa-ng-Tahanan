@@ -17,6 +17,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 02 - Damdamin at loob]]
 - feelings:: [[Feelings compass]]
 - seed-of:: [[Tacloban]]
 

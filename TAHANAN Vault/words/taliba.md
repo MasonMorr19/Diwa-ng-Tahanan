@@ -30,6 +30,7 @@ Used in party texts for the group that leads. ⚠️ Also the name of old Tagalo
 
 ## Relations
 
+- sanga:: [[Sanga 23 - Digmaan at kapayapaan]]
 - map:: [[Paggawa at puhunan]]
 - family:: [[kilusan]]
 - library:: [[Aklatan]]

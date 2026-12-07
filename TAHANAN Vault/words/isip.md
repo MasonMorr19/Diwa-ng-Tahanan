@@ -17,6 +17,9 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 02 - Damdamin at loob]]
+- sanga:: [[Sanga 27 - Isip at pananalita]]
+- sanga:: [[Sanga 33 - Agham at kaalaman]]
 - phrases:: [[Love language]] (*Iniisip kita*)
 - see-also:: [[lito]], [[alam]]
 - peg-number:: **9** · map [[Peg words]]

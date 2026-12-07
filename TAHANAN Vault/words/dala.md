@@ -28,6 +28,7 @@ syllables:: da·la
 
 ## Relations
 
+- sanga:: [[Sanga 26 - Galaw]]
 - mixup:: [[Mix-ups]]
 - phrases:: [[On and off, open and close]]
 - related:: [[bigas]]

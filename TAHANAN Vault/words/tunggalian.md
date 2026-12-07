@@ -30,6 +30,7 @@ syllables:: tung·ga·li·an
 
 ## Relations
 
+- sanga:: [[Sanga 23 - Digmaan at kapayapaan]]
 - map:: [[Paggawa at puhunan]]
 - family:: [[uri]]
 - grammar:: [[an-pattern]]

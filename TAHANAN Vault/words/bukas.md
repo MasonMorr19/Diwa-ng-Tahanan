@@ -27,6 +27,8 @@ syllables:: bu·kas
 
 ## Relations
 
+- sanga:: [[Sanga 11 - Oras at kalendaryo]]
+- sanga:: [[Sanga 26 - Galaw]]
 - time-river:: [[Time river]]
 - mixup:: [[Mix-ups]]
 - phrases:: [[Time words]]

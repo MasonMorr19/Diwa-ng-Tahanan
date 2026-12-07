@@ -21,6 +21,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 04 - Kapwa at pakikitungo]]
 - see-also:: [[Marilao]]
 - peg-number:: **57** · map [[Peg words]]
 

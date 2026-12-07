@@ -21,6 +21,7 @@ Diplomacy makes the most connections, but Rose binds everything.
 6. [The memory palace](#the-memory-palace)
 7. [Learning material](#learning-material)
 8. [Connection maps](#connection-maps)
+   - [The Tagalog Tree](#the-tagalog-tree)
 9. [The app](#the-app)
 10. [Monthsary posts](#monthsary-posts)
 11. [Hermes agent skills](#hermes-agent-skills)
@@ -153,6 +154,7 @@ To move your practice progress, use **export progress** in the browser app. That
 | `kaisipan/` | 10 | `concept`, `hub` | ideas in the Feynman shape: dialectics, historical materialism, class, labour power and surplus value, the commodity, praxis, consciousness and ideology, banking education, *kapwa* and class. Each note: say it simply, a Filipino example, where it breaks, where it comes from, words, your turn, peace word |
 | `balagtasan/` | 11 | `balagtasan`, `hub` | ten debates in verse: thesis (*Panig 1*), antithesis (*Panig 2*) and the lakandiwa's synthesis, each tied to a locus; the hub tells the 1924 history |
 | `salawikain/` | 14 | `salawikain`, `hub` | thirteen proverbs, one seal per locus, shown in the palace panel |
+| `puno/` | 36 | `hub`, `sanga`, `index` | the **Tagalog Tree**: 34 branches of life (OCM culture codes) with their twigs and word leaves, the Net link key and the gap report; made by `tools/tree/grow.py` |
 | `connections/` | 18 | `map` | Pacific crossings, Paggawa at puhunan, Dialectics, Opposites, Root families, Sound twins, Peg words, Cousin words, Landscape words, Peace thread, Diplomacy web, Hapag web, Mix-ups, Loanword roads, Respect ladder, Time river, Feelings compass |
 | `kultura/` | 20 | `culture`, `hub` | kapwa, loob, the pakikipagkapwa ladder, dap-ay, bodong, sandugo, rice, calendars, hudhud, houses, food and care, the Filipino year, *pamahiin* (beliefs elders pass on) |
 | `diplomasya/` | 10 | `diplomacy` | public, people-to-people, economic and defence diplomacy, destination image, Moro diplomacy, envoys, peace with Japan |
@@ -321,6 +323,24 @@ The **Major System** (`pegs/Major System.md`) maps sounds to digits in both Taga
 | Pacific crossings | the roads under the US loci: galleon, sakada, seasonal circuit (Alaska canneries ↔ California farms), organisers (Seattle → Stockton → Delano), memory (I-Hotel → Historic Filipinotown) |
 | Two Coasts (`places/`) | Pinellas Park ↔ Ontario |
 
+
+### The Tagalog Tree
+
+`puno/Tagalog Tree.md` files every word by the part of life it belongs to, the way the old Bashkir palace did with two tools:
+
+- **OCM codes** (the Outline of Cultural Materials from the Human Relations Area Files) say *which part of life*. The tree has **34 branches** (*sanga*), such as 05 Food and drink or 14 Transport and travel, each tagged with the OCM codes it borrows from, and **97 twigs** (*sangay*), such as 14.1 Vehicles.
+- **BashkortNet** said *how words touch*. The tree's **Net** uses relation lines: `sanga::`, `kasingkahulugan::` (synonym), `kasalungat::` (opposite), `uri-ng::` (kind of), `bahagi-ng::` (part of), `gawa-sa::` (made from), `nasa::` (found at), `ugat::` (same root), `hiram-sa::` (loanword), `kultura::` and `alamat::`. They are plain Obsidian links, so they show in the graph.
+
+Rose is the roots (each branch opens with a Rose sentence), grammar is the trunk, words are leaves, and sentences, idioms and proverbs are fruit. A word on two branches is a **bridge leaf**.
+
+`puno/Gap report.md` compares each twig with a target word count and counts the Tatoeba sentences that touch it, so you can see where vocabulary is thin. Change `tools/tree/leaves.py` (which word hangs where) or `tools/tree/scheme.py` (branches, twigs, targets), then run:
+
+```
+python3 tools/tree/grow.py          # rewrite puno/ and the sanga:: lines on word notes
+python3 tools/tree/grow.py --check  # exit 1 if the vault is out of date
+python3 tools/tree/report.py        # print the gap table
+```
+
 ---
 
 ## The app
@@ -449,6 +469,8 @@ Answers are saved in the browser with your other progress (`teach` in `progress.
 ### Text size and phones
 
 - **Baybayin and the other Philippine scripts** draw 40% larger than the Latin text around them (`size-adjust` in `_fonts/tahanan-fonts.css`, also in the Obsidian snippet), and Tagalog words in tables, bold text, tiles and lists are one step larger than English.
+- **English is 2pt smaller than Tagalog's base size.** English body text, note text, intro paragraphs and the big page and module titles are cut by 2pt (`--en-down` in `app/web/index.html` and `tahanan-app.html`; the same cut in the Streamlit styles). Subheadings (h3, callout titles), tabs, labels and other small text keep their size, and Tagalog words, headings, prompts and tiles keep their larger size.
+- **Clicking keeps your place.** Choosing a word, a note, a station or an answer inside a room no longer jumps to the top of the page; only moving to a different room starts at the top. `app/tests/smoke.js` checks both.
 - **A− / A+** in the top bar of both the main app and the six modules makes all text smaller or bigger (five steps, starting one step above normal). The choice is remembered in that browser and shared by both pages.
 - **Fits any screen at any text size.** On a phone the menus become one row you swipe sideways, side-by-side panels stack, wide tables scroll inside their own box, and long words break instead of pushing the page wider. `app/tests/fit.js` checks every room and all six modules at 320, 375, 412 and 768 px wide, at the normal text size and at the largest A+ size, and fails if anything sticks out.
 - **On the phone** the app lives as two claude.ai artifacts, republished together after every PR with the same version (`tools/phone/VERSION`: V_2 → V_2.1 → V_2.2 …):

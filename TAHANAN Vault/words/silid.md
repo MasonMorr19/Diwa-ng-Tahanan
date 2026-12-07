@@ -30,6 +30,7 @@ A room of a house: *silid-tulugan* = bedroom, *silid-aklatan* = library. Every p
 
 ## Relations
 
+- sanga:: [[Sanga 06 - Bahay at gamit]]
 - family:: [[pintuan]], [[sala]], [[bintana]]
 - hub:: [[Mga Pook]]
 - grammar:: [[place-nesting]]

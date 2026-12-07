@@ -27,6 +27,8 @@ syllables:: ku·mus·ta
 
 ## Relations
 
+- sanga:: [[Sanga 04 - Kapwa at pakikitungo]]
+- sanga:: [[Sanga 29 - Mga salitang pandugtong]]
 - station:: [[Marilao]] VI
 - grammar:: [[question-words]]
 - phrases:: [[Greetings]], [[Health]]

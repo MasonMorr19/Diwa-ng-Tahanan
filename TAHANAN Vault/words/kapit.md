@@ -23,6 +23,7 @@ syllables:: ka·pit
 
 ## Relations
 
+- sanga:: [[Sanga 26 - Galaw]]
 - compound:: [[kapitbahay]]
 - grammar:: [[compound-words]]
 

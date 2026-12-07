@@ -1,0 +1,71 @@
+---
+type: "sanga"
+cat: "noun"
+tags:
+  - tree
+cssclasses:
+  - g-noun
+verified: "no"
+sanga: "02"
+ocm: "150 Behaviour processes, 820 Ideas about nature and people"
+---
+
+# Sanga 02 · Damdamin at loob
+
+> [!noun] 🌳 Feelings and the inner self
+> OCM 150 Behaviour processes, 820 Ideas about nature and people. One branch of the [[Tagalog Tree]].
+
+## Ugat · the root
+
+- *Masaya ako kapag kasama ko si Rose.* · I am happy when I am with Rose.
+- person:: [[Rose]]
+
+## Mga sangay · twigs
+
+### 02.1 Saya at lungkot · Joy and sorrow
+
+12 of 25 words · thin · 72 Tatoeba sentences touch it
+
+- dahon:: [[pag-asa]], [[panaginip]], [[galak]], [[masaya]], [[malungkot]], [[tuwa]], [[iyak]], [[tawa]], [[ngiti]], [[tawanan]], [[sayang]], [[inip]]
+
+### 02.2 Takot, galit, hiya · Fear, anger, shame
+
+9 of 20 words · thin · 54 Tatoeba sentences touch it
+
+- dahon:: [[galit]], [[hiya]], [[takot]], [[kilabot]], [[gulat]], [[inis]], [[selos]], [[alala]], [[lito]]
+
+### 02.3 Pag-ibig at pananabik · Love and longing
+
+7 of 20 words · thin · 81 Tatoeba sentences touch it
+
+- dahon:: [[mahal]], [[yakap]], [[kilig]], [[miss]], [[sabik]], [[harana]], [[pangarap]]
+
+### 02.4 Loob at pagkatao · Inner self and character
+
+11 of 20 words · growing · 48 Tatoeba sentences touch it
+
+- dahon:: [[loob]], [[sarili]], [[kaluluwa]], [[mabait]], [[tapang]], [[hinahon]], [[tiyaga]], [[pasensya]], [[dangal]], [[isip]], [[kamalayan]]
+
+## Tulay · bridge leaves
+
+These words also hang on another branch. Each one is a path across the tree.
+
+- [[dangal]] → [[Sanga 30 - Agham-tao]]
+- [[harana]] → [[Sanga 04 - Kapwa at pakikitungo]], [[Sanga 19 - Sining at libangan]]
+- [[hinahon]] → [[Sanga 23 - Digmaan at kapayapaan]]
+- [[hiya]] → [[Sanga 30 - Agham-tao]]
+- [[isip]] → [[Sanga 27 - Isip at pananalita]], [[Sanga 33 - Agham at kaalaman]]
+- [[kaluluwa]] → [[Sanga 20 - Pananampalataya at paniniwala]]
+- [[kamalayan]] → [[Sanga 33 - Agham at kaalaman]]
+- [[loob]] → [[Sanga 13 - Lugar at direksyon]], [[Sanga 30 - Agham-tao]]
+- [[mahal]] → [[Sanga 16 - Pera at kalakalan]]
+- [[pasensya]] → [[Sanga 04 - Kapwa at pakikitungo]]
+
+## Bunga · fruit
+
+- bunga:: [[Feelings]], [[Feelings compass]], [[Loob - the inner self]], [[Hugot lines]]
+
+## Relations
+
+- tree:: [[Tagalog Tree]]
+- report:: [[Gap report]]

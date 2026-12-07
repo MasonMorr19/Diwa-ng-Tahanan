@@ -26,6 +26,7 @@ syllables:: hi·mag·si·kan
 
 ## Relations
 
+- sanga:: [[Sanga 24 - Kasaysayan at lipunan]]
 - history:: [[Kasaysayan]]
 - person:: [[Rose]]
 

@@ -30,6 +30,7 @@ syllables:: pag·ga·wa
 
 ## Relations
 
+- sanga:: [[Sanga 15 - Trabaho at hanapbuhay]]
 - map:: [[Paggawa at puhunan]]
 - family:: [[gawa]], [[manggagawa]]
 - grammar:: [[pag-nouns]]

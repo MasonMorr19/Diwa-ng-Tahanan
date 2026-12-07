@@ -21,6 +21,7 @@ syllables:: ka·nan
 
 ## Relations
 
+- sanga:: [[Sanga 13 - Lugar at direksyon]]
 - phrases:: [[Asking the way]]
 - contrasts:: [[kaliwa]]
 - opposite:: [[kaliwa]] · map [[Opposites]]

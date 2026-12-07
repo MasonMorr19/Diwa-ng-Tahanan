@@ -28,6 +28,7 @@ syllables:: mang·ga
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
 - table:: [[Hapag web]], [[At the table]]
 - see-also:: [[prutas]], [[matamis]], [[Zambales]]
 - culture:: [[Kain tayo - food and care]]

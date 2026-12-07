@@ -27,6 +27,8 @@ syllables:: ma·nok
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
+- sanga:: [[Sanga 10 - Hayop at halaman]]
 - see-also:: [[Jollibee]], [[tuwa]], [[salo-salo]]
 - person:: [[Rose]]
 

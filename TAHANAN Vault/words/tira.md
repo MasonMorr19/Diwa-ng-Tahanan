@@ -27,6 +27,7 @@ syllables:: ti·ra
 
 ## Relations
 
+- sanga:: [[Sanga 26 - Galaw]]
 - phrases:: [[Introductions]]
 - see-also:: [[bahay]], [[tahanan]]
 - person:: [[Rose]]

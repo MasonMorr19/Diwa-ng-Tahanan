@@ -29,6 +29,8 @@ syllables:: se·men·ter·yo
 
 ## Relations
 
+- sanga:: [[Sanga 13 - Lugar at direksyon]]
+- sanga:: [[Sanga 21 - Siklo ng buhay]]
 - kapampangan:: [[kampusantu (Kap)]] · map [[Cousin words]]
 - see-also:: [[dalaw]], [[nitso]], [[Spanish loanwords]]
 - person:: [[Rose]]

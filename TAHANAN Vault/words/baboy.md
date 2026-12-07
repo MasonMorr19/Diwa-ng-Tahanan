@@ -28,6 +28,8 @@ syllables:: ba·boy
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
+- sanga:: [[Sanga 10 - Hayop at halaman]]
 - table:: [[Hapag web]], [[At the table]]
 - see-also:: [[manok]], [[adobo]], [[ihaw]]
 - culture:: [[Kain tayo - food and care]]

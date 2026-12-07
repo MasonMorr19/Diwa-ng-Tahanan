@@ -30,6 +30,8 @@ The same word covers the sky you see and heaven. *Ang langit* = the sky.
 
 ## Relations
 
+- sanga:: [[Sanga 09 - Panahon at langit]]
+- sanga:: [[Sanga 20 - Pananampalataya at paniniwala]]
 - locus:: [[Maynila]]
 - opposite:: [[lupa]] (sky / earth) · map [[Opposites]]
 - sentence:: [[Kulay kahel ang langit sa Manila Bay]]

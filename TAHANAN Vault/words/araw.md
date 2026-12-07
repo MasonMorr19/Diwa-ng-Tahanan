@@ -27,6 +27,7 @@ syllables:: a·raw
 
 ## Relations
 
+- sanga:: [[Sanga 09 - Panahon at langit]]
 - phrases:: [[Weather]], [[Time words]]
 - peg:: [[Major System]]
 - compound:: [[bunga]] (*bungang araw*), [[madaling araw]], [[balang araw]]

@@ -33,6 +33,8 @@ syllables:: da·ting
 
 ## Relations
 
+- sanga:: [[Sanga 14 - Sasakyan at paglalakbay]]
+- sanga:: [[Sanga 26 - Galaw]]
 - grammar:: [[um-pattern]], [[pag-upon]], [[recently-completed]]
 - see-also:: [[alis]], [[uwi]], [[dati]]
 - person:: [[Rose]]

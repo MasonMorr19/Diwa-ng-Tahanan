@@ -33,6 +33,8 @@ syllables:: la·ngoy
 
 ## Relations
 
+- sanga:: [[Sanga 19 - Sining at libangan]]
+- sanga:: [[Sanga 26 - Galaw]]
 - station:: [[Zambales]] V
 - grammar:: [[um-pattern]], [[if-sentences]]
 - see-also:: [[alon]], [[dalampasigan]]

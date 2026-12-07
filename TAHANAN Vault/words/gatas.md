@@ -17,6 +17,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
 - see-also:: [[kape]], [[tsaa]], [[Likes and wants]]
 
 ## My palace

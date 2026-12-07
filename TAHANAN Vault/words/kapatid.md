@@ -27,6 +27,7 @@ syllables:: ka·pa·tid
 
 ## Relations
 
+- sanga:: [[Sanga 03 - Pamilya at kamag-anak]]
 - phrases:: [[Family words]]
 - see-also:: [[ate]], [[kuya]], [[bunso]]
 - person:: [[Rose]]

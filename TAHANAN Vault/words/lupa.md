@@ -29,6 +29,7 @@ Ends in a glottal stop: *lupà*.
 
 ## Relations
 
+- sanga:: [[Sanga 08 - Lupa at tubig]]
 - kapampangan:: [[gabun (Kap)]] · map [[Cousin words]]
 - see-also:: [[tanim]], [[bungkal]], [[rosas]], [[Cabagan]]
 - person:: [[Rose]]

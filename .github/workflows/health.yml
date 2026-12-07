@@ -18,6 +18,9 @@ jobs:
       - name: Vault health (links, Rose, stations, app shapes)
         run: python3 tools/vault_health.py --summary health.md
 
+      - name: Tagalog Tree is up to date
+        run: python3 tools/tree/grow.py --check
+
       - name: App builds from the vault
         run: |
           python3 app/build_data.py --out /tmp/app-data | tee build.txt
@@ -31,7 +34,7 @@ jobs:
 
       - name: Python and JavaScript compile
         run: |
-          python3 -m py_compile app/*.py app/tools/*.py tools/*.py
+          python3 -m py_compile app/*.py app/tools/*.py tools/*.py tools/tree/*.py
           for f in app/web/*.js; do node --check "$f"; done
 
       - name: Show the report

@@ -25,6 +25,7 @@ syllables:: mul·to
 
 ## Relations
 
+- sanga:: [[Sanga 20 - Pananampalataya at paniniwala]]
 - kapampangan:: [[multu (Kap)]] · map [[Cousin words]]
 - see-also:: [[kilabot]], [[kaluluwa]], [[ilaw]]
 - person:: [[Rose]]

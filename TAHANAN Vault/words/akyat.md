@@ -34,6 +34,8 @@ syllables:: ak·yat
 
 ## Relations
 
+- sanga:: [[Sanga 13 - Lugar at direksyon]]
+- sanga:: [[Sanga 26 - Galaw]]
 - station:: [[Baguio]] VII
 - grammar:: [[um-pattern]], [[in-pattern]], [[contemplated]]
 - see-also:: [[bundok]], [[daan]]

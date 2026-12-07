@@ -27,6 +27,7 @@ syllables:: pa·ni·wa·la
 
 ## Relations
 
+- sanga:: [[Sanga 27 - Isip at pananalita]]
 - station:: [[Caloocan]] III
 - see-also:: [[pamahiin]], [[panalangin]]
 - person:: [[Rose]]

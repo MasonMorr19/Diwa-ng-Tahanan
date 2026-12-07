@@ -25,6 +25,7 @@ syllables:: nga·yon
 
 ## Relations
 
+- sanga:: [[Sanga 11 - Oras at kalendaryo]]
 - time-river:: [[Time river]]
 - phrases:: [[Time words]]
 - grammar:: [[aspect]], [[incompleted]]

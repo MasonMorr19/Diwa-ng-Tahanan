@@ -28,6 +28,8 @@ syllables:: sa·kay
 
 ## Relations
 
+- sanga:: [[Sanga 14 - Sasakyan at paglalakbay]]
+- sanga:: [[Sanga 26 - Galaw]]
 - mixup:: [[Mix-ups]]
 - see-also:: [[um-pattern]], [[Buhay probinsya - province life]]
 - source:: [[Vlog sources]]

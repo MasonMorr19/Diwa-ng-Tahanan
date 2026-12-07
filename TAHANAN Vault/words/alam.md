@@ -17,6 +17,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 27 - Isip at pananalita]]
 - contrasts:: [[kilala]]
 - station:: [[Pasig]] III
 - peg-number:: **53** · map [[Peg words]]

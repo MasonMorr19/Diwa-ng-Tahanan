@@ -31,6 +31,7 @@ Warm soft tofu with brown-sugar syrup (*arnibal*) and sago pearls, sold in the m
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
 - phrases:: [[Sweets and kilig lines]]
 - see-also:: [[umaga]], [[tinda]]
 - person:: [[Rose]]

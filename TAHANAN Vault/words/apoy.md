@@ -17,6 +17,8 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 08 - Lupa at tubig]]
+- sanga:: [[Sanga 32 - Gawaan at enerhiya]]
 - seed-of:: [[Caloocan]], [[Bulacan]]
 - peg-number:: **9** · map [[Peg words]]
 - landscape:: [[Landscape words]] (light and fire)

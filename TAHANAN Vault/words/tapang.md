@@ -30,6 +30,7 @@ syllables:: ta·pang
 
 ## Relations
 
+- sanga:: [[Sanga 02 - Damdamin at loob]]
 - phrases:: [[Hugot lines]]
 - opposite:: [[tiklop]]
 - see-also:: [[loob]]

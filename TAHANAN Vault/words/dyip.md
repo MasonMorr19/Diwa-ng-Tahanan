@@ -30,6 +30,7 @@ The jeepney, from the US Army jeeps left after the Second World War, stretched a
 
 ## Relations
 
+- sanga:: [[Sanga 14 - Sasakyan at paglalakbay]]
 - locus:: [[Caloocan]]
 - family:: [[sakay]]
 - hub:: [[Mga Pook]]

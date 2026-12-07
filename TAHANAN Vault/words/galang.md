@@ -27,6 +27,7 @@ syllables:: ga·lang
 
 ## Relations
 
+- sanga:: [[Sanga 04 - Kapwa at pakikitungo]]
 - grammar:: [[po-opo]], [[respect-pronouns]], [[i-pattern]]
 - words:: [[mano]], [[hiya]]
 - diplomacy:: [[Diplomasya]]

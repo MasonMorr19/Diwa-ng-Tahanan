@@ -27,6 +27,7 @@ syllables:: o
 
 ## Relations
 
+- sanga:: [[Sanga 29 - Mga salitang pandugtong]]
 - station:: [[Pinellas Park]] V (the crossroads)
 - see-also:: [[pero]], [[kasi]], [[kaya]]
 - person:: [[Rose]]

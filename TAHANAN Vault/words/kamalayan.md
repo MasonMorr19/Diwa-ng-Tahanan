@@ -30,6 +30,8 @@ syllables:: ka·ma·la·yan
 
 ## Relations
 
+- sanga:: [[Sanga 02 - Damdamin at loob]]
+- sanga:: [[Sanga 33 - Agham at kaalaman]]
 - map:: [[Paggawa at puhunan]]
 - family:: [[isip]], [[pananaw]]
 - grammar:: [[ka-an-nouns]]

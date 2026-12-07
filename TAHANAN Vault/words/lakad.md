@@ -24,6 +24,8 @@ core: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 26 - Galaw]]
+- sanga:: [[Sanga 31 - Araw-araw]]
 - pattern:: [[mag-pattern]]
 - focus:: [[actor-focus]]
 - aspect:: [[aspect]]

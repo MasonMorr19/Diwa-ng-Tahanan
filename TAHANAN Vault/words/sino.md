@@ -25,6 +25,7 @@ syllables:: si·no
 
 ## Relations
 
+- sanga:: [[Sanga 29 - Mga salitang pandugtong]]
 - grammar:: [[question-words]], [[kahit]]
 - person:: [[Rose]]
 - peg-number:: **2** · map [[Peg words]]

@@ -30,6 +30,8 @@ syllables:: mag·sa·sa·ka
 
 ## Relations
 
+- sanga:: [[Sanga 15 - Trabaho at hanapbuhay]]
+- sanga:: [[Sanga 17 - Bukid at dagat]]
 - map:: [[Paggawa at puhunan]]
 - family:: [[palay]], [[lupa]]
 - grammar:: [[occupation-words]]

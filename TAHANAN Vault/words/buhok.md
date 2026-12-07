@@ -21,6 +21,7 @@ syllables:: bu·hok
 
 ## Relations
 
+- sanga:: [[Sanga 01 - Katawan at kalusugan]]
 - phrases:: [[Long high tall]]
 - see-also:: [[mahaba]]
 

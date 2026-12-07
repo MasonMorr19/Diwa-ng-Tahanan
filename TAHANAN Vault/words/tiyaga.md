@@ -28,6 +28,7 @@ syllables:: ti·ya·ga
 
 ## Relations
 
+- sanga:: [[Sanga 02 - Damdamin at loob]]
 - see-also:: [[kalabaw]], [[Kapwa - shared self]]
 - source:: [[Vlog sources]]
 - person:: [[Rose]]

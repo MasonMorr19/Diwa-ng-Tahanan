@@ -33,6 +33,7 @@ syllables:: su·bok
 
 ## Relations
 
+- sanga:: [[Sanga 26 - Galaw]]
 - station:: [[Siargao]] VII
 - grammar:: [[verb-chains]], [[an-pattern]], [[commands]]
 - see-also:: [[kaya]]

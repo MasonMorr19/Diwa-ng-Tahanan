@@ -27,6 +27,7 @@ core: "yes"
 
 ## Relations
 
+- sanga:: [[Sanga 18 - Pag-aaral at wika]]
 - pattern:: [[mag-pattern]], [[in-pattern]]
 - focus:: [[actor-focus]], [[object-focus]]
 - aspect:: [[aspect]]

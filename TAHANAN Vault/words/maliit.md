@@ -27,6 +27,8 @@ syllables:: ma·li·it (four beats: keep the two i's apart)
 
 ## Relations
 
+- sanga:: [[Sanga 12 - Bilang at sukat]]
+- sanga:: [[Sanga 28 - Katangian]]
 - station:: [[Bohol]] IV
 - grammar:: [[ma-pattern]], [[plural-adjectives]], [[exclamations]], [[demonstratives]]
 - person:: [[Rose]]

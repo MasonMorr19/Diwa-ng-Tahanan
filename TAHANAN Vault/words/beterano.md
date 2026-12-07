@@ -30,6 +30,7 @@ From Spanish *veterano*. Filipino soldiers fought beside Americans in World War 
 
 ## Relations
 
+- sanga:: [[Sanga 23 - Digmaan at kapayapaan]]
 - locus:: [[Los Angeles]]
 - loanword:: [[Spanish loanwords]]
 - peace-thread:: [[kapayapaan]]

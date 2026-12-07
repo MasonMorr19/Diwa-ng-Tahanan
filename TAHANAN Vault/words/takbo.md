@@ -31,6 +31,7 @@ syllables:: tak·bo
 
 ## Relations
 
+- sanga:: [[Sanga 26 - Galaw]]
 - phrases:: [[What I'm doing now]]
 - pattern:: [[um-pattern]]
 - grammar:: [[nang]]

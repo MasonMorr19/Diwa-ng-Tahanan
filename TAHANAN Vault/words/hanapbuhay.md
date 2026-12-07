@@ -23,6 +23,7 @@ syllables:: ha·nap·bu·hay
 
 ## Relations
 
+- sanga:: [[Sanga 15 - Trabaho at hanapbuhay]]
 - root:: [[hanap]], [[buhay]]
 - grammar:: [[compound-words]]
 - see-also:: [[trabaho]]

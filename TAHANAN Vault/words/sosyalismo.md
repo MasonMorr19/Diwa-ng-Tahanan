@@ -30,6 +30,7 @@ Social ownership of the means of production; many currents disagree on how to ge
 
 ## Relations
 
+- sanga:: [[Sanga 24 - Kasaysayan at lipunan]]
 - map:: [[Paggawa at puhunan]]
 - family:: [[kapitalismo]]
 - library:: [[Aklatan]]

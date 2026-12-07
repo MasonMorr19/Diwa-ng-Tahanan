@@ -27,6 +27,7 @@ syllables:: lo·lo
 
 ## Relations
 
+- sanga:: [[Sanga 03 - Pamilya at kamag-anak]]
 - respect:: [[Respect ladder]]
 - phrases:: [[Family words]]
 - pair:: [[lola]]

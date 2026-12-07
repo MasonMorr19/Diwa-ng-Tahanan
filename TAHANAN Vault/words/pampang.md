@@ -17,6 +17,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 08 - Lupa at tubig]]
 - seed-of:: [[Pasig]]
 - kapampangan:: [[pampang (Kap)]] · map [[Cousin words]]
 - landscape:: [[Landscape words]] (water)

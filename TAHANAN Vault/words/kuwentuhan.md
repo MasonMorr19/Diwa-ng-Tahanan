@@ -17,6 +17,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 19 - Sining at libangan]]
 - seed-of:: [[Boracay]], [[Bohol]]
 - root-family:: [[kwento]] · map [[Root families]]
 

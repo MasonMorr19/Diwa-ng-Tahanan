@@ -27,6 +27,7 @@ syllables:: pa·ra
 
 ## Relations
 
+- sanga:: [[Sanga 29 - Mga salitang pandugtong]]
 - mixup:: [[Mix-ups]]
 - station:: [[Marilao]] V
 - see-also:: [[kaya]], [[kasi]], [[pero]], [[gamot]]

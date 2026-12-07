@@ -28,6 +28,7 @@ syllables:: pru·tas
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
 - table:: [[Hapag web]], [[At the table]]
 - see-also:: [[mangga]], [[saging]], [[Spanish loanwords]]
 - culture:: [[Kain tayo - food and care]]

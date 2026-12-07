@@ -21,6 +21,8 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 04 - Kapwa at pakikitungo]]
+- sanga:: [[Sanga 34 - Pamayanan at kapakanan]]
 - see-also:: [[tulong]]
 - compound:: [[kapit]] + [[bahay]]
 - grammar:: [[compound-words]]

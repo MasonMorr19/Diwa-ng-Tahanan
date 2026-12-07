@@ -27,6 +27,7 @@ syllables:: si·pon
 
 ## Relations
 
+- sanga:: [[Sanga 01 - Katawan at kalusugan]]
 - phrases:: [[Health]]
 - person:: [[Rose]]
 

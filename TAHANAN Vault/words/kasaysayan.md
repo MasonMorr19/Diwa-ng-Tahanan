@@ -26,6 +26,7 @@ syllables:: ka·say·sa·yan
 
 ## Relations
 
+- sanga:: [[Sanga 24 - Kasaysayan at lipunan]]
 - history:: [[Kasaysayan]]
 - person:: [[Rose]]
 

@@ -27,6 +27,7 @@ syllables:: o·ras
 
 ## Relations
 
+- sanga:: [[Sanga 11 - Oras at kalendaryo]]
 - phrases:: [[Time words]]
 - loanword:: [[Spanish loanwords]]
 - person:: [[Rose]]

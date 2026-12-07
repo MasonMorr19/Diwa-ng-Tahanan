@@ -25,6 +25,7 @@ syllables:: ma·las
 
 ## Relations
 
+- sanga:: [[Sanga 20 - Pananampalataya at paniniwala]]
 - kapampangan:: [[dimalas (Kap)]] · map [[Cousin words]]
 - see-also:: [[pamahiin]]
 - person:: [[Rose]]

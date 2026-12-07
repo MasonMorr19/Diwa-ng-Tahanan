@@ -29,6 +29,7 @@ English *miss* lives inside Tagalog grammar: *na-miss kita* (missed), *nami-miss
 
 ## Relations
 
+- sanga:: [[Sanga 02 - Damdamin at loob]]
 - grammar:: [[kita]], [[aspect]], [[na]]
 - balagtasan:: [[Balagtasan]]
 - person:: [[Rose]]

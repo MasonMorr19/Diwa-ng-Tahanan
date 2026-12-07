@@ -27,6 +27,8 @@ syllables:: tin·da·han
 
 ## Relations
 
+- sanga:: [[Sanga 13 - Lugar at direksyon]]
+- sanga:: [[Sanga 16 - Pera at kalakalan]]
 - phrases:: [[Where I am]], [[Shopping lines]]
 - pattern:: [[an-pattern]]
 - person:: [[Rose]]

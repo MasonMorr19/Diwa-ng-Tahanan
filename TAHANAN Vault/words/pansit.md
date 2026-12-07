@@ -21,6 +21,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
 - loan-road:: [[Loanword roads]]
 - see-also:: [[Chinese loanwords]], [[Bulacan]]
 

@@ -21,6 +21,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 06 - Bahay at gamit]]
 - see-also:: [[hugas]], [[kusina]]
 
 ## My palace

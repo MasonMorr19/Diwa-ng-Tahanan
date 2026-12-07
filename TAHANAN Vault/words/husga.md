@@ -30,6 +30,8 @@ syllables:: hus·ga
 
 ## Relations
 
+- sanga:: [[Sanga 22 - Pamahalaan at batas]]
+- sanga:: [[Sanga 27 - Isip at pananalita]]
 - phrases:: [[Hugot lines]]
 - grammar:: [[mang-verbs]], [[huwag]]
 - opposite:: [[unawa]]

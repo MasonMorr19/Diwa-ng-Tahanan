@@ -30,6 +30,7 @@ syllables:: la·ki
 
 ## Relations
 
+- sanga:: [[Sanga 12 - Bilang at sukat]]
 - opposite:: [[maliit]] · map [[Opposites]]
 - grammar:: [[plural-adjectives]], [[ma-pattern]]
 - sentence:: [[Malaking bayan ang Tondo noon]]

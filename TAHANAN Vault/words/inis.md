@@ -23,6 +23,7 @@ syllables:: i·nis
 
 ## Relations
 
+- sanga:: [[Sanga 02 - Damdamin at loob]]
 - phrases:: [[Feelings]]
 - grammar:: [[feeling-words]]
 - contrasts:: [[inip]]

@@ -27,6 +27,7 @@ syllables:: ga·a·no (keep the two a's apart)
 
 ## Relations
 
+- sanga:: [[Sanga 29 - Mga salitang pandugtong]]
 - station:: [[Tacloban]] VI
 - grammar:: [[gaano-ka]], [[question-words]]
 - see-also:: [[paano]], [[ilan]]

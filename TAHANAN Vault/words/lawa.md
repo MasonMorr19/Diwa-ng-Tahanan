@@ -30,6 +30,7 @@ syllables:: la·wa
 
 ## Relations
 
+- sanga:: [[Sanga 08 - Lupa at tubig]]
 - locus:: [[Laguna]]
 - place:: [[Laguna de Bay]]
 - opposite:: [[ilog]] (still water / running water) · map [[Landscape words]]

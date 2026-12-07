@@ -28,6 +28,7 @@ syllables:: i·gib
 
 ## Relations
 
+- sanga:: [[Sanga 06 - Bahay at gamit]]
 - see-also:: [[um-pattern]], [[tubig]], [[Pamamanhikan at harana - courtship and feasts]]
 - source:: [[Vlog sources]]
 - person:: [[Rose]]

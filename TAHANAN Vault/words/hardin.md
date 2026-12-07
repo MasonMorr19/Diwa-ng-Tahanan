@@ -21,6 +21,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 13 - Lugar at direksyon]]
 - see-also:: [[rosas]], [[Cabagan]]
 - landscape:: [[Landscape words]] (land)
 

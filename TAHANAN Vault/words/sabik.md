@@ -27,6 +27,7 @@ syllables:: sa·bik
 
 ## Relations
 
+- sanga:: [[Sanga 02 - Damdamin at loob]]
 - phrases:: [[Feelings]]
 - grammar:: [[din]]
 - person:: [[Rose]]

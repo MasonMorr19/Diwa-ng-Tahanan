@@ -25,6 +25,7 @@ Two vowels side by side are two beats with a small catch between them. Say every
 
 ## Relations
 
+- sanga:: [[Sanga 04 - Kapwa at pakikitungo]]
 - phrases:: [[Sorry and thanks]]
 - contrasts:: [[pasensya]]
 - sound:: [[stress-and-glottal-stop]]

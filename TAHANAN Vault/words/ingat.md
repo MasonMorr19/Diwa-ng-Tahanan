@@ -27,6 +27,7 @@ syllables:: i·ngat
 
 ## Relations
 
+- sanga:: [[Sanga 04 - Kapwa at pakikitungo]]
 - phrases:: [[Love language]], [[Survival phrases]]
 - see-also:: [[malasakit]]
 - person:: [[Rose]]

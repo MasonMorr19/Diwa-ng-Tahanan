@@ -27,6 +27,7 @@ syllables:: at
 
 ## Relations
 
+- sanga:: [[Sanga 29 - Mga salitang pandugtong]]
 - station:: [[Boracay]] V
 - grammar:: [[connectors]], [[sequence-words]]
 - see-also:: [[pero]], [[o]]
