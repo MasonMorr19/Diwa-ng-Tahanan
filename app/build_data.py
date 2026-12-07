@@ -69,6 +69,8 @@ GEO = {
     "San Francisco": (37.796, -122.405, "California", "USA"),
     "Delano": (35.769, -119.247, "California", "USA"),
     "Los Angeles": (34.072, -118.273, "California", "USA"),
+    "Saint Malo": (29.878, -89.597, "Louisiana", "USA"),
+    "Hawaii": (21.307, -157.858, "Hawaii", "USA"),
 }
 HUB_TYPES = {"guide", "index", "map"}  # maps link to everything, so they prove nothing
 RINGS = ["kaibigan", "kapatid", "tagapayo", "kasama", "kapwa"]
@@ -843,6 +845,7 @@ LOCUS_WIKI = {
     "Laguna": "Calamba,_Laguna", "Maynila": "Tondo,_Manila", "Pampanga": "Pampanga", "Cebu": "Cebu",
     "Morro Bay": "First_landing_of_Filipinos_in_the_United_States", "Stockton": "Little_Manila,_Stockton,_California",
     "San Francisco": "Manilatown,_San_Francisco", "Delano": "Delano_grape_strike", "Los Angeles": "Historic_Filipinotown,_Los_Angeles",
+    "Saint Malo": "Saint_Malo,_Louisiana", "Hawaii": "Sakadas",
 }
 WIKT_LANG = {"Bisaya": ("Cebuano", "Cebuano"), "Kapampangan": ("Kapampangan", "Kapampangan")}
 SEARCH_TYPES = {"place", "history", "diplomacy", "culture", "concept"}
