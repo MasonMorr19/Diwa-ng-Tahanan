@@ -28,6 +28,7 @@ syllables:: a·sin
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
 - culture:: [[Mga pamahiin - beliefs elders pass on]] (don't borrow salt at night)
 
 - table:: [[Hapag web]], [[At the table]]

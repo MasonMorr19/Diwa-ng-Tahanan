@@ -28,6 +28,7 @@ syllables:: ku·bo
 
 ## Relations
 
+- sanga:: [[Sanga 06 - Bahay at gamit]]
 - see-also:: [[bahay]], [[Bahay at silong]], [[gulay]]
 - source:: [[Vlog sources]]
 - person:: [[Rose]]

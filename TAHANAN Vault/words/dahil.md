@@ -27,6 +27,7 @@ syllables:: da·hil
 
 ## Relations
 
+- sanga:: [[Sanga 29 - Mga salitang pandugtong]]
 - station:: [[Palawan]] V
 - grammar:: [[connectors]]
 - see-also:: [[kasi]], [[kaya]]

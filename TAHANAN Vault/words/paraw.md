@@ -27,6 +27,8 @@ syllables:: pa·raw
 
 ## Relations
 
+- sanga:: [[Sanga 14 - Sasakyan at paglalakbay]]
+- sanga:: [[Sanga 17 - Bukid at dagat]]
 - place:: [[White Beach]]
 - see-also:: [[bangka]], [[alon]]
 - locus:: [[Boracay]]

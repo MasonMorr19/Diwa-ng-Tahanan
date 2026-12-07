@@ -30,6 +30,7 @@ syllables:: si·pol
 
 ## Relations
 
+- sanga:: [[Sanga 19 - Sining at libangan]]
 - culture:: [[Mga pamahiin - beliefs elders pass on]]
 - grammar:: [[huwag]], [[um-pattern]]
 - see-also:: [[gabi]]

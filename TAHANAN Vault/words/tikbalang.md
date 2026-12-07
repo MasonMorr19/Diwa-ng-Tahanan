@@ -30,6 +30,7 @@ A tall spirit with a horse's head that lives in forests and mountains and leads 
 
 ## Relations
 
+- sanga:: [[Sanga 20 - Pananampalataya at paniniwala]]
 - culture:: [[Mga pamahiin - beliefs elders pass on]]
 - see-also:: [[pamahiin]], [[ulan]], [[araw]]
 - person:: [[Rose]]

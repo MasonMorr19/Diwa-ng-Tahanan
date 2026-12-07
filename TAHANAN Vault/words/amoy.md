@@ -34,6 +34,7 @@ syllables:: a·moy
 
 ## Relations
 
+- sanga:: [[Sanga 01 - Katawan at kalusugan]]
 - station:: [[Pinellas Park]] II (Mom's kitchen)
 - see-also:: [[luto]], [[kusina]], [[nanay]]
 - pattern:: [[um-pattern]], [[in-pattern]]

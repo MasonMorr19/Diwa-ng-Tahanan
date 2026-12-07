@@ -21,6 +21,8 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 04 - Kapwa at pakikitungo]]
+- sanga:: [[Sanga 30 - Agham-tao]]
 - feelings:: [[Feelings compass]]
 - see-also:: [[Marilao]], [[Rose]]
 - phrases:: [[Health]], [[Love language]] (*Ingat ka palagi*)

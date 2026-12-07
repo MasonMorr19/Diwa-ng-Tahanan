@@ -30,6 +30,7 @@ syllables:: pas·ya
 
 ## Relations
 
+- sanga:: [[Sanga 27 - Isip at pananalita]]
 - locus:: [[Delano]]
 - grammar:: [[mag-pattern]]
 - person:: [[Rose]]

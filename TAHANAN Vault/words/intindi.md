@@ -37,6 +37,7 @@ syllables:: in·tin·di
 
 ## Relations
 
+- sanga:: [[Sanga 27 - Isip at pananalita]]
 - pattern:: [[in-pattern]], [[an-pattern]]
 - grammar:: [[ability-verbs]]
 - family:: [[unawa]] ⚠️ (a near synonym)

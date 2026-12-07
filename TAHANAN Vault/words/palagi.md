@@ -25,6 +25,7 @@ syllables:: pa·la·gi
 
 ## Relations
 
+- sanga:: [[Sanga 11 - Oras at kalendaryo]]
 - time-river:: [[Time river]]
 - phrases:: [[How often]]
 - next:: [[madalas]]

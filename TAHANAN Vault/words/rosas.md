@@ -21,6 +21,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 10 - Hayop at halaman]]
 - see-also:: [[Rose]], [[Cabagan]]
 - history:: [[Tinapay at rosas]]
 

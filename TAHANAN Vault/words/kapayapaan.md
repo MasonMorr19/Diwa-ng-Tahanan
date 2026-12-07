@@ -28,6 +28,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 23 - Digmaan at kapayapaan]]
 - opposite:: [[digmaan]]
 - see-also:: [[tahanan]], [[tahimik]], [[Rose]]
 - see-also:: [[kalayaan]], [[bahala]]

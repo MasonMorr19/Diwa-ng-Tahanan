@@ -30,6 +30,7 @@ Spanish *proletariado*. Plain Tagalog: *uring manggagawa*.
 
 ## Relations
 
+- sanga:: [[Sanga 24 - Kasaysayan at lipunan]]
 - map:: [[Paggawa at puhunan]]
 - family:: [[burgesya]], [[manggagawa]]
 - library:: [[Aklatan]]

@@ -29,6 +29,7 @@ syllables:: da·gat
 
 ## Relations
 
+- sanga:: [[Sanga 08 - Lupa at tubig]]
 - grammar:: [[ka-an-nouns]]
 - balagtasan:: [[Balagtasan]]
 - person:: [[Rose]]

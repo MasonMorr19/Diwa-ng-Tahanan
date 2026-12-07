@@ -27,6 +27,8 @@ core: "yes"
 
 ## Relations
 
+- sanga:: [[Sanga 14 - Sasakyan at paglalakbay]]
+- sanga:: [[Sanga 26 - Galaw]]
 - pattern:: [[um-pattern]], [[an-pattern]]
 - focus:: [[actor-focus]], [[locative-focus]]
 - aspect:: [[aspect]]

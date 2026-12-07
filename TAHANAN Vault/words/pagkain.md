@@ -28,6 +28,7 @@ syllables:: pag·ka·in
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
 - table:: [[Hapag web]], [[At the table]]
 - see-also:: [[kain]], [[pag-nouns]], [[masarap]]
 - culture:: [[Kain tayo - food and care]]

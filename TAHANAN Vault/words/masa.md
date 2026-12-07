@@ -31,6 +31,7 @@ Spanish *masa*. *Ang masa* = ordinary people as a whole. Mix-up: *masa ng tinapa
 
 ## Relations
 
+- sanga:: [[Sanga 24 - Kasaysayan at lipunan]]
 - map:: [[Paggawa at puhunan]] · [[Mix-ups]]
 - family:: [[tinapay]], [[sambayanan]]
 - library:: [[Aklatan]]

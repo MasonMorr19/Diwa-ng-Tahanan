@@ -27,6 +27,7 @@ syllables:: u·pu·an
 
 ## Relations
 
+- sanga:: [[Sanga 06 - Bahay at gamit]]
 - station:: [[Cabagan]] I
 - grammar:: [[an-place-nouns]], [[position-words]]
 - see-also:: [[hardin]]

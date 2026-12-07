@@ -30,6 +30,7 @@ From [[sunod]] (follow). *sa susunod* = next time; *sa susunod na lang* = maybe 
 
 ## Relations
 
+- sanga:: [[Sanga 11 - Oras at kalendaryo]]
 - phrases:: [[Just now and later]]
 - root:: [[sunod]]
 - person:: [[Rose]]

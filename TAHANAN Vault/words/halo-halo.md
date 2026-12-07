@@ -31,6 +31,7 @@ From *halo* (mix), doubled. Shaved ice and evaporated milk with ube, beans, sago
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
 - phrases:: [[Sweets and kilig lines]]
 - grammar:: [[reduplication]]
 - see-also:: [[ube]], [[halaya]]

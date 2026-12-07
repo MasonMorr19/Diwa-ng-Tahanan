@@ -27,6 +27,7 @@ syllables:: mu·la
 
 ## Relations
 
+- sanga:: [[Sanga 29 - Mga salitang pandugtong]]
 - family:: [[pinagmulan]], [[simula]] · map [[Root families]]
 - peg:: [[Major System]]
 - locus:: [[Pinellas Park]], [[Pasig]]

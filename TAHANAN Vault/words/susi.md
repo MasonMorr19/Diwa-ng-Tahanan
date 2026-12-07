@@ -21,6 +21,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 06 - Bahay at gamit]]
 - see-also:: [[Chinese loanwords]], [[Palawan]]
 - peg-number:: **0** · map [[Peg words]]
 

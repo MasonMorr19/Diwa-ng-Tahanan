@@ -29,6 +29,8 @@ syllables:: pa·lay
 
 ## Relations
 
+- sanga:: [[Sanga 10 - Hayop at halaman]]
+- sanga:: [[Sanga 17 - Bukid at dagat]]
 - kapampangan:: [[pale (Kap)]] · map [[Cousin words]]
 - see-also:: [[bigas]], [[kanin]], [[Bulacan]], [[lakad]]
 - person:: [[Rose]]

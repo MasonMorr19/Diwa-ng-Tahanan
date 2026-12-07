@@ -27,6 +27,8 @@ syllables:: an·tok
 
 ## Relations
 
+- sanga:: [[Sanga 01 - Katawan at kalusugan]]
+- sanga:: [[Sanga 31 - Araw-araw]]
 - phrases:: [[Feelings]]
 - grammar:: [[feeling-words]]
 - see-also:: [[tulog]], [[gising]]

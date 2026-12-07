@@ -29,6 +29,9 @@ syllables:: ban·sa
 
 ## Relations
 
+- sanga:: [[Sanga 13 - Lugar at direksyon]]
+- sanga:: [[Sanga 22 - Pamahalaan at batas]]
+- sanga:: [[Sanga 30 - Agham-tao]]
 - diplomacy:: [[Diplomasya]], [[Felipe Agoncillo]], [[Peace with Japan]]
 - family:: [[bayan]], [[tahanan]]
 - places:: [[Two Coasts]]

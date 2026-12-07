@@ -30,6 +30,7 @@ syllables:: tu·nay
 
 ## Relations
 
+- sanga:: [[Sanga 28 - Katangian]]
 - phrases:: [[Words of strength]]
 - see-also:: [[totoo]], [[kasama]], [[iwan]]
 - person:: [[Rose]]

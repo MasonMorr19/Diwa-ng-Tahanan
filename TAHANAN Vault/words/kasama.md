@@ -23,6 +23,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 04 - Kapwa at pakikitungo]]
 - seed-of:: [[Boracay]], [[Bohol]]
 - verb:: [[sama]] (*Gusto mo bang sumama?*)
 

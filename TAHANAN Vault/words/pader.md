@@ -30,6 +30,8 @@ From Spanish *pared*. An outside wall; an inside wall is often *dingding*.
 
 ## Relations
 
+- sanga:: [[Sanga 06 - Bahay at gamit]]
+- sanga:: [[Sanga 32 - Gawaan at enerhiya]]
 - locus:: [[Los Angeles]]
 - loanword:: [[Spanish loanwords]]
 - person:: [[Rose]]

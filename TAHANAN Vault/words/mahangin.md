@@ -21,6 +21,7 @@ syllables:: ma·ha·ngin
 
 ## Relations
 
+- sanga:: [[Sanga 09 - Panahon at langit]]
 - phrases:: [[Weather]]
 - root:: [[hangin]]
 - pattern:: [[ma-pattern]]

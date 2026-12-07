@@ -28,6 +28,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 04 - Kapwa at pakikitungo]]
 - pattern:: [[um-pattern]], [[in-pattern]]
 - focus:: [[actor-focus]], [[object-focus]]
 - aspect:: [[aspect]]

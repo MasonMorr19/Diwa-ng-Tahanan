@@ -31,6 +31,7 @@ syllables:: sa·ing
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
 - kapampangan:: [[tun (Kap)]] · map [[Cousin words]]
 - see-also:: [[kanin]], [[bigas]], [[luto]], [[salo-salo]]
 - person:: [[Rose]]

@@ -21,6 +21,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 23 - Digmaan at kapayapaan]]
 - see-also:: [[kapayapaan]], [[tahimik]]
 - contrasts:: [[galit]], [[takot]]
 - opposite:: [[takot]] · map [[Opposites]]

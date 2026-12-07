@@ -27,6 +27,7 @@ syllables:: su·nod
 
 ## Relations
 
+- sanga:: [[Sanga 26 - Galaw]]
 - phrases:: [[Survival phrases]]
 - see-also:: [[puso]]
 

@@ -17,6 +17,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 29 - Mga salitang pandugtong]]
 - part-of:: [[question-words]]
 - phrases:: [[Likes and wants]], [[Survival phrases]] (*Ano po 'yon?*)
 - ever:: [[kahit]], [[anuman]]

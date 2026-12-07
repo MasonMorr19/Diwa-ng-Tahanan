@@ -21,6 +21,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 01 - Katawan at kalusugan]]
 - see-also:: [[Marilao]]
 - phrases:: [[Health]]
 

@@ -17,6 +17,9 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
+- sanga:: [[Sanga 10 - Hayop at halaman]]
+- sanga:: [[Sanga 17 - Bukid at dagat]]
 - kapampangan:: [[talang-talang (Kap)]] (goldfish) · map [[Cousin words]]
 - peg-number:: **4** · map [[Peg words]]
 - landscape:: [[Landscape words]] (water)

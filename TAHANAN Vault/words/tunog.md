@@ -30,6 +30,7 @@ syllables:: tu·nog
 
 ## Relations
 
+- sanga:: [[Sanga 01 - Katawan at kalusugan]]
 - locus:: [[Cebu]]
 - family:: [[tambol]]
 - sentence:: [[Malakas ang tunog ng tambol sa Sinulog]]

@@ -34,6 +34,7 @@ syllables:: i·wan
 
 ## Relations
 
+- sanga:: [[Sanga 26 - Galaw]]
 - grammar:: [[ma-involuntary]], [[an-pattern]]
 - see-also:: [[alis]]
 - person:: [[Rose]]

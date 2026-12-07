@@ -35,6 +35,8 @@ syllables:: li·mot
 
 ## Relations
 
+- sanga:: [[Sanga 21 - Siklo ng buhay]]
+- sanga:: [[Sanga 27 - Isip at pananalita]]
 - kapampangan:: [[kalinguan (Kap)]] · map [[Cousin words]]
 - see-also:: [[alaala]], [[isip]]
 - person:: [[Rose]]

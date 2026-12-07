@@ -17,6 +17,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 29 - Mga salitang pandugtong]]
 - part-of:: [[question-words]]
 - phrases:: [[Asking the way]], [[Introductions]]
 - ever:: [[kahit]] (*kahit saan*)

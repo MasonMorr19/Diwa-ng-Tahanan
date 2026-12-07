@@ -21,6 +21,8 @@ syllables:: ba·yan
 
 ## Relations
 
+- sanga:: [[Sanga 13 - Lugar at direksyon]]
+- sanga:: [[Sanga 30 - Agham-tao]]
 - history:: [[Kasaysayan]]
 - compound:: [[balikbayan]]
 - grammar:: [[compound-words]]

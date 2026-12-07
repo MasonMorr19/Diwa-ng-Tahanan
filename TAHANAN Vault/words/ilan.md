@@ -27,6 +27,8 @@ syllables:: i·lan
 
 ## Relations
 
+- sanga:: [[Sanga 12 - Bilang at sukat]]
+- sanga:: [[Sanga 29 - Mga salitang pandugtong]]
 - station:: [[Zambales]] VI
 - grammar:: [[counting]], [[question-words]], [[quantity-words]]
 - see-also:: [[ano]], [[kailan]]

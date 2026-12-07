@@ -31,6 +31,7 @@ syllables:: u·ri
 
 ## Relations
 
+- sanga:: [[Sanga 24 - Kasaysayan at lipunan]]
 - map:: [[Paggawa at puhunan]] · [[Mix-ups]]
 - family:: [[manggagawa]], [[tunggalian]]
 - grammar:: [[linker]]

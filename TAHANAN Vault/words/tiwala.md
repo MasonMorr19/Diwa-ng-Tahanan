@@ -27,6 +27,8 @@ syllables:: ti·wa·la
 
 ## Relations
 
+- sanga:: [[Sanga 04 - Kapwa at pakikitungo]]
+- sanga:: [[Sanga 30 - Agham-tao]]
 - grammar:: [[mag-pattern]]
 - opposite:: [[dugo]] (a bond you are born into)
 - diplomacy:: [[Defence diplomacy]], [[Diplomasya]]

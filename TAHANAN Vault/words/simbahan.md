@@ -27,6 +27,8 @@ syllables:: sim·ba·han
 
 ## Relations
 
+- sanga:: [[Sanga 13 - Lugar at direksyon]]
+- sanga:: [[Sanga 20 - Pananampalataya at paniniwala]]
 - station:: [[Baguio]] VI
 - grammar:: [[i-pattern]], [[an-pattern]], [[time-markers]]
 - place:: [[Baguio Cathedral]]

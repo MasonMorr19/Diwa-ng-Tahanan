@@ -30,6 +30,7 @@ Spanish *fábrica*.
 
 ## Relations
 
+- sanga:: [[Sanga 13 - Lugar at direksyon]]
 - map:: [[Paggawa at puhunan]]
 - family:: [[paggawa]]
 - library:: [[Aklatan]]

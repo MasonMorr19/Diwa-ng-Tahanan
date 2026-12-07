@@ -27,6 +27,7 @@ syllables:: li·wa·nag
 
 ## Relations
 
+- sanga:: [[Sanga 09 - Panahon at langit]]
 - station:: [[Caloocan]] VII
 - see-also:: [[ilaw]], [[kislap]], [[araw]]
 - grammar:: [[maging]]

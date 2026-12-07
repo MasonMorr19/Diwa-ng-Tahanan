@@ -28,6 +28,7 @@ syllables:: bu·hat
 
 ## Relations
 
+- sanga:: [[Sanga 26 - Galaw]]
 - see-also:: [[mag-pattern]], [[kahoy]]
 - source:: [[Vlog sources]]
 - person:: [[Rose]]

@@ -27,6 +27,7 @@ syllables:: hag·dan
 
 ## Relations
 
+- sanga:: [[Sanga 06 - Bahay at gamit]]
 - culture:: [[Palay at bigas]], [[Bahay at silong]], [[Hudhud]]
 - words:: [[akyat]], [[palay]], [[bahay]]
 - grammar:: [[reduplication]], [[an-place-nouns]]

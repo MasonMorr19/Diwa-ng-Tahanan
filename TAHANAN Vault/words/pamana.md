@@ -30,6 +30,7 @@ What is handed down: land, a recipe, a language. *Gintong Pamana* = golden herit
 
 ## Relations
 
+- sanga:: [[Sanga 30 - Agham-tao]]
 - locus:: [[Los Angeles]]
 - see-also:: [[ginto]], [[kasaysayan]]
 - person:: [[Rose]]

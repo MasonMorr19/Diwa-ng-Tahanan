@@ -27,6 +27,8 @@ syllables:: ma·hi·rap
 
 ## Relations
 
+- sanga:: [[Sanga 16 - Pera at kalakalan]]
+- sanga:: [[Sanga 28 - Katangian]]
 - phrases:: [[Manner words]]
 - contrasts:: [[madali]]
 - grammar:: [[din]]

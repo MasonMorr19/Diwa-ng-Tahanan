@@ -28,6 +28,7 @@ syllables:: mer·yen·da
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
 - table:: [[Hapag web]], [[At the table]]
 - see-also:: [[kakanin]], [[saging]], [[kape]]
 - culture:: [[Kain tayo - food and care]]

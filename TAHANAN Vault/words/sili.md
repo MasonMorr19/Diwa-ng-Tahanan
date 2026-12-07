@@ -28,6 +28,7 @@ syllables:: si·li
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
 - see-also:: [[maanghang]], [[gata]], [[Palengke at sari-sari - market and corner store]]
 - source:: [[Vlog sources]]
 - person:: [[Rose]]

@@ -29,6 +29,7 @@ syllables:: du·go
 
 ## Relations
 
+- sanga:: [[Sanga 01 - Katawan at kalusugan]]
 - culture:: [[Sandugo]]
 - opposite:: [[tiwala]] (a bond you choose)
 - diplomacy:: [[Diplomasya]]

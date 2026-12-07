@@ -24,6 +24,7 @@ core: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 19 - Sining at libangan]]
 - pattern:: [[mag-pattern]]
 - focus:: [[actor-focus]]
 - aspect:: [[aspect]]

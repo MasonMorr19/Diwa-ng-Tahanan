@@ -29,6 +29,7 @@ syllables:: yu·ma·o
 
 ## Relations
 
+- sanga:: [[Sanga 21 - Siklo ng buhay]]
 - kapampangan:: [[mangubie (Kap)]] · map [[Cousin words]]
 - kapampangan:: [[mate (Kap)]] · map [[Cousin words]]
 - see-also:: [[alaala]], [[kaluluwa]], [[awit]]

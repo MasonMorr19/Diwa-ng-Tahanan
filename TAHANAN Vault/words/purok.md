@@ -30,6 +30,8 @@ A barangay is divided into numbered zones: *Purok 1, Purok 2*... Neighbours in a
 
 ## Relations
 
+- sanga:: [[Sanga 13 - Lugar at direksyon]]
+- sanga:: [[Sanga 34 - Pamayanan at kapakanan]]
 - family:: [[barangay]], [[sitio]]
 - hub:: [[Mga Pook]]
 - grammar:: [[place-nesting]]

@@ -30,6 +30,7 @@ syllables:: pa·nga·lan
 
 ## Relations
 
+- sanga:: [[Sanga 30 - Agham-tao]]
 - locus:: [[Los Angeles]]
 - person:: [[Rose]]
 

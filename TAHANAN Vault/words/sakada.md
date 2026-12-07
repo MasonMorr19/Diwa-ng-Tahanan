@@ -30,6 +30,8 @@ From Ilocano and Tagalog use; roughly *the ones brought in*. The *sakadas* were 
 
 ## Relations
 
+- sanga:: [[Sanga 15 - Trabaho at hanapbuhay]]
+- sanga:: [[Sanga 34 - Pamayanan at kapakanan]]
 - locus:: [[Hawaii]]
 - see-also:: [[manong]], [[welga]]
 - person:: [[Rose]]

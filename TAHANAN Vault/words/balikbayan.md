@@ -23,6 +23,9 @@ syllables:: ba·lik·ba·yan
 
 ## Relations
 
+- sanga:: [[Sanga 14 - Sasakyan at paglalakbay]]
+- sanga:: [[Sanga 30 - Agham-tao]]
+- sanga:: [[Sanga 34 - Pamayanan at kapakanan]]
 - root:: [[balik]], [[bayan]]
 - grammar:: [[compound-words]]
 - see-also:: [[uwi]], [[Tacloban]]

@@ -30,6 +30,7 @@ Wet low land with grass and water: the bayous and marshes of Louisiana. *Sa gitn
 
 ## Relations
 
+- sanga:: [[Sanga 08 - Lupa at tubig]]
 - locus:: [[Saint Malo]]
 - see-also:: [[lawa]], [[nayon]]
 - person:: [[Rose]]

@@ -27,6 +27,7 @@ core: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 26 - Galaw]]
 - pattern:: [[um-pattern]], [[an-pattern]]
 - focus:: [[actor-focus]], [[locative-focus]]
 - aspect:: [[aspect]]

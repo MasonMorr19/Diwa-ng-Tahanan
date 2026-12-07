@@ -27,6 +27,8 @@ syllables:: a·li·ma·ngo
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
+- sanga:: [[Sanga 10 - Hayop at halaman]]
 - station:: [[Siargao]] VI
 - grammar:: [[counting]]
 - see-also:: [[isda]], [[magkano]]

@@ -29,6 +29,7 @@ syllables:: i·yak
 
 ## Relations
 
+- sanga:: [[Sanga 02 - Damdamin at loob]]
 - grammar:: [[nang]], [[reduplication]]
 - pattern:: [[um-pattern]]
 - contrasts:: [[tawa]]

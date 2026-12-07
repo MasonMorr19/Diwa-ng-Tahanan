@@ -30,6 +30,8 @@ From *dala* (carry): *magpadala* = send. A *padala* is the money or box a worker
 
 ## Relations
 
+- sanga:: [[Sanga 04 - Kapwa at pakikitungo]]
+- sanga:: [[Sanga 34 - Pamayanan at kapakanan]]
 - root:: [[dala]]
 - locus:: [[Hawaii]]
 - grammar:: [[mag-pattern]]

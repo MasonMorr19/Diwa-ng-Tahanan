@@ -25,6 +25,7 @@ syllables:: ta·long
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
 - phrases:: [[Likes and wants]]
 - person:: [[Rose]]
 

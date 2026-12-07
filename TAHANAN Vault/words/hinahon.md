@@ -30,6 +30,8 @@ syllables:: hi·na·hon
 
 ## Relations
 
+- sanga:: [[Sanga 02 - Damdamin at loob]]
+- sanga:: [[Sanga 23 - Digmaan at kapayapaan]]
 - peace-thread:: [[kapayapaan]] · map [[Peace thread]]
 - family:: [[usap]]
 - sentence:: [[Mag-uusap tayo nang mahinahon]]

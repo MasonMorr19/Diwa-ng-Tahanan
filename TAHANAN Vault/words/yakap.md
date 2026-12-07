@@ -17,6 +17,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 02 - Damdamin at loob]]
 - seed-of:: [[Tacloban]]
 - peg-number:: **79** · map [[Peg words]]
 

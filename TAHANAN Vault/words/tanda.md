@@ -34,6 +34,7 @@ syllables:: tan·da
 
 ## Relations
 
+- sanga:: [[Sanga 27 - Isip at pananalita]]
 - station:: [[Bohol]] III
 - grammar:: [[ability-verbs]], [[an-pattern]]
 - see-also:: [[alaala]], [[limot]]

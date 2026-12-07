@@ -30,6 +30,7 @@ The native word for village; *baryo* (from Spanish *barrio*) means the same. *Ka
 
 ## Relations
 
+- sanga:: [[Sanga 13 - Lugar at direksyon]]
 - family:: [[kanayunan]], [[barangay]] · map [[Places within places]]
 - mixup:: in Manila English a "village" is often a gated housing estate, the opposite of a *nayon* · map [[Mix-ups]]
 - hub:: [[Mga Pook]]

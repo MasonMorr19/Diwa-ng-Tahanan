@@ -17,6 +17,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
 - seed-of:: [[Caloocan]], [[Bulacan]]
 - landscape:: [[Landscape words]] (light and fire)
 

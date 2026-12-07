@@ -34,6 +34,7 @@ syllables:: ti·ngin
 
 ## Relations
 
+- sanga:: [[Sanga 01 - Katawan at kalusugan]]
 - station:: [[Siargao]] III
 - grammar:: [[opinion-words]], [[perception-verbs]], [[um-pattern]]
 - see-also:: [[kita]]

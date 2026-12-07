@@ -28,6 +28,7 @@ syllables:: ba·wang
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
 - table:: [[Hapag web]], [[At the table]]
 - see-also:: [[sibuyas]], [[amoy]], [[kusina]]
 - culture:: [[Kain tayo - food and care]]

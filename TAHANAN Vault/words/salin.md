@@ -36,6 +36,7 @@ Same picture in both languages: pouring meaning from one cup into another.
 
 ## Relations
 
+- sanga:: [[Sanga 18 - Pag-aaral at wika]]
 - kapampangan:: [[likas (Kap)]] · map [[Cousin words]]
 - see-also:: [[Tagalog]], [[tubig]]
 - person:: [[Rose]]

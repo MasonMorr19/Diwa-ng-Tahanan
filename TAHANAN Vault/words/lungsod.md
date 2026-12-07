@@ -30,6 +30,7 @@ A city, as opposed to a town (*bayan*). Also *siyudad*. *Lungsod ng Pasig* = the
 
 ## Relations
 
+- sanga:: [[Sanga 13 - Lugar at direksyon]]
 - family:: [[bayan]], [[barangay]] · map [[Places within places]]
 - locus:: [[Pasig]], [[Caloocan]], [[Baguio]]
 - hub:: [[Mga Pook]]

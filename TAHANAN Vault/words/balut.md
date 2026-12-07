@@ -21,6 +21,7 @@ syllables:: ba·lut
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
 - phrases:: [[Likes and wants]]
 - see-also:: [[kain]], [[Survival phrases]], [[Flavours]]
 

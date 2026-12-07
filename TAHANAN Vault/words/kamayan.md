@@ -28,6 +28,8 @@ syllables:: ka·ma·yan
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
+- sanga:: [[Sanga 30 - Agham-tao]]
 - table:: [[Hapag web]], [[At the table]]
 - see-also:: [[saging]], [[salo-salo]]
 - culture:: [[Kain tayo - food and care]]

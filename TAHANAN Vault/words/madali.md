@@ -27,6 +27,7 @@ syllables:: ma·da·li
 
 ## Relations
 
+- sanga:: [[Sanga 28 - Katangian]]
 - phrases:: [[Manner words]]
 - contrasts:: [[mahirap]]
 - see-also:: [[madaling araw]]

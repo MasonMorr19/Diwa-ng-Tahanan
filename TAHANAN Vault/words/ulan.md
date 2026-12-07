@@ -27,6 +27,7 @@ syllables:: u·lan
 
 ## Relations
 
+- sanga:: [[Sanga 09 - Panahon at langit]]
 - phrases:: [[Weather]]
 - see-also:: [[ulap]], [[bagyo]]
 - person:: [[Rose]]

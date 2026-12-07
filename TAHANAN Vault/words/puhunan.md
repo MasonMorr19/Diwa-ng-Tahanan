@@ -30,6 +30,7 @@ Everyday word for what you invest: *Maliit ang puhunan ng tindahan.* In Marxist 
 
 ## Relations
 
+- sanga:: [[Sanga 16 - Pera at kalakalan]]
 - map:: [[Paggawa at puhunan]]
 - family:: [[kapital]]
 - library:: [[Aklatan]]

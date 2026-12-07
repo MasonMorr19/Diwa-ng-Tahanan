@@ -28,6 +28,9 @@ syllables:: pa·sa·lu·bong
 
 ## Relations
 
+- sanga:: [[Sanga 04 - Kapwa at pakikitungo]]
+- sanga:: [[Sanga 30 - Agham-tao]]
+- sanga:: [[Sanga 34 - Pamayanan at kapakanan]]
 - mixup:: [[Mix-ups]]
 - phrases:: [[On and off, open and close]]
 - related:: [[kain]]

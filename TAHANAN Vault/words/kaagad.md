@@ -25,6 +25,7 @@ Two vowels side by side are two beats with a small catch between them. Say every
 
 ## Relations
 
+- sanga:: [[Sanga 11 - Oras at kalendaryo]]
 - phrases:: [[Manner words]]
 - see-also:: [[bigla]]
 - grammar:: [[reduplication]]

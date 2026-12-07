@@ -28,6 +28,7 @@ syllables:: sa·yang
 
 ## Relations
 
+- sanga:: [[Sanga 02 - Damdamin at loob]]
 - feelings:: [[Feelings compass]]
 - mixup:: [[Mix-ups]]
 - phrases:: [[On and off, open and close]]

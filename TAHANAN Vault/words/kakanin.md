@@ -28,6 +28,7 @@ syllables:: ka·ka·nin
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
 - table:: [[Hapag web]], [[At the table]]
 - see-also:: [[kanin]], [[meryenda]], [[Palay at bigas]]
 - culture:: [[Kain tayo - food and care]]

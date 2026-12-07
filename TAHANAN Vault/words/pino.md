@@ -17,6 +17,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 10 - Hayop at halaman]]
 - seed-of:: [[Pinellas Park]], [[Baguio]]
 - peg-number:: **92** · map [[Peg words]]
 

@@ -29,6 +29,7 @@ syllables:: sa·li·ta
 
 ## Relations
 
+- sanga:: [[Sanga 18 - Pag-aaral at wika]]
 - grammar:: [[mag-pattern]]
 - balagtasan:: [[Balagtasan]]
 - person:: [[Rose]]

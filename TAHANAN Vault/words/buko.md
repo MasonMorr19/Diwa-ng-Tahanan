@@ -27,6 +27,7 @@ syllables:: bu·ko
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
 - station:: [[Siargao]] IV
 - see-also:: [[niyog]], [[matamis]]
 - person:: [[Rose]]

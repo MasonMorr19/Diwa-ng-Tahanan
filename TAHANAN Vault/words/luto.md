@@ -27,6 +27,7 @@ core: "yes"
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
 - pattern:: [[mag-pattern]], [[in-pattern]]
 - focus:: [[actor-focus]], [[object-focus]]
 - aspect:: [[aspect]]

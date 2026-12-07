@@ -31,6 +31,7 @@ From *samantala* (meanwhile, while there's a chance). *Samantalahin ang pagkakat
 
 ## Relations
 
+- sanga:: [[Sanga 24 - Kasaysayan at lipunan]]
 - map:: [[Paggawa at puhunan]] · [[Mix-ups]]
 - family:: [[katarungan]]
 - grammar:: [[pag-nouns]]

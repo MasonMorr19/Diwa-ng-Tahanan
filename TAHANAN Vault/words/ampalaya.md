@@ -28,6 +28,7 @@ syllables:: am·pa·la·ya
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
 - see-also:: [[mapait]], [[gulay]]
 - source:: [[Vlog sources]]
 - person:: [[Rose]]

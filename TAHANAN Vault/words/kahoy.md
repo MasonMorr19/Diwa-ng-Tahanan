@@ -28,6 +28,8 @@ syllables:: ka·hoy
 
 ## Relations
 
+- sanga:: [[Sanga 08 - Lupa at tubig]]
+- sanga:: [[Sanga 32 - Gawaan at enerhiya]]
 - see-also:: [[buhat]], [[apoy]], [[kalan]]
 - source:: [[Vlog sources]]
 - person:: [[Rose]]

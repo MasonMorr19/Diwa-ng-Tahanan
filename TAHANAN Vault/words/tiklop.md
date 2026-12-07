@@ -30,6 +30,7 @@ Literally to fold (clothes, a letter). In slang, *tiklop* = to back down, to fol
 
 ## Relations
 
+- sanga:: [[Sanga 06 - Bahay at gamit]]
 - phrases:: [[Hugot lines]]
 - opposite:: [[tapang]]
 - see-also:: [[liham]]

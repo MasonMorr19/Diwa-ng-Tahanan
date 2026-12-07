@@ -27,6 +27,7 @@ syllables:: na·sa·an (keep the two a's apart)
 
 ## Relations
 
+- sanga:: [[Sanga 29 - Mga salitang pandugtong]]
 - station:: [[Palawan]] VI
 - grammar:: [[nasaan-saan]], [[nasa]], [[question-words]]
 - see-also:: [[saan]]

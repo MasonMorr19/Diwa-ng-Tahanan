@@ -30,6 +30,7 @@ syllables:: la·ban
 
 ## Relations
 
+- sanga:: [[Sanga 23 - Digmaan at kapayapaan]]
 - phrases:: [[Words of strength]]
 - see-also:: [[sigaw]], [[digmaan]]
 - peace-thread:: [[kapayapaan]]

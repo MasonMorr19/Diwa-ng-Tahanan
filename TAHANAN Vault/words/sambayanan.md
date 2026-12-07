@@ -30,6 +30,7 @@ From [[bayan]] with *sam-* (whole) + *-an*. Warmer than *masa*: everyone, togeth
 
 ## Relations
 
+- sanga:: [[Sanga 24 - Kasaysayan at lipunan]]
 - map:: [[Paggawa at puhunan]]
 - family:: [[bayan]], [[masa]]
 - grammar:: [[an-pattern]]

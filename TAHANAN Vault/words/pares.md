@@ -31,6 +31,7 @@ From Spanish *pares* (pairs): braised beef paired with garlic rice and a cup of 
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
 - phrases:: [[Sweets and kilig lines]]
 - loanword:: [[Spanish loanwords]]
 - see-also:: [[kanin]], [[sabaw]]

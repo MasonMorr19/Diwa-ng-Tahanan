@@ -27,6 +27,7 @@ Two vowels side by side are two beats with a small catch between them. Say every
 
 ## Relations
 
+- sanga:: [[Sanga 09 - Panahon at langit]]
 - phrases:: [[Weather]]
 - root:: [[ulap]]
 - pattern:: [[ma-pattern]]

@@ -30,6 +30,7 @@ From Spanish *volcán*. Mount Pinatubo in Zambales, Pampanga and Tarlac erupted 
 
 ## Relations
 
+- sanga:: [[Sanga 08 - Lupa at tubig]]
 - locus:: [[Pampanga]], [[Zambales]]
 - place:: [[Bacolor church]]
 - loan:: Spanish · map [[Spanish loanwords]]

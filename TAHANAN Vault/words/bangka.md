@@ -17,6 +17,8 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 14 - Sasakyan at paglalakbay]]
+- sanga:: [[Sanga 17 - Bukid at dagat]]
 - seed-of:: [[Pasig]]
 - landscape:: [[Landscape words]] (water)
 

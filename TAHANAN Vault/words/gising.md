@@ -27,6 +27,8 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 26 - Galaw]]
+- sanga:: [[Sanga 31 - Araw-araw]]
 - pattern:: [[um-pattern]]
 - focus:: [[actor-focus]]
 - aspect:: [[aspect]]

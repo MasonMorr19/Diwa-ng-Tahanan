@@ -27,6 +27,7 @@ syllables:: ma·lung·kot
 
 ## Relations
 
+- sanga:: [[Sanga 02 - Damdamin at loob]]
 - phrases:: [[Feelings]]
 - grammar:: [[ma-pattern]], [[din]]
 - contrasts:: [[masaya]]

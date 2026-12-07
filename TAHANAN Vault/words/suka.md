@@ -28,6 +28,7 @@ syllables:: su·ka
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
 - table:: [[Hapag web]], [[At the table]]
 - see-also:: [[maasim]], [[toyo]], [[adobo]]
 - culture:: [[Kain tayo - food and care]]

@@ -30,6 +30,7 @@ syllables:: i·pag·di·wang
 
 ## Relations
 
+- sanga:: [[Sanga 19 - Sining at libangan]]
 - locus:: [[Hawaii]]
 - grammar:: [[ipag-benefactive]], [[contemplated]]
 - see-also:: [[pista]]

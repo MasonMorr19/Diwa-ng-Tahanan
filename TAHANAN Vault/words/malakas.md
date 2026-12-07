@@ -21,6 +21,7 @@ syllables:: ma·la·kas
 
 ## Relations
 
+- sanga:: [[Sanga 28 - Katangian]]
 - phrases:: [[Manner words]]
 - contrasts:: [[tahimik]]
 - opposite:: [[tahimik]] · map [[Opposites]]

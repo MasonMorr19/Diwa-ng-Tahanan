@@ -27,6 +27,7 @@ syllables:: pis·ta
 
 ## Relations
 
+- sanga:: [[Sanga 19 - Sining at libangan]]
 - station:: [[Bohol]] VI
 - grammar:: [[question-words]]
 - see-also:: [[salo-salo]], [[Spanish loanwords]]

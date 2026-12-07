@@ -29,6 +29,7 @@ syllables:: ug·na·yan
 
 ## Relations
 
+- sanga:: [[Sanga 34 - Pamayanan at kapakanan]]
 - diplomacy:: [[Diplomasya]], [[Public diplomacy]]
 - grammar:: [[i-pattern]]
 - maps:: [[Connections]], [[Diplomacy web]]

@@ -25,6 +25,7 @@ syllables:: pu·so
 
 ## Relations
 
+- sanga:: [[Sanga 01 - Katawan at kalusugan]]
 - phrases:: [[Love language]], [[Survival phrases]]
 - see-also:: [[mahal]], [[malasakit]]
 - person:: [[Rose]]

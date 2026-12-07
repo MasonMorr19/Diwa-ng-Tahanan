@@ -17,6 +17,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 28 - Katangian]]
 - phrases:: [[Manner words]]
 - contrasts:: [[malakas]]
 - opposite:: [[malakas]] · map [[Opposites]]

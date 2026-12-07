@@ -31,6 +31,8 @@ One word, three English words. *Magkano ang halaga?* = what's the price? *mahala
 
 ## Relations
 
+- sanga:: [[Sanga 12 - Bilang at sukat]]
+- sanga:: [[Sanga 16 - Pera at kalakalan]]
 - map:: [[Paggawa at puhunan]] · [[Mix-ups]]
 - family:: [[magkano]]
 - grammar:: [[ma-pattern]]

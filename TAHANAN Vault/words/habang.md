@@ -27,6 +27,7 @@ syllables:: ha·bang
 
 ## Relations
 
+- sanga:: [[Sanga 29 - Mga salitang pandugtong]]
 - station:: [[Caloocan]] V
 - see-also:: [[kasi]], [[kaya]], [[para]], [[buhay]]
 - person:: [[Rose]]

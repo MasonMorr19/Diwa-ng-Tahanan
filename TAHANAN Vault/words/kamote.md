@@ -28,6 +28,7 @@ syllables:: ka·mo·te
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
 - see-also:: [[ube]], [[meryenda]]
 - source:: [[Vlog sources]]
 - person:: [[Rose]]

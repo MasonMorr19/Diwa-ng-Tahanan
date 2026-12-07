@@ -27,6 +27,7 @@ syllables:: da·han-da·han
 
 ## Relations
 
+- sanga:: [[Sanga 28 - Katangian]]
 - phrases:: [[Manner words]]
 - contrasts:: [[mabilis]]
 - grammar:: [[reduplication]], [[nang]]

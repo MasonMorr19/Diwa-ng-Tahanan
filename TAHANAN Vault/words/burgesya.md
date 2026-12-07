@@ -30,6 +30,7 @@ Spanish *burguesía*. *Petiburgesya* = petty bourgeoisie (shopkeepers, professio
 
 ## Relations
 
+- sanga:: [[Sanga 24 - Kasaysayan at lipunan]]
 - map:: [[Paggawa at puhunan]]
 - family:: [[proletaryado]]
 - library:: [[Aklatan]]

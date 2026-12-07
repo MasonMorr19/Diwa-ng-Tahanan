@@ -17,6 +17,8 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 06 - Bahay at gamit]]
+- sanga:: [[Sanga 32 - Gawaan at enerhiya]]
 - mixup:: [[Mix-ups]]
 - seed-of:: [[Caloocan]]
 - peg-number:: **5** · map [[Peg words]]

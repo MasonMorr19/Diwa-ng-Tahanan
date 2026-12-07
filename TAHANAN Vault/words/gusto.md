@@ -17,6 +17,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 27 - Isip at pananalita]]
 - uses:: [[ng-pronouns]], [[linker]]
 - phrases:: [[Likes and wants]], [[Love language]], [[Shopping lines]]
 - grammar:: [[gusto-ayaw]], [[kita]]

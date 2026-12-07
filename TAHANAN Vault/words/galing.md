@@ -33,6 +33,7 @@ syllables:: ga·ling
 
 ## Relations
 
+- sanga:: [[Sanga 01 - Katawan at kalusugan]]
 - station:: [[Marilao]] VII
 - see-also:: [[lunas]], [[gamot]], [[panadero]]
 - grammar:: [[um-pattern]]

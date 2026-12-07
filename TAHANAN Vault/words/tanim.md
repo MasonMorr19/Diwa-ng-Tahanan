@@ -27,6 +27,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 17 - Bukid at dagat]]
 - pattern:: [[mag-pattern]]
 - focus:: [[actor-focus]]
 - aspect:: [[aspect]]

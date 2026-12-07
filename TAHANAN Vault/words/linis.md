@@ -28,6 +28,8 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 01 - Katawan at kalusugan]]
+- sanga:: [[Sanga 06 - Bahay at gamit]]
 - pattern:: [[mag-pattern]], [[in-pattern]]
 - focus:: [[actor-focus]], [[object-focus]]
 - aspect:: [[aspect]]

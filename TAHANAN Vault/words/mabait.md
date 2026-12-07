@@ -29,6 +29,7 @@ Kapampangan *maganaka* shares a root with *ganaka* (minding, care): see [[alaala
 
 ## Relations
 
+- sanga:: [[Sanga 02 - Damdamin at loob]]
 - kapampangan:: [[maganaka (Kap)]] · map [[Cousin words]]
 - see-also:: [[malasakit]], [[alaala]]
 - person:: [[Rose]]

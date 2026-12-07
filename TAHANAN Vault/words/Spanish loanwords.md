@@ -35,6 +35,7 @@ Words outlive the empires that carried them. Spoken at the family table, *kumust
 
 ## Relations
 
+- sanga:: [[Sanga 18 - Pag-aaral at wika]]
 - sibling-note:: [[Chinese loanwords]]
 - phrases:: [[Days of the week]], [[Greetings]], [[Interjections]]
 - hub:: [[Word Index]]

@@ -28,6 +28,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 23 - Digmaan at kapayapaan]]
 - opposite:: [[kapayapaan]]
 - link:: War-Studies app (36 stratagems: the best one wins without a battle)
 - opposite:: [[kapayapaan]] · map [[Opposites]]

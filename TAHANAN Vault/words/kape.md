@@ -17,6 +17,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
 - phrases:: [[What I'm doing now]] (*Nagkakape ako*), [[Likes and wants]]
 - flavour:: [[mapait]]
 - peg-number:: **79** · map [[Peg words]]

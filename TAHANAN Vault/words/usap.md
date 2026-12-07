@@ -27,6 +27,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 27 - Isip at pananalita]]
 - pattern:: [[mag-pattern]]
 - focus:: [[actor-focus]]
 - aspect:: [[aspect]]

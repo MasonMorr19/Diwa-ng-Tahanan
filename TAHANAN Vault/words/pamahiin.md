@@ -25,6 +25,8 @@ syllables:: pa·ma·hi·in
 
 ## Relations
 
+- sanga:: [[Sanga 20 - Pananampalataya at paniniwala]]
+- sanga:: [[Sanga 30 - Agham-tao]]
 - kapampangan:: [[ariya (Kap)]] · map [[Cousin words]]
 - see-also:: [[malas]], [[multo]], [[kilabot]], [[tikbalang]], [[sipol]], [[palad]]
 - culture:: [[Mga pamahiin - beliefs elders pass on]]

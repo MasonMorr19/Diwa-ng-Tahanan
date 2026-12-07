@@ -17,6 +17,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 14 - Sasakyan at paglalakbay]]
 - seed-of:: [[Tacloban]]
 - root-family:: [[uwi]] · map [[Root families]]
 - peg-number:: **97** · map [[Peg words]]

@@ -30,6 +30,8 @@ syllables:: gi·ba
 
 ## Relations
 
+- sanga:: [[Sanga 26 - Galaw]]
+- sanga:: [[Sanga 32 - Gawaan at enerhiya]]
 - locus:: [[Stockton]], [[San Francisco]]
 - opposite:: build (*magtayo*)
 - person:: [[Rose]]

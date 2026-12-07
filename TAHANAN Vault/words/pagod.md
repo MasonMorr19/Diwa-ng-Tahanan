@@ -21,6 +21,8 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 01 - Katawan at kalusugan]]
+- sanga:: [[Sanga 31 - Araw-araw]]
 - see-also:: [[tulog]]
 - phrases:: [[Feelings]] (*Pagod ako*)
 - grammar:: [[feeling-words]]

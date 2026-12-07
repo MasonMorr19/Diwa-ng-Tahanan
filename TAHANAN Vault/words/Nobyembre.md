@@ -29,6 +29,7 @@ Undas, the Days of the Dead, opens November.
 
 ## Relations
 
+- sanga:: [[Sanga 11 - Oras at kalendaryo]]
 - kapampangan:: [[nobiembri (Kap)]] · map [[Cousin words]]
 - see-also:: [[Oktubre]], [[uwi]], [[Spanish loanwords]]
 - person:: [[Rose]]

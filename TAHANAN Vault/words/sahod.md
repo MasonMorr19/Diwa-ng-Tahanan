@@ -31,6 +31,7 @@ syllables:: sa·hod
 
 ## Relations
 
+- sanga:: [[Sanga 15 - Trabaho at hanapbuhay]]
 - map:: [[Paggawa at puhunan]] · [[Mix-ups]]
 - family:: [[trabaho]]
 - grammar:: [[um-pattern]]

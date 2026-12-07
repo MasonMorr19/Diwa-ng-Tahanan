@@ -21,6 +21,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 06 - Bahay at gamit]]
 - loan-road:: [[Loanword roads]]
 - see-also:: [[salo-salo]]
 - peg-number:: **30** · map [[Peg words]]

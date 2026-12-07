@@ -31,6 +31,7 @@ syllables:: si·gaw
 
 ## Relations
 
+- sanga:: [[Sanga 27 - Isip at pananalita]]
 - kapampangan:: [[gulisak (Kap)]] · map [[Cousin words]]
 - see-also:: [[tahimik]], [[alulong]], [[payapa]]
 - person:: [[Rose]]

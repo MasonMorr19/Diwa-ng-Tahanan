@@ -17,6 +17,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 29 - Mga salitang pandugtong]]
 - see-also:: [[linker]]
 - peg-number:: **76** · map [[Peg words]]
 

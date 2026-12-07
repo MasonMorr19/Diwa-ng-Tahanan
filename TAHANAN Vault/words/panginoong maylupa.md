@@ -30,6 +30,7 @@ syllables:: pa·ngi·no·ong may·lu·pa
 
 ## Relations
 
+- sanga:: [[Sanga 24 - Kasaysayan at lipunan]]
 - map:: [[Paggawa at puhunan]]
 - family:: [[lupa]]
 - grammar:: [[linker]], [[may-wala]]

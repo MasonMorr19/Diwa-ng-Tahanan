@@ -27,6 +27,7 @@ syllables:: bu·lak·lak
 
 ## Relations
 
+- sanga:: [[Sanga 10 - Hayop at halaman]]
 - station:: [[Cabagan]] VII
 - grammar:: [[mang-verbs]]
 - see-also:: [[rosas]], [[hardin]], [[bango]]

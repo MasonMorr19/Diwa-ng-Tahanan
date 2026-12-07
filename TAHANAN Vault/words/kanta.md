@@ -27,6 +27,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 19 - Sining at libangan]]
 - pattern:: [[um-pattern]]
 - focus:: [[actor-focus]]
 - aspect:: [[aspect]]

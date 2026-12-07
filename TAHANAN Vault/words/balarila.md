@@ -30,6 +30,7 @@ Coined in the 1930s for *grammar*; [[Lope K. Santos]] used it in the title of hi
 
 ## Relations
 
+- sanga:: [[Sanga 18 - Pag-aaral at wika]]
 - history:: [[Kasaysayan]]
 - family:: [[Lope K. Santos]], [[salita]]
 - person:: [[Rose]]

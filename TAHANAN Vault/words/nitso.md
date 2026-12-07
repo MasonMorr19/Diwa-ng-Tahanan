@@ -25,6 +25,7 @@ syllables:: nit·so
 
 ## Relations
 
+- sanga:: [[Sanga 21 - Siklo ng buhay]]
 - kapampangan:: [[pantiun (Kap)]] · map [[Cousin words]]
 - see-also:: [[sementeryo]], [[ilaw]], [[linis]]
 - person:: [[Rose]]

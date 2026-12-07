@@ -21,6 +21,7 @@ syllables:: pi·la
 
 ## Relations
 
+- sanga:: [[Sanga 14 - Sasakyan at paglalakbay]]
 - phrases:: [[Long high tall]]
 - see-also:: [[mahaba]]
 - peg-number:: **95** · map [[Peg words]]

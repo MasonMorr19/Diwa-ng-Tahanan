@@ -31,6 +31,7 @@ A Spanish loanword used in Tagalog Marxist writing. *Kapitalista* = capitalist; 
 
 ## Relations
 
+- sanga:: [[Sanga 16 - Pera at kalakalan]]
 - map:: [[Paggawa at puhunan]] · [[Mix-ups]]
 - family:: [[puhunan]], [[kapitalismo]]
 - library:: [[Aklatan]]

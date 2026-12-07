@@ -30,6 +30,7 @@ Root *lipon* (a gathering) ⚠️ + *-an*: society is where people gather. *Panl
 
 ## Relations
 
+- sanga:: [[Sanga 24 - Kasaysayan at lipunan]]
 - map:: [[Paggawa at puhunan]]
 - family:: [[bayan]]
 - grammar:: [[an-pattern]]

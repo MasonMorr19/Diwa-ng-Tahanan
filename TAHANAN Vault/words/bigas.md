@@ -29,6 +29,7 @@ Three words for one grain: *palay* in the field, *bigas* in the sack, *kanin* on
 
 ## Relations
 
+- sanga:: [[Sanga 17 - Bukid at dagat]]
 - kapampangan:: [[abias (Kap)]] · map [[Cousin words]]
 - see-also:: [[kanin]], [[palay]], [[saing]], [[hugas]]
 - person:: [[Rose]]

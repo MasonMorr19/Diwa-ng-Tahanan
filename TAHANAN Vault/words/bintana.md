@@ -30,6 +30,7 @@ From Spanish *ventana*. The last room of every pook: you look out from it.
 
 ## Relations
 
+- sanga:: [[Sanga 06 - Bahay at gamit]]
 - family:: [[pintuan]], [[sala]]
 - loan:: Spanish · map [[Spanish loanwords]]
 - hub:: [[Mga Pook]]
