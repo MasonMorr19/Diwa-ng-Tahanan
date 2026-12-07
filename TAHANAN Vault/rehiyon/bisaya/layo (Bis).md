@@ -1,0 +1,43 @@
+---
+type: "regional-word"
+cat: "noun"
+lang: "Bisaya"
+word: "layo"
+sounds: "la·yo"
+pos: "adj."
+en: "far"
+tl: "malayo"
+theme: "describe"
+source: "own knowledge of Cebuano (Bisaya)"
+tags:
+  - g/noun
+  - rehiyon/bisaya
+cssclasses:
+  - g-noun
+verified: "no"
+---
+
+# layo
+
+> [!noun] 🟫 Bisaya · describe
+> **layo** (la·yo) · *adj.* · far.
+
+## Tagalog bridge
+
+Bisaya **layo** = Tagalog [[malayo]]
+
+## Note
+
+*Layo pa?* = Still far?
+
+## Relations
+
+- wing:: [[Bisaya]]
+- tl-note:: [[malayo]] · map [[Bisaya cousins]]
+- locus:: [[Cebu]]
+
+## My palace
+
+placed-at::
+sounds-like::
+imago::

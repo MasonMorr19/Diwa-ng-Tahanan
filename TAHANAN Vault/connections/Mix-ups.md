@@ -68,6 +68,17 @@ Baybayin signs are pure sound, like an alphabet of syllables. Chinese characters
 
 So 戰爭 is *dagger-axe + struggle*, and 和平 is *voices in tune + level ground*. Bridges: [[war - digmaan]] → [[chinita - kapayapaan]] → [[kapayapaan]]. Baybayin practice: [[Baybayin]].
 
+## 6. Bisaya false friends
+
+The same word means something else across the water. See [[Bisaya cousins]].
+
+| Word | In Tagalog | In Bisaya |
+|---|---|---|
+| *bukid* | farm field ([[bukid]]) | mountain ([[bukid (Bis)]]) |
+| *langgam* | ant | bird ([[langgam (Bis)]]) |
+| *kahoy* | wood ([[kahoy]]) | wood and tree ([[kahoy (Bis)]]) |
+| *lungsod* | city ([[lungsod]]) | any town ([[lungsod (Bis)]]) |
+
 ## Practise
 
 - Phrase set with audio and beats: [[On and off, open and close]]
@@ -79,5 +90,6 @@ Sources: everyday Filipino usage and Philippine English (see Wikipedia, *Philipp
 
 - hub:: [[Connections]]
 - phrases:: [[On and off, open and close]]
+- bisaya:: [[Bisaya cousins]]
 - person:: [[Rose]]
 - peace-thread:: [[Peace thread]]

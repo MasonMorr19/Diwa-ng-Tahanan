@@ -37,6 +37,7 @@ Cebu is where the second walk crosses the sea. Most people here speak Bisaya (Ce
 - fellowship:: [[Bohol]] (the next island) · chain [[Cebu to Bohol]]
 - home:: [[Pasig]] (119 loops home) · chain [[Cebu to Pasig]]
 - culture:: [[Buhay probinsya - province life]] (Bisaya words)
+- wing:: [[Bisaya]] · map [[Bisaya cousins]]
 - grammar:: [[kahit]], [[ability-verbs]], [[question-words]], [[contemplated]]
 - practice:: [[ex-39 Across the sea]]
 - diplomacy:: [[Moro diplomacy]] · map [[Diplomacy web]]
