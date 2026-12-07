@@ -378,7 +378,7 @@ R.map = {
     view.innerHTML = `<p class="eyebrow">Mapa · the palace on the map</p><h1>Where each locus really is</h1>
     <p class="sub">The islands are drawn from a map that lives inside the app, so this works with no internet and behind any VPN. Drag to move, scroll or pinch to zoom, hover a province for its name, click a place to open it. Gold lines run home to Pasig. Small gold dots are the <i>pook</i>: barangays and villages inside each locus. Zoom in close and the real barangay outlines of each locus town appear: hover one for its name, and the pook glow gold. A ★ marks a capital or former capital; hollow dashed rings are <i>planned loci</i>, places with sources whose stations come later.</p>
     <div class="panel" style="margin-bottom:12px"><div class="row">
-      ${[...new Set(away.map((l) => l.geo.region))].filter((r) => away.filter((l) => l.geo.region === r).length > 1).map((r) => `<button class="btn primary" data-fly-region="${esc(r)}">Fly to ${esc(r)}</button>`).join('')}${away.map((l) => `<button class="btn" data-fly="${esc(l.name)}">Fly to ${esc(l.name)}</button>`).join('')}<button class="btn" data-fly="">Back to the islands</button>
+      ${[...new Set(away.map((l) => l.geo.region))].filter((r) => away.filter((l) => l.geo.region === r).length > 1).map((r) => `<button class="btn primary" data-fly-region="${esc(r)}">Fly to ${esc(r)}</button>`).join('')}${away.map((l) => `<button class="btn" data-fly="${esc(l.name)}">Fly to ${esc(l.name)}</button>`).join('')}<button class="btn" data-fly-us="1">The whole United States</button><button class="btn" data-fly="">Back to the islands</button>
       <label class="chk">Background <select id="mBase">${Object.entries(BASES).map(([k, b]) => `<option value="${k}" ${k === baseKey ? 'selected' : ''}>${esc(b.label)}</option>`).join('')}</select></label></div></div>
     <div class="grid g2"><div class="panel" id="mapBox" style="height:clamp(420px,78vh,760px);align-self:start;position:sticky;top:8px;padding:0;overflow:hidden;background:#0b1424"></div><div class="panel locus-panel" id="lp">${ctx.locusPanel(D.rose.home)}</div></div>
     ${timelineHTML(ctx, events)}`;
@@ -477,6 +477,11 @@ R.map = {
       view.querySelectorAll('[data-fly]').forEach((btn) => { btn.onclick = () => {
         const l = pts.find((x) => x.name === btn.dataset.fly);
         if (l) { map.flyTo([l.geo.lat, l.geo.lon], 8, { duration: 1.2 }); showLocus(l.name); } else map.flyToBounds(islands, { duration: 1.2 });
+      }; });
+      // The whole United States: every away locus and every planned pin outside the Philippines
+      view.querySelectorAll('[data-fly-us]').forEach((btn) => { btn.onclick = () => {
+        const us = away.map((x) => [x.geo.lat, x.geo.lon]).concat(planned.filter((n) => n.meta.country === 'USA').map((n) => [+n.meta.lat, +n.meta.lon]));
+        if (us.length) map.flyToBounds(L.latLngBounds(us).pad(0.1), { duration: 1.2 });
       }; });
       // A region with several away loci (California's third walk): fit them all in view
       view.querySelectorAll('[data-fly-region]').forEach((btn) => { btn.onclick = () => {
