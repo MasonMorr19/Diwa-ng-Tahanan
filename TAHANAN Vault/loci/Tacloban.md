@@ -7,6 +7,7 @@ tags:
   - locus
 cssclasses:
   - g-noun
+capital: "Commonwealth seat under Osmeña, 1944–1945"
 verified: "no"
 ---
 

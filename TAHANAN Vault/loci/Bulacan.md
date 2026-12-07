@@ -7,6 +7,7 @@ tags:
   - locus
 cssclasses:
   - g-noun
+capital: "Biak-na-Bato (San Miguel) 1897–1898; Malolos, First Republic 1898–1899"
 verified: "no"
 ---
 

@@ -12,6 +12,7 @@ lat: 15.034
 lon: 120.684
 region: "Pampanga"
 island: "Luzon"
+capital: "Bacolor, temporary Spanish capital during the British occupation, 1762–1764"
 verified: "no"
 ---
 

@@ -7,6 +7,7 @@ tags:
   - locus
 cssclasses:
   - g-noun
+capital: "summer capital from 1903; Second Republic seat 1944–1945"
 verified: "no"
 ---
 

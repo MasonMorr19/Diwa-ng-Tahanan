@@ -12,6 +12,7 @@ lat: 14.617
 lon: 120.967
 region: "Metro Manila"
 island: "Luzon"
+capital: "Spanish capital 1571–1762 and 1764–1896; capital 1898–1948 and since 1976"
 verified: "no"
 ---
 

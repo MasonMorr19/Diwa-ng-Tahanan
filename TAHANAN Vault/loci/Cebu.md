@@ -12,6 +12,7 @@ lat: 10.316
 lon: 123.885
 region: "Cebu"
 island: "Visayas"
+capital: "first Spanish settlement and seat, 1565–1569"
 verified: "no"
 ---
 
