@@ -70,6 +70,6 @@ Say it out loud first, then check.
 - grammar:: [[ma-involuntary]]
 - bank:: [[Bank - ma-involuntary]]
 - hub:: [[Drills]]
-- words:: [[Linggo]], [[ayaw]], [[bahay]], [[bukas]], [[dahil]], [[gabi]], [[hagdan]], [[iwan]], [[kahapon]], [[linggo]], [[oras]], [[ulo]]
+- words:: [[Linggo]], [[ayaw]], [[bahay]], [[bukas]], [[dahil]], [[gabi]], [[hagdan]], [[iwan]], [[kahapon]], [[oras]], [[ulo]]
 
 *Sentences from Tatoeba (tatoeba.org), CC BY 2.0 FR. Auto-picked: a few may be near misses. ⚠️ Check with a speaker.*

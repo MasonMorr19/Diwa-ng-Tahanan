@@ -9041,7 +9041,7 @@ laser-44		Magsayaw tayo hanggang bukang-liwayway!	Let's dance till the break of 
 laser-48		Hindi ilang librong binasa mo ang importante, kundi aling librong binasa mo.	What is important is not how many books you read, but what books you read.	linker,ang,ng-pronouns,completed,in-pattern,negation,quantity-words,alin-ano	basa
 laser-49		Pakihiram ng libro mo nga, plis.	Lend me your book, please.	ng-pronouns,ng,paki-requests	libro
 laser-50		Kahapon ngayon ay bukas pa, pero bukas ngayon ay kahapon na.	Yesterday, today was still tomorrow, but tomorrow, today will already be yesterday.	word-order,time-markers,connectors,pa	kahapon,ngayon,bukas,pero
-laser-52		Martes ang Araw ng Kalayaan.	Tuesday is Independence Day.	ang,ng	Martes,araw,martes,kalayaan
+laser-52		Martes ang Araw ng Kalayaan.	Tuesday is Independence Day.	ang,ng	Martes,araw,kalayaan
 laser-55		Suot niya ang sapatos, ngunit hindi niya suot ang medyas.	He wears shoes but wears no socks.	ang,ng-pronouns,negation,connectors	
 laser-67		Mas malinaw ang paningin mo kaysa sa akin.	You have better sight than me.	ang,ng-pronouns,sa,in-pattern,possession,sa-pronouns,comparison	
 laser-68		"Pwede ko bang makita ang tiket mo?" "Oo. Eto."	"Can I see your ticket?" "Yes. Here it is."	ang,ng-pronouns,ability-verbs	
@@ -9102,7 +9102,7 @@ laser-226		Nang hindi dahil sa hangin at tubig, walang maaaring mabuhay.	If it w
 laser-230		Ang pula ng itlog ay isa sa mga pangunahing pinagkukunan ng bitamina A.	Egg yolk is one of the major sources of vitamin A.	ang,completed,sa,in-pattern,ng,mga,word-order,counting	pula,isa,itlog
 laser-231		Bakit mo ba ako sinasaktan nang husto?	Why do you hurt me so much?	ang-pronouns,ng-pronouns,in-pattern,question-words,particle-placement,ba,gusto-ayaw,nang	bakit
 laser-232		Ano iyang sa kamay mo?	What's that in your hand?	linker,ng-pronouns,sa,question-words,alin-ano	ano
-laser-233		Sumulat sa akin si Jim nakalipas na linggo at sinabi niya na siya ay bumalik may dalawang buwan na.	Jim wrote to me last week and said he had come back two months before.	linker,ang-pronouns,ng-pronouns,completed,sa,in-pattern,um-pattern,si-ni-kay,may-wala,word-order,counting,possession,sa-pronouns,object-focus	sulat,Linggo,balik,buwan,linggo,at
+laser-233		Sumulat sa akin si Jim nakalipas na linggo at sinabi niya na siya ay bumalik may dalawang buwan na.	Jim wrote to me last week and said he had come back two months before.	linker,ang-pronouns,ng-pronouns,completed,sa,in-pattern,um-pattern,si-ni-kay,may-wala,word-order,counting,possession,sa-pronouns,object-focus	sulat,Linggo,balik,buwan,at
 laser-234		Gusto kitang makalaro ng tenis balang araw.	I'd like to play tennis with you some day.	linker,ng,mag-pattern,gusto-ayaw	gusto,laro,araw
 laser-235		Ikaw ay may isang magandang ideya.	You've got a good idea.	linker,ang-pronouns,mag-pattern,may-wala,word-order,counting,i-pattern	ikaw
 laser-238		Siya'y umiinom ng isang baso ng tubig kada umaga.	He drinks a glass of water every morning.	linker,ang-pronouns,completed,ng,um-pattern,incompleted,counting	inom,tubig,umaga,baso
@@ -9327,7 +9327,7 @@ laser-852		Di kita iiwanan.	I will not abandon you.	negation,contemplated,kita
 laser-870		Hindi ko mapigil tawanan ang kanyang gupit sa buhok.	I couldn't help laughing at his haircut.	linker,ang,ng-pronouns,sa,negation	buhok,tawanan
 laser-872		Nakikinig ka ba sa akin?	Are you listening to me?	ang-pronouns,completed,sa,particle-placement,ba,possession,sa-pronouns,ma-pattern	
 laser-874		Labas akong buong araw.	I was out all day.	linker,position-words	labas,araw
-laser-875		Ang munting pusa ko'y nawala nang isang linggo na.	My dear little cat disappeared a week ago.	linker,ang,ng-pronouns,counting,nang,ma-involuntary	Linggo,linggo
+laser-875		Ang munting pusa ko'y nawala nang isang linggo na.	My dear little cat disappeared a week ago.	linker,ang,ng-pronouns,counting,nang,ma-involuntary	Linggo
 laser-879		Dapat tayong matulog.	We should go to sleep.	linker,ma-pattern	
 laser-889		Sigurado ka?	Are you sure?	ang-pronouns	
 laser-890		Uy, may paruparo!	Oh, there's a butterfly!	may-wala	paruparo

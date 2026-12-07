@@ -66,7 +66,7 @@ if __name__ == '__main__':
         sys.exit()
     rules = learn(rows); wm = wordmap(rows)
     import os
-    names = set(n[:-3].lower() for n in os.listdir(sys.argv[4]) if n.endswith('.md')) if len(sys.argv) > 4 else set()
+    names = {n[:-3].lower(): n[:-3] for n in os.listdir(sys.argv[4]) if n.endswith('.md')} if len(sys.argv) > 4 else {}
     have = set(r['tagalog'].strip() for r in rows)
     tgl = open(sys.argv[2], encoding='utf-8').read().splitlines()
     eng = open(sys.argv[3], encoding='utf-8').read().splitlines()
@@ -78,6 +78,6 @@ if __name__ == '__main__':
         seen.add(t)
         ws = link(t, wm)
         for x in re.findall(r"[a-zñ'\-]+", t.lower()):
-            if x in names and x not in ws: ws.append(x)
+            if x in names and names[x] not in ws: ws.append(names[x])
         assert '\t' not in t + e
         print('\t'.join(['laser-%d' % i, '', t, e, ','.join(tag(t, rules, order)), ','.join(ws)]))
