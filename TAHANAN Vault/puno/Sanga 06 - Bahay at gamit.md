@@ -24,7 +24,7 @@ ocm: "340 Structures, 350 Equipment of buildings, 410 Tools"
 
 ### 06.1 Bahagi ng bahay · Parts of the house
 
-10 of 20 words · growing · 191 Tatoeba sentences touch it
+10 of 20 words · growing · 203 Tatoeba sentences touch it
 
 - dahon:: [[bahay]], [[bintana]], [[pader]], [[pintuan]], [[hagdan]], [[sala]], [[silid]], [[kusina]], [[kubo]], [[tahanan]]
 
@@ -36,13 +36,13 @@ ocm: "340 Structures, 350 Equipment of buildings, 410 Tools"
 
 ### 06.3 Gamit sa bahay · Household objects
 
-10 of 30 words · thin · 75 Tatoeba sentences touch it
+10 of 30 words · thin · 78 Tatoeba sentences touch it
 
 - dahon:: [[baso]], [[kutsara]], [[tinidor]], [[pinggan]], [[plato]], [[susi]], [[ilaw]], [[tela]], [[baraha]], [[larawan]]
 
 ### 06.4 Gawaing bahay · Housework
 
-4 of 15 words · thin · 48 Tatoeba sentences touch it
+4 of 15 words · thin · 50 Tatoeba sentences touch it
 
 - dahon:: [[linis]], [[hugas]], [[tiklop]], [[igib]]
 

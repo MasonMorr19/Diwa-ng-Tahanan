@@ -24,13 +24,13 @@ ocm: "(linguistic)"
 
 ### 28.1 Kulay at hugis · Colour and shape
 
-4 of 15 words · thin · 128 Tatoeba sentences touch it
+4 of 15 words · thin · 133 Tatoeba sentences touch it
 
 - dahon:: [[kulay]], [[pula]], [[kahel]], [[ginto]]
 
 ### 28.2 Ugali ng bagay · Qualities of things
 
-17 of 40 words · thin · 402 Tatoeba sentences touch it
+17 of 40 words · thin · 420 Tatoeba sentences touch it
 
 - dahon:: [[maganda]], [[mabilis]], [[dahan-dahan]], [[madali]], [[mahirap]], [[mataas]], [[matangkad]], [[mahaba]], [[maliit]], [[malakas]], [[tahimik]], [[ingay]], [[maayos]], [[tunay]], [[totoo]], [[bigla]], [[bagay]]
 

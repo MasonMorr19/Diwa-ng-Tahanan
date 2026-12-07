@@ -30,7 +30,7 @@ ocm: "240 Agriculture, 220 Food quest (fishing)"
 
 ### 17.2 Pangingisda · Fishing
 
-3 of 15 words · bare · 38 Tatoeba sentences touch it
+3 of 15 words · bare · 41 Tatoeba sentences touch it
 
 - dahon:: [[isda]], [[bangka]], [[paraw]]
 
