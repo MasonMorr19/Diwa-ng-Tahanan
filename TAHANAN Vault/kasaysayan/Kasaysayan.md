@@ -35,6 +35,9 @@ verified: "no"
 | [[Usapang pangkapayapaan]] | 1986– | [[Marilao]] (*malasakit*) | talk, trust, justice |
 | [[Laguna Copperplate Inscription]] | 900 | [[Laguna]] | the oldest writing: a debt forgiven |
 | [[Mactan 1521]] | 1521 | [[Cebu]] | Lapulapu; the open door and the closed one |
+| [[Paglapag 1587]] | 1587 | [[Morro Bay]] | the first Filipinos on what is now US soil |
+| [[Welga ng Delano 1965]] | 1965 | [[Delano]] | Filipino farmworkers start the grape strike |
+| [[I-Hotel 1977]] | 1977 | [[San Francisco]] | a human chain around the elders' home |
 
 **The labour arc (1902–today):** a union of printers → the first Labour Day → a Tagalog novel and grammar → a party in Tondo → a peasant army → land laws → one root splits in two → one side lays down its arms → peace talks that are still unfinished. Every note gives both sides where sides disagree, and ends on a peace word.
 
