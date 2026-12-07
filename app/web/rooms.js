@@ -723,7 +723,7 @@ R.kultura = {
     const { D, esc, view, spk } = ctx;
     const col = D.collections || {};
     const skip = new Set(['baybayin', 'pegs']);
-    const NAMES = { stories: 'Kuwentuhan · stories', kuwento: 'Kuwentuhan · stories', kultura: 'Kultura', balagtasan: 'Balagtasan', salawikain: 'Salawikain · proverbs', kasaysayan: 'Kasaysayan · history', media: 'Media', 'side-wing': 'Side wings · War, Chinita, Rehiyon' };
+    const NAMES = { stories: 'Kuwentuhan · stories', kuwento: 'Kuwentuhan · stories', kultura: 'Kultura', balagtasan: 'Balagtasan', aklatan: 'Aklatan · library', salawikain: 'Salawikain · proverbs', kasaysayan: 'Kasaysayan · history', media: 'Media', 'side-wing': 'Side wings · War, Chinita, Rehiyon' };
     const groups = Object.keys(col).filter((k) => !skip.has(k));
     const g = q.get('g') || groups[0] || '';
     const items = col[g] || [];
