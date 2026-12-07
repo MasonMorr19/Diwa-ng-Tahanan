@@ -165,3 +165,17 @@ From [[Kultura]] and [[Diplomasya]].
 - [[Ipinakita ng mga vlogger ang ganda ng Boracay]]
 - [[Sumisid ng perlas ang mga Pilipino sa Thursday Island]]
 - [[Hindi nagtanim ng pampalasa ang sultan para hindi sila sakupin]]
+
+## At the table (food)
+
+- [[Busog na ako salamat]]
+- [[Tinikman ni Belle ang sinigang]]
+- [[Nag-ihaw sila ng isda sa dalampasigan]]
+- [[Mainit na lugaw ang almusal namin]]
+- [[Pakiabot ng kanin]]
+- [[Saging at mangga ang meryenda ng mga bata]]
+- [[Naghain si Rose ng ulam sa hapag]]
+- [[Huhugasan ko ang mga plato pagkatapos kumain]]
+- [[Ano ang ulam natin ngayon]]
+- [[Magkano po ang isang order ng adobo]]
+- [[Nagsalo ang mga sundalo sa iisang dahon ng saging]]

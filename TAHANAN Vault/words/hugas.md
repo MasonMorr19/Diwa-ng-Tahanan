@@ -31,6 +31,7 @@ verified: "no"
 - pattern:: [[mag-pattern]], [[an-pattern]]
 - focus:: [[actor-focus]], [[locative-focus]]
 - aspect:: [[aspect]]
+- table:: [[Hapag web]], [[At the table]], [[Kain tayo - food and care]]
 - person:: [[Rose]]
 - kapampangan:: [[uniab (Kap)]] · map [[Cousin words]]
 

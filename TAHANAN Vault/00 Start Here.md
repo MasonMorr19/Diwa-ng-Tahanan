@@ -49,6 +49,8 @@ Open [[02 Learning Path]] and do the first unticked step. That is all.
 
 **Culture and diplomacy:** [[Kultura]] (kapwa, loob, peace pacts, rice, calendars) · [[Diplomasya]] · map [[Diplomacy web]] · [[ex-32 Kapwa and loob]] · [[ex-33 Talking between nations]]
 
+**Food and the table:** [[Kain tayo - food and care]] · map [[Hapag web]] · [[At the table]] · [[At the carinderia]] · [[Bank - At the table]] · [[ex-34 Kain tayo]]
+
 **Stories:** [[Kuwentuhan]] (companion notes for 40 stories from Joi Barrios, beginning to advanced, in `kuwento/`)
 
 **Loanwords:** [[Spanish loanwords]] · [[Chinese loanwords]]
