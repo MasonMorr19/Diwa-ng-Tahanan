@@ -54,11 +54,26 @@ verified: "no"
 1. Kanino ang tahanan?
 2. Bakit nandoon si Rose kahit malamig?
 3. Hanggang kailan sila magkakasama?
+4. Saan ang lumang hotel?
 
 > [!success]- Answers
 > 1. Sa mga manong.
 > 2. Para samahan ang mga manong (kumapit siya sa kapwa niya).
 > 3. Hanggang umaga.
+> 4. Sa Kearny Street.
+
+## Behind the story
+
+Most of the International Hotel's last tenants were elderly Filipino and Chinese men, the manongs who had come in the 1920s and 1930s to work on farms and in low-wage jobs. They were evicted on 4 August 1977; a new International Hotel for low-income elders opened on the same corner in 2005. Facts: [[I-Hotel 1977]].
+
+## Talk about it
+
+- *Sino ang kapwa mo kapag matanda ka na at malayo sa pamilya?*
+- Who is your *kapwa* when you are old and far from family? Many manongs had no family in America, so the hotel, and the strangers who linked arms around it, became their kin ([[Kapwa - shared self]]).
+
+## Next in the thread
+
+[[M08 Ang larawan sa pader]] (what a city keeps after it loses a building)
 
 ## Relations
 

@@ -54,11 +54,26 @@ verified: "no"
 1. Nasaan ang mga bahay?
 2. Ano ang ginagawa ng mga lalaki tuwing umaga?
 3. Bakit lumipat ang mga pamilya?
+4. Ano ang dumating isang araw?
 
 > [!success]- Answers
 > 1. Nasa tubig (sa latian).
 > 2. Nanghihipon sila sa lawa.
 > 3. Kasi dumating ang malaking bagyo at nawala ang nayon.
+> 4. Ang malaking bagyo.
+
+## Behind the story
+
+Saint Malo was most likely settled by Filipino sailors who left the Manila galleons; the date is disputed (1763, 1765 or the early 1800s). Lafcadio Hearn described its stilt houses in 1883. The hurricane of 29 September 1915 destroyed it and the families moved to New Orleans. Facts: [[Saint Malo 1915]].
+
+## Talk about it
+
+- *Sino ang nag-aalaala sa nayon ngayon?*
+- Who remembers the village now? The houses are gone, but the families who moved to New Orleans carried it, and a marker went up in 2019. *Alaala* (memory) is a kind of home that a storm cannot take.
+
+## Next in the thread
+
+[[M06 Kapit-bisig]] (another home that was lost and kept)
 
 ## Relations
 

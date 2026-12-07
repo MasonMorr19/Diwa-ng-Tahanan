@@ -54,11 +54,26 @@ verified: "no"
 1. Saan siya nagtatrabaho?
 2. Ano ang pinapadala niya?
 3. Ano ang pangarap niya?
+4. Para kanino ang sulat?
 
 > [!success]- Answers
 > 1. Sa Hawaii, sa tubuhan (sa plantasyon).
 > 2. Pera para sa pamilya.
 > 3. Isang bahay sa Candon.
+> 4. Para sa nanay niya (kay Inay).
+
+## Behind the story
+
+The first fifteen sakadas came from Candon, Ilocos Sur, in December 1906; most of those who followed until 1946 were Ilocano. The same generation of young men worked Hawaii's sugar fields, Alaska's canneries and California's farms. Facts: [[Unang sakada 1906]]; the strikes they fought: [[Hanapepe]].
+
+## Talk about it
+
+- *Ano ang ibig sabihin ng padala?*
+- What does a *padala* mean? Money sent home is love you can count: it pays for school, a roof, medicine. It also carries a weight, because the sender is far from the people they work for. Ask what a family gives back in return, beyond thanks.
+
+## Next in the thread
+
+[[M05 Si Manong sa kainan]] (from the cane field to the Delta farms)
 
 ## Relations
 
