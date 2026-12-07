@@ -1,0 +1,106 @@
+{
+ "nodes": [
+  {
+   "id": "n0",
+   "type": "file",
+   "file": "kaisipan/Praxis.md",
+   "x": -150,
+   "y": -90,
+   "width": 300,
+   "height": 180,
+   "color": "6"
+  },
+  {
+   "id": "n1",
+   "type": "file",
+   "file": "kaisipan/Diyalektika.md",
+   "x": -150,
+   "y": -470,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n2",
+   "type": "file",
+   "file": "balagtasan/B03 Salita o Gawa.md",
+   "x": 270,
+   "y": -280,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n3",
+   "type": "file",
+   "file": "kasaysayan/Kartilya ng Katipunan.md",
+   "x": 270,
+   "y": 100,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n4",
+   "type": "file",
+   "file": "aklatan/Pedagogy of the Oppressed.md",
+   "x": -150,
+   "y": 290,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n5",
+   "type": "file",
+   "file": "words/gawa.md",
+   "x": -570,
+   "y": 100,
+   "width": 300,
+   "height": 180
+  },
+  {
+   "id": "n6",
+   "type": "file",
+   "file": "words/kapayapaan.md",
+   "x": -570,
+   "y": -280,
+   "width": 300,
+   "height": 180,
+   "color": "4"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e0",
+   "fromNode": "n0",
+   "toNode": "n1"
+  },
+  {
+   "id": "e1",
+   "fromNode": "n0",
+   "toNode": "n2"
+  },
+  {
+   "id": "e2",
+   "fromNode": "n0",
+   "toNode": "n3"
+  },
+  {
+   "id": "e3",
+   "fromNode": "n0",
+   "toNode": "n4"
+  },
+  {
+   "id": "e4",
+   "fromNode": "n0",
+   "toNode": "n5"
+  },
+  {
+   "id": "e5",
+   "fromNode": "n0",
+   "toNode": "n6"
+  },
+  {
+   "id": "eloop",
+   "fromNode": "n5",
+   "toNode": "n6"
+  }
+ ]
+}

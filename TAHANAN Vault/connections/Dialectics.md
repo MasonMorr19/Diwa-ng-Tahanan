@@ -56,6 +56,7 @@ Find the third word before you open the fold.
 ## Relations
 
 - hub:: [[Connections]] · [[Balagtasan]]
+- idea:: [[Diyalektika]] · [[Kaisipan]]
 - map:: [[Opposites]], [[Peace thread]], [[Time river]]
 - history:: [[Tinapay at rosas]], [[Kartilya ng Katipunan]]
 - peace-thread:: [[kapayapaan]]
