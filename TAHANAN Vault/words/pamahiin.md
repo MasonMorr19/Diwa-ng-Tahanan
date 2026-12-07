@@ -26,7 +26,8 @@ syllables:: pa·ma·hi·in
 ## Relations
 
 - kapampangan:: [[ariya (Kap)]] · map [[Cousin words]]
-- see-also:: [[malas]], [[multo]], [[kilabot]]
+- see-also:: [[malas]], [[multo]], [[kilabot]], [[tikbalang]], [[sipol]], [[palad]]
+- culture:: [[Mga pamahiin - beliefs elders pass on]]
 - person:: [[Rose]]
 
 ## My palace
