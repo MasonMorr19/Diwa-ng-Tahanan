@@ -291,8 +291,8 @@ Everything is described in detail in **[`app/README.md`](app/README.md)**. In sh
 | **Mga Peg** | Major System encoder, Tagalog and English side by side. |
 | **Baybayin** | Live transliteration + a reading quiz from your own words. |
 | **Rehiyon** | Kapampangan words with pictures, Tagalog bridges, seasons and a quiz. |
-| **Kultura** | Culture, story and side-wing notes with their vocabulary. |
-| **Balarila / Salita** | Searchable grammar and word notes; wikilinks open in place. |
+| **Kultura** | Culture, story and side-wing notes with their vocabulary. Each note says **where it comes from**, and a **Loob muna** box asks for the inside (Filipino) view first, then your own comparison. |
+| **Balarila / Salita** | Searchable grammar and word notes; wikilinks open in place. Every grammar note has a **Turo · teach it back** box: say it simply, your own example, where it gets fuzzy, and a sentence that breaks it. |
 | **Rose check** | Which notes lead back to Rose, and by which path. |
 | **Six modules** | Opens `tahanan-app.html` (below). |
 
@@ -380,6 +380,18 @@ Each grammar rule hangs on a peg word from the Major System, so a station number
 4. Switch to **English agreement** (30 rules) only when you want the English side.
 
 *Cards you mark as known are saved to this browser.*
+
+### How the app teaches
+
+The project's working rules are built into the rooms:
+
+- **Feynman, explain it simply.** *Turo · teach it back* in every grammar note: if you can explain it simply, you understand it; the fuzzy spot is your next question.
+- **Look for the counterexample.** The same box asks for a sentence that seems to break the rule.
+- **Inside view first, then reflect.** Kultura's *Loob muna* box asks how a Filipino would explain the custom before you compare it with your own world.
+- **Say where it comes from.** Culture notes show their source line.
+- **Gentle, cumulative progress.** Lanterns lit instead of streaks or due counts.
+
+Answers are saved in the browser with your other progress (`teach` in `progress.json`).
 
 ### Text size and phones
 
