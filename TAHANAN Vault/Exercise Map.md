@@ -58,6 +58,8 @@ Twenty-two exercise notes, one per group of rules, each tied to a locus and to [
 | 43 | [[ex-43 Little Manila]] | [[an-place-nouns]] · [[connectors]] · [[counting]] · [[an-pattern]] | [[Stockton]] | any |
 | 44 | [[ex-44 The I-Hotel]] | [[gusto-ayaw]] · [[kahit]] · [[question-words]] · [[um-pattern]] | [[San Francisco]] | any |
 | 45 | [[ex-45 Welga]] | [[mang-verbs]] · [[connectors]] · [[question-words]] · [[contemplated]] | [[Delano]] | any |
+| 47 | [[ex-47 The marsh village]] | [[mang-verbs]] · [[connectors]] · [[question-words]] · [[contemplated]] | [[Saint Malo]] | any |
+| 48 | [[ex-48 Sakada]] | [[um-pattern]] · [[mag-pattern]] · [[mang-verbs]] · [[question-words]] · [[ipag-benefactive]] | [[Hawaii]] | any |
 | 46 | [[ex-46 Golden heritage]] | [[ma-pattern]] · [[connectors]] · [[question-words]] · [[contemplated]] | [[Los Angeles]] | any |
 
 ## Also new

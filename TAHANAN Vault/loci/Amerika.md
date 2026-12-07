@@ -11,7 +11,7 @@ verified: "no"
 
 # Amerika
 
-> [!noun] 🟫 Third walk · Filipino California
+> [!noun] 🟫 Third and fourth walks · Filipino America
 > Five loci, stations **120–154**, in the order history happened: the first landing (1587), the farm town, the city hotel, the strike, the named neighbourhood. The walk starts from [[Maynila]] by galleon and ends at Rose's door in [[Pasig]].
 
 | Locus | Stations | Theme | Place | History | Story | Practice |
@@ -21,6 +21,15 @@ verified: "no"
 | [[San Francisco]] | 134–140 | Shelter | [[International Hotel]] | [[I-Hotel 1977]] | [[M06 Kapit-bisig]] | [[ex-44 The I-Hotel]] |
 | [[Delano]] | 141–147 | Solidarity | [[Agbayani Village]] | [[Welga ng Delano 1965]] | [[M07 Tubig sa welga]] | [[ex-45 Welga]] |
 | [[Los Angeles]] | 148–154 | Remembering | [[Historic Filipinotown]] | — | [[M08 Ang larawan sa pader]] | [[ex-46 Golden heritage]] |
+
+## Fourth walk · the Gulf and the islands (stations 155–168)
+
+| Locus | Stations | Theme | Place | History | Story | Practice |
+|---|---|---|---|---|---|---|
+| [[Saint Malo]] | 155–161 | Haven | [[Lake Borgne]] | [[Saint Malo 1915]] | [[M09 Ang nayon sa latian]] | [[ex-47 The marsh village]] |
+| [[Hawaii]] | 162–168 | Labour | [[Hanapepe]] | [[Unang sakada 1906]] | [[M10 Ang sulat ng sakada]] | [[ex-48 Sakada]] |
+
+Chains: [[Morro Bay to Saint Malo]] · [[Hawaii to Pasig]]. New words: [[latian]] · [[hipon]] · [[alat]] · [[sakada]] · [[pangarap]] · [[padala]] · [[diwang]].
 
 ## The thread in one breath
 
@@ -38,9 +47,9 @@ Sailors from Luzon landed at [[Morro Bay]] in 1587. Three centuries later young 
 
 [[Two Coasts]]: [[Ontario]] and [[Rancho Cucamonga]], your own second home ground, are an hour east of [[Los Angeles]].
 
-## Next on this walk
+## Next
 
-Saint Malo in Louisiana (the oldest Filipino settlement in the United States) and the *sakadas* of Hawaii (1906).
+Planned loci: capitals and former capitals of both countries, and Indigenous places where they meet (Baguio and the Cariño case, St. Louis 1904, Juneau).
 
 ## Peace word
 

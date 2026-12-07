@@ -4,7 +4,7 @@
 
 **Diwa ng Tahanan** is a Tagalog learning system built around peace. It has two halves:
 
-- **TAHANAN Vault** is an Obsidian Zettelkasten (a second brain). It holds grammar, words, phrases, sentences, exercises, stories, culture, diplomacy and a 154-station memory palace (three walks: the Philippines twice, then Filipino California). Everything is cross-linked, and every note leads back to **Rose**.
+- **TAHANAN Vault** is an Obsidian Zettelkasten (a second brain). It holds grammar, words, phrases, sentences, exercises, stories, culture, diplomacy and a 168-station memory palace (four walks: the Philippines twice, Filipino California, then Saint Malo and Hawaii). Everything is cross-linked, and every note leads back to **Rose**.
 - **app/** reads the vault and turns it into practice: a browser app with sixteen rooms, the six classic modules, and a private Streamlit version. All of it runs offline.
 
 Diplomacy makes the most connections, but Rose binds everything.
@@ -37,13 +37,13 @@ Diplomacy makes the most connections, but Rose binds everything.
 
 | | |
 |---|---|
-| Notes in the vault | **1,659** Markdown notes, about **23,200** links between them |
-| Memory palace | **22** loci × **7** stairs = **154** stations, all filled (first walk 1–91, second walk 92–119, third walk *Amerika* 120–154) |
+| Notes in the vault | **1,692** Markdown notes, about **23,500** links between them |
+| Memory palace | **24** loci × **7** stairs = **168** stations, all filled (first walk 1–91, second walk 92–119, third walk 120–154, fourth walk 155–168) |
 | Grammar | **92** grammar notes, each with a colour, examples and a sentence bank |
-| Words | **548** word notes, plus **140** regional words (Kapampangan, Bisaya) in the Rehiyon wing |
-| Sentences | **301** colour-coded sentence notes and **9,030** tagged Tatoeba sentences in **87** banks |
-| Practice | **47** exercises with folded answer keys, **33** phrase sets, **10** interactive study guides |
-| Reading | **39** story companions (Joi Barrios) + 8 own stories, **17** culture notes, **10** diplomacy notes |
+| Words | **555** word notes, plus **140** regional words (Kapampangan, Bisaya) in the Rehiyon wing |
+| Sentences | **315** colour-coded sentence notes and **9,030** tagged Tatoeba sentences in **87** banks |
+| Practice | **49** exercises with folded answer keys, **33** phrase sets, **10** interactive study guides |
+| Reading | **39** story companions (Joi Barrios) + 10 own stories, **17** culture notes, **10** diplomacy notes |
 | Ties to Rose | every note is at most **3 steps** from Rose; **0** broken links |
 | App | browser app (16 rooms) + six classic modules + private Streamlit app, fully offline |
 
@@ -144,7 +144,7 @@ To move your practice progress, use **export progress** in the browser app. That
 | `sentence-bank/` | 87 | `sentence-bank` | Tatoeba sentences per grammar note (20 shown + cover-and-recall), and a food theme bank |
 | `drills/` | 75 | `drill`, `hub` | One practice drill per grammar note from the sentence bank (fill the gap, build it, say it in Tagalog), made by `tools/make_drills.py` |
 | `phrases/` | 33 | `phrases` | phrase sets by situation (greetings, love language, at the table, at the carinderia, just now and later, words of strength, hugot lines, sweets, love in the Visayas …) |
-| `exercises/` | 47 | `exercise` | ex-01 … ex-46, sections A–F, answers in a folded `[!success]` callout |
+| `exercises/` | 49 | `exercise` | ex-01 … ex-48, sections A–F, answers in a folded `[!success]` callout |
 | `loci/` | 17 | `locus` | the 17 palace places, each with 7 station seals |
 | `pook/` | 35 | `pook` + hub | 34 sub-loci (2 per locus: a real **barangay** or a **nayon**), 3 rooms each, plus the hub `Mga Pook` |
 | `study/` | 11 | `study-guide` | S01–S10 interactive guides + hub; canvas maps in `study/maps/`, a links PDF |
@@ -156,10 +156,10 @@ To move your practice progress, use **export progress** in the browser app. That
 | `connections/` | 17 | `map` | Paggawa at puhunan, Dialectics, Opposites, Root families, Sound twins, Peg words, Cousin words, Landscape words, Peace thread, Diplomacy web, Hapag web, Mix-ups, Loanword roads, Respect ladder, Time river, Feelings compass |
 | `kultura/` | 20 | `culture`, `hub` | kapwa, loob, the pakikipagkapwa ladder, dap-ay, bodong, sandugo, rice, calendars, hudhud, houses, food and care, the Filipino year, *pamahiin* (beliefs elders pass on) |
 | `diplomasya/` | 10 | `diplomacy` | public, people-to-people, economic and defence diplomacy, destination image, Moro diplomacy, envoys, peace with Japan |
-| `kuwento/` | 48 | `story` | companions for 39 Joi Barrios stories (own summaries, words, questions), 8 short stories of my own written mostly from words you already have (M01–M08; M04–M08 walk through California), and the Kuwentuhan hub |
-| `chains/` | 12 | `chain` | links between loci (fixed, reversed or fluid) that feed the Chain module |
+| `kuwento/` | 50 | `story` | companions for 39 Joi Barrios stories (own summaries, words, questions), 8 short stories of my own written mostly from words you already have (M01–M10; M04–M10 walk through Filipino America), and the Kuwentuhan hub |
+| `chains/` | 14 | `chain` | links between loci (fixed, reversed or fluid) that feed the Chain module |
 | `side-wing/` | 9 | `bridge` | war and Chinita bridges, each ending on a peace word |
-| `places/` | 16 | `place` | real places behind the loci (Two Coasts map, Chocolate Hills, San Juanico Bridge, Morro Rock, Little Manila, the International Hotel, Agbayani Village, Historic Filipinotown …) |
+| `places/` | 16 | `place` | real places behind the loci (Two Coasts map, Chocolate Hills, San Juanico Bridge, Morro Rock, Little Manila, the International Hotel, Agbayani Village, Historic Filipinotown, Lake Borgne, Hanapepe …) |
 | `people/` | 8 | `person` | Rose, Belle and codenamed guardians (private) |
 | `rehiyon/` | 139 | `regional-word` | Kapampangan wing: 59 words, the Limbúlan seasons, *Rice in 12 languages* (private); **Bisaya wing**: 81 Cebuano words with Tagalog cousins and the `Bisaya` hub |
 | `baybayin/`, `pegs/` | 3 | `script`, `peg-system` | Baybayin chart and practice; the Tagalog and English Major System |
@@ -237,10 +237,12 @@ Seventeen loci are walked in palace order, in two walks. Each locus has seven st
 | 134–140 | San Francisco | Shelter: Manilatown and the International Hotel (1977) |
 | 141–147 | Delano | Solidarity: the 1965 grape strike and Agbayani Village |
 | 148–154 | Los Angeles | Remembering: Historic Filipinotown; 154 comes home to Pasig |
+| 155–161 | Saint Malo, Louisiana | Haven: the Manilamen's stilt village on Lake Borgne (Hearn 1883; lost 1915) |
+| 162–168 | Hawaii | Labour: the sakadas, 1906–1946; Hanapēpē 1924; 168 comes home to Pasig |
 
 **The second walk** follows the water: lake → river mouth → the cousin language → across the sea → home to Rose in Pasig. From station 100 the peg pictures are the first walk's pegs **wearing a crown** (*korona* = one hundred): 104 is the sun of station 4, crowned. See `pegs/Major System.md`.
 
-**The third walk, *Amerika*** (hub `loci/Amerika.md`) crosses the Pacific on the galleon road (chain *Maynila → Morro Bay*) and follows Filipino California in the order it happened: the first landing (1587) → the farm town → the city hotel → the strike → the named neighbourhood → home to Rose. Each locus has a place note, a short own story (M04–M08), an exercise (ex-42 to ex-46) and, where there is one, a history note (*Paglapag 1587*, *Welga ng Delano 1965*, *I-Hotel 1977*). Every fact is from at least two sources, named in the locus note; where sources disagree (how many police at the I-Hotel, "largest in the US" or "largest outside the Philippines"), both figures are given. The US loci have no pook, since those come from Philippine PSGC data. Saint Malo (Louisiana) and the Hawaii *sakadas* come next.
+**The third walk, *Amerika*** (hub `loci/Amerika.md`) crosses the Pacific on the galleon road (chain *Maynila → Morro Bay*) and follows Filipino California in the order it happened: the first landing (1587) → the farm town → the city hotel → the strike → the named neighbourhood → home to Rose. Each locus has a place note, a short own story (M04–M08), an exercise (ex-42 to ex-46) and, where there is one, a history note (*Paglapag 1587*, *Welga ng Delano 1965*, *I-Hotel 1977*). Every fact is from at least two sources, named in the locus note; where sources disagree (how many police at the I-Hotel, "largest in the US" or "largest outside the Philippines"), both figures are given. The US loci have no pook, since those come from Philippine PSGC data. **The fourth walk** (same hub) goes to the Gulf and the islands: Saint Malo, the Manilamen's marsh village (history *Saint Malo 1915*, place Lake Borgne, M09, ex-47), and Hawaii, the sakadas (history *Unang sakada 1906*, place Hanapepe, M10, ex-48). The founding date of Saint Malo (1763, 1765 or the 1800s) and the sakada totals (about 120,000 to 1934, or 125,917 to 1946) are disputed, so both are given. Next: *planned loci* for capitals and Indigenous places (see the brainstorm doc).
 
 Each station is a `### I · To Be` heading with `item::`, `meaning::`, `sounds::`, `imago::` and `reviewed::` lines. Each one also carries a **seal**:
 
@@ -275,7 +277,7 @@ The **Major System** (`pegs/Major System.md`) maps sounds to digits in both Taga
 | **Sentence bank** | `sentence-bank/`, `Sentence Bank` | 86 grammar banks + 1 food theme bank from Tatoeba, auto-tagged and marked ⚠️ where they may be near misses. |
 | **Drills** | `drills/`, `Drills` | 74 drills, ~1,400 items. `py tools\make_drills.py` rewrites them (`--seed N` for a fresh set); `py tools\make_drills.py --quiz ang` runs a quick quiz in the terminal. |
 | **Phrase sets** | `phrases/`, `Phrase Bank` | Casual vs polite (*po*) pairs in 16 situations, plus 32 sets with *Say it in beats*. The December photo batch added **Just now and later** (*kakauwi ko lang*, *kanina pa ako rito*, *sa susunod na lang*), **Words of strength** (*Huwag kang mag-alala. Kasama mo ako.*), **Hugot lines** (nine lines pulled from the heart, each a grammar lesson), **Sweets and kilig lines** (halo-halo, taho, leche flan, ube halaya, bibingka and four food puns) and **Love in the Visayas** (Cebuano and Hiligaynon next to Tagalog). Practice: `ex-41`. |
-| **Exercises** | `exercises/`, `Exercise Map` | 47 exercises, each tied to a locus and a list of rules. |
+| **Exercises** | `exercises/`, `Exercise Map` | 49 exercises, each tied to a locus and a list of rules. |
 | **Study guides** | `study/` | S01–S10 (S10 *Praxis*: reflect, act, reflect again): goals, minutes, tick-off tasks, *Check yourself* fold-outs, beats and an Obsidian canvas map. |
 | **Culture** | `kultura/` | Kapwa and loob, peace pacts, rice, calendars, houses, *Kain tayo* (food and care), province life, the market and sari-sari store, courtship and feasts, and *Mga pamahiin* (tikbalang weddings, no whistling at night, salt and itchy palms: inside view first, two sources each). Vlog references are listed by title in `Vlog sources`. |
 | **Diplomacy** | `diplomasya/`, `connections/Diplomacy web` | Every locus has a diplomacy thread, from war to treaty. |
@@ -327,7 +329,7 @@ Everything is described in detail in **[`app/README.md`](app/README.md)**. In sh
 
 | Room | What it does |
 |---|---|
-| **Tahanan** | Rose at the centre with the 22 loci. Each station shows its number, and a station that holds a pook shows a ⌂ button; under the stations, **Mga pook** opens each barangay or nayon with its three rooms. Walk any locus's seven stations, see each seal, or auto-walk the whole palace. Each locus shows its **salawikain** (proverb seal). The counters show sentences, exercises, stations filled and **lanterns lit**: a station's lantern lights once you have practised its seal sentence, and it never goes out. |
+| **Tahanan** | Rose at the centre with the 24 loci. Each station shows its number, and a station that holds a pook shows a ⌂ button; under the stations, **Mga pook** opens each barangay or nayon with its three rooms. Walk any locus's seven stations, see each seal, or auto-walk the whole palace. Each locus shows its **salawikain** (proverb seal). The counters show sentences, exercises, stations filled and **lanterns lit**: a station's lantern lights once you have practised its seal sentence, and it never goes out. |
 | **Pagsasanay** | Sentence drill with five Leitner boxes. Three modes: Tagalog → English, English → Tagalog, and build the sentence. Filter by rule, locus, Rose or peace. **Weak links first** puts the cards whose notes sit furthest from Rose at the front. |
 | **Hurno** | Verb forge: every root as a focus × aspect grid with Baybayin; *Quiz me* hides forms. |
 | **Tinig** | Listen and speak: a recorded neural voice or the browser voice, microphone scoring, shadowing and syllable-by-syllable playback. |
@@ -335,7 +337,7 @@ Everything is described in detail in **[`app/README.md`](app/README.md)**. In sh
 | **Parirala** | Every phrase set with audio, beats and an English-first quiz. |
 | **Exercises** | Write your answers (saved), open the answer key, tick *done*. |
 | **Pugad** | From the wide world to the hearth: places nested inside places, down to the loci and their pook. |
-| **Mapa** | Interactive offline map of the Philippines (plus Florida and California), with **Fly to** buttons (one, **Fly to California**, fits the whole third walk in view) and an optional Esri satellite, terrain or grey background. Small gold dots are the 34 **pook**; click one to open its rooms (or link straight to one with `#/map?pook=Kapitolyo`). Zoom in past level 11 and the **real barangay outlines** of every locus town appear (1,382 barangays in 20 towns): hover one for its name, click it to open its locus, and the pook glow gold on their own barangay, joined by PSGC code. Below it, a **history timeline**: slide through the years and click an event to fly to its locus. |
+| **Mapa** | Interactive offline map of the Philippines (plus Florida, California, Louisiana and Hawaii), with **Fly to** buttons (one, **Fly to California**, fits the whole third walk in view) and an optional Esri satellite, terrain or grey background. Small gold dots are the 34 **pook**; click one to open its rooms (or link straight to one with `#/map?pook=Kapitolyo`). Zoom in past level 11 and the **real barangay outlines** of every locus town appear (1,382 barangays in 20 towns): hover one for its name, click it to open its locus, and the pook glow gold on their own barangay, joined by PSGC code. Below it, a **history timeline**: slide through the years and click an event to fly to its locus. |
 | **Balagtasan** | The debates side by side, *Panig 1* and *Panig 2*, with audio. Write your synthesis, then open the lakandiwa's and note what each of you kept. Saved in your progress. |
 | **Mga Peg** | Major System encoder, Tagalog and English side by side. |
 | **Baybayin** | Live transliteration + a reading quiz from your own words. |
@@ -352,7 +354,7 @@ Everything is described in detail in **[`app/README.md`](app/README.md)**. In sh
 | **Genii Loci** | Codenamed guardians, each with a Filipino virtue and saying, rings of closeness (*kaibigan … kapwa*) with a phrase for each ring, and a panel of values (*bayanihan, pakikisama, paggalang …*). |
 | **Contraction Walk** | Seven reflective steps, *To Be … To Intend*, each with its Tagalog name, a Tagalog sentence starter and an *At the table* prompt, ending at a mirror. |
 | **Chain** | Links between loci from the vault's `chains/` notes (every locus is linked), plus a Tagalog grammar mode and the English agreement mode. |
-| **Palace Builder** | All 22 loci; each station starts from the vault's seal (item, meaning, image, statue, action, peg, sentence) and can be made your own. |
+| **Palace Builder** | All 24 loci; each station starts from the vault's seal (item, meaning, image, statue, action, peg, sentence) and can be made your own. |
 | **Wheels** | Spin verb × focus × aspect × pronoun into sentences, including food verbs (*tikim, ihaw, prito, hain …*) and province verbs (*sakay, tanim, ani, tinda, igib …*). |
 | **Grammar Pegs** | Two decks: 24 Tagalog rules on the palace's Tagalog peg words (*tuwa, ina, ama …*), and 30 English agreement rules (Tie, Noah, Ham …). |
 
@@ -399,7 +401,7 @@ A web of threads between your places and between grammar rules. Each thread is a
 
 #### Palace Builder
 
-All 22 loci and 154 stations, already filled with the seals from your vault. Make each station your own.
+All 24 loci and 168 stations, already filled with the seals from your vault. Make each station your own.
 
 1. Choose a locus, then open a station. The seal (statue, action, peg, sentence) is shown under it.
 2. Picture the statue doing the action at that spot. Say the station sentence aloud twice.
@@ -583,7 +585,7 @@ node app/tests/fit.js                         # every room fits 320–768 px scr
 | Optional map backgrounds | Esri World Imagery, World Topo, Light Gray | Esri terms of use; online only, off by default |
 | Script fonts (`_fonts/`) | Google Noto Sans Tagalog, Hanunoo, Buhid, Tagbanwa | SIL Open Font License |
 | Audio (`_audio/`, made locally) | Microsoft Edge neural voices via `edge-tts` | personal study use |
-| California history (`loci/` third walk, `kasaysayan/`, `places/`) | Wikipedia, National Park Service, KQED, San Francisco Chronicle, FoundSF, HMdB, Duke *Migration Memorials*, PBS SoCal, Welga Digital Archive (UC Davis), littlemanila.org | facts in our own words; each note names its sources |
+| California history (`loci/` third walk, `kasaysayan/`, `places/`) | Wikipedia, National Park Service, KQED, San Francisco Chronicle, FoundSF, HMdB, Duke *Migration Memorials*, PBS SoCal, Welga Digital Archive (UC Davis), littlemanila.org, History.com, Inquirer, ILWU Local 142, Hawaii DAGS | facts in our own words; each note names its sources |
 | Grammar books, anthropology papers, Joi Barrios stories | uploaded by the owner | summarised in our own words only |
 | Phrase screenshots (@tagalogtayoph, @vocalecta, kapampangan.words, @ronssszs, @ling_app) | social posts | paraphrased; credited in each note; the images themselves are not in the repo |
 
