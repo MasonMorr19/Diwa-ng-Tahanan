@@ -24,9 +24,9 @@ ocm: "190 Language, 200 Communication, 870 Education"
 
 ### 18.1 Paaralan · School
 
-17 of 20 words · full · 133 Tatoeba sentences touch it
+18 of 20 words · full · 133 Tatoeba sentences touch it
 
-- dahon:: [[guro]], [[aral]], [[turo]], [[paaralan]], [[eskuwela]], [[klase]], [[pagsusulit]], [[takdang-aralin]], [[lapis]], [[papel]], [[silid-aralan]], [[unibersidad]], [[diksiyonaryo]], [[tanong]], [[sagot]], [[aklat]], [[marka]]
+- dahon:: [[guro]], [[aral]], [[turo]], [[bilang]], [[paaralan]], [[eskuwela]], [[klase]], [[pagsusulit]], [[takdang-aralin]], [[lapis]], [[papel]], [[silid-aralan]], [[unibersidad]], [[diksiyonaryo]], [[tanong]], [[sagot]], [[aklat]], [[marka]]
 - bunga:: [[nagsusunog ng kilay]]
 
 ### 18.2 Wika at salita · Language and words
@@ -37,16 +37,20 @@ ocm: "190 Language, 200 Communication, 870 Education"
 
 ### 18.3 Pagbasa at pagsulat · Reading and writing
 
-5 of 15 words · thin · 190 Tatoeba sentences touch it
+6 of 15 words · thin · 190 Tatoeba sentences touch it
 
-- dahon:: [[basa]], [[sulat]], [[libro]], [[liham]], [[panulat]]
+- dahon:: [[basa]], [[sulat]], [[libro]], [[liham]], [[panulat]], [[guhit]]
 
 ## Tulay · bridge leaves
 
 These words also hang on another branch. Each one is a path across the tree.
 
+- [[aral]] → [[Sanga 27 - Isip at pananalita]]
 - [[guro]] → [[Sanga 15 - Trabaho at hanapbuhay]]
+- [[sagot]] → [[Sanga 27 - Isip at pananalita]]
+- [[salita]] → [[Sanga 27 - Isip at pananalita]]
 - [[sulat]] → [[Sanga 27 - Isip at pananalita]]
+- [[tanong]] → [[Sanga 27 - Isip at pananalita]]
 
 ## Bunga · fruit
 

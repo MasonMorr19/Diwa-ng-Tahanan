@@ -21,10 +21,20 @@ made-by: "tree"
 
 syllables:: ta·nong
 
+## Forms
+
+| Focus | Completed | Incompleted | Contemplated |
+|---|---|---|---|
+| actor | **nagtanong** | **nagtatanong** | **magtatanong** |
+
+Forms in **bold** appear in Tatoeba; the others are built by the rule in the pattern note. Object-focus forms are left for you to add: their endings change from root to root.
+
+As a verb (class **mag**): ask.
+
 ## Sentence
 
 - *Ito ang tanong ko.* · This is my question. (Tatoeba #2304589)
-- *Ano ang tanong mo?* · What's your question? (Tatoeba #4230851)
+- *Walang nagtanong.* · Nobody asked. (Tatoeba #8635308)
 
 ## Sources
 
@@ -34,6 +44,7 @@ syllables:: ta·nong
 ## Relations
 
 - sanga:: [[Sanga 18 - Pag-aaral at wika]]
+- sanga:: [[Sanga 27 - Isip at pananalita]]
 - person:: [[Rose]]
 
 ## My palace

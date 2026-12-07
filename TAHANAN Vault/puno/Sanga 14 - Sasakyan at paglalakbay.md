@@ -30,9 +30,9 @@ ocm: "480 Travel and transportation, 490 Land transport, 500 Water and air trans
 
 ### 14.2 Pagbiyahe · Travelling
 
-8 of 20 words · thin · 72 Tatoeba sentences touch it
+10 of 20 words · growing · 72 Tatoeba sentences touch it
 
-- dahon:: [[biyahe]], [[sakay]], [[balikbayan]], [[pag-uwi]], [[uwi]], [[alis]], [[dating]], [[punta]]
+- dahon:: [[biyahe]], [[sakay]], [[balikbayan]], [[pag-uwi]], [[uwi]], [[alis]], [[dating]], [[punta]], [[lakbay]], [[maneho]]
 - bunga:: [[makati ang paa]]
 
 ### 14.3 Daan at tulay · Roads and routes

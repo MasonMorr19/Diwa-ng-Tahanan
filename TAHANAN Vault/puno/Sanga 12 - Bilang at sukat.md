@@ -40,6 +40,7 @@ These words also hang on another branch. Each one is a path across the tree.
 
 - [[halaga]] → [[Sanga 16 - Pera at kalakalan]]
 - [[ilan]] → [[Sanga 29 - Mga salitang pandugtong]]
+- [[laki]] → [[Sanga 21 - Siklo ng buhay]]
 - [[maliit]] → [[Sanga 28 - Katangian]]
 
 ## Bunga · fruit

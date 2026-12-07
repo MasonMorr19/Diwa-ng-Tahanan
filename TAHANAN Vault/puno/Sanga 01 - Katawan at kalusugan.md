@@ -44,9 +44,9 @@ ocm: "140 Human biology, 750 Sickness"
 
 ### 01.4 Linis at ayos · Hygiene and grooming
 
-9 of 15 words · growing · 52 Tatoeba sentences touch it
+10 of 15 words · growing · 52 Tatoeba sentences touch it
 
-- dahon:: [[ligo]], [[hugas]], [[linis]], [[sabon]], [[tuwalya]], [[banyo]], [[palikuran]], [[salamin]], [[gupit]]
+- dahon:: [[ligo]], [[hugas]], [[linis]], [[sabon]], [[tuwalya]], [[sipilyo]], [[banyo]], [[palikuran]], [[salamin]], [[gupit]]
 
 ## Tulay · bridge leaves
 
@@ -59,6 +59,7 @@ These words also hang on another branch. Each one is a path across the tree.
 - [[linis]] → [[Sanga 06 - Bahay at gamit]]
 - [[ospital]] → [[Sanga 13 - Lugar at direksyon]]
 - [[pagod]] → [[Sanga 31 - Araw-araw]]
+- [[sipilyo]] → [[Sanga 31 - Araw-araw]]
 
 ## Bunga · fruit
 

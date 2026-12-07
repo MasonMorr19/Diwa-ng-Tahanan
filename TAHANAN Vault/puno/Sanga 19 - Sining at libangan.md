@@ -24,9 +24,9 @@ ocm: "520 Recreation, 530 Arts, 540 Entertainment"
 
 ### 19.1 Musika at sayaw · Music and dance
 
-6 of 15 words · thin · 64 Tatoeba sentences touch it
+7 of 15 words · thin · 64 Tatoeba sentences touch it
 
-- dahon:: [[awit]], [[kanta]], [[sayaw]], [[tambol]], [[sipol]], [[harana]]
+- dahon:: [[awit]], [[kanta]], [[sayaw]], [[tambol]], [[sipol]], [[harana]], [[tugtog]]
 
 ### 19.2 Laro at palakasan · Games and sport
 
@@ -42,9 +42,9 @@ ocm: "520 Recreation, 530 Arts, 540 Entertainment"
 
 ### 19.4 Kuwento at sining · Stories, film and art
 
-5 of 15 words · thin · 61 Tatoeba sentences touch it
+6 of 15 words · thin · 61 Tatoeba sentences touch it
 
-- dahon:: [[kwento]], [[kuwentuhan]], [[larawan]], [[balatkayo]], [[alamat]]
+- dahon:: [[kwento]], [[kuwentuhan]], [[larawan]], [[balatkayo]], [[alamat]], [[pinta]]
 
 ## Tulay · bridge leaves
 

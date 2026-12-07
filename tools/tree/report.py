@@ -19,6 +19,7 @@ from leaves import LEAVES
 from anthro_data import WORDS as ANTHRO
 from idioms_data import IDIOMS, EXPRESSIONS
 from nouns_data import NOUNS
+from verbs_data import VERBS
 
 VAULT = HERE.parent.parent / "TAHANAN Vault"
 MULTI = ["leche flan", "madaling araw", "balang araw", "panginoong maylupa"]
@@ -31,6 +32,10 @@ def leaves_of(code):
             out.append(m); s = s.replace(m, "")
     out += [w.replace("_", " ") for w in s.split()]
     out += [w[0] for w in ANTHRO if w[3] == code and w[0] not in out]
+    for tl in [v[0] for v in VERBS if v[4] == code]:
+        p = VAULT / "words" / f"{tl}.md"
+        if tl not in out and p.exists():
+            out.append(tl)
     for tl, en, rx in NOUNS.get(code, []):
         p = VAULT / "words" / f"{tl}.md"
         if tl not in out and p.exists():

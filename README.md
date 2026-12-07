@@ -339,11 +339,14 @@ Rose is the roots (each branch opens with a Rose sentence), grammar is the trunk
 
 New nouns come from `tools/tree/nouns_data.py` (candidates per twig). `make_leaves.py` makes a word note only when a sentence pair in the vault's Tatoeba bank uses the word with that meaning, and quotes up to two short pairs as examples. Pairs on heavy topics are skipped, because the app is gentle and often shared. Candidates without that evidence wait in `puno/Naghihintay.md`.
 
+Verbs come from `tools/tree/verbs_data.py` (root, actor class *um*, *mag* or *ma*, twig). `make_verbs.py` builds the three actor-focus forms by rule (*umupo, umuupo, uupo*; *nagtanong, nagtatanong, magtatanong*) and keeps a verb only if at least one built form appears in a Tatoeba pair with the right meaning. Forms seen in Tatoeba are shown in bold. Object-focus forms are left out on purpose, because their endings (*-in* or *-hin*, dropped vowels) can't be built safely by rule. A root that is both a noun and a verb (*sagot*, *tanong*) gets one note with both.
+
 Idioms, culture-bound expressions and anthropology words live as data in `tools/tree/idioms_data.py` and `tools/tree/anthro_data.py` (every entry lists its sources). `make_fruit.py` writes them into `sawikain/`, `pahayag/` and `words/`; it only overwrites notes it made itself (`made-by: tree`) and stops on a name clash.
 
 ```
 python3 tools/tree/make_fruit.py    # write idioms, expressions and anthropology words
 python3 tools/tree/make_leaves.py   # write nouns that have Tatoeba evidence
+python3 tools/tree/make_verbs.py    # write verbs whose built forms appear in Tatoeba
 python3 tools/tree/grow.py          # rewrite puno/ and the sanga:: lines on word notes
 python3 tools/tree/grow.py --check  # exit 1 if the vault is out of date
 python3 tools/tree/report.py        # print the gap table

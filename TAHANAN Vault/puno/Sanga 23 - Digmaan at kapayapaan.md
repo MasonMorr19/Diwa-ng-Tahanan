@@ -24,15 +24,15 @@ ocm: "700 Armed forces, 720 War, 660 Political behaviour"
 
 ### 23.1 Digmaan · War and conflict
 
-7 of 15 words · thin · 27 Tatoeba sentences touch it
+9 of 15 words · growing · 27 Tatoeba sentences touch it
 
-- dahon:: [[digmaan]], [[laban]], [[sandata]], [[pana]], [[tunggalian]], [[taliba]], [[beterano]]
+- dahon:: [[digmaan]], [[laban]], [[sandata]], [[pana]], [[tunggalian]], [[taliba]], [[beterano]], [[away]], [[suko]]
 
 ### 23.2 Kapayapaan at pagkakasundo · Peace and reconciliation
 
-8 of 15 words · growing · 19 Tatoeba sentences touch it
+9 of 15 words · growing · 19 Tatoeba sentences touch it
 
-- dahon:: [[kapayapaan]], [[payapa]], [[patawad]], [[kasunduan]], [[pagkakaisa]], [[sugo]], [[hinahon]], [[kanlungan]]
+- dahon:: [[kapayapaan]], [[payapa]], [[patawad]], [[kasunduan]], [[pagkakaisa]], [[sugo]], [[hinahon]], [[kanlungan]], [[kasundo]]
 - bunga:: [[isulat sa tubig]]
 
 ## Tulay · bridge leaves
