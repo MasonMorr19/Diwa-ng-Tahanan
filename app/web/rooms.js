@@ -291,9 +291,9 @@ R.nest = {
       svg += '</svg>';
     }
     view.innerHTML = `<p class="eyebrow">Pugad · the nested hearth</p><h1>From the wide world to the hearth</h1>
-    <p class="sub">Places sit inside places, like nesting bowls: the world holds the islands, the islands hold the provinces, the provinces hold your loci. Click a circle to go in. ${home ? `Rose’s home, ${esc(home.name)}, sits in ${esc(home.geo.region)}, ${esc(home.geo.island)}.` : ''}</p>
+    <p class="sub">Places sit inside places, like nesting bowls: the world holds the islands, the islands hold the provinces, the provinces hold your loci, and each locus holds its <i>pook</i>: real barangays and villages, each with three rooms. Click a circle to go in. ${home ? `Rose’s home, ${esc(home.name)}, sits in ${esc(home.geo.region)}, ${esc(home.geo.island)}.` : ''}</p>
     <div class="row" style="margin-bottom:12px">${crumbs.map(([n, p], k) => `<a class="btn ${k === crumbs.length - 1 ? 'primary' : ''}" href="#/nest${p ? '?p=' + encodeURIComponent(p) : ''}">${esc(n)}</a>`).join('<span class="muted">›</span>')}</div>
-    ${groups ? `<div class="panel">${svg}</div>` : `<div class="grid g2"><div class="panel"><div class="list">${items.map((l) => `<button data-l="${esc(l.name)}">${esc(l.name)}<small>${esc(l.theme || 'theme open')} · ${l.stations.length} stairs</small></button>`).join('')}</div></div><div class="panel locus-panel" id="lp">${ctx.locusPanel(items[0] && items[0].name)}</div></div>`}`;
+    ${groups ? `<div class="panel">${svg}</div>` : `<div class="grid g2"><div class="panel"><div class="list">${items.map((l) => `<button data-l="${esc(l.name)}">${esc(l.name)}<small>${esc(l.theme || 'theme open')} · ${l.stations.length} stairs${(D.pook || []).some((p) => p.locus === l.name) ? ' · ' + (D.pook || []).filter((p) => p.locus === l.name).length + ' pook' : ''}</small></button>`).join('')}</div></div><div class="panel locus-panel" id="lp">${ctx.locusPanel(items[0] && items[0].name)}</div></div>`}`;
     view.querySelectorAll('[data-p]').forEach((g) => { g.onclick = () => { location.hash = '#/nest?p=' + encodeURIComponent(g.dataset.p); }; });
     view.querySelectorAll('[data-l]').forEach((b) => { b.onclick = () => { document.getElementById('lp').innerHTML = ctx.locusPanel(b.dataset.l); }; });
   },
@@ -324,7 +324,7 @@ function inFeature(pt, f) {
 function timelineEvents(D) {
   const out = [];
   Object.entries(D.collections || {}).forEach(([g, list]) => list.forEach((n) => {
-    const y = /(\d{4})/.exec(String((n.meta || {}).year || ''));
+    const y = /(\d{3,4})/.exec(String((n.meta || {}).year || ''));
     if (y) out.push({ year: +y[1], label: String(n.meta.year), name: n.name, title: n.meta.title_tl || n.name, locus: n.meta.locus || '', group: g, summary: n.summary || '' });
   }));
   return out.sort((a, b) => a.year - b.year || a.name.localeCompare(b.name));
@@ -356,8 +356,10 @@ function bindTimeline(ctx, ev, go) {
 }
 R.map = {
   label: 'Mapa', tl: 'map',
-  render(ctx) {
+  render(ctx, arg, q) {
     const { D, esc, view } = ctx;
+    const pooks = (D.pook || []).filter((p) => p.geo && p.geo.lat != null);
+    const wantPook = q && q.get ? q.get('pook') : '';
     const pts = D.loci.filter((l) => l.geo && l.geo.lat != null);
     const ph = pts.filter((l) => l.geo.country !== 'USA');
     const away = pts.filter((l) => l.geo.country === 'USA');
@@ -372,14 +374,17 @@ R.map = {
     if (!BASES[baseKey]) baseKey = 'none';
     const base = BASES[baseKey], online = baseKey !== 'none';
     view.innerHTML = `<p class="eyebrow">Mapa · the palace on the map</p><h1>Where each locus really is</h1>
-    <p class="sub">The islands are drawn from a map that lives inside the app, so this works with no internet and behind any VPN. Drag to move, scroll or pinch to zoom, hover a province for its name, click a place to open it. Gold lines run home to Pasig.</p>
+    <p class="sub">The islands are drawn from a map that lives inside the app, so this works with no internet and behind any VPN. Drag to move, scroll or pinch to zoom, hover a province for its name, click a place to open it. Gold lines run home to Pasig. Small gold dots are the <i>pook</i>: barangays and villages inside each locus (zoom in).</p>
     <div class="panel" style="margin-bottom:12px"><div class="row">
       ${away.map((l) => `<button class="btn" data-fly="${esc(l.name)}">Fly to ${esc(l.name)}</button>`).join('')}<button class="btn" data-fly="">Back to the islands</button>
       <label class="chk">Background <select id="mBase">${Object.entries(BASES).map(([k, b]) => `<option value="${k}" ${k === baseKey ? 'selected' : ''}>${esc(b.label)}</option>`).join('')}</select></label></div></div>
     <div class="grid g2"><div class="panel" id="mapBox" style="min-height:640px;padding:0;overflow:hidden;background:#0b1424"></div><div class="panel locus-panel" id="lp">${ctx.locusPanel(D.rose.home)}</div></div>
     ${timelineHTML(ctx, events)}`;
     const box = document.getElementById('mapBox');
-    const showLocus = (n) => { document.getElementById('lp').innerHTML = ctx.locusPanel(n); };
+    const showLocus = (n, pk) => {
+      document.getElementById('lp').innerHTML = ctx.locusPanel(n);
+      if (pk) { const d = document.getElementById('pook-' + pk.replace(/[^A-Za-z0-9]/g, '-')); if (d) { d.open = true; d.scrollIntoView({ block: 'nearest' }); } }
+    };
     let mapRef = null;
     bindTimeline(ctx, events, (ev) => {
       const l = pts.find((x) => x.name === ev.locus);
@@ -429,6 +434,16 @@ R.map = {
         m.on('mouseout', () => { m.getTooltip().setContent(`<b>${esc(l.name)}</b>${l.baybayin ? ` <span class="bay">${esc(l.baybayin)}</span>` : ''}`); });
         m.on('click', () => { showLocus(l.name); map.flyTo([l.geo.lat, l.geo.lon], Math.max(map.getZoom(), 9), { duration: 0.8 }); });
       });
+      // Pook: barangay and nayon inside each locus, as small gold diamonds
+      pooks.forEach((p) => {
+        const m = L.circleMarker([p.geo.lat, p.geo.lon], { radius: 4, color: '#0b1424', weight: 1.5, fillColor: '#e6c374', fillOpacity: 1 }).addTo(map);
+        m.bindTooltip(`<b>${esc(p.name)}</b> · ${esc(p.kind)} · ${esc(p.locus)}`, { direction: 'top', offset: [0, -4], className: 'diwa-tip' });
+        m.on('click', () => { showLocus(p.locus, p.name); map.flyTo([p.geo.lat, p.geo.lon], Math.max(map.getZoom(), 12), { duration: 0.8 }); });
+      });
+      if (wantPook) {
+        const p = pooks.find((x) => x.name === wantPook);
+        if (p) { showLocus(p.locus, p.name); map.setView([p.geo.lat, p.geo.lon], 12); }
+      }
       const crowd = () => box.classList.toggle('far', map.getZoom() < 7.5);
       map.on('zoomend', crowd); crowd();
       view.querySelectorAll('[data-fly]').forEach((btn) => { btn.onclick = () => {
