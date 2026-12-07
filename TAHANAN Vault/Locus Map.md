@@ -48,3 +48,7 @@ Thirteen loci, seven stations each. Linked loci share a resonance (see each note
 |---|---|
 | [[Saint Malo]] | Haven (the Manilamen of Louisiana) |
 | [[Hawaii]] | Labour (the sakadas, 1906–1946) |
+
+## Planned loci (pins, stations later)
+
+[[Planned loci]]: capitals, former capitals and Indigenous places where the Philippines and America meet. Capital stars (★) on [[Maynila]], [[Cebu]], [[Baguio]], [[Tacloban]], [[Bulacan]] and [[Pampanga]].
