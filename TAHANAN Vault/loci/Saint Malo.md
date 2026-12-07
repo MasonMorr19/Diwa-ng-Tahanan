@@ -54,6 +54,9 @@ My viewpoint: I'm writing from books and web pages, not from people who lived it
 - grammar:: [[may-wala]], [[mang-verbs]], [[ma-involuntary]], [[ma-pattern]], [[connectors]], [[question-words]], [[contemplated]]
 - practice:: [[ex-47 The marsh village]]
 - story:: [[M09 Ang nayon sa latian]]
+- bank:: [[Bank - Sea and fishing]], [[Bank - Weather and seasons]]
+- map:: [[Pacific crossings]]
+- chain:: [[Saint Malo to Maynila]]
 - person:: [[Rose]]
 
 ## Stations

@@ -53,6 +53,9 @@ My viewpoint: I'm writing from books and web pages, not from people who lived it
 - grammar:: [[exclamations]], [[mang-verbs]], [[mag-pattern]], [[connectors]], [[question-words]], [[contemplated]]
 - practice:: [[ex-45 Welga]]
 - story:: [[M07 Tubig sa welga]]
+- bank:: [[Bank - Work and labour]], [[Bank - Peace and fairness]]
+- map:: [[Pacific crossings]]
+- chain:: [[Delano to Hawaii]]
 - person:: [[Rose]]
 
 ## Stations
