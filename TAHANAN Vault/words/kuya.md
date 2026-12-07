@@ -27,6 +27,8 @@ syllables:: ku·ya
 
 ## Relations
 
+- respect:: [[Respect ladder]]
+- loan-road:: [[Loanword roads]]
 - phrases:: [[Family words]]
 - loanword:: [[Chinese loanwords]]
 - pair:: [[ate]]

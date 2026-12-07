@@ -25,6 +25,7 @@ syllables:: nga·yon
 
 ## Relations
 
+- time-river:: [[Time river]]
 - phrases:: [[Time words]]
 - grammar:: [[aspect]], [[incompleted]]
 - contrasts:: [[kahapon]], [[bukas]]

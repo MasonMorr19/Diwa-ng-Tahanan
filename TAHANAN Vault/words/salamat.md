@@ -27,6 +27,7 @@ syllables:: sa·la·mat
 
 ## Relations
 
+- loan-road:: [[Loanword roads]]
 - phrases:: [[Sorry and thanks]]
 - grammar:: [[po-opo]]
 - regional:: [[salamat (Kap)]]

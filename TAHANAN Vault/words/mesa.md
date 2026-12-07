@@ -21,6 +21,7 @@ verified: "no"
 
 ## Relations
 
+- loan-road:: [[Loanword roads]]
 - see-also:: [[salo-salo]]
 - peg-number:: **30** · map [[Peg words]]
 

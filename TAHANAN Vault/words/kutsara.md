@@ -28,6 +28,7 @@ syllables:: kut·sa·ra
 
 ## Relations
 
+- loan-road:: [[Loanword roads]]
 - table:: [[Hapag web]], [[At the table]]
 - see-also:: [[tinidor]], [[plato]], [[Spanish loanwords]]
 - culture:: [[Kain tayo - food and care]]

@@ -21,6 +21,7 @@ verified: "no"
 
 ## Relations
 
+- feelings:: [[Feelings compass]]
 - see-also:: [[Marilao]], [[Rose]]
 - phrases:: [[Health]], [[Love language]] (*Ingat ka palagi*)
 - root-family:: [[sakit]] · map [[Root families]]

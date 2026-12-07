@@ -21,6 +21,7 @@ verified: "no"
 
 ## Relations
 
+- loan-road:: [[Loanword roads]]
 - see-also:: [[Chinese loanwords]], [[Bulacan]]
 
 ## My palace

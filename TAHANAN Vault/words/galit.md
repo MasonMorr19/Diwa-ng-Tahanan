@@ -27,6 +27,7 @@ syllables:: ga·lit
 
 ## Relations
 
+- feelings:: [[Feelings compass]]
 - phrases:: [[Feelings]]
 - grammar:: [[feeling-words]], [[ma-pattern]]
 - contrasts:: [[tuwa]]

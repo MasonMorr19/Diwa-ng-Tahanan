@@ -27,6 +27,7 @@ syllables:: ka·ha·pon
 
 ## Relations
 
+- time-river:: [[Time river]]
 - phrases:: [[Time words]]
 - grammar:: [[completed]]
 - next:: [[ngayon]]

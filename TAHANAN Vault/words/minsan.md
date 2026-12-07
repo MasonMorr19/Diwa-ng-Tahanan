@@ -27,6 +27,7 @@ syllables:: min·san
 
 ## Relations
 
+- time-river:: [[Time river]]
 - phrases:: [[How often]]
 - prev:: [[madalas]]
 - next:: [[bihira]]

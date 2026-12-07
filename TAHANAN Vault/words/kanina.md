@@ -27,6 +27,7 @@ syllables:: ka·ni·na
 
 ## Relations
 
+- time-river:: [[Time river]]
 - phrases:: [[Time words]]
 - grammar:: [[completed]]
 - contrasts:: [[mamaya]]

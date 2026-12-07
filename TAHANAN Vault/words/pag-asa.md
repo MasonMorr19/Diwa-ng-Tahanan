@@ -17,6 +17,7 @@ verified: "no"
 
 ## Relations
 
+- feelings:: [[Feelings compass]]
 - seed-of:: [[Tacloban]]
 
 ## My palace

@@ -25,6 +25,7 @@ syllables:: da·ti
 
 ## Relations
 
+- time-river:: [[Time river]]
 - phrases:: [[Time words]]
 - grammar:: [[completed]]
 - person:: [[Rose]]

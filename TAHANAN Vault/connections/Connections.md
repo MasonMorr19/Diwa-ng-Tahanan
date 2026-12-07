@@ -24,6 +24,10 @@ verified: "no"
 | [[Landscape words]] | words ↔ palace places | walk a locus as a word list |
 | [[Peace thread]] | conflict word → peace word | end every story on peace |
 | [[Mix-ups]] | where word-for-word fails: open/on, kill/off, one word for he and she, sound signs vs meaning signs | say it literally, then naturally, then why |
+| [[Loanword roads]] | words that travelled in: Sanskrit, Arabic, Hokkien Chinese, Spanish, English | say the road, then the word |
+| [[Respect ladder]] | ka → kuya/ate → po/kayo → mano po | ask one question on every rung |
+| [[Time river]] | kahapon → kanina → ngayon → mamaya → bukas, with verb aspect | tell Rose's day as one river |
+| [[Feelings compass]] | loob feelings: toward others, inside, rising, falling | inside view first, then your own words |
 | [[Two Coasts]] | Pinellas Park ↔ Ontario: Demens, oranges, Jollibee | walk your origin out to the world |
 | [[Hapag web]] | every food word as one table: meals, dishes, pantry, cooking verbs, taste | eat a whole meal in Tagalog |
 | [[Diplomacy web]] | every locus ↔ a diplomacy thread, war → treaty | find the envoy at each locus |

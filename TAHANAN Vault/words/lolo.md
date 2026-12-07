@@ -27,6 +27,7 @@ syllables:: lo·lo
 
 ## Relations
 
+- respect:: [[Respect ladder]]
 - phrases:: [[Family words]]
 - pair:: [[lola]]
 - grammar:: [[po-opo]]
