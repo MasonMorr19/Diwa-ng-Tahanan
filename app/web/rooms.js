@@ -290,8 +290,8 @@ R.nest = {
       });
       svg += '</svg>';
     }
-    view.innerHTML = `<p class="eyebrow">Pugad · the nested hearth</p><h1>Zoom in until you reach her door</h1>
-    <p class="sub">Like Bizhbulyak inside Ufa inside Bashkortostan: the world holds the islands, the islands hold the provinces, the provinces hold your loci. Click a circle to go in. ${home ? `Rose’s home, ${esc(home.name)}, sits in ${esc(home.geo.region)}, ${esc(home.geo.island)}.` : ''}</p>
+    view.innerHTML = `<p class="eyebrow">Pugad · the nested hearth</p><h1>From the wide world to the hearth</h1>
+    <p class="sub">Places sit inside places, like nesting bowls: the world holds the islands, the islands hold the provinces, the provinces hold your loci. Click a circle to go in. ${home ? `Rose’s home, ${esc(home.name)}, sits in ${esc(home.geo.region)}, ${esc(home.geo.island)}.` : ''}</p>
     <div class="row" style="margin-bottom:12px">${crumbs.map(([n, p], k) => `<a class="btn ${k === crumbs.length - 1 ? 'primary' : ''}" href="#/nest${p ? '?p=' + encodeURIComponent(p) : ''}">${esc(n)}</a>`).join('<span class="muted">›</span>')}</div>
     ${groups ? `<div class="panel">${svg}</div>` : `<div class="grid g2"><div class="panel"><div class="list">${items.map((l) => `<button data-l="${esc(l.name)}">${esc(l.name)}<small>${esc(l.theme || 'theme open')} · ${l.stations.length} stairs</small></button>`).join('')}</div></div><div class="panel locus-panel" id="lp">${ctx.locusPanel(items[0] && items[0].name)}</div></div>`}`;
     view.querySelectorAll('[data-p]').forEach((g) => { g.onclick = () => { location.hash = '#/nest?p=' + encodeURIComponent(g.dataset.p); }; });
@@ -326,12 +326,20 @@ R.map = {
     const pts = D.loci.filter((l) => l.geo && l.geo.lat != null);
     const ph = pts.filter((l) => l.geo.country !== 'USA');
     const away = pts.filter((l) => l.geo.country === 'USA');
-    const online = localStorage.getItem('diwa-map-tiles') === '1';
+    const BASES = {
+      none: { label: 'Built-in map only (works offline)' },
+      sat: { label: 'Satellite (Esri)', url: 'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', attr: 'Imagery &copy; Esri, Maxar, Earthstar Geographics', op: 0.85 },
+      topo: { label: 'Terrain (Esri)', url: 'https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}', attr: 'Tiles &copy; Esri', op: 0.6 },
+      gray: { label: 'Quiet grey (Esri)', url: 'https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}', attr: 'Tiles &copy; Esri', op: 0.5 },
+    };
+    let baseKey = localStorage.getItem('diwa-map-base') || 'none';
+    if (!BASES[baseKey]) baseKey = 'none';
+    const base = BASES[baseKey], online = baseKey !== 'none';
     view.innerHTML = `<p class="eyebrow">Mapa · the palace on the map</p><h1>Where each locus really is</h1>
     <p class="sub">The islands are drawn from a map that lives inside the app, so this works with no internet and behind any VPN. Drag to move, scroll or pinch to zoom, hover a province for its name, click a place to open it. Gold lines run home to Pasig.</p>
     <div class="panel" style="margin-bottom:12px"><div class="row">
       ${away.map((l) => `<button class="btn" data-fly="${esc(l.name)}">Fly to ${esc(l.name)}</button>`).join('')}<button class="btn" data-fly="">Back to the islands</button>
-      <label class="chk"><input type="checkbox" id="mTiles" ${online ? 'checked' : ''}> street map from the internet (optional)</label></div></div>
+      <label class="chk">Background <select id="mBase">${Object.entries(BASES).map(([k, b]) => `<option value="${k}" ${k === baseKey ? 'selected' : ''}>${esc(b.label)}</option>`).join('')}</select></label></div></div>
     <div class="grid g2"><div class="panel" id="mapBox" style="min-height:640px;padding:0;overflow:hidden;background:#0b1424"></div><div class="panel locus-panel" id="lp">${ctx.locusPanel(D.rose.home)}</div></div>`;
     const box = document.getElementById('mapBox');
     const showLocus = (n) => { document.getElementById('lp').innerHTML = ctx.locusPanel(n); };
@@ -350,7 +358,7 @@ R.map = {
       map.attributionControl.setPrefix('');
       const islands = L.latLngBounds(ph.map((l) => [l.geo.lat, l.geo.lon])).pad(0.15);
       map.fitBounds(islands);
-      if (online) L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 14, opacity: 0.55, attribution: '&copy; OpenStreetMap' }).addTo(map);
+      if (online) L.tileLayer(base.url, { maxZoom: 14, opacity: base.op, attribution: base.attr }).addTo(map);
       if (GEO) {
         const lit = new Set();
         GEO.features.forEach((f) => { if (pts.some((l) => inFeature([l.geo.lon, l.geo.lat], f))) lit.add(f.properties.name); });
@@ -383,7 +391,7 @@ R.map = {
         if (l) { map.flyTo([l.geo.lat, l.geo.lon], 8, { duration: 1.2 }); showLocus(l.name); } else map.flyToBounds(islands, { duration: 1.2 });
       }; });
     };
-    document.getElementById('mTiles').onchange = (e) => { localStorage.setItem('diwa-map-tiles', e.target.checked ? '1' : '0'); ctx.rerender ? ctx.rerender() : window.dispatchEvent(new HashChangeEvent('hashchange')); };
+    document.getElementById('mBase').onchange = (e) => { localStorage.setItem('diwa-map-base', e.target.value); ctx.rerender ? ctx.rerender() : window.dispatchEvent(new HashChangeEvent('hashchange')); };
     loadOnce('vendor/leaflet/leaflet.css', true)
       .then(() => Promise.all([loadOnce('vendor/leaflet/leaflet.js'), loadOnce('map/ph-map.js').catch(() => null)]))
       .then(draw)
@@ -637,7 +645,7 @@ R.rehiyon = {
       ${w.rose_line && w.rose_line.length ? `<p class="rose-image">${esc(w.rose_line[0])} ${ctx.spk(w.rose_line[0])}<br><span class="small muted">${esc(w.rose_line[1] || '')}</span></p>` : ''}
       ${w.note ? `<p class="small muted">${esc(w.note)}</p>` : ''}
       ${w.image ? `<img src="${esc(w.image)}" alt="${esc(w.word)}" style="max-width:100%;max-height:340px;border-radius:12px;margin-top:10px" onerror="this.remove()">` : ''}
-      <p class="small muted" style="margin-top:10px">${esc(w.source)}${w.shot ? ' · shot ' + esc(w.shot) : ''}${w.verified === 'no' ? ' · not yet verified' : ''}</p>`;
+      <p class="small muted" style="margin-top:10px">${esc(w.source)}${w.verified === 'no' ? ' · not yet verified' : ''}</p>`;
     if (quiz) {
       if (list.length < 2) { view.innerHTML = head + '<div class="panel empty">Need at least two words for a quiz.</div>'; return; }
       const ans = list[Math.floor(Math.random() * list.length)];
