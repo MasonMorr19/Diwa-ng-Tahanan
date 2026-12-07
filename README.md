@@ -1,41 +1,447 @@
-# Diwa ng Tahanan (Mind of the Hearth)
+# Diwa ng Tahanan · Mind of the Hearth
 
-A Tagalog learning system built around peace (*kapayapaan*), with Rose at the centre.
-The Obsidian vault is the mind; the app reads it and turns it into practice.
+> *Kapayapaan* (peace) first. Rose at the centre. One Obsidian vault for the mind, one app for practice.
+
+**Diwa ng Tahanan** is a Tagalog learning system built around peace. It has two halves:
+
+- **TAHANAN Vault** is an Obsidian Zettelkasten (a second brain). It holds grammar, words, phrases, sentences, exercises, stories, culture, diplomacy and a 91-station memory palace. Everything is cross-linked, and every note leads back to **Rose**.
+- **app/** reads the vault and turns it into practice: a browser app with sixteen rooms, the six classic modules, and a private Streamlit version. All of it runs offline.
+
+Diplomacy makes the most connections, but Rose binds everything.
+
+---
+
+## Contents
+
+1. [At a glance](#at-a-glance)
+2. [The idea](#the-idea)
+3. [Repository layout](#repository-layout)
+4. [Quick start](#quick-start)
+5. [The vault](#the-vault)
+6. [The memory palace](#the-memory-palace)
+7. [Learning material](#learning-material)
+8. [Connection maps](#connection-maps)
+9. [The app](#the-app)
+10. [Hermes agent skills](#hermes-agent-skills)
+11. [Health checks, tests and CI](#health-checks-tests-and-ci)
+12. [How changes are made](#how-changes-are-made)
+13. [Conventions for anyone editing](#conventions-for-anyone-editing)
+14. [Privacy, sources and licences](#privacy-sources-and-licences)
+15. [Roadmap](#roadmap)
+16. [Glossary](#glossary)
+
+---
+
+## At a glance
+
+| | |
+|---|---|
+| Notes in the vault | **1,080** Markdown notes, about **15,700** links between them |
+| Memory palace | **13** loci × **7** stairs = **91** stations, all filled |
+| Grammar | **92** grammar notes, each with a colour, examples and a sentence bank |
+| Words | **392** word notes, plus **59** Kapampangan words in the Rehiyon wing |
+| Sentences | **228** colour-coded sentence notes and **9,030** tagged Tatoeba sentences in **87** banks |
+| Practice | **34** exercises with folded answer keys, **27** phrase sets, **9** interactive study guides |
+| Reading | **39** story companions (Joi Barrios), **12** culture notes, **10** diplomacy notes |
+| Ties to Rose | every note is at most **3 steps** from Rose; **0** broken links |
+| App | browser app (16 rooms) + six classic modules + private Streamlit app, fully offline |
+
+The numbers come from `python tools/vault_health.py` on 2026-12-07; the health check reports the live figures on every pull request.
+
+---
+
+## The idea
+
+1. **Peace is the subject.** War and conflict words show up (the *side-wing*), but every one of those notes ends on a peace word. The diplomacy wing follows treaties, envoys and people-to-people ties from war to reconciliation.
+2. **Rose is the hub.** Each palace locus has a Rose image. Each sentence, exercise, chain and person note links to her directly or through a short path. The build runs a **Rose check** that lists anything still loose.
+3. **Zettelkasten first, code second.** Notes are written for Obsidian: YAML frontmatter, `key:: [[link]]` relations, callouts. The app only *reads* the vault. It never writes to it.
+4. **Memory palace.** Thirteen real places (loci), each with seven stairs (*To Be … To Intend*). Every station holds a seal: an item, a statue, an action, a Major System peg and a sentence.
+5. **Honest about certainty.** Nothing is teacher-verified yet. Every note carries `verified: "no"`, and uncertain Tagalog is marked ⚠️.
+
+---
+
+## Repository layout
 
 ```
-TAHANAN Vault/   the Obsidian Zettelkasten: grammar, words, phrases, sentences, exercises,
-                 13 loci x 7 stations, connection maps, study guides
-app/             browser app + private Streamlit app, built from the vault (see app/README.md)
-hermes/          skills for the Hermes agent; it writes drafts only to TAHANAN Vault/_drafts/hermes/
+Diwa-ng-Tahanan/
+├── README.md                 this file
+├── .gitignore                built data, progress, zips, inbox and Obsidian workspace files stay out
+├── .github/workflows/
+│   ├── health.yml            vault health report + app build + compile check, posted on every PR
+│   └── app.yml               unit tests + offline Playwright smoke test of every room
+├── tools/
+│   └── vault_health.py       counts notes, links, stations, steps to Rose, weak and broken links
+├── TAHANAN Vault/            the Obsidian vault (open this folder as a vault)
+├── app/                      the study apps, built from the vault (details in app/README.md)
+│   ├── build_data.py         vault → app/data/app_data.json + app_data.js, runs the Rose check
+│   ├── tahanan_codes.py      Major System (Tagalog + English), Baybayin, syllable splitter
+│   ├── streamlit_app.py      private local Streamlit version of the app
+│   ├── run_browser.bat/.sh   rebuild data, open the browser app
+│   ├── run_streamlit.bat/.sh open the Streamlit app (installs Streamlit the first time)
+│   ├── make_audio.bat/.sh    record Filipino neural-voice audio for every word and sentence
+│   ├── requirements.txt      streamlit (only needed for the Streamlit app)
+│   ├── tools/                make_audio.py, patch_classic.py
+│   ├── tests/                test_app.py (unit) and smoke.js (Playwright, offline)
+│   └── web/
+│       ├── index.html        the browser app (palace, drill, exercises, grammar, words, Rose check)
+│       ├── rooms.js          the extra rooms (forge, voice, nest, map, pegs, Baybayin, Rehiyon …)
+│       ├── tahanan-app.html  the six classic modules, generated from tahanan-app.original.html
+│       ├── fonts/            Philippine script fonts (copied from the vault on build)
+│       ├── map/ph-map.js     Natural Earth province shapes for the offline map
+│       └── vendor/leaflet/   local copy of Leaflet, so the map needs no CDN
+└── hermes/                   skills for Hermes Agent (tutor, inbox, vault rules)
 ```
+
+---
 
 ## Quick start
 
-1. Open `TAHANAN Vault` in Obsidian (*Open folder as vault*).
-2. Double-click `app/run_browser.bat` (or `sh app/run_browser.sh`). It rebuilds `app/data/` from the vault and opens the app.
+### Windows
 
-Good first notes: `00 Start Here`, `study/Study Guides`, `connections/Connections`, `Station prompts`.
+1. Install **Python 3.8+** from [python.org](https://www.python.org/downloads/) and tick *Add Python to PATH*.
+2. Open `TAHANAN Vault` in [Obsidian](https://obsidian.md) with *Open folder as vault*.
+3. Double-click **`app/run_browser.bat`**. It rebuilds the data from the vault and opens the app.
+4. Optional:
+   - **`app/run_streamlit.bat`** for the Streamlit version.
+   - **`app/make_audio.bat`** once, to record a real Filipino voice (needs the internet only while it records).
 
-## Keep this repository private
+### macOS or Linux
 
-This repository holds personal material: Rose, Belle and the `people/` notes, plus the
-`rehiyon/` and `_media/` folders, whose words and pictures come from other people's posts.
-Before any public copy, leave those out. Book material is summarised in our own words only.
+```sh
+sh app/run_browser.sh          # rebuild + open the browser app
+sh app/run_streamlit.sh        # Streamlit version
+sh app/make_audio.sh           # optional: record audio
+python3 tools/vault_health.py  # health report in the terminal
+```
 
-Nothing in the Tagalog is teacher-checked yet: notes carry `verified: "no"`, and uncertain
-lines are marked with a warning sign.
+### First notes to open
 
-## How changes arrive
+`00 Start Here` · `02 Learning Path` · `01 Cheatsheet` · `study/Study Guides` · `connections/Connections` · `Station prompts` · `people/Rose`
 
-Every change is pushed as soon as it is made, in small commits on a `claude/...` branch with a pull request.
-Each push runs the **Health check** (`.github/workflows/health.yml`):
+### Carrying it to another computer
 
-- `tools/vault_health.py` counts notes and links, stations filled, steps to Rose, weak notes,
-  broken links and unverified Tagalog, and lists what to link up next;
-- the app must build from the vault (`app/build_data.py`, Rose check);
-- every Python and JavaScript file must compile.
+Zip the whole `tahanan_vault` folder (vault + app + hermes), unzip it anywhere and run `app/run_browser.bat`. The vault is self-contained: fonts, audio, images and data all live inside it. See `00 Carry This Vault.md`.
 
-The report appears on the pull request and in the Actions tab. It fails only for things that would
-break the app or Obsidian; everything else is friendly feedback. Run it yourself any time:
-`python tools/vault_health.py`.
+To move your practice progress, use **export progress** in the browser app. That saves `progress.json`, which the Streamlit app reads too.
+
+---
+
+## The vault
+
+### Folders
+
+| Folder | Notes | `type` | What lives there |
+|---|---:|---|---|
+| root (`00 Start Here`, maps, indexes) | 15 | `index`, `guide` | Start Here, Learning Path, Cheatsheet, Grammar Map, Word Index, Sentence Index, Exercise Map, Locus Map, Phrase Bank, Sentence Bank, Station prompts, Color Key |
+| `grammar/` | 93 | `grammar` | one rule per note (markers, focus, aspect, affixes, particles, linkers, questions …) + `Grammar sources` |
+| `words/` | 392 | `word` | roots with forms tables, `## Sound` syllables, Rose sentence, relations, palace fields |
+| `sentences/` | 228 | `sentence` | every word coloured by its job, English, rules, locus, level 1–3 |
+| `sentence-bank/` | 87 | `sentence-bank` | Tatoeba sentences per grammar note (20 shown + cover-and-recall), and a food theme bank |
+| `phrases/` | 27 | `phrases` | phrase sets by situation (greetings, love language, at the table, at the carinderia …) |
+| `exercises/` | 34 | `exercise` | ex-01 … ex-34, sections A–F, answers in a folded `[!success]` callout |
+| `loci/` | 13 | `locus` | the 13 palace places, each with 7 station seals |
+| `study/` | 10 | `study-guide` | S01–S09 interactive guides + hub; canvas maps in `study/maps/`, a links PDF |
+| `connections/` | 10 | `map` | Opposites, Root families, Sound twins, Peg words, Cousin words, Landscape words, Peace thread, Diplomacy web, Hapag web |
+| `kultura/` | 14 | `culture`, `hub` | kapwa, loob, the pakikipagkapwa ladder, dap-ay, bodong, sandugo, rice, calendars, hudhud, houses, food and care |
+| `diplomasya/` | 10 | `diplomacy` | public, people-to-people, economic and defence diplomacy, destination image, Moro diplomacy, envoys, peace with Japan |
+| `kuwento/` | 40 | `story` | companions for 39 Joi Barrios stories (own summaries, words, questions) + Kuwentuhan hub |
+| `chains/` | 9 | `chain` | links between loci (fixed, reversed or fluid) that feed the Chain module |
+| `side-wing/` | 9 | `bridge` | war and Chinita bridges, each ending on a peace word |
+| `places/` | 16 | `place` | real places behind the loci (Two Coasts map, Chocolate Hills, San Juanico Bridge …) |
+| `people/` | 8 | `person` | Rose, Belle and codenamed guardians (private) |
+| `rehiyon/` | 62 | `regional-word` | Kapampangan wing: 59 words, the Limbúlan seasons, *Rice in 12 languages* (private) |
+| `baybayin/`, `pegs/` | 3 | `script`, `peg-system` | Baybayin chart and practice; the Tagalog and English Major System |
+| `_data/tatoeba/` | | | `tags.tsv`: 9,030 English–Tagalog pairs with grammar tags and vault-word links |
+| `_fonts/` | | | Noto Sans Tagalog, Hanunoo, Buhid and Tagbanwa + `tahanan-fonts.css` |
+| `_media/` | | | pictures for the Rehiyon wing (private) |
+| `_templates/` | 4 | | Grammar rule, Locus, Sentence, Word |
+| `_drafts/` | | | drafts from Hermes; nothing here counts until it is merged |
+
+Folders starting with `_` are ignored by the app and by the health check's note count.
+
+### The colour key
+
+Each word's job has a colour, and the same squares appear in sentences, grammar notes and the app (`Color Key.md`, CSS in `.obsidian/snippets/tahanan.css`):
+
+🟫 noun · 🟦 verb · ⬛ descriptor · 🟧 linker / connector · 🟩 pronoun / question word · 🟨 marker · 🟪 affix · 🟥 particle · ⬜ rule
+
+### Note shape
+
+```yaml
+---
+type: "word"            # word, grammar, sentence, exercise, locus, phrases, chain, bridge, story …
+cat: "verb"             # drives the colour
+tags: [g/verb]
+cssclasses: [g-verb]
+verified: "no"          # "yes" only after a teacher or dictionary check
+---
+```
+
+The body uses an Obsidian callout for the summary, then sections such as `## Forms`, `## Sound` (`syllables:: ku·ma·in`), `## Rose sentence` and **`## Relations`**:
+
+```
+## Relations
+- pattern:: [[um-pattern]], [[in-pattern]]
+- family:: [[Root families]]
+- locus:: [[Bulacan]]
+- person:: [[Rose]]
+```
+
+Relations use Dataview-style `key:: [[link]]` lines, so Obsidian's graph, Dataview and the app can all follow them.
+
+### Scripts in Obsidian
+
+The Philippine script fonts are inlined in the CSS snippet as base64, so Baybayin and its cousins also render on a phone copy of the vault. `00 Script Check.md` tests them. Kulitan isn't in Unicode yet, so it appears only as pictures.
+
+---
+
+## The memory palace
+
+Thirteen loci are walked in palace order. Each locus has seven stairs, and each stair is a station:
+
+**I To Be · II To Live · III To Think · IV To Imagine · V To Reason · VI To Understand · VII To Intend**
+
+| Stations | Locus | Theme |
+|---|---|---|
+| 1–7 | Pinellas Park | Origin |
+| 8–14 | Bulacan | Hearth |
+| 15–21 | Marilao | Hospital (*malasakit*) |
+| 22–28 | Caloocan | Inner light |
+| 29–35 | Pasig | River · hometown, **Rose's home station** |
+| 36–42 | Baguio | Pines, cold |
+| 43–49 | Zambales | Coves |
+| 50–56 | Boracay | Fellowship |
+| 57–63 | Bohol | Fellowship |
+| 64–70 | Cabagan | Garden |
+| 71–77 | Palawan | Found again |
+| 78–84 | Siargao | Arrival |
+| 85–91 | Tacloban | Return (91 loops back to station 1) |
+
+Each station is a `### I · To Be` heading with `item::`, `meaning::`, `sounds::`, `imago::` and `reviewed::` lines. Each one also carries a **seal**:
+
+- **statue**: who stands there
+- **action**: what they do
+- **peg**: the Tagalog Major System word for the station number
+- **sentence**: a linked sentence note
+
+Most seals outside Pinellas Park are proposals, waiting to be replaced with the learner's own images. `Station prompts.md` gives a scene and a suggested word for each station.
+
+The **Major System** (`pegs/Major System.md`) maps sounds to digits in both Tagalog and English; *Rose* = 40 in both. `connections/Peg words` gives every word note its number.
+
+---
+
+## Learning material
+
+| Strand | Where | Notes |
+|---|---|---|
+| **Grammar** | `grammar/`, `Grammar Map` | 92 rules from markers (*ang, ng, sa, si/ni/kay*) to focus, aspect, affixes (*-um-, mag-, ma-, -in, -an, i-, maki-, makipag-, ka- -an, pagkaka-*), particles and sentence patterns. Sources in `Grammar sources`, all in our own words. |
+| **Words** | `words/`, `Word Index` | Verb roots carry focus × aspect tables. Every word has syllables for the audio, a Rose sentence and a palace slot. Spanish and Chinese loanwords have their own notes. |
+| **Sentences** | `sentences/`, `Sentence Index`, `Rose Practice Sentences` | Colour-coded word by word, levels 1–3, each tied to a locus and its rules. |
+| **Sentence bank** | `sentence-bank/`, `Sentence Bank` | 86 grammar banks + 1 food theme bank from Tatoeba, auto-tagged and marked ⚠️ where they may be near misses. |
+| **Phrase sets** | `phrases/`, `Phrase Bank` | Casual vs polite (*po*) pairs in 16 situations, plus 27 sets with *Say it in beats*. |
+| **Exercises** | `exercises/`, `Exercise Map` | 34 exercises, each tied to a locus and a list of rules. |
+| **Study guides** | `study/` | S01–S09: goals, minutes, tick-off tasks, *Check yourself* fold-outs, beats and an Obsidian canvas map. |
+| **Culture** | `kultura/` | Kapwa and loob, peace pacts, rice, calendars, houses, and *Kain tayo*: food and care. |
+| **Diplomacy** | `diplomasya/`, `connections/Diplomacy web` | Every locus has a diplomacy thread, from war to treaty. |
+| **Stories** | `kuwento/`, `Kuwentuhan` | Companion notes for 39 stories, beginner to advanced: own summary, key words, grammar and questions. No book text. |
+| **Food** | `connections/Hapag web`, `At the table`, `At the carinderia`, ex-34 | Meals, dishes, pantry, cooking verbs, taste and table manners. |
+| **Regional** | `rehiyon/kapampangan/`, `Kapampangan`, `Limbúlan` | Kapampangan words with Tagalog cousins (`connections/Cousin words`). |
+| **Scripts** | `baybayin/` | Baybayin chart and practice; the app converts any text. |
+
+---
+
+## Connection maps
+
+`connections/Connections.md` is the hub. Each map is a different reason for two notes to belong together, and every member note links back.
+
+| Map | The link it makes |
+|---|---|
+| Opposites | two words pulled apart |
+| Root families | one root, many words |
+| Sound twins | one beat, stress or letter apart |
+| Peg words | a word is a number (Major System) |
+| Cousin words | Kapampangan ↔ Tagalog |
+| Landscape words | words ↔ palace places |
+| Peace thread | conflict word → peace word |
+| Diplomacy web | every locus ↔ a diplomacy thread |
+| Hapag web | every food word laid out as one table |
+| Two Coasts (`places/`) | Pinellas Park ↔ Ontario |
+
+---
+
+## The app
+
+Everything is described in detail in **[`app/README.md`](app/README.md)**. In short:
+
+### Browser app (`app/web/index.html`)
+
+| Room | What it does |
+|---|---|
+| **Tahanan** | Rose at the centre with the 13 loci. Walk any locus's seven stations, see each seal, or auto-walk the whole palace. |
+| **Pagsasanay** | Sentence drill with five Leitner boxes. Three modes: Tagalog → English, English → Tagalog, and build the sentence. Filter by rule, locus, Rose or peace. |
+| **Hurno** | Verb forge: every root as a focus × aspect grid with Baybayin; *Quiz me* hides forms. |
+| **Tinig** | Listen and speak: a recorded neural voice or the browser voice, microphone scoring, shadowing and syllable-by-syllable playback. |
+| **Aral** | The study guides with canvas maps, saved tasks and fold-out questions. |
+| **Parirala** | Every phrase set with audio, beats and an English-first quiz. |
+| **Exercises** | Write your answers (saved), open the answer key, tick *done*. |
+| **Pugad** | From the wide world to the hearth: places nested inside places, down to the loci. |
+| **Mapa** | Interactive offline map of the Philippines, with an optional Esri satellite, terrain or grey background. |
+| **Mga Peg** | Major System encoder, Tagalog and English side by side. |
+| **Baybayin** | Live transliteration + a reading quiz from your own words. |
+| **Rehiyon** | Kapampangan words with pictures, Tagalog bridges, seasons and a quiz. |
+| **Kultura** | Culture, story and side-wing notes with their vocabulary. |
+| **Balarila / Salita** | Searchable grammar and word notes; wikilinks open in place. |
+| **Rose check** | Which notes lead back to Rose, and by which path. |
+| **Six modules** | Opens `tahanan-app.html` (below). |
+
+### The six classic modules (`app/web/tahanan-app.html`)
+
+| Module | What it does |
+|---|---|
+| **Genii Loci** | Codenamed guardians for each place, with rings of closeness (*kaibigan, kapatid, tagapayo, kasama, kapwa*). |
+| **Contraction Walk** | Seven reflective steps, *To Be … To Intend*, each with an *At the table* prompt, ending at a mirror. |
+| **Chain** | Links between loci drawn from the vault's `chains/` notes (fixed, reversed, fluid). |
+| **Palace Builder** | Build stations on the vault's loci. |
+| **Wheels** | Spin verb × focus × aspect × pronoun into sentences, including food verbs (*kain, tikim, ihaw, prito, hain …*). |
+| **Grammar Pegs** | Peg images (Tie, Noah, Ham …) for the 30 English subject–verb agreement rules. |
+
+This file is **generated**: edit `tahanan-app.original.html`, then run `python app/tools/patch_classic.py`.
+
+### Streamlit (`app/streamlit_app.py`)
+
+It has the same rooms (no microphone scoring) and saves progress to `app/progress.json`. It is **private and local only**, never hosted.
+
+### Audio
+
+`make_audio` uses Microsoft's free Filipino neural voices (Blessica, or Angelo with `--voice angelo`) through `edge-tts`. It saves clips to `TAHANAN Vault/_audio/` with an `index.json`.
+
+The app plays those clips first and falls back to the browser voice. Syllables are kept apart, so *a·a·la* never blurs into *ala*.
+
+### Offline by design
+
+The app never needs a CDN. Leaflet, the map shapes and the fonts all ship in `app/web/`. The online map backgrounds are opt-in.
+
+---
+
+## Hermes agent skills
+
+`hermes/` teaches [Hermes Agent](https://hermes-agent.nousresearch.com) how this vault works:
+
+| Skill | Job |
+|---|---|
+| `tahanan-vault` | folders, note shapes, privacy and peace rules |
+| `tahanan-tutor` | palace walk, phrase quiz, short Tagalog chat, word of the day |
+| `tahanan-inbox` | screenshots or links → draft notes |
+
+Hermes writes **only** to `TAHANAN Vault/_drafts/hermes/`; drafts are merged by hand or on request. Setup steps are in `hermes/README.md`.
+
+---
+
+## Health checks, tests and CI
+
+| Workflow | Runs | Fails when |
+|---|---|---|
+| **Health check** (`health.yml`) | `tools/vault_health.py`, `app/build_data.py`, `py_compile` on all Python, `node --check` on all JS. Posts the report on the PR. | front matter is left unclosed, two notes share a name, a note shape the app reads is broken, or the build or compile fails. Broken links and weak notes are reported, not failed. |
+| **App** (`app.yml`) | `python -m unittest discover app/tests`, a full build, then `node app/tests/smoke.js`: headless Chromium opens every room offline. | any test or room fails |
+
+The health report covers:
+
+- notes and links
+- stations filled
+- notes within 3 steps of Rose
+- weak notes (2 links or fewer)
+- broken links
+- unverified notes and ⚠️ marks
+- the biggest hubs and note types
+
+Run it locally:
+
+```sh
+python3 tools/vault_health.py                 # report in the terminal
+python3 -m unittest discover app/tests        # unit tests
+python3 app/build_data.py                     # build + Rose check
+node app/tests/smoke.js                       # needs `npm i playwright` and Chromium
+```
+
+---
+
+## How changes are made
+
+- **Small, frequent commits.** Every vault or app change is committed and pushed straight away, on a `claude/...` branch with a pull request.
+- **Green, then merge.** When the Health check and App workflows pass, the PR is merged with a merge commit, so the many small commits stay in the history.
+- **PC first, repo second.** Vault edits land in the Obsidian vault on the PC first. The repo is updated to match, and both sides are md5-checked before and after each update.
+- **Ownership.** One working thread owns `TAHANAN Vault/`, `tools/vault_health.py` and `health.yml`. Another owns `app/` and `app.yml`. Whoever touches the other side says so.
+
+---
+
+## Conventions for anyone editing
+
+- Keep `verified: "no"` until a teacher or dictionary confirms the Tagalog, and mark doubts with ⚠️.
+- New notes start from `_templates/`. Use the frontmatter and the colour for the note's job.
+- End `## Relations` with `- person:: [[Rose]]`, or link to a note that reaches her.
+- People other than Rose (men especially) appear under **codenames** only.
+- Summaries of books and papers are **in our own words**. No copied book text.
+- Shapes the app depends on (tell the app side before changing them):
+  - Phrase sets: keep the `## Phrases` table (`| Tagalog | English | Links |`) and `## Say it in beats` bullets as `- X → *X·beats*`.
+  - Words: `syllables::` under `## Sound` overrides the automatic splitter.
+  - Study guides: tick-off tasks are saved by **position**, so add new tasks at the end of a section.
+  - Exercises: `rules`, `locus`, `station` frontmatter and the `> [!success]- Answer key` callout.
+  - Loci: station headings `### I · To Be` … `### VII · To Intend`.
+- Never hand-edit `app/web/tahanan-app.html`; edit the original and run `patch_classic.py`.
+
+---
+
+## Privacy, sources and licences
+
+**This repository is private.** It holds personal notes (Rose, Belle, `people/`), plus `rehiyon/` and `_media/`, whose words and pictures come from other people's posts. A public copy must leave out:
+
+`TAHANAN Vault/people/` · `TAHANAN Vault/rehiyon/` · `TAHANAN Vault/_media/` · `TAHANAN Vault/_audio/` (optional) · personal lines about Rose and Belle
+
+| Material | Source | Licence / terms |
+|---|---|---|
+| Tatoeba sentences (`_data/tatoeba/`, `sentence-bank/`) | [Tatoeba](https://tatoeba.org), English–Tagalog export of 2021-03-26 | CC BY 2.0 FR; each row links to its sentence page |
+| Province shapes (`app/web/map/`) | [Natural Earth](https://www.naturalearthdata.com) | public domain |
+| Map library (`app/web/vendor/leaflet/`) | [Leaflet](https://leafletjs.com) | BSD-2-Clause |
+| Optional map backgrounds | Esri World Imagery, World Topo, Light Gray | Esri terms of use; online only, off by default |
+| Script fonts (`_fonts/`) | Google Noto Sans Tagalog, Hanunoo, Buhid, Tagbanwa | SIL Open Font License |
+| Audio (`_audio/`, made locally) | Microsoft Edge neural voices via `edge-tts` | personal study use |
+| Grammar books, anthropology papers, Joi Barrios stories | uploaded by the owner | summarised in our own words only |
+| Phrase screenshots (@tagalogtayoph, @vocalecta, kapampangan.words) | social posts | paraphrased; credited in each note |
+
+None of the Tagalog has been checked by a teacher yet.
+
+---
+
+## Roadmap
+
+- **Drill generator**: build drills from `_data/tatoeba/tags.tsv` by grammar tag, vault word and level.
+- **More regional wings**: Bisaya and Ilocano next to Kapampangan.
+- **Teacher pass**: turn `verified: "no"` into `"yes"`, one note at a time.
+- **Your own seals**: replace proposed station images with real memories.
+- **Vlogger transcripts**: mine NoteGPT transcripts of Filipino vlogs for everyday phrases, without adding the videos themselves to the vault.
+- **Public edition**: a stripped copy without the private folders.
+
+---
+
+## Glossary
+
+| Tagalog | Meaning | In this project |
+|---|---|---|
+| *Diwa* | mind, spirit | the vault as a second brain |
+| *Tahanan* | home, hearth | the project, the vault, the home room |
+| *Kapayapaan* | peace | the subject of everything |
+| *Pagsasanay* | practice | the drill room |
+| *Hurno* | oven, forge | the verb forge |
+| *Tinig* | voice | listen-and-speak room |
+| *Aral* | lesson, study | study guides |
+| *Parirala* | phrase | phrase bank room |
+| *Pugad* | nest | nested places room |
+| *Balarila / Salita* | grammar / word | the reference rooms |
+| *Kultura · Diplomasya · Kuwento* | culture · diplomacy · story | the three reading wings |
+| *Hapag* | dining table | the food map |
+| *Rehiyon* | region | regional languages wing |
+| *Kain tayo!* | Let's eat! | the food wing's motto |
+
+---
+
+*Maligayang pag-aaral.* Happy studying.
