@@ -85,6 +85,8 @@ Written for this vault from words that already have notes, so you can read them 
 | [[M06 Kapit-bisig]] | Arm in arm | most | [[San Francisco]] |
 | [[M07 Tubig sa welga]] | Water at the strike | most | [[Delano]] |
 | [[M08 Ang larawan sa pader]] | The picture on the wall | most | [[Los Angeles]] |
+| [[M09 Ang nayon sa latian]] | The village in the marsh | most | [[Saint Malo]] |
+| [[M10 Ang sulat ng sakada]] | The sakada's letter | most | [[Hawaii]] |
 
 ## Threads to follow
 
