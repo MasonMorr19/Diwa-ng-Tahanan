@@ -22,6 +22,17 @@ verified: "no"
 | [[Malolos Republic]] | 1899 | [[Bulacan]] (Barasoain Church) | home becomes nation |
 | [[Anakbayan]] | 1998– | [[Caloocan]] | *makibaka*, the *maki-* prefix |
 | [[Tinapay at rosas]] | 1911–1912 | [[Pinellas Park]] | bread and roses: Rose binds |
+| [[Union Obrera Democratica]] | 1902–1904 | [[Caloocan]] | the first union: printers |
+| [[Mayo Uno 1903]] | 1903 | [[Pasig]] (the palace on the Pasig River) | the first Labour Day |
+| [[Lope K. Santos]] | 1906 | [[Pasig]] (his birthplace) | novel, union, *balarila* |
+| [[PKP 1930]] | 1930 | [[Caloocan]] (Tondo, next door) | *anakpawis*, one root |
+| [[Hukbalahap]] | 1942–1954 | [[Bulacan]] | *Hapon* or *hapon*; land |
+| [[Reporma sa lupa]] | 1963 | [[Cabagan]] | *kasama* the tenant |
+| [[Paghihiwalay ng 1968]] | 1968 | [[Zambales]] | one root, two roads |
+| [[Kasunduan ng 1974]] | 1974 | [[Bulacan]] (the party's congresses) | laying down arms |
+| [[Usapang pangkapayapaan]] | 1986– | [[Marilao]] (*malasakit*) | talk, trust, justice |
+
+**The labour arc (1902–today):** a union of printers → the first Labour Day → a Tagalog novel and grammar → a party in Tondo → a peasant army → land laws → one root splits in two → one side lays down its arms → peace talks that are still unfinished. Every note gives both sides where sides disagree, and ends on a peace word.
 
 Sources for this wing, with how to read them: [[Aklatan]].
 
