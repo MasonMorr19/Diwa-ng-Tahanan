@@ -134,6 +134,11 @@ From the user's **@tagalogtayoph** screenshots (Dec 2026), one note per situatio
 | [[Whatever and whoever]] | [[Zambales]] | [[kahit]] · [[question-words]] |
 | [[At the table]] | [[Bulacan]] | [[paki-requests]] · [[tara-tayo]] · [[an-pattern]] |
 | [[At the carinderia]] | [[Caloocan]] | [[po-opo]] · [[counting]] · [[paki-requests]] |
+| [[Just now and later]] | [[Bulacan]] | [[recently-completed]] · [[lang]] · [[pa]] |
+| [[Words of strength]] | [[Marilao]] | [[huwag]] · [[ability-verbs]] |
+| [[Hugot lines]] | [[Caloocan]] | [[mang-verbs]] · [[nang]] · [[if-sentences]] |
+| [[Sweets and kilig lines]] | [[Bulacan]] | [[reduplication]] |
+| [[Love in the Visayas]] | [[Cebu]] | [[kita]] |
 
 ## Rose lines
 
@@ -151,5 +156,6 @@ From the user's **@tagalogtayoph** screenshots (Dec 2026), one note per situatio
 - practice:: [[ex-17 Casual or polite]]
 - grammar:: [[po-opo]], [[particle-placement]], [[question-words]], [[may-wala]]
 - people:: [[Rose]]
+- photos-dec7:: [[ex-41 Just now, hugot and sweets]] (sets from @ronssszs and @ling_app screenshots)
 - more-practice:: [[ex-18 NG or NANG]], [[ex-19 DIN or RIN]], [[ex-20 Feelings and flavours]], [[ex-21 Time days and numbers]], [[ex-22 Love lines and compounds]]
 - loanwords:: [[Spanish loanwords]], [[Chinese loanwords]]

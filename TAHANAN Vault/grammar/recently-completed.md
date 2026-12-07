@@ -37,12 +37,13 @@ This form has no *ang* doer. The person who just did it is a *ng* word: *ko, mo,
 
 *kapapa-* and *kapag-* versions exist for longer verbs (*kapagluluto*), but *ka- + repeat* is the everyday one.
 
-⚠️ Some speakers use *kaka-* for every root (*kakarating*); you will hear both.
+In everyday speech many people say **kaka- + root** for every verb: *kakauwi*, *kakaalis*, *kakagising* (that is how the reels in [[Just now and later]] write them). Textbooks give *kauuwi*, *kaaalis*, *kagigising*. You will hear both; understand both, and use the one your friends use.
 
 ## Relations
 
 - family:: [[aspect]], [[completed]], [[reduplication]]
 - needs:: [[lang]], [[ng-pronouns]]
+- phrases:: [[Just now and later]]
 - station:: [[Caloocan]] (Rose just got home and left the lamp on)
 - sources:: [[Grammar sources]]
 - bank:: [[Bank - recently-completed]] (17 Tatoeba sentences)
