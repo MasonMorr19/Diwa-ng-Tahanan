@@ -55,7 +55,7 @@ def plan():
     rows = bank()
     have = existing()
     files, grown, skipped, waiting = {}, [], [], []
-    from nouns_data import NOUNS
+    from nouns_data import ALL as NOUNS
     from make_leaves import evidence
     nrx = {}
     for lst in NOUNS.values():
@@ -125,7 +125,7 @@ def seen_forms(rows, root, cls, rx):
 
 
 def all_twigs(root, twig):
-    from nouns_data import NOUNS
+    from nouns_data import ALL as NOUNS
     return [twig] + [t for t, lst in NOUNS.items() if any(n[0] == root for n in lst)]
 
 

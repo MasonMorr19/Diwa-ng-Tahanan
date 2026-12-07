@@ -28,6 +28,7 @@ core: "no"
 
 - sanga:: [[Sanga 18 - Pag-aaral at wika]]
 - sanga:: [[Sanga 27 - Isip at pananalita]]
+- sanga:: [[Sanga 33 - Agham at kaalaman]]
 - pattern:: [[mag-pattern]]
 - focus:: [[actor-focus]]
 - aspect:: [[aspect]]

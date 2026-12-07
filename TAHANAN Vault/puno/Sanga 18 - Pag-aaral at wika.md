@@ -31,26 +31,28 @@ ocm: "190 Language, 200 Communication, 870 Education"
 
 ### 18.2 Wika at salita · Language and words
 
-7 of 20 words · thin · 161 Tatoeba sentences touch it
+13 of 20 words · growing · 161 Tatoeba sentences touch it
 
-- dahon:: [[Chinese loanwords]], [[Spanish loanwords]], [[Tagalog]], [[wika]], [[salita]], [[balarila]], [[salin]]
+- dahon:: [[Chinese loanwords]], [[Spanish loanwords]], [[Tagalog]], [[wika]], [[salita]], [[balarila]], [[salin]], [[Ingles]], [[pangungusap]], [[kahulugan]], [[titik]], [[tunog]], [[boses]]
 
 ### 18.3 Pagbasa at pagsulat · Reading and writing
 
-6 of 15 words · thin · 190 Tatoeba sentences touch it
+10 of 15 words · growing · 190 Tatoeba sentences touch it
 
-- dahon:: [[basa]], [[sulat]], [[libro]], [[liham]], [[panulat]], [[guhit]]
+- dahon:: [[basa]], [[sulat]], [[libro]], [[liham]], [[panulat]], [[guhit]], [[bolpen]], [[tula]], [[pahina]], [[nobela]]
 
 ## Tulay · bridge leaves
 
 These words also hang on another branch. Each one is a path across the tree.
 
-- [[aral]] → [[Sanga 27 - Isip at pananalita]]
+- [[aral]] → [[Sanga 27 - Isip at pananalita]], [[Sanga 33 - Agham at kaalaman]]
+- [[guhit]] → [[Sanga 19 - Sining at libangan]]
 - [[guro]] → [[Sanga 15 - Trabaho at hanapbuhay]]
 - [[sagot]] → [[Sanga 27 - Isip at pananalita]]
 - [[salita]] → [[Sanga 27 - Isip at pananalita]]
 - [[sulat]] → [[Sanga 27 - Isip at pananalita]]
 - [[tanong]] → [[Sanga 27 - Isip at pananalita]]
+- [[tunog]] → [[Sanga 01 - Katawan at kalusugan]]
 
 ## Bunga · fruit
 

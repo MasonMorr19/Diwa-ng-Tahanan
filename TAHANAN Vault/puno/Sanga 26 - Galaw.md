@@ -51,6 +51,7 @@ These words also hang on another branch. Each one is a path across the tree.
 - [[langoy]] → [[Sanga 19 - Sining at libangan]]
 - [[punta]] → [[Sanga 14 - Sasakyan at paglalakbay]]
 - [[sakay]] → [[Sanga 14 - Sasakyan at paglalakbay]]
+- [[talon]] → [[Sanga 08 - Lupa at tubig]]
 - [[tatag]] → [[Sanga 32 - Gawaan at enerhiya]]
 - [[tulog]] → [[Sanga 31 - Araw-araw]]
 

@@ -30,29 +30,31 @@ ocm: "520 Recreation, 530 Arts, 540 Entertainment"
 
 ### 19.2 Laro at palakasan · Games and sport
 
-4 of 15 words · thin · 76 Tatoeba sentences touch it
+7 of 15 words · thin · 76 Tatoeba sentences touch it
 
-- dahon:: [[laro]], [[basketbol]], [[langoy]], [[baraha]]
+- dahon:: [[laro]], [[basketbol]], [[langoy]], [[baraha]], [[bola]], [[panalo]], [[sayaw]]
 
 ### 19.3 Pista at handaan · Fiestas and parties
 
-6 of 15 words · thin · 55 Tatoeba sentences touch it
+11 of 15 words · growing · 55 Tatoeba sentences touch it
 
-- dahon:: [[pista]], [[handaan]], [[parol]], [[diwang]], [[lechon]], [[pagdiriwang]]
+- dahon:: [[pista]], [[handaan]], [[parol]], [[diwang]], [[lechon]], [[pagdiriwang]], [[kaarawan]], [[regalo]], [[kanta]], [[awit]], [[musika]]
 
 ### 19.4 Kuwento at sining · Stories, film and art
 
-6 of 15 words · thin · 61 Tatoeba sentences touch it
+9 of 15 words · growing · 61 Tatoeba sentences touch it
 
-- dahon:: [[kwento]], [[kuwentuhan]], [[larawan]], [[balatkayo]], [[alamat]], [[pinta]]
+- dahon:: [[kwento]], [[kuwentuhan]], [[larawan]], [[balatkayo]], [[alamat]], [[pinta]], [[kuwento]], [[sining]], [[guhit]]
 
 ## Tulay · bridge leaves
 
 These words also hang on another branch. Each one is a path across the tree.
 
 - [[baraha]] → [[Sanga 06 - Bahay at gamit]]
+- [[guhit]] → [[Sanga 18 - Pag-aaral at wika]]
 - [[handaan]] → [[Sanga 05 - Pagkain at inumin]]
 - [[harana]] → [[Sanga 02 - Damdamin at loob]], [[Sanga 04 - Kapwa at pakikitungo]]
+- [[kuwento]] → [[Sanga 27 - Isip at pananalita]]
 - [[langoy]] → [[Sanga 26 - Galaw]]
 - [[larawan]] → [[Sanga 06 - Bahay at gamit]], [[Sanga 25 - Teknolohiya at balita]]
 - [[lechon]] → [[Sanga 05 - Pagkain at inumin]]

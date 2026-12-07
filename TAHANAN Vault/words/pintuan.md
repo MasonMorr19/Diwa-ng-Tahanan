@@ -31,6 +31,7 @@ syllables:: pin·tu·an
 ## Relations
 
 - sanga:: [[Sanga 06 - Bahay at gamit]]
+- sanga:: [[Sanga 32 - Gawaan at enerhiya]]
 - family:: [[sala]], [[bintana]], [[silid]]
 - pattern:: [[an-place-nouns]]
 - hub:: [[Mga Pook]]

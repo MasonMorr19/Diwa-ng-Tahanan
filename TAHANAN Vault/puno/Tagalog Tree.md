@@ -26,26 +26,26 @@ verified: "no"
 
 | # | Sanga | Branch | Words / target | OCM |
 |---|---|---|---|---|
-| 01 | [[Sanga 01 - Katawan at kalusugan\|Katawan at kalusugan]] | Body and health | 54 / 100 | 140 Human biology, 750 Sickness |
+| 01 | [[Sanga 01 - Katawan at kalusugan\|Katawan at kalusugan]] | Body and health | 63 / 100 | 140 Human biology, 750 Sickness |
 | 02 | [[Sanga 02 - Damdamin at loob\|Damdamin at loob]] | Feelings and the inner self | 41 / 85 | 150 Behaviour processes, 820 Ideas about nature and people |
-| 03 | [[Sanga 03 - Pamilya at kamag-anak\|Pamilya at kamag-anak]] | Family and kin | 26 / 52 | 590 Family, 600 Kinship |
-| 04 | [[Sanga 04 - Kapwa at pakikitungo\|Kapwa at pakikitungo]] | Kapwa, manners and social life | 38 / 70 | 570 Interpersonal relations, 580 Marriage |
+| 03 | [[Sanga 03 - Pamilya at kamag-anak\|Pamilya at kamag-anak]] | Family and kin | 30 / 52 | 590 Family, 600 Kinship |
+| 04 | [[Sanga 04 - Kapwa at pakikitungo\|Kapwa at pakikitungo]] | Kapwa, manners and social life | 39 / 70 | 570 Interpersonal relations, 580 Marriage |
 | 05 | [[Sanga 05 - Pagkain at inumin\|Pagkain at inumin]] | Food and drink | 87 / 127 | 250 Food processing, 260 Food consumption, 270 Drink |
-| 06 | [[Sanga 06 - Bahay at gamit\|Bahay at gamit]] | Home and household things | 33 / 80 | 340 Structures, 350 Equipment of buildings, 410 Tools |
+| 06 | [[Sanga 06 - Bahay at gamit\|Bahay at gamit]] | Home and household things | 46 / 80 | 340 Structures, 350 Equipment of buildings, 410 Tools |
 | 07 | [[Sanga 07 - Damit at palamuti\|Damit at palamuti]] | Clothing and adornment | 24 / 35 | 290 Clothing, 300 Adornment |
-| 08 | [[Sanga 08 - Lupa at tubig\|Lupa at tubig]] | Land, water and landscape | 21 / 55 | 130 Geography |
+| 08 | [[Sanga 08 - Lupa at tubig\|Lupa at tubig]] | Land, water and landscape | 29 / 55 | 130 Geography |
 | 09 | [[Sanga 09 - Panahon at langit\|Panahon at langit]] | Weather, sky and seasons | 30 / 52 | 130 Geography (climate) |
 | 10 | [[Sanga 10 - Hayop at halaman\|Hayop at halaman]] | Animals and plants | 56 / 70 | 130 Geography (fauna, flora), 230 Animal husbandry |
-| 11 | [[Sanga 11 - Oras at kalendaryo\|Oras at kalendaryo]] | Time and the calendar | 31 / 67 | 800 Numbers and measures (calendar) |
-| 12 | [[Sanga 12 - Bilang at sukat\|Bilang at sukat]] | Numbers and measures | 15 / 45 | 800 Numbers and measures |
-| 13 | [[Sanga 13 - Lugar at direksyon\|Lugar at direksyon]] | Places and directions | 29 / 65 | 360 Settlements, 130 Geography |
-| 14 | [[Sanga 14 - Sasakyan at paglalakbay\|Sasakyan at paglalakbay]] | Transport and travel | 19 / 52 | 480 Travel and transportation, 490 Land transport, 500 Water and air transport |
-| 15 | [[Sanga 15 - Trabaho at hanapbuhay\|Trabaho at hanapbuhay]] | Work and livelihood | 38 / 65 | 460 Labour, 470 Business, (occupations) |
-| 16 | [[Sanga 16 - Pera at kalakalan\|Pera at kalakalan]] | Money, market and trade | 22 / 47 | 430 Exchange, 440 Marketing, 450 Finance |
-| 17 | [[Sanga 17 - Bukid at dagat\|Bukid at dagat]] | Farm and sea | 14 / 40 | 240 Agriculture, 220 Food quest (fishing) |
-| 18 | [[Sanga 18 - Pag-aaral at wika\|Pag-aaral at wika]] | Learning, language and writing | 31 / 55 | 190 Language, 200 Communication, 870 Education |
-| 19 | [[Sanga 19 - Sining at libangan\|Sining at libangan]] | Arts, play and sport | 23 / 60 | 520 Recreation, 530 Arts, 540 Entertainment |
-| 20 | [[Sanga 20 - Pananampalataya at paniniwala\|Pananampalataya at paniniwala]] | Faith, ritual and belief | 16 / 35 | 770 Religious beliefs, 780 Religious practices |
+| 11 | [[Sanga 11 - Oras at kalendaryo\|Oras at kalendaryo]] | Time and the calendar | 33 / 67 | 800 Numbers and measures (calendar) |
+| 12 | [[Sanga 12 - Bilang at sukat\|Bilang at sukat]] | Numbers and measures | 24 / 45 | 800 Numbers and measures |
+| 13 | [[Sanga 13 - Lugar at direksyon\|Lugar at direksyon]] | Places and directions | 45 / 65 | 360 Settlements, 130 Geography |
+| 14 | [[Sanga 14 - Sasakyan at paglalakbay\|Sasakyan at paglalakbay]] | Transport and travel | 30 / 52 | 480 Travel and transportation, 490 Land transport, 500 Water and air transport |
+| 15 | [[Sanga 15 - Trabaho at hanapbuhay\|Trabaho at hanapbuhay]] | Work and livelihood | 46 / 65 | 460 Labour, 470 Business, (occupations) |
+| 16 | [[Sanga 16 - Pera at kalakalan\|Pera at kalakalan]] | Money, market and trade | 30 / 47 | 430 Exchange, 440 Marketing, 450 Finance |
+| 17 | [[Sanga 17 - Bukid at dagat\|Bukid at dagat]] | Farm and sea | 16 / 40 | 240 Agriculture, 220 Food quest (fishing) |
+| 18 | [[Sanga 18 - Pag-aaral at wika\|Pag-aaral at wika]] | Learning, language and writing | 41 / 55 | 190 Language, 200 Communication, 870 Education |
+| 19 | [[Sanga 19 - Sining at libangan\|Sining at libangan]] | Arts, play and sport | 34 / 60 | 520 Recreation, 530 Arts, 540 Entertainment |
+| 20 | [[Sanga 20 - Pananampalataya at paniniwala\|Pananampalataya at paniniwala]] | Faith, ritual and belief | 18 / 35 | 770 Religious beliefs, 780 Religious practices |
 | 21 | [[Sanga 21 - Siklo ng buhay\|Siklo ng buhay]] | Life cycle | 16 / 30 | 840 Reproduction, 850 Infancy, 860 Socialisation, 760 Death |
 | 22 | [[Sanga 22 - Pamahalaan at batas\|Pamahalaan at batas]] | Government and law | 27 / 35 | 640 State, 650 Government, 660 Political behaviour, 670 Law, 680 Offences |
 | 23 | [[Sanga 23 - Digmaan at kapayapaan\|Digmaan at kapayapaan]] | War and peace | 18 / 30 | 700 Armed forces, 720 War, 660 Political behaviour |
@@ -53,15 +53,15 @@ verified: "no"
 | 25 | [[Sanga 25 - Teknolohiya at balita\|Teknolohiya at balita]] | Technology and media | 19 / 25 | 200 Communication, 410 Tools |
 | 26 | [[Sanga 26 - Galaw\|Galaw]] | Movement and action verbs | 51 / 60 | (linguistic) |
 | 27 | [[Sanga 27 - Isip at pananalita\|Isip at pananalita]] | Thinking and speaking verbs | 33 / 40 | 150 Behaviour processes, 200 Communication |
-| 28 | [[Sanga 28 - Katangian\|Katangian]] | Qualities and descriptions | 21 / 55 | (linguistic) |
+| 28 | [[Sanga 28 - Katangian\|Katangian]] | Qualities and descriptions | 30 / 55 | (linguistic) |
 | 29 | [[Sanga 29 - Mga salitang pandugtong\|Mga salitang pandugtong]] | Function words | 26 / 67 | (linguistic) |
 | 30 | [[Sanga 30 - Agham-tao\|Agham-tao]] | Anthropology: studying people | 33 / 55 | 100-120 Orientation and methods, 180 Total culture, 550 Individuation |
-| 31 | [[Sanga 31 - Araw-araw\|Araw-araw]] | Daily routines | 14 / 35 | 510 Living standards and routines |
-| 32 | [[Sanga 32 - Gawaan at enerhiya\|Gawaan at enerhiya]] | Making, building and power | 13 / 27 | 320 Basic materials, 330 Building, 370 Energy, 400 Machines |
-| 33 | [[Sanga 33 - Agham at kaalaman\|Agham at kaalaman]] | Science and knowledge | 18 / 27 | 810 Sciences and humanities |
-| 34 | [[Sanga 34 - Pamayanan at kapakanan\|Pamayanan at kapakanan]] | Community, welfare and migration | 15 / 45 | 160 Demography, 620 Community, 730 Social problems, 740 Health and welfare |
+| 31 | [[Sanga 31 - Araw-araw\|Araw-araw]] | Daily routines | 17 / 35 | 510 Living standards and routines |
+| 32 | [[Sanga 32 - Gawaan at enerhiya\|Gawaan at enerhiya]] | Making, building and power | 21 / 27 | 320 Basic materials, 330 Building, 370 Energy, 400 Machines |
+| 33 | [[Sanga 33 - Agham at kaalaman\|Agham at kaalaman]] | Science and knowledge | 24 / 27 | 810 Sciences and humanities |
+| 34 | [[Sanga 34 - Pamayanan at kapakanan\|Pamayanan at kapakanan]] | Community, welfare and migration | 18 / 45 | 160 Demography, 620 Community, 730 Social problems, 740 Health and welfare |
 
-Filled: 967 of 1818 target words. The [[Gap report]] shows every twig.
+Filled: 1110 of 1818 target words. The [[Gap report]] shows every twig.
 
 ## The Net · how leaves link
 

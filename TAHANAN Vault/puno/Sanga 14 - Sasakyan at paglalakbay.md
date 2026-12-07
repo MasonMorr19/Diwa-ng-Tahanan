@@ -24,9 +24,9 @@ ocm: "480 Travel and transportation, 490 Land transport, 500 Water and air trans
 
 ### 14.1 Sasakyan · Vehicles
 
-5 of 20 words · thin · 160 Tatoeba sentences touch it
+13 of 20 words · growing · 160 Tatoeba sentences touch it
 
-- dahon:: [[dyip]], [[tren]], [[barko]], [[bangka]], [[paraw]]
+- dahon:: [[dyip]], [[tren]], [[barko]], [[bangka]], [[paraw]], [[kotse]], [[sasakyan]], [[bus]], [[bisikleta]], [[taksi]], [[eroplano]], [[motorsiklo]], [[trak]]
 
 ### 14.2 Pagbiyahe · Travelling
 
@@ -37,9 +37,9 @@ ocm: "480 Travel and transportation, 490 Land transport, 500 Water and air trans
 
 ### 14.3 Daan at tulay · Roads and routes
 
-4 of 12 words · thin · 68 Tatoeba sentences touch it
+7 of 12 words · growing · 68 Tatoeba sentences touch it
 
-- dahon:: [[daan]], [[tulay]], [[daungan]], [[pila]]
+- dahon:: [[daan]], [[tulay]], [[daungan]], [[pila]], [[kalye]], [[kanto]], [[landas]]
 
 ## Tulay · bridge leaves
 
@@ -49,6 +49,7 @@ These words also hang on another branch. Each one is a path across the tree.
 - [[balikbayan]] → [[Sanga 30 - Agham-tao]], [[Sanga 34 - Pamayanan at kapakanan]]
 - [[bangka]] → [[Sanga 17 - Bukid at dagat]]
 - [[dating]] → [[Sanga 26 - Galaw]]
+- [[daungan]] → [[Sanga 13 - Lugar at direksyon]]
 - [[paraw]] → [[Sanga 17 - Bukid at dagat]]
 - [[punta]] → [[Sanga 26 - Galaw]]
 - [[sakay]] → [[Sanga 26 - Galaw]]

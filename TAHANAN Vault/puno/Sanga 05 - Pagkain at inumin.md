@@ -66,14 +66,18 @@ These words also hang on another branch. Each one is a path across the tree.
 - [[alimango]] → [[Sanga 10 - Hayop at halaman]]
 - [[almusal]] → [[Sanga 31 - Araw-araw]]
 - [[baboy]] → [[Sanga 10 - Hayop at halaman]]
+- [[gulay]] → [[Sanga 17 - Bukid at dagat]]
 - [[handaan]] → [[Sanga 19 - Sining at libangan]]
+- [[hapunan]] → [[Sanga 31 - Araw-araw]]
 - [[hipon]] → [[Sanga 10 - Hayop at halaman]]
 - [[isda]] → [[Sanga 10 - Hayop at halaman]], [[Sanga 17 - Bukid at dagat]]
 - [[kainan]] → [[Sanga 13 - Lugar at direksyon]]
 - [[kamayan]] → [[Sanga 30 - Agham-tao]]
+- [[lasa]] → [[Sanga 01 - Katawan at kalusugan]]
 - [[lechon]] → [[Sanga 19 - Sining at libangan]]
 - [[manok]] → [[Sanga 10 - Hayop at halaman]]
 - [[niyog]] → [[Sanga 10 - Hayop at halaman]]
+- [[tanghalian]] → [[Sanga 31 - Araw-araw]]
 - [[tubig]] → [[Sanga 33 - Agham at kaalaman]]
 
 ## Bunga · fruit

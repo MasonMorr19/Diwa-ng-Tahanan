@@ -30,9 +30,9 @@ ocm: "800 Numbers and measures"
 
 ### 12.2 Sukat at dami · Size, amount and measures
 
-5 of 20 words · thin · 327 Tatoeba sentences touch it
+14 of 20 words · growing · 327 Tatoeba sentences touch it
 
-- dahon:: [[laki]], [[maliit]], [[buo]], [[halaga]], [[ilan]]
+- dahon:: [[laki]], [[maliit]], [[buo]], [[halaga]], [[ilan]], [[dami]], [[kalahati]], [[kilo]], [[metro]], [[bigat]], [[haba]], [[piraso]], [[dosena]], [[bahagi]]
 
 ## Tulay · bridge leaves
 

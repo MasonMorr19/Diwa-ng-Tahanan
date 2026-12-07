@@ -1,0 +1,43 @@
+---
+type: "word"
+cat: "noun"
+tl: "parke"
+en: "park"
+tags:
+  - g/noun
+  - tree-leaf
+cssclasses:
+  - g-noun
+verified: "no"
+made-by: "tree"
+---
+
+# parke
+
+> [!noun] 🟫 Noun · park
+> *parke* · park.
+
+## Sound
+
+syllables:: par·ke
+
+## Sentence
+
+- *Tumakbo kami sa parke.* · We ran in the park. (Tatoeba #2808633)
+- *Maraming ibon sa parke roon.* · There are many birds at that park. (Tatoeba #8974191)
+
+## Sources
+
+- Used with this meaning in the Tatoeba sentence(s) above (tatoeba.org, CC BY 2.0 FR), from the vault's [[Sentence Bank]] data.
+- Sorted onto the tree by hand in `tools/tree/nouns_data.py`.
+
+## Relations
+
+- sanga:: [[Sanga 13 - Lugar at direksyon]]
+- person:: [[Rose]]
+
+## My palace
+
+placed-at::
+sounds-like::
+imago::

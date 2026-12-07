@@ -17,6 +17,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 13 - Lugar at direksyon]]
 - sanga:: [[Sanga 14 - Sasakyan at paglalakbay]]
 - seed-of:: [[Tacloban]]
 - landscape:: [[Landscape words]] (water)
