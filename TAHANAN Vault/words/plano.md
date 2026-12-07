@@ -33,6 +33,7 @@ syllables:: pla·no
 
 ## Relations
 
+- sanga:: [[Sanga 27 - Isip at pananalita]]
 - sanga:: [[Sanga 31 - Araw-araw]]
 - person:: [[Rose]]
 

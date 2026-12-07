@@ -21,10 +21,20 @@ made-by: "tree"
 
 syllables:: sa·got
 
+## Forms
+
+| Focus | Completed | Incompleted | Contemplated |
+|---|---|---|---|
+| actor | **sumagot** | **sumasagot** | **sasagot** |
+
+Forms in **bold** appear in Tatoeba; the others are built by the rule in the pattern note. Object-focus forms are left for you to add: their endings change from root to root.
+
+As a verb (class **um**): answer.
+
 ## Sentence
 
 - *Tama ang sagot mo.* · Your answer is right. (Tatoeba #2844349)
-- *Ang sagot ay "oo".* · The answer's yes. (Tatoeba, LASER test set row 704)
+- *Sumagot ako.* · I answered. (Tatoeba #6135400)
 
 ## Sources
 
@@ -34,6 +44,7 @@ syllables:: sa·got
 ## Relations
 
 - sanga:: [[Sanga 18 - Pag-aaral at wika]]
+- sanga:: [[Sanga 27 - Isip at pananalita]]
 - person:: [[Rose]]
 
 ## My palace

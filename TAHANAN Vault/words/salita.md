@@ -30,6 +30,7 @@ syllables:: sa·li·ta
 ## Relations
 
 - sanga:: [[Sanga 18 - Pag-aaral at wika]]
+- sanga:: [[Sanga 27 - Isip at pananalita]]
 - grammar:: [[mag-pattern]]
 - balagtasan:: [[Balagtasan]]
 - person:: [[Rose]]
