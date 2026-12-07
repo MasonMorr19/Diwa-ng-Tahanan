@@ -49,6 +49,13 @@ verified: "no"
 - Make one Rose sentence that holds both: *Kahapon malungkot si Rose, pero ngayon masaya siya.*
 - The peace pairs (*digmaan · kapayapaan*, *kaibigan · kaaway*, *takot · payapa*) end on the peace word, the way the side wing does.
 
+| [[ilog]] | [[dagat]] | river · sea |
+| [[salita]] | [[gawa]] | word · deed |
+| [[sarili]] | [[kapwa]] | self · shared self |
+| [[tinapay]] | [[rosas]] | bread · roses |
+
+Where the two sides meet again: [[Dialectics]] and the [[Balagtasan]] debates.
+
 ## Relations
 
 - hub:: [[Connections]]

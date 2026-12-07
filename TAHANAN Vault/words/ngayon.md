@@ -29,6 +29,7 @@ syllables:: nga·yon
 - phrases:: [[Time words]]
 - grammar:: [[aspect]], [[incompleted]]
 - contrasts:: [[kahapon]], [[bukas]]
+- story:: [[M03 Ngayon]], [[M01 Miss na kita]] · debate [[B07 Kahapon o Bukas]] (the synthesis)
 - person:: [[Rose]]
 - peg-number:: **62** · map [[Peg words]]
 

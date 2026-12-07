@@ -25,6 +25,7 @@ route::
 
 ## Relations
 
+- salawikain:: [[Ang mabigat ay gumagaan kung pinagtutulungan]]
 - fellowship:: [[Bohol]]
 - place:: [[White Beach]]
 - grammar:: [[magka-pairs]], [[mag-an-reciprocal]], [[ability-verbs]], [[intensive-doubling]], [[sequence-words]], [[plural-questions]]

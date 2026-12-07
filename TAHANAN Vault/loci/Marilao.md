@@ -25,6 +25,7 @@ route::
 
 ## Relations
 
+- salawikain:: [[Ang sakit ng kalingkingan, damdam ng buong katawan]]
 - part-of:: [[Bulacan]]
 - value:: MALASAKIT (Physician’s House, Seal 23)
 - culture:: [[Loob - the inner self]] · map [[Diplomacy web]]

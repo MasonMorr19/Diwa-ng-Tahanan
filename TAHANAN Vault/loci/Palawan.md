@@ -25,6 +25,8 @@ route::
 
 ## Relations
 
+- salawikain:: [[Habang may buhay, may pag-asa]]
+- balagtasan:: [[B07 Kahapon o Bukas]]
 - place:: [[Puerto Princesa Underground River]]
 - grammar:: [[nasaan-saan]], [[hanggang]], [[position-words]], [[ma-involuntary]]
 - practice:: [[ex-29 Lost and found]]

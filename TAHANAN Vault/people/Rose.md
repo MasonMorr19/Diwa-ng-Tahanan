@@ -76,6 +76,7 @@ Rose’s home is where *walang digmaan* (there is no war). The war words in this
 - markers:: [[si-ni-kay]]
 - theme:: [[kapayapaan]], [[tahanan]]
 - binds:: [[Diplomasya]] and [[Diplomacy web]] (diplomacy makes the most connections; Rose binds them) · [[Kultura]] · [[Kapwa - shared self]]
+- dialectics:: [[Balagtasan]] debates end at Rose's door: [[B05 Tinapay o Rosas]] (bread *and* roses) · [[Dialectics]]
 - practice:: [[Rose Practice Sentences]], [[Exercise Map]]
 - people:: [[Belle]], [[TALA]], [[DAKILA]], [[ILOG]], [[LAKAN]], [[KOVA]], [[BALIK]]
 - side-wing:: [[war - digmaan]], [[war - away]], [[war - kaaway]], [[war - manalo nang walang laban]], [[chinita - tsaa]], [[chinita - tahanan]], [[chinita - kapayapaan]], [[chinita - malasakit]]

@@ -25,6 +25,7 @@ route::
 
 ## Relations
 
+- salawikain:: [[Huli man daw at magaling, naihahabol din]]
 - place:: [[Cloud 9]]
 - grammar:: [[commands]], [[verb-chains]], [[opinion-words]], [[sequence-words]]
 - practice:: [[ex-30 Arriving in Siargao]]

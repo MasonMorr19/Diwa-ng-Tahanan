@@ -25,6 +25,7 @@ route::
 
 ## Relations
 
+- salawikain:: [[Ang kita sa bula, sa bula rin mawawala]]
 - water:: [[Pasig]]
 - place:: [[Anawangin Cove]]
 - grammar:: [[negation]], [[tara-tayo]], [[opinion-words]], [[plural-adjectives]], [[if-sentences]], [[counting]], [[ipag-benefactive]]

@@ -134,7 +134,7 @@ To move your practice progress, use **export progress** in the browser app. That
 |---|---:|---|---|
 | root (`00 Start Here`, maps, indexes) | 15 | `index`, `guide` | Start Here, Learning Path, Cheatsheet, Grammar Map, Word Index, Sentence Index, Exercise Map, Locus Map, Phrase Bank, Sentence Bank, Station prompts, Color Key |
 | `grammar/` | 93 | `grammar` | one rule per note (markers, focus, aspect, affixes, particles, linkers, questions …) + `Grammar sources` |
-| `words/` | 422 | `word` | roots with forms tables, `## Sound` syllables, Rose sentence, relations, palace fields |
+| `words/` | 428 | `word` | roots with forms tables, `## Sound` syllables, Rose sentence, relations, palace fields |
 | `sentences/` | 228 | `sentence` | every word coloured by its job, English, rules, locus, level 1–3 |
 | `sentence-bank/` | 87 | `sentence-bank` | Tatoeba sentences per grammar note (20 shown + cover-and-recall), and a food theme bank |
 | `drills/` | 75 | `drill`, `hub` | One practice drill per grammar note from the sentence bank (fill the gap, build it, say it in Tagalog), made by `tools/make_drills.py` |
@@ -142,11 +142,13 @@ To move your practice progress, use **export progress** in the browser app. That
 | `exercises/` | 34 | `exercise` | ex-01 … ex-34, sections A–F, answers in a folded `[!success]` callout |
 | `loci/` | 13 | `locus` | the 13 palace places, each with 7 station seals |
 | `study/` | 10 | `study-guide` | S01–S09 interactive guides + hub; canvas maps in `study/maps/`, a links PDF |
-| `kasaysayan/` | 7 | `history`, `hub` | Rizal, the Katipunan and its Kartilya, the Malolos Republic, Anakbayan, and Bread and Roses (*Tinapay at rosas*), each tied to a locus and ending on a peace word |
-| `connections/` | 15 | `map` | Opposites, Root families, Sound twins, Peg words, Cousin words, Landscape words, Peace thread, Diplomacy web, Hapag web, Mix-ups, Loanword roads, Respect ladder, Time river, Feelings compass |
+| `kasaysayan/` | 8 | `history`, `hub` | Rizal, the Katipunan and its Kartilya, the Malolos Republic, Anakbayan, Bread and Roses (*Tinapay at rosas*) and the *Bayan Ko* reading lesson, each with a year and a locus (they feed the Mapa timeline) and ending on a peace word |
+| `balagtasan/` | 8 | `balagtasan`, `hub` | seven debates in verse: thesis (*Panig 1*), antithesis (*Panig 2*) and the lakandiwa's synthesis, one per locus; the hub tells the 1924 history |
+| `salawikain/` | 14 | `salawikain`, `hub` | thirteen proverbs, one seal per locus, shown in the palace panel |
+| `connections/` | 16 | `map` | Dialectics, Opposites, Root families, Sound twins, Peg words, Cousin words, Landscape words, Peace thread, Diplomacy web, Hapag web, Mix-ups, Loanword roads, Respect ladder, Time river, Feelings compass |
 | `kultura/` | 14 | `culture`, `hub` | kapwa, loob, the pakikipagkapwa ladder, dap-ay, bodong, sandugo, rice, calendars, hudhud, houses, food and care |
 | `diplomasya/` | 10 | `diplomacy` | public, people-to-people, economic and defence diplomacy, destination image, Moro diplomacy, envoys, peace with Japan |
-| `kuwento/` | 40 | `story` | companions for 39 Joi Barrios stories (own summaries, words, questions) + Kuwentuhan hub |
+| `kuwento/` | 43 | `story` | companions for 39 Joi Barrios stories (own summaries, words, questions), 3 short stories of my own written only from words you already have (M01–M03), and the Kuwentuhan hub |
 | `chains/` | 9 | `chain` | links between loci (fixed, reversed or fluid) that feed the Chain module |
 | `side-wing/` | 9 | `bridge` | war and Chinita bridges, each ending on a peace word |
 | `places/` | 16 | `place` | real places behind the loci (Two Coasts map, Chocolate Hills, San Juanico Bridge …) |
@@ -246,8 +248,10 @@ The **Major System** (`pegs/Major System.md`) maps sounds to digits in both Taga
 | **Study guides** | `study/` | S01–S09: goals, minutes, tick-off tasks, *Check yourself* fold-outs, beats and an Obsidian canvas map. |
 | **Culture** | `kultura/` | Kapwa and loob, peace pacts, rice, calendars, houses, *Kain tayo* (food and care), province life, the market and sari-sari store, courtship and feasts. Vlog references are listed by title in `Vlog sources`. |
 | **Diplomacy** | `diplomasya/`, `connections/Diplomacy web` | Every locus has a diplomacy thread, from war to treaty. |
-| **Stories** | `kuwento/`, `Kuwentuhan` | Companion notes for 39 stories, beginner to advanced: own summary, key words, grammar and questions. No book text. |
-| **History** | `kasaysayan/`, `Kasaysayan` | Rizal (Pasig was the capital of Rizal province until 1975), the Katipunan (Caloocan), the Malolos Republic (Bulacan), Anakbayan (*makibaka* and the *maki-* prefix) and Bread and Roses, the rose that Rose binds. Shows in Kultura. |
+| **Stories** | `kuwento/`, `Kuwentuhan` | Companion notes for 39 stories, beginner to advanced: own summary, key words, grammar and questions. No book text. Plus M01 *Miss na kita*, M02 *Tubig para sa lahat* and M03 *Ngayon*: beginner stories built from vault words (*ngayon, tubig, ikaw, miss*), each showing what share of its words you already know. |
+| **Balagtasan** | `balagtasan/`, `connections/Dialectics` | Debates in verse: *Ilog o Dagat, Umaga o Gabi, Salita o Gawa, Sarili o Kapwa, Tinapay o Rosas, Galit o Patawad, Kahapon o Bukas*. Write your own synthesis before the lakandiwa speaks. The hub explains thesis → antithesis → synthesis (Hegel, Marx) honestly. |
+| **Proverbs** | `salawikain/` | One *salawikain* per locus as its seal, e.g. Marilao: *Ang sakit ng kalingkingan, damdam ng buong katawan*. |
+| **History** | `kasaysayan/`, `Kasaysayan` | Rizal (Pasig was the capital of Rizal province until 1975), the Katipunan (Caloocan), the Malolos Republic (Bulacan), Anakbayan (*makibaka* and the *maki-* prefix) and Bread and Roses, the rose that Rose binds. **Bayan Ko** (1929 words, public domain; the music is not included) is a line-by-line reading lesson. Shows in Kultura and on the Mapa timeline. |
 | **Mix-ups** | `connections/Mix-ups`, phrase set `On and off, open and close`, words tagged `mixup` | Literal-translation traps and words English needs a sentence for (*kilig, sayang, pasalubong*). Shows in Parirala and Kultura. |
 | **Food** | `connections/Hapag web`, `At the table`, `At the carinderia`, ex-34 | Meals, dishes, pantry, cooking verbs, taste and table manners. |
 | **Regional** | `rehiyon/kapampangan/`, `Kapampangan`, `Limbúlan` | Kapampangan words with Tagalog cousins (`connections/Cousin words`). |
@@ -262,6 +266,7 @@ The **Major System** (`pegs/Major System.md`) maps sounds to digits in both Taga
 | Map | The link it makes |
 |---|---|
 | Opposites | two words pulled apart |
+| Dialectics | two opposites and the third word that holds both |
 | Root families | one root, many words |
 | Sound twins | one beat, stress or letter apart |
 | Peg words | a word is a number (Major System) |
@@ -287,15 +292,16 @@ Everything is described in detail in **[`app/README.md`](app/README.md)**. In sh
 
 | Room | What it does |
 |---|---|
-| **Tahanan** | Rose at the centre with the 13 loci. Walk any locus's seven stations, see each seal, or auto-walk the whole palace. The counters show sentences, exercises, stations filled and **lanterns lit**: a station's lantern lights once you have practised its seal sentence, and it never goes out. |
-| **Pagsasanay** | Sentence drill with five Leitner boxes. Three modes: Tagalog → English, English → Tagalog, and build the sentence. Filter by rule, locus, Rose or peace. |
+| **Tahanan** | Rose at the centre with the 13 loci. Walk any locus's seven stations, see each seal, or auto-walk the whole palace. Each locus shows its **salawikain** (proverb seal). The counters show sentences, exercises, stations filled and **lanterns lit**: a station's lantern lights once you have practised its seal sentence, and it never goes out. |
+| **Pagsasanay** | Sentence drill with five Leitner boxes. Three modes: Tagalog → English, English → Tagalog, and build the sentence. Filter by rule, locus, Rose or peace. **Weak links first** puts the cards whose notes sit furthest from Rose at the front. |
 | **Hurno** | Verb forge: every root as a focus × aspect grid with Baybayin; *Quiz me* hides forms. |
 | **Tinig** | Listen and speak: a recorded neural voice or the browser voice, microphone scoring, shadowing and syllable-by-syllable playback. |
 | **Aral** | The study guides with canvas maps, saved tasks and fold-out questions. |
 | **Parirala** | Every phrase set with audio, beats and an English-first quiz. |
 | **Exercises** | Write your answers (saved), open the answer key, tick *done*. |
 | **Pugad** | From the wide world to the hearth: places nested inside places, down to the loci. |
-| **Mapa** | Interactive offline map of the Philippines, with an optional Esri satellite, terrain or grey background. |
+| **Mapa** | Interactive offline map of the Philippines, with an optional Esri satellite, terrain or grey background. Below it, a **history timeline**: slide through the years and click an event to fly to its locus. |
+| **Balagtasan** | The debates side by side, *Panig 1* and *Panig 2*, with audio. Write your synthesis, then open the lakandiwa's and note what each of you kept. Saved in your progress. |
 | **Mga Peg** | Major System encoder, Tagalog and English side by side. |
 | **Baybayin** | Live transliteration + a reading quiz from your own words. |
 | **Rehiyon** | Kapampangan words with pictures, Tagalog bridges, seasons and a quiz. |
@@ -519,9 +525,9 @@ None of the Tagalog has been checked by a teacher yet.
 
 - ~~**Drill generator**~~ done: `tools/make_drills.py` writes `drills/`. Next: an app room that reads the drill notes.
 - **More regional wings**: Bisaya and Ilocano next to Kapampangan.
-- **Teacher pass**: turn `verified: "no"` into `"yes"`, one note at a time.
 - **Your own seals**: replace proposed station images with real memories.
 - **Vlogger transcripts**: mine NoteGPT transcripts of Filipino vlogs for everyday phrases, without adding the videos themselves to the vault.
+- **Marxist and labour sources**: a reading wing (dialectics, labour history, *Banaag at Sikat*) once sources arrive.
 - **Public edition**: a stripped copy without the private folders.
 
 ---

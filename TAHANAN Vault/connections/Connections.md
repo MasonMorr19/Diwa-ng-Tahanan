@@ -12,7 +12,7 @@ verified: "no"
 # Connections
 
 > [!rule] ⬜ Start here for links
-> Nine maps that cut across the folders. Each one is a different way two notes can belong together. Every member note links back, so you can start from either end.
+> The maps that cut across the folders. Each one is a different way two notes can belong together. Every member note links back, so you can start from either end.
 
 | Map | The link it makes | Try it |
 |---|---|---|
@@ -27,6 +27,7 @@ verified: "no"
 | [[Loanword roads]] | words that travelled in: Sanskrit, Arabic, Hokkien Chinese, Spanish, English | say the road, then the word |
 | [[Respect ladder]] | ka → kuya/ate → po/kayo → mano po | ask one question on every rung |
 | [[Time river]] | kahapon → kanina → ngayon → mamaya → bukas, with verb aspect | tell Rose's day as one river |
+| [[Dialectics]] | two opposites and the third word that holds both (thesis → antithesis → synthesis) | find the synthesis before you peek |
 | [[Feelings compass]] | loob feelings: toward others, inside, rising, falling | inside view first, then your own words |
 | [[Two Coasts]] | Pinellas Park ↔ Ontario: Demens, oranges, Jollibee | walk your origin out to the world |
 | [[Hapag web]] | every food word as one table: meals, dishes, pantry, cooking verbs, taste | eat a whole meal in Tagalog |
