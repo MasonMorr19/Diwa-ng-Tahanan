@@ -57,7 +57,7 @@ verified: "no"
 ## Relations
 
 - words:: [[Paggawa at puhunan]]
-- concept:: [[Dialectics]]
+- concept:: [[Dialectics]] · ideas [[Kaisipan]]
 - history:: [[Kasaysayan]]
 - culture:: [[Kultura]]
 - person:: [[Rose]] (the rose of [[Tinapay at rosas]])

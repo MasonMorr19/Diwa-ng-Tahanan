@@ -29,6 +29,7 @@ verified: "no"
 | 7 | [[S07 Love language]] | [[Love language]] | 20 |
 | 8 | [[S08 Sound syllables and scripts]] | [[stress-and-glottal-stop]] | 25 |
 | 9 | [[S09 Connection games]] | [[Connections]] | 20 |
+| 10 | [[S10 Praxis]] | [[Praxis]] | 25 |
 
 ## A gentle week
 
