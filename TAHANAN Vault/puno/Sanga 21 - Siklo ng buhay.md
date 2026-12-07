@@ -24,15 +24,17 @@ ocm: "840 Reproduction, 850 Infancy, 860 Socialisation, 760 Death"
 
 ### 21.1 Pagsilang at paglaki · Birth and growing up
 
-4 of 15 words · thin · 152 Tatoeba sentences touch it
+5 of 15 words · thin · 152 Tatoeba sentences touch it
 
-- dahon:: [[isinilang]], [[kabataan]], [[matanda]], [[buhay]]
+- dahon:: [[isinilang]], [[kabataan]], [[matanda]], [[buhay]], [[binyag]]
+- bunga:: [[may magandang hinaharap]], [[lihi]]
 
 ### 21.2 Kamatayan at pag-alala · Death and remembrance
 
-6 of 15 words · thin · 69 Tatoeba sentences touch it
+9 of 15 words · growing · 69 Tatoeba sentences touch it
 
-- dahon:: [[kabaong]], [[nitso]], [[sementeryo]], [[yumao]], [[alaala]], [[limot]]
+- dahon:: [[kabaong]], [[nitso]], [[sementeryo]], [[yumao]], [[alaala]], [[limot]], [[lamay]], [[libing]], [[pakikiramay]]
+- bunga:: [[pagpag]]
 
 ## Tulay · bridge leaves
 

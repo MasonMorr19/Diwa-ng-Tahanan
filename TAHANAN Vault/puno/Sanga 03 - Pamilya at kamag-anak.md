@@ -27,6 +27,7 @@ ocm: "590 Family, 600 Kinship"
 3 of 15 words · bare · 138 Tatoeba sentences touch it
 
 - dahon:: [[nanay]], [[tatay]], [[bunso]]
+- bunga:: [[haligi ng tahanan]], [[ilaw ng tahanan]]
 
 ### 03.2 Kapatid at pinsan · Siblings and cousins
 
@@ -36,15 +37,15 @@ ocm: "590 Family, 600 Kinship"
 
 ### 03.3 Lolo, lola, angkan · Elders and the wider clan
 
-4 of 15 words · thin · 55 Tatoeba sentences touch it
+6 of 15 words · thin · 55 Tatoeba sentences touch it
 
-- dahon:: [[lola]], [[lolo]], [[matanda]], [[manong]]
+- dahon:: [[lola]], [[lolo]], [[matanda]], [[manong]], [[angkan]], [[kamag-anak]]
 
 ### 03.4 Ninong, ninang, kumpare · Godparents and ritual kin
 
-0 of 10 words · bare · 1 Tatoeba sentences touch it
+4 of 10 words · thin · 1 Tatoeba sentences touch it
 
-- dahon:: *(empty: a gap to fill)*
+- dahon:: [[ninong]], [[ninang]], [[inaanak]], [[kumpare]]
 
 ## Tulay · bridge leaves
 
@@ -53,6 +54,8 @@ These words also hang on another branch. Each one is a path across the tree.
 - [[matanda]] → [[Sanga 21 - Siklo ng buhay]]
 
 ## Bunga · fruit
+
+Phrase sets and culture notes that grow from this branch.
 
 - bunga:: [[Family words]], [[Respect ladder]]
 

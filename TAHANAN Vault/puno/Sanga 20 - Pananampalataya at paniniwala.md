@@ -24,15 +24,16 @@ ocm: "770 Religious beliefs, 780 Religious practices"
 
 ### 20.1 Simbahan at dasal · Church and prayer
 
-4 of 20 words · bare · 20 Tatoeba sentences touch it
+5 of 20 words · thin · 20 Tatoeba sentences touch it
 
-- dahon:: [[simbahan]], [[panalangin]], [[langit]], [[kaluluwa]]
+- dahon:: [[simbahan]], [[panalangin]], [[langit]], [[kaluluwa]], [[prusisyon]]
 
 ### 20.2 Espiritu at pamahiin · Spirits and superstitions
 
-4 of 15 words · thin · 3 Tatoeba sentences touch it
+9 of 15 words · growing · 3 Tatoeba sentences touch it
 
-- dahon:: [[multo]], [[tikbalang]], [[pamahiin]], [[malas]]
+- dahon:: [[multo]], [[tikbalang]], [[pamahiin]], [[malas]], [[babaylan]], [[anito]], [[diwata]], [[aswang]], [[kapre]]
+- bunga:: [[usog]], [[bangungot]]
 
 ## Tulay · bridge leaves
 
@@ -44,6 +45,8 @@ These words also hang on another branch. Each one is a path across the tree.
 - [[simbahan]] → [[Sanga 13 - Lugar at direksyon]]
 
 ## Bunga · fruit
+
+Phrase sets and culture notes that grow from this branch.
 
 - bunga:: [[Mga pamahiin - beliefs elders pass on]]
 

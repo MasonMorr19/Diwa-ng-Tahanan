@@ -33,6 +33,7 @@ ocm: "(linguistic)"
 17 of 40 words · thin · 402 Tatoeba sentences touch it
 
 - dahon:: [[maganda]], [[mabilis]], [[dahan-dahan]], [[madali]], [[mahirap]], [[mataas]], [[matangkad]], [[mahaba]], [[maliit]], [[malakas]], [[tahimik]], [[ingay]], [[maayos]], [[tunay]], [[totoo]], [[bigla]], [[bagay]]
+- bunga:: [[makalaglag-matsing]]
 
 ## Tulay · bridge leaves
 
@@ -44,6 +45,8 @@ These words also hang on another branch. Each one is a path across the tree.
 - [[totoo]] → [[Sanga 33 - Agham at kaalaman]]
 
 ## Bunga · fruit
+
+Phrase sets and culture notes that grow from this branch.
 
 - bunga:: [[Opposites]], [[Manner words]], [[Long high tall]]
 

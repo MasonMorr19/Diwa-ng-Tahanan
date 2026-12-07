@@ -39,6 +39,7 @@ ocm: "(linguistic)"
 11 of 30 words · thin · 617 Tatoeba sentences touch it
 
 - dahon:: [[at]], [[o]], [[pero]], [[kasi]], [[dahil]], [[kaya]], [[kung]], [[habang]], [[para]], [[tapos]], [[mula]]
+- bunga:: [[basta]]
 
 ## Tulay · bridge leaves
 
@@ -49,6 +50,8 @@ These words also hang on another branch. Each one is a path across the tree.
 - [[magkano]] → [[Sanga 16 - Pera at kalakalan]]
 
 ## Bunga · fruit
+
+Phrase sets and culture notes that grow from this branch.
 
 - bunga:: [[Whatever and whoever]], [[Interjections]]
 

@@ -33,6 +33,7 @@ ocm: "460 Labour, 470 Business, (occupations)"
 7 of 20 words · thin · 112 Tatoeba sentences touch it
 
 - dahon:: [[lingkod]], [[trabaho]], [[hanapbuhay]], [[abala]], [[opisina]], [[sahod]], [[gawa]]
+- bunga:: [[mabigat ang kamay]], [[matigas ang katawan]], [[nagbibilang ng poste]]
 
 ### 15.3 Paggawa at unyon · Labour and unions
 
@@ -51,6 +52,8 @@ These words also hang on another branch. Each one is a path across the tree.
 - [[sakada]] → [[Sanga 34 - Pamayanan at kapakanan]]
 
 ## Bunga · fruit
+
+Phrase sets and culture notes that grow from this branch.
 
 - bunga:: [[Paggawa at puhunan]]
 

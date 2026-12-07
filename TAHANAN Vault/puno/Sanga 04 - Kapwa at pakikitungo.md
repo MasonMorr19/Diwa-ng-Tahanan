@@ -33,18 +33,21 @@ ocm: "570 Interpersonal relations, 580 Marriage"
 8 of 20 words · thin · 160 Tatoeba sentences touch it
 
 - dahon:: [[ingat]], [[bahala]], [[galang]], [[salamat]], [[paumanhin]], [[mano]], [[kumusta]], [[pasensya]]
+- bunga:: [[tao po]]
 
 ### 04.3 Ligawan at kasal · Courtship and marriage
 
 2 of 20 words · bare · 66 Tatoeba sentences touch it
 
 - dahon:: [[harana]], [[singsing]]
+- bunga:: [[kabiyak ng dibdib]], [[matamis ang dila]], [[namamangka sa dalawang ilog]]
 
 ### 04.4 Utang na loob at pakikisama · Reciprocity and getting along
 
 12 of 15 words · full · 89 Tatoeba sentences touch it
 
 - dahon:: [[utang]], [[tiwala]], [[bayanihan]], [[kapwa]], [[malasakit]], [[alaga]], [[tulong]], [[hiram]], [[pasalubong]], [[padala]], [[pangako]], [[tupad]]
+- bunga:: [[bukas ang palad]], [[itaga sa bato]], [[bukal sa loob]]
 
 ## Tulay · bridge leaves
 
@@ -67,6 +70,8 @@ These words also hang on another branch. Each one is a path across the tree.
 - [[utang]] → [[Sanga 16 - Pera at kalakalan]], [[Sanga 30 - Agham-tao]]
 
 ## Bunga · fruit
+
+Phrase sets and culture notes that grow from this branch.
 
 - bunga:: [[Greetings]], [[Sorry and thanks]], [[Kapwa - shared self]], [[Pakikipagkapwa ladder]], [[Pamamanhikan at harana - courtship and feasts]], [[Love language]]
 

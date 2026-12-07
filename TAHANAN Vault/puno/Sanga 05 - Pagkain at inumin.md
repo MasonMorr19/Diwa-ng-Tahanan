@@ -57,6 +57,7 @@ ocm: "250 Food processing, 260 Food consumption, 270 Drink"
 22 of 15 words · full · 150 Tatoeba sentences touch it
 
 - dahon:: [[leche flan]], [[almusal]], [[tanghalian]], [[hapunan]], [[meryenda]], [[kainan]], [[kamayan]], [[salo-salo]], [[handaan]], [[kain]], [[busog]], [[gutom]], [[uhaw]], [[baon]], [[bibingka]], [[kakanin]], [[halaya]], [[halo-halo]], [[taho]], [[pinipig]], [[hapag]], [[pagkain]]
+- bunga:: [[umay]]
 
 ## Tulay · bridge leaves
 
@@ -74,6 +75,8 @@ These words also hang on another branch. Each one is a path across the tree.
 - [[manok]] → [[Sanga 10 - Hayop at halaman]]
 
 ## Bunga · fruit
+
+Phrase sets and culture notes that grow from this branch.
 
 - bunga:: [[At the table]], [[At the carinderia]], [[Flavours]], [[Kain tayo - food and care]], [[Hapag web]]
 

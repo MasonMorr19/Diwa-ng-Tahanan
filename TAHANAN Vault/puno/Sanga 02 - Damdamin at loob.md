@@ -27,24 +27,28 @@ ocm: "150 Behaviour processes, 820 Ideas about nature and people"
 12 of 25 words · thin · 72 Tatoeba sentences touch it
 
 - dahon:: [[pag-asa]], [[panaginip]], [[galak]], [[masaya]], [[malungkot]], [[tuwa]], [[iyak]], [[tawa]], [[ngiti]], [[tawanan]], [[sayang]], [[inip]]
+- bunga:: [[mababaw ang luha]], [[gigil]]
 
 ### 02.2 Takot, galit, hiya · Fear, anger, shame
 
 9 of 20 words · thin · 54 Tatoeba sentences touch it
 
 - dahon:: [[galit]], [[hiya]], [[takot]], [[kilabot]], [[gulat]], [[inis]], [[selos]], [[alala]], [[lito]]
+- bunga:: [[daga sa dibdib]], [[balat-sibuyas]], [[balat-kalabaw]], [[kumukulo ang dugo]], [[makapal ang mukha]], [[mainit ang ulo]]
 
 ### 02.3 Pag-ibig at pananabik · Love and longing
 
 7 of 20 words · thin · 81 Tatoeba sentences touch it
 
 - dahon:: [[mahal]], [[yakap]], [[kilig]], [[miss]], [[sabik]], [[harana]], [[pangarap]]
+- bunga:: [[tampo]], [[lambing]]
 
 ### 02.4 Loob at pagkatao · Inner self and character
 
 11 of 20 words · growing · 48 Tatoeba sentences touch it
 
 - dahon:: [[loob]], [[sarili]], [[kaluluwa]], [[mabait]], [[tapang]], [[hinahon]], [[tiyaga]], [[pasensya]], [[dangal]], [[isip]], [[kamalayan]]
+- bunga:: [[matigas ang ulo]], [[mahina ang loob]], [[malakas ang loob]], [[ningas-kugon]]
 
 ## Tulay · bridge leaves
 
@@ -62,6 +66,8 @@ These words also hang on another branch. Each one is a path across the tree.
 - [[pasensya]] → [[Sanga 04 - Kapwa at pakikitungo]]
 
 ## Bunga · fruit
+
+Phrase sets and culture notes that grow from this branch.
 
 - bunga:: [[Feelings]], [[Feelings compass]], [[Loob - the inner self]], [[Hugot lines]]
 

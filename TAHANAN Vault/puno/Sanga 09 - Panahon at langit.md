@@ -51,6 +51,8 @@ These words also hang on another branch. Each one is a path across the tree.
 
 ## Bunga · fruit
 
+Phrase sets and culture notes that grow from this branch.
+
 - bunga:: [[Weather]]
 
 ## Relations
