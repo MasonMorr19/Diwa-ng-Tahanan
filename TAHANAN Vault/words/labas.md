@@ -35,6 +35,7 @@ syllables:: la·bas
 
 - sanga:: [[Sanga 13 - Lugar at direksyon]]
 - sanga:: [[Sanga 26 - Galaw]]
+- kasalungat:: [[loob]]
 - phrases:: [[Invitations]]
 - pattern:: [[um-pattern]]
 - person:: [[Rose]]

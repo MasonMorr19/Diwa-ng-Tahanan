@@ -34,6 +34,7 @@ syllables:: bu·bong
 ## Relations
 
 - sanga:: [[Sanga 32 - Gawaan at enerhiya]]
+- bahagi-ng:: [[bahay]]
 - person:: [[Rose]]
 
 ## My palace

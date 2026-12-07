@@ -45,6 +45,7 @@ As a verb (class **mag**): ask.
 
 - sanga:: [[Sanga 18 - Pag-aaral at wika]]
 - sanga:: [[Sanga 27 - Isip at pananalita]]
+- kasalungat:: [[sagot]]
 - person:: [[Rose]]
 
 ## My palace

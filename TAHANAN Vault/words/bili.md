@@ -28,6 +28,7 @@ core: "yes"
 ## Relations
 
 - sanga:: [[Sanga 16 - Pera at kalakalan]]
+- kasalungat:: [[tinda]]
 - pattern:: [[um-pattern]], [[in-pattern]]
 - focus:: [[actor-focus]], [[object-focus]]
 - aspect:: [[aspect]]

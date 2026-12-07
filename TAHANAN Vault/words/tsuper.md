@@ -33,6 +33,7 @@ syllables:: tsu·per
 ## Relations
 
 - sanga:: [[Sanga 15 - Trabaho at hanapbuhay]]
+- kasingkahulugan:: [[drayber]]
 - person:: [[Rose]]
 
 ## My palace

@@ -28,6 +28,7 @@ core: "yes"
 
 - sanga:: [[Sanga 18 - Pag-aaral at wika]]
 - sanga:: [[Sanga 27 - Isip at pananalita]]
+- kasingkahulugan:: [[liham]]
 - pattern:: [[um-pattern]]
 - focus:: [[actor-focus]]
 - aspect:: [[aspect]]

@@ -29,6 +29,7 @@ syllables:: hag·dan
 
 - sanga:: [[Sanga 06 - Bahay at gamit]]
 - sanga:: [[Sanga 32 - Gawaan at enerhiya]]
+- bahagi-ng:: [[bahay]]
 - culture:: [[Palay at bigas]], [[Bahay at silong]], [[Hudhud]]
 - words:: [[akyat]], [[palay]], [[bahay]]
 - grammar:: [[reduplication]], [[an-place-nouns]]

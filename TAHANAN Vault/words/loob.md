@@ -33,6 +33,7 @@ syllables:: lo·ob
 - sanga:: [[Sanga 02 - Damdamin at loob]]
 - sanga:: [[Sanga 13 - Lugar at direksyon]]
 - sanga:: [[Sanga 30 - Agham-tao]]
+- kasalungat:: [[labas]]
 - culture:: [[Loob - the inner self]]
 - family:: [[utang]], [[malasakit]], [[puso]]
 - position:: [[position-words]] (*sa loob* = inside)

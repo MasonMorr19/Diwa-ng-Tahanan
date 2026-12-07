@@ -26,6 +26,7 @@ syllables:: Ok·tu·bre
 ## Relations
 
 - sanga:: [[Sanga 11 - Oras at kalendaryo]]
+- uri-ng:: [[buwan]]
 - kapampangan:: [[oktubri (Kap)]] · map [[Cousin words]]
 - see-also:: [[Nobyembre]], [[ulan]], [[Spanish loanwords]]
 - person:: [[Rose]]

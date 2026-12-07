@@ -19,6 +19,7 @@ verified: "no"
 
 - sanga:: [[Sanga 14 - Sasakyan at paglalakbay]]
 - sanga:: [[Sanga 17 - Bukid at dagat]]
+- uri-ng:: [[sasakyan]]
 - seed-of:: [[Pasig]]
 - landscape:: [[Landscape words]] (water)
 

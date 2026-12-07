@@ -34,6 +34,7 @@ syllables:: ma·ta
 ## Relations
 
 - sanga:: [[Sanga 01 - Katawan at kalusugan]]
+- bahagi-ng:: [[mukha]]
 - person:: [[Rose]]
 
 ## My palace

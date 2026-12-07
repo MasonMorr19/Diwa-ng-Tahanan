@@ -34,6 +34,7 @@ syllables:: pa·mi·li·han
 ## Relations
 
 - sanga:: [[Sanga 16 - Pera at kalakalan]]
+- kasingkahulugan:: [[palengke]]
 - person:: [[Rose]]
 
 ## My palace

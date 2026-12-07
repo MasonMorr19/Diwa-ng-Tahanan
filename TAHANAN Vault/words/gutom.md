@@ -28,6 +28,7 @@ syllables:: gu·tom
 ## Relations
 
 - sanga:: [[Sanga 05 - Pagkain at inumin]]
+- kasalungat:: [[busog]]
 - phrases:: [[Feelings]]
 - grammar:: [[feeling-words]]
 - pair:: [[uhaw]]

@@ -29,6 +29,7 @@ syllables:: ma·hi·rap
 
 - sanga:: [[Sanga 16 - Pera at kalakalan]]
 - sanga:: [[Sanga 28 - Katangian]]
+- kasalungat:: [[mayaman]] (rich vs poor)
 - phrases:: [[Manner words]]
 - contrasts:: [[madali]]
 - grammar:: [[din]]

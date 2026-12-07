@@ -34,6 +34,7 @@ syllables:: tak·si
 ## Relations
 
 - sanga:: [[Sanga 14 - Sasakyan at paglalakbay]]
+- uri-ng:: [[sasakyan]]
 - person:: [[Rose]]
 
 ## My palace

@@ -34,6 +34,7 @@ syllables:: ku·si·ne·ro
 ## Relations
 
 - sanga:: [[Sanga 15 - Trabaho at hanapbuhay]]
+- nasa:: [[kusina]]
 - person:: [[Rose]]
 
 ## My palace

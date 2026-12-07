@@ -28,6 +28,7 @@ syllables:: ha·pon
 ## Relations
 
 - sanga:: [[Sanga 11 - Oras at kalendaryo]]
+- bahagi-ng:: [[araw]]
 - phrases:: [[Time words]]
 - next:: [[gabi]]
 - prev:: [[tanghali]]

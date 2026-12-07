@@ -29,6 +29,7 @@ syllables:: pa·leng·ke
 
 - sanga:: [[Sanga 13 - Lugar at direksyon]]
 - sanga:: [[Sanga 16 - Pera at kalakalan]]
+- kasingkahulugan:: [[pamilihan]]
 - station:: [[Baguio]] I
 - grammar:: [[quantity-words]], [[time-markers]]
 - see-also:: [[tiangge]], [[bili]], [[Shopping lines]]

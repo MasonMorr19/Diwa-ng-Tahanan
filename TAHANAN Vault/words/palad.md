@@ -31,6 +31,7 @@ syllables:: pa·lad
 ## Relations
 
 - sanga:: [[Sanga 01 - Katawan at kalusugan]]
+- bahagi-ng:: [[kamay]]
 - culture:: [[Mga pamahiin - beliefs elders pass on]]
 - see-also:: [[kanan]], [[kaliwa]]
 - person:: [[Rose]]

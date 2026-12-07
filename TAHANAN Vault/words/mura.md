@@ -34,6 +34,7 @@ syllables:: mu·ra
 ## Relations
 
 - sanga:: [[Sanga 16 - Pera at kalakalan]]
+- kasalungat:: [[mahal]] (price: dear vs cheap)
 - person:: [[Rose]]
 
 ## My palace

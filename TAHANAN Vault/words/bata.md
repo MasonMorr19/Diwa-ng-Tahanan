@@ -34,6 +34,7 @@ syllables:: ba·ta
 ## Relations
 
 - sanga:: [[Sanga 03 - Pamilya at kamag-anak]]
+- kasalungat:: [[matanda]] (old vs young)
 - person:: [[Rose]]
 
 ## My palace

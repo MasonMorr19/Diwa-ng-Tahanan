@@ -26,6 +26,7 @@ syllables:: na·nay
 ## Relations
 
 - sanga:: [[Sanga 03 - Pamilya at kamag-anak]]
+- kasingkahulugan:: [[ina]]
 - phrases:: [[Family words]]
 - pair:: [[tatay]]
 - see-also:: [[Major System]]

@@ -34,6 +34,7 @@ syllables:: pu·lo
 ## Relations
 
 - sanga:: [[Sanga 08 - Lupa at tubig]]
+- kasingkahulugan:: [[isla]]
 - person:: [[Rose]]
 
 ## My palace

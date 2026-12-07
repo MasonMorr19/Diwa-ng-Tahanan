@@ -14,6 +14,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 from verbs_data import VERBS
+import net
 from scheme import TWIGS
 from make_leaves import bank, bname, existing, HEAVY, MARK, VAULT
 sys.path.insert(0, str(HERE.parent.parent / "app"))
@@ -89,7 +90,7 @@ def plan():
             waiting.append(f"{root} ({en})")
             continue
         grown.append(root)
-        files[VAULT / "words" / f"{root}.md"] = note(root, cls, en, twig, fs, seen, ex[:2])
+        files[VAULT / "words" / f"{root}.md"] = net.tag(note(root, cls, en, twig, fs, seen, ex[:2]), root)
     return files, grown, skipped, waiting
 
 

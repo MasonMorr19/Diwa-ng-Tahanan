@@ -33,6 +33,7 @@ syllables:: bra·so
 ## Relations
 
 - sanga:: [[Sanga 01 - Katawan at kalusugan]]
+- bahagi-ng:: [[katawan]]
 - person:: [[Rose]]
 
 ## My palace

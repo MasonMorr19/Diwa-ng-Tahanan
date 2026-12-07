@@ -18,6 +18,7 @@ verified: "no"
 ## Relations
 
 - sanga:: [[Sanga 06 - Bahay at gamit]]
+- bahagi-ng:: [[bahay]]
 - seed-of:: [[Caloocan]], [[Bulacan]]
 
 ## My palace

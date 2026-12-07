@@ -33,6 +33,7 @@ syllables:: si·la·ngan
 ## Relations
 
 - sanga:: [[Sanga 13 - Lugar at direksyon]]
+- kasalungat:: [[kanluran]]
 - person:: [[Rose]]
 
 ## My palace

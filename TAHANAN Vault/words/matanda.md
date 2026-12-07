@@ -32,6 +32,7 @@ syllables:: ma·tan·da
 
 - sanga:: [[Sanga 03 - Pamilya at kamag-anak]]
 - sanga:: [[Sanga 21 - Siklo ng buhay]]
+- kasalungat:: [[bata]] (old vs young)
 - grammar:: [[plural-adjectives]], [[po-opo]]
 - see-also:: [[lolo]], [[lola]], [[mano]]
 - locus:: [[Delano]]

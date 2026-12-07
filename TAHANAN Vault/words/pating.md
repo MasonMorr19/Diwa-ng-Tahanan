@@ -34,6 +34,8 @@ syllables:: pa·ting
 ## Relations
 
 - sanga:: [[Sanga 10 - Hayop at halaman]]
+- uri-ng:: [[isda]]
+- nasa:: [[dagat]]
 - person:: [[Rose]]
 
 ## My palace

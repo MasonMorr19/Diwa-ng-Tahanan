@@ -34,6 +34,7 @@ syllables:: da·hon
 ## Relations
 
 - sanga:: [[Sanga 10 - Hayop at halaman]]
+- bahagi-ng:: [[puno]]
 - person:: [[Rose]]
 
 ## My palace

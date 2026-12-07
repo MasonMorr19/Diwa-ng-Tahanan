@@ -34,6 +34,7 @@ syllables:: pa·ngu·lo
 ## Relations
 
 - sanga:: [[Sanga 22 - Pamahalaan at batas]]
+- kasingkahulugan:: [[presidente]]
 - person:: [[Rose]]
 
 ## My palace

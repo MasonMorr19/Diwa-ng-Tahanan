@@ -32,6 +32,7 @@ syllables:: to·to·o
 
 - sanga:: [[Sanga 28 - Katangian]]
 - sanga:: [[Sanga 33 - Agham at kaalaman]]
+- kasingkahulugan:: [[tunay]]
 - phrases:: [[Hugot lines]]
 - see-also:: [[tunay]]
 - person:: [[Rose]]

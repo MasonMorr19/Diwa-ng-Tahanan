@@ -32,6 +32,8 @@ From Spanish *leche* (milk) + *flan*. Egg yolks and condensed milk, steamed in a
 ## Relations
 
 - sanga:: [[Sanga 05 - Pagkain at inumin]]
+- gawa-sa:: [[gatas]]
+- gawa-sa:: [[itlog]]
 - phrases:: [[Sweets and kilig lines]]
 - loanword:: [[Spanish loanwords]]
 - see-also:: [[matamis]]

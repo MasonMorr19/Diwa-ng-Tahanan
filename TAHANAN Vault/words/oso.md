@@ -33,6 +33,7 @@ syllables:: o·so
 ## Relations
 
 - sanga:: [[Sanga 10 - Hayop at halaman]]
+- uri-ng:: [[hayop]]
 - person:: [[Rose]]
 
 ## My palace

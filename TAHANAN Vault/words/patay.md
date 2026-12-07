@@ -29,6 +29,7 @@ syllables:: pa·tay
 ## Relations
 
 - sanga:: [[Sanga 26 - Galaw]]
+- kasalungat:: [[buhay]]
 - mixup:: [[Mix-ups]]
 - phrases:: [[On and off, open and close]]
 - related:: [[ilaw]]

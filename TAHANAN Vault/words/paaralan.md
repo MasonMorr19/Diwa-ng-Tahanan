@@ -34,6 +34,7 @@ syllables:: pa·a·ra·lan
 ## Relations
 
 - sanga:: [[Sanga 18 - Pag-aaral at wika]]
+- kasingkahulugan:: [[eskuwela]]
 - person:: [[Rose]]
 
 ## My palace

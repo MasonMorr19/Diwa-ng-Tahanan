@@ -31,6 +31,7 @@ From Spanish *sala*. Where guests sit; the middle room of every pook.
 ## Relations
 
 - sanga:: [[Sanga 06 - Bahay at gamit]]
+- bahagi-ng:: [[bahay]]
 - family:: [[pintuan]], [[bintana]], [[silid]]
 - loan:: Spanish · map [[Spanish loanwords]]
 - hub:: [[Mga Pook]]

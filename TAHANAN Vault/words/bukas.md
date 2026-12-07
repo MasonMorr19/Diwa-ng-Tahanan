@@ -29,6 +29,7 @@ syllables:: bu·kas
 
 - sanga:: [[Sanga 11 - Oras at kalendaryo]]
 - sanga:: [[Sanga 26 - Galaw]]
+- kasalungat:: [[sara]] (shut vs open)
 - time-river:: [[Time river]]
 - mixup:: [[Mix-ups]]
 - phrases:: [[Time words]]

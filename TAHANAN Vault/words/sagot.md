@@ -45,6 +45,7 @@ As a verb (class **um**): answer.
 
 - sanga:: [[Sanga 18 - Pag-aaral at wika]]
 - sanga:: [[Sanga 27 - Isip at pananalita]]
+- kasalungat:: [[tanong]]
 - person:: [[Rose]]
 
 ## My palace

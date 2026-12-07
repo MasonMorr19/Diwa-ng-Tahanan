@@ -34,6 +34,7 @@ syllables:: u·wak
 ## Relations
 
 - sanga:: [[Sanga 10 - Hayop at halaman]]
+- uri-ng:: [[ibon]]
 - person:: [[Rose]]
 
 ## My palace

@@ -34,6 +34,8 @@ syllables:: i·tim
 ## Relations
 
 - sanga:: [[Sanga 28 - Katangian]]
+- kasalungat:: [[puti]]
+- uri-ng:: [[kulay]]
 - person:: [[Rose]]
 
 ## My palace

@@ -31,6 +31,7 @@ Peg number 74 (g·r): see [[Station prompts]], Palawan IV.
 
 - sanga:: [[Sanga 15 - Trabaho at hanapbuhay]]
 - sanga:: [[Sanga 18 - Pag-aaral at wika]]
+- nasa:: [[paaralan]]
 - loan-road:: [[Loanword roads]]
 - kapampangan:: [[mestra (Kap)]] · map [[Cousin words]]
 - see-also:: [[aral]], [[turo]], [[Tagalog]]

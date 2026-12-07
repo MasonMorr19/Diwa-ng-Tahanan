@@ -31,6 +31,7 @@ From Spanish *isla*; the native word is *pulo*. The Philippines has over 7,600 i
 ## Relations
 
 - sanga:: [[Sanga 08 - Lupa at tubig]]
+- kasingkahulugan:: [[pulo]]
 - locus:: [[Boracay]], [[Siargao]], [[Cebu]]
 - loan:: Spanish · map [[Spanish loanwords]]
 - hub:: [[Mga Pook]]

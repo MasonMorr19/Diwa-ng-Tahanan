@@ -31,6 +31,7 @@ syllables:: muk·ha
 ## Relations
 
 - sanga:: [[Sanga 01 - Katawan at kalusugan]]
+- bahagi-ng:: [[katawan]]
 - bisaya:: [[bagag nawong (Bis)]] · map [[Bisaya cousins]]
 - see-also:: [[hiya]], [[ngiti]]
 - person:: [[Rose]]

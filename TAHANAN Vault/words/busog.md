@@ -29,6 +29,7 @@ syllables:: bu·sog
 ## Relations
 
 - sanga:: [[Sanga 05 - Pagkain at inumin]]
+- kasalungat:: [[gutom]]
 - table:: [[Hapag web]], [[At the table]]
 - see-also:: [[gutom]], [[feeling-words]]
 - culture:: [[Kain tayo - food and care]]

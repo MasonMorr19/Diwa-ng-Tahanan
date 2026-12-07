@@ -34,6 +34,7 @@ syllables:: si·yen·si·ya
 ## Relations
 
 - sanga:: [[Sanga 33 - Agham at kaalaman]]
+- kasingkahulugan:: [[agham]]
 - person:: [[Rose]]
 
 ## My palace

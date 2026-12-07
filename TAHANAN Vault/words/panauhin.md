@@ -28,6 +28,7 @@ syllables:: pa·na·u·hin
 ## Relations
 
 - sanga:: [[Sanga 04 - Kapwa at pakikitungo]]
+- kasingkahulugan:: [[bisita]]
 - family:: [[bisita]], [[dalaw]]
 - culture:: [[Pakikipagkapwa ladder]]
 - diplomacy:: [[Public diplomacy]]

@@ -28,6 +28,7 @@ syllables:: da·lan·dan
 ## Relations
 
 - sanga:: [[Sanga 05 - Pagkain at inumin]]
+- uri-ng:: [[prutas]]
 - map:: [[Two Coasts]], [[Orange]]
 - see-also:: [[Orange Belt Railway]]
 - person:: [[Rose]]

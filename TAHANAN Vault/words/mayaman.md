@@ -31,6 +31,7 @@ syllables:: ma·ya·man
 ## Relations
 
 - sanga:: [[Sanga 16 - Pera at kalakalan]]
+- kasalungat:: [[mahirap]] (rich vs poor)
 - map:: [[Paggawa at puhunan]]
 - family:: [[mahirap]], [[kayamanan]]
 - grammar:: [[ma-pattern]]

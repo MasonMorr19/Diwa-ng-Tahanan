@@ -31,6 +31,7 @@ syllables:: u·bas
 ## Relations
 
 - sanga:: [[Sanga 05 - Pagkain at inumin]]
+- uri-ng:: [[prutas]]
 - locus:: [[Delano]]
 - grammar:: [[an-place-nouns]]
 - person:: [[Rose]]

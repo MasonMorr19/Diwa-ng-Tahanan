@@ -29,6 +29,7 @@ syllables:: sa·ra
 ## Relations
 
 - sanga:: [[Sanga 26 - Galaw]]
+- kasalungat:: [[bukas]] (shut vs open)
 - mixup:: [[Mix-ups]]
 - phrases:: [[On and off, open and close]]
 - related:: [[bukas]]

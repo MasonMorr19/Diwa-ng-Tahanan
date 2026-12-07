@@ -34,6 +34,7 @@ syllables:: ti·yo
 ## Relations
 
 - sanga:: [[Sanga 03 - Pamilya at kamag-anak]]
+- kasingkahulugan:: [[tito]]
 - person:: [[Rose]]
 
 ## My palace

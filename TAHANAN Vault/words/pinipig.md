@@ -30,6 +30,7 @@ syllables:: pi·ni·pig
 ## Relations
 
 - sanga:: [[Sanga 05 - Pagkain at inumin]]
+- gawa-sa:: [[palay]]
 - kapampangan:: [[duman (Kap)]] · map [[Cousin words]]
 - see-also:: [[gatas]], [[palay]], [[bigas]]
 - person:: [[Rose]]

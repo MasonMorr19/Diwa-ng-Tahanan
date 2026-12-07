@@ -34,6 +34,7 @@ syllables:: mi·ting
 ## Relations
 
 - sanga:: [[Sanga 15 - Trabaho at hanapbuhay]]
+- kasingkahulugan:: [[pulong]]
 - person:: [[Rose]]
 
 ## My palace

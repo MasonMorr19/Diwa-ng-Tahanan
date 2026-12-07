@@ -34,6 +34,8 @@ syllables:: tag·i·nit
 ## Relations
 
 - sanga:: [[Sanga 09 - Panahon at langit]]
+- kasalungat:: [[taglamig]]
+- kasingkahulugan:: [[tag-araw]]
 - person:: [[Rose]]
 
 ## My palace

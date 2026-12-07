@@ -34,6 +34,7 @@ syllables:: ha·rap
 ## Relations
 
 - sanga:: [[Sanga 13 - Lugar at direksyon]]
+- kasalungat:: [[likod]]
 - person:: [[Rose]]
 
 ## My palace

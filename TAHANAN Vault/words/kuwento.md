@@ -45,6 +45,7 @@ As a verb (class **mag**): tell a story.
 
 - sanga:: [[Sanga 19 - Sining at libangan]]
 - sanga:: [[Sanga 27 - Isip at pananalita]]
+- kasingkahulugan:: [[kwento]]
 - person:: [[Rose]]
 
 ## My palace

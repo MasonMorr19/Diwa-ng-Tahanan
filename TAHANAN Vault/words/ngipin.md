@@ -34,6 +34,7 @@ syllables:: ngi·pin
 ## Relations
 
 - sanga:: [[Sanga 01 - Katawan at kalusugan]]
+- bahagi-ng:: [[bibig]]
 - person:: [[Rose]]
 
 ## My palace

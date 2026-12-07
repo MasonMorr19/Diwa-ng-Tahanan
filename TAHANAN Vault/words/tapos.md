@@ -28,6 +28,7 @@ syllables:: ta·pos
 ## Relations
 
 - sanga:: [[Sanga 29 - Mga salitang pandugtong]]
+- kasalungat:: [[simula]]
 - station:: [[Siargao]] V
 - grammar:: [[sequence-words]]
 - see-also:: [[at]], [[uwi]]

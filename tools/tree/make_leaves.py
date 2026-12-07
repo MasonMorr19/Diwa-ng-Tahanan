@@ -18,6 +18,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(HERE.parent.parent / "app"))
 from nouns_data import ALL
+import net
 from scheme import TWIGS, BRANCHES
 from tahanan_codes import syllables
 
@@ -110,7 +111,7 @@ def plan():
             if seen:
                 extra = forms_section(fs, seen) + [f"As a verb (class **{cls}**): {ven}.", ""]
                 hits = hits[:1] + [r for r in vex if r not in hits[:1]][:1]
-        files[VAULT / "words" / f"{tl}.md"] = note(tl, m, hits[:2], extra)
+        files[VAULT / "words" / f"{tl}.md"] = net.tag(note(tl, m, hits[:2], extra), tl)
     from make_verbs import plan as verb_plan
     files[VAULT / "puno" / "Naghihintay.md"] = waiting_note(waiting, verb_plan()[3])
     return files, grown, skipped

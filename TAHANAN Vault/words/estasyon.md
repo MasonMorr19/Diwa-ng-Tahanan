@@ -34,6 +34,7 @@ syllables:: es·tas·yon
 ## Relations
 
 - sanga:: [[Sanga 13 - Lugar at direksyon]]
+- kasingkahulugan:: [[istasyon]]
 - person:: [[Rose]]
 
 ## My palace

@@ -24,6 +24,7 @@ syllables:: kwen·to
 ## Relations
 
 - sanga:: [[Sanga 19 - Sining at libangan]]
+- kasingkahulugan:: [[kuwento]]
 - loanword:: [[Spanish loanwords]]
 - grammar:: [[compound-words]]
 - see-also:: [[kuwentuhan]]

@@ -32,6 +32,8 @@ Rice cake cooked on banana leaves, topped with salted egg and cheese. Eaten at C
 ## Relations
 
 - sanga:: [[Sanga 05 - Pagkain at inumin]]
+- uri-ng:: [[kakanin]]
+- gawa-sa:: [[bigas]]
 - phrases:: [[Sweets and kilig lines]]
 - see-also:: [[kakanin]], [[simbahan]]
 - calendar:: [[Mga petsa - the Filipino year]]

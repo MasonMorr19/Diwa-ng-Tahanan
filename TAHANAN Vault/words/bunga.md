@@ -24,6 +24,7 @@ syllables:: bu·nga
 ## Relations
 
 - sanga:: [[Sanga 10 - Hayop at halaman]]
+- bahagi-ng:: [[puno]]
 - grammar:: [[compound-words]]
 - see-also:: [[puno]], [[araw]]
 - root-family:: [[araw]] · map [[Root families]]

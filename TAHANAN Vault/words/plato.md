@@ -29,6 +29,7 @@ syllables:: pla·to
 ## Relations
 
 - sanga:: [[Sanga 06 - Bahay at gamit]]
+- kasingkahulugan:: [[pinggan]]
 - table:: [[Hapag web]], [[At the table]]
 - see-also:: [[kutsara]], [[baso]], [[hugas]]
 - culture:: [[Kain tayo - food and care]]

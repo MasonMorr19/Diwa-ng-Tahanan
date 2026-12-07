@@ -28,6 +28,7 @@ syllables:: Sa·ba·do
 ## Relations
 
 - sanga:: [[Sanga 11 - Oras at kalendaryo]]
+- uri-ng:: [[araw]]
 - phrases:: [[Days of the week]]
 - loanword:: [[Spanish loanwords]]
 - next:: [[Linggo]]

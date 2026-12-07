@@ -24,6 +24,7 @@ jobs:
           python3 tools/tree/make_leaves.py --check
           python3 tools/tree/make_verbs.py --check
           python3 tools/tree/grow.py --check
+          python3 tools/tree/net.py --check
 
       - name: App builds from the vault
         run: |
