@@ -72,6 +72,7 @@ Rose’s home is where *walang digmaan* (there is no war). The war words in this
 
 ## Relations
 
+- history:: [[Tinapay at rosas]] · [[Kasaysayan]]
 - markers:: [[si-ni-kay]]
 - theme:: [[kapayapaan]], [[tahanan]]
 - binds:: [[Diplomasya]] and [[Diplomacy web]] (diplomacy makes the most connections; Rose binds them) · [[Kultura]] · [[Kapwa - shared self]]

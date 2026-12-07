@@ -25,6 +25,7 @@ route::
 
 ## Relations
 
+- history:: [[Malolos Republic]]
 - contains:: [[Marilao]]
 - hometown:: [[Pasig]]
 - culture:: [[Kapwa - shared self]], [[Bahay at silong]], [[Kain tayo - food and care]] · map [[Diplomacy web]]

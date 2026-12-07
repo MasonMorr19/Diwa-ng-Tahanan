@@ -27,6 +27,7 @@ route::
 
 ## Relations
 
+- history:: [[Jose Rizal]]
 - water:: [[Zambales]]
 - hearth:: [[Bulacan]]
 - study-guide:: [[S03 The river walk]]

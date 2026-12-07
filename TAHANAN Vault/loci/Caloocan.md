@@ -25,6 +25,7 @@ route::
 
 ## Relations
 
+- history:: [[Katipunan]]
 - hearth:: [[Pasig]]
 - culture:: [[Loob - the inner self]]
 - diplomacy:: [[Felipe Agoncillo]], [[Heriverto Zarcal]] · map [[Diplomacy web]]
