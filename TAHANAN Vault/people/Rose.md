@@ -65,10 +65,15 @@ And the pronoun that replaces her: **siya / niya / kanya** ([[ang-pronouns]], [[
 | [[Maynila]] | Gathering | Rose on the Manila Bay seawall at sunset | [[ex-37 At the river mouth]] |
 | [[Pampanga]] | Kindred | Rose holding a star lantern she made | [[ex-38 Cousins next door]] |
 | [[Cebu]] | Crossing | Rose saying *Daghang salamat* to a stranger who helped | [[ex-39 Across the sea]] |
+| [[Morro Bay]] | Landing | Rose at the foot of the great rock, looking west across the ocean toward Pasig | [[ex-42 First landing]] |
+| [[Stockton]] | Belonging | Rose at a long diner table in Little Manila, passing the pansit to everyone | [[ex-43 Little Manila]] |
+| [[San Francisco]] | Shelter | Rose linking arms in the human chain around the old hotel, keeping the elders warm | [[ex-44 The I-Hotel]] |
+| [[Delano]] | Solidarity | Rose carrying cold water to the picket line at noon | [[ex-45 Welga]] |
+| [[Los Angeles]] | Remembering | Rose reading the golden mural slowly, finding a lola who looks like hers | [[ex-46 Golden heritage]] |
 
 ## Chains back to Rose
 
-[[Pasig to Bulacan]] · [[Laguna to Pasig]] · [[Cebu to Pasig]] · [[Bulacan to Marilao]] · [[Tacloban to Pasig]] · [[Caloocan to Pasig]] · [[Pasig to Zambales]] · [[Baguio to Pinellas Park]] · [[Boracay to Bohol]]
+[[Pasig to Bulacan]] · [[Laguna to Pasig]] · [[Cebu to Pasig]] · [[Bulacan to Marilao]] · [[Tacloban to Pasig]] · [[Caloocan to Pasig]] · [[Pasig to Zambales]] · [[Baguio to Pinellas Park]] · [[Boracay to Bohol]] · [[Los Angeles to Pasig]] · third walk [[Amerika]]
 
 ## Peace, not war
 
