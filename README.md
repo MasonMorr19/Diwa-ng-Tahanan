@@ -134,7 +134,7 @@ To move your practice progress, use **export progress** in the browser app. That
 |---|---:|---|---|
 | root (`00 Start Here`, maps, indexes) | 15 | `index`, `guide` | Start Here, Learning Path, Cheatsheet, Grammar Map, Word Index, Sentence Index, Exercise Map, Locus Map, Phrase Bank, Sentence Bank, Station prompts, Color Key |
 | `grammar/` | 93 | `grammar` | one rule per note (markers, focus, aspect, affixes, particles, linkers, questions …) + `Grammar sources` |
-| `words/` | 428 | `word` | roots with forms tables, `## Sound` syllables, Rose sentence, relations, palace fields |
+| `words/` | 468 | `word` | roots with forms tables, `## Sound` syllables, Rose sentence, relations, palace fields |
 | `sentences/` | 228 | `sentence` | every word coloured by its job, English, rules, locus, level 1–3 |
 | `sentence-bank/` | 87 | `sentence-bank` | Tatoeba sentences per grammar note (20 shown + cover-and-recall), and a food theme bank |
 | `drills/` | 75 | `drill`, `hub` | One practice drill per grammar note from the sentence bank (fill the gap, build it, say it in Tagalog), made by `tools/make_drills.py` |
@@ -143,9 +143,10 @@ To move your practice progress, use **export progress** in the browser app. That
 | `loci/` | 13 | `locus` | the 13 palace places, each with 7 station seals |
 | `study/` | 10 | `study-guide` | S01–S09 interactive guides + hub; canvas maps in `study/maps/`, a links PDF |
 | `kasaysayan/` | 8 | `history`, `hub` | Rizal, the Katipunan and its Kartilya, the Malolos Republic, Anakbayan, Bread and Roses (*Tinapay at rosas*) and the *Bayan Ko* reading lesson, each with a year and a locus (they feed the Mapa timeline) and ending on a peace word |
+| `aklatan/` | 20 | `source`, `hub` | the library: Marxist classics, Filipino scholarship (Constantino, Ileto, Scott, Agoncillo), Tagalog workers' texts (Lagman), *Banaag at Sikat*, *Dalawang Magbubukid*, the 1963 Land Reform Code and the documents of two parties. Each note: who, when, my summary, Tagalog to take, how to read it, rights tier, peace word |
 | `balagtasan/` | 8 | `balagtasan`, `hub` | seven debates in verse: thesis (*Panig 1*), antithesis (*Panig 2*) and the lakandiwa's synthesis, one per locus; the hub tells the 1924 history |
 | `salawikain/` | 14 | `salawikain`, `hub` | thirteen proverbs, one seal per locus, shown in the palace panel |
-| `connections/` | 16 | `map` | Dialectics, Opposites, Root families, Sound twins, Peg words, Cousin words, Landscape words, Peace thread, Diplomacy web, Hapag web, Mix-ups, Loanword roads, Respect ladder, Time river, Feelings compass |
+| `connections/` | 17 | `map` | Paggawa at puhunan, Dialectics, Opposites, Root families, Sound twins, Peg words, Cousin words, Landscape words, Peace thread, Diplomacy web, Hapag web, Mix-ups, Loanword roads, Respect ladder, Time river, Feelings compass |
 | `kultura/` | 14 | `culture`, `hub` | kapwa, loob, the pakikipagkapwa ladder, dap-ay, bodong, sandugo, rice, calendars, hudhud, houses, food and care |
 | `diplomasya/` | 10 | `diplomacy` | public, people-to-people, economic and defence diplomacy, destination image, Moro diplomacy, envoys, peace with Japan |
 | `kuwento/` | 43 | `story` | companions for 39 Joi Barrios stories (own summaries, words, questions), 3 short stories of my own written only from words you already have (M01–M03), and the Kuwentuhan hub |
@@ -252,6 +253,8 @@ The **Major System** (`pegs/Major System.md`) maps sounds to digits in both Taga
 | **Balagtasan** | `balagtasan/`, `connections/Dialectics` | Debates in verse: *Ilog o Dagat, Umaga o Gabi, Salita o Gawa, Sarili o Kapwa, Tinapay o Rosas, Galit o Patawad, Kahapon o Bukas*. Write your own synthesis before the lakandiwa speaks. The hub explains thesis → antithesis → synthesis (Hegel, Marx) honestly. |
 | **Proverbs** | `salawikain/` | One *salawikain* per locus as its seal, e.g. Marilao: *Ang sakit ng kalingkingan, damdam ng buong katawan*. |
 | **History** | `kasaysayan/`, `Kasaysayan` | Rizal (Pasig was the capital of Rizal province until 1975), the Katipunan (Caloocan), the Malolos Republic (Bulacan), Anakbayan (*makibaka* and the *maki-* prefix) and Bread and Roses, the rose that Rose binds. **Bayan Ko** (1929 words, public domain; the music is not included) is a line-by-line reading lesson. Shows in Kultura and on the Mapa timeline. |
+| **Library** | `aklatan/`, `Aklatan` | 19 sources in three rights tiers: *quote* (public domain), *summary* (own words only) and *describe* (party documents, attributed, never reprinted, always beside the rival party's account). |
+| **Labour words** | `connections/Paggawa at puhunan`, 40 words tagged `labour` | Work, money, land, class, struggle and change, with root families (*gawa → paggawa → manggagawa*) and new mix-ups (*uri* kind/class, *tubo* profit/pipe/sugarcane, *masa* masses/dough, *kasama* companion/comrade/tenant). They join the word drill. |
 | **Mix-ups** | `connections/Mix-ups`, phrase set `On and off, open and close`, words tagged `mixup` | Literal-translation traps and words English needs a sentence for (*kilig, sayang, pasalubong*). Shows in Parirala and Kultura. |
 | **Food** | `connections/Hapag web`, `At the table`, `At the carinderia`, ex-34 | Meals, dishes, pantry, cooking verbs, taste and table manners. |
 | **Regional** | `rehiyon/kapampangan/`, `Kapampangan`, `Limbúlan` | Kapampangan words with Tagalog cousins (`connections/Cousin words`). |
@@ -266,6 +269,7 @@ The **Major System** (`pegs/Major System.md`) maps sounds to digits in both Taga
 | Map | The link it makes |
 |---|---|
 | Opposites | two words pulled apart |
+| Paggawa at puhunan | labour and capital: words by theme and root family |
 | Dialectics | two opposites and the third word that holds both |
 | Root families | one root, many words |
 | Sound twins | one beat, stress or letter apart |
@@ -527,7 +531,7 @@ None of the Tagalog has been checked by a teacher yet.
 - **More regional wings**: Bisaya and Ilocano next to Kapampangan.
 - **Your own seals**: replace proposed station images with real memories.
 - **Vlogger transcripts**: mine NoteGPT transcripts of Filipino vlogs for everyday phrases, without adding the videos themselves to the vault.
-- **Marxist and labour sources**: a reading wing (dialectics, labour history, *Banaag at Sikat*) once sources arrive.
+- **Marxist and labour wing** (in progress): ~~library and labour words~~ done; next concept notes and a Praxis guide, history 1902–1974 on the timeline, then reading lessons (*Dalawang Magbubukid*, *Banaag at Sikat*) and three new debates.
 - **Public edition**: a stripped copy without the private folders.
 
 ---

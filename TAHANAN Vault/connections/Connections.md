@@ -28,6 +28,7 @@ verified: "no"
 | [[Respect ladder]] | ka → kuya/ate → po/kayo → mano po | ask one question on every rung |
 | [[Time river]] | kahapon → kanina → ngayon → mamaya → bukas, with verb aspect | tell Rose's day as one river |
 | [[Dialectics]] | two opposites and the third word that holds both (thesis → antithesis → synthesis) | find the synthesis before you peek |
+| [[Paggawa at puhunan]] | the words of work, money, class and change, by theme and root family | learn a root, get the family |
 | [[Feelings compass]] | loob feelings: toward others, inside, rising, falling | inside view first, then your own words |
 | [[Two Coasts]] | Pinellas Park ↔ Ontario: Demens, oranges, Jollibee | walk your origin out to the world |
 | [[Hapag web]] | every food word as one table: meals, dishes, pantry, cooking verbs, taste | eat a whole meal in Tagalog |

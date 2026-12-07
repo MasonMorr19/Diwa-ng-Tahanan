@@ -15,6 +15,12 @@ verified: "no"
 > [!noun] 🟫 Noun / place · companion
 > *kasama* — companion.
 
+## Three meanings ⚠️
+
+- **companion**: *Sino ang kasama mo?* (Who's with you?)
+- **comrade**: *mga kasama* in labour and party writing (*Mga kasama, …*)
+- **tenant farmer, sharecropper**: under the old *kasamá* system a tenant split the harvest with the landlord; the [[Agricultural Land Reform Code]] (1963) set out to end it. See [[Paggawa at puhunan]] and [[Mix-ups]].
+
 ## Relations
 
 - seed-of:: [[Boracay]], [[Bohol]]

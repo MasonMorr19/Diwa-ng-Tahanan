@@ -34,6 +34,13 @@ English hides the action in a little particle (on, off, up). Tagalog puts it in 
 | [[dala]] (dalhin) | bring / take |
 | [[bukas]] | open / tomorrow (stress tells them apart: [[stress-and-glottal-stop]]) |
 | [[kita]] | see / I…you (two different words that look alike) |
+| [[uri]] | kind / social class |
+| [[halaga]] | value / price / importance |
+| [[tubo]] | profit / pipe / sugarcane (stress tells them apart ⚠️) |
+| [[masa]] | the masses / bread dough |
+| [[sahod]] | wage / catching water in a basin ⚠️ |
+| [[kasama]] | companion / comrade / tenant farmer |
+| [[pagsasamantala]] | from *samantala*, meanwhile: seizing the moment, or exploiting someone |
 
 The reverse trap for Filipinos speaking English: *he* and *she* get swapped because *siya* never forced the choice.
 

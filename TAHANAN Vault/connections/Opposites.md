@@ -53,6 +53,10 @@ verified: "no"
 | [[salita]] | [[gawa]] | word · deed |
 | [[sarili]] | [[kapwa]] | self · shared self |
 | [[tinapay]] | [[rosas]] | bread · roses |
+| [[mayaman]] | [[mahirap]] | rich · poor |
+| [[paggawa]] | [[puhunan]] | labour · capital |
+| [[burgesya]] | [[proletaryado]] | owners · workers |
+| [[reporma]] | [[rebolusyon]] | reform · revolution |
 
 Where the two sides meet again: [[Dialectics]] and the [[Balagtasan]] debates.
 

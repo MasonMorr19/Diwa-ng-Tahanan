@@ -23,6 +23,8 @@ verified: "no"
 | [[Anakbayan]] | 1998– | [[Caloocan]] | *makibaka*, the *maki-* prefix |
 | [[Tinapay at rosas]] | 1911–1912 | [[Pinellas Park]] | bread and roses: Rose binds |
 
+Sources for this wing, with how to read them: [[Aklatan]].
+
 **One thread:** Rizal's pen → the Katipunan's *Anak ng Bayan* → Anakbayan's name; and the rose that workers asked for → [[Rose]].
 
 Grammar hooks: [[completed]] (history is told in the completed aspect), [[maki-pakiki]] (*makibaka*), [[comparison]] (*mas mahalaga ... kaysa*).
