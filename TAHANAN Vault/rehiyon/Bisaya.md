@@ -49,6 +49,10 @@ All the cousins, grouped by theme: [[Bisaya cousins]]. Practice: [[ex-40 Bisaya 
 
 My own knowledge of Cebuano, checked against general references; every note is marked unverified ⚠️. The vlog notes in [[Buhay probinsya - province life]] gave the first words. To check a word, look it up in Wiktionary (Cebuano section) or ask a speaker.
 
+## December photo batch
+
+Five more words from a @ling_app post, checked against Wiktionary: [[kapoy (Bis)|gikapoy]] · [[hubog (Bis)|gihubog]] · [[hilom (Bis)|hilom-hilom]] · [[bagag nawong (Bis)|bagag nawong]] · [[kaayo (Bis)|kaayo]]. Love lines in Bisaya and Hiligaynon: [[Love in the Visayas]].
+
 ## Peace word
 
 *Kalinaw* (peace) → [[kapayapaan]]

@@ -152,6 +152,18 @@ verified: "no"
 | [[ugma (Bis)|ugma]] | [[bukas]] | tomorrow |
 | [[gahapon (Bis)|gahapon]] | [[kahapon]] | yesterday |
 
+### Feelings (December photo batch)
+
+| Bisaya | Tagalog | English |
+|---|---|---|
+| [[kapoy (Bis)|gikapoy]] | [[pagod]] | tired |
+| [[hubog (Bis)|gihubog]] | [[lasing]] | drunk |
+| [[hilom (Bis)|hilom-hilom]] | [[tahimik]] | completely quiet |
+| [[bagag nawong (Bis)|bagag nawong]] | *makapal ang [[mukha]]* | thick-faced, shameless |
+| [[kaayo (Bis)|kaayo]] | *talaga* | very, really |
+
+Love lines with Hiligaynon side by side: [[Love in the Visayas]].
+
 ## Peace word
 
 **[[kalinaw (Bis)|kalinaw]]** is Bisaya for peace. Tagalog *kapayapaan*, Bisaya *kalinaw*: two roads to the same calm water. → [[kapayapaan]]
