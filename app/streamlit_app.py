@@ -34,6 +34,8 @@ if _FONTS.exists():  # Baybayin and the other Philippine scripts, embedded so ol
 st.markdown(
     """<style>
     .block-container{padding-top:2rem}
+    html{font-size:18px}
+    p,li,td,th,label,.stMarkdown{font-size:1.08rem;line-height:1.6}
     h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif}
     .rose-img{font-family:Georgia,serif;font-style:italic;color:#c0607a;font-size:1.1rem}
     .prompt{font-family:Georgia,serif;font-size:2.1rem;text-align:center;padding:1.2rem 0}
@@ -142,13 +144,14 @@ st.sidebar.download_button("Export progress.json", json.dumps(P, ensure_ascii=Fa
 def page_palace():
     st.caption("MIND OF THE HEARTH")
     st.title("Every road returns to Rose")
-    cols = st.columns(5)
-    rc = D["rose_check"]["score"]
-    cols[0].metric("Due today", due_n)
-    cols[1].metric("Sentences", c["sentences"])
-    cols[2].metric("Exercises", c["exercises"])
-    cols[3].metric("Stations filled", f"{c['stations_filled']}/{c['stations']}")
-    cols[4].metric("Tied to Rose", f"{rc['tied']}/{rc['total']}")
+    cols = st.columns(4)
+    cols[0].metric("Sentences", c["sentences"])
+    cols[1].metric("Exercises", c["exercises"])
+    cols[2].metric("Stations filled", f"{c['stations_filled']}/{c['stations']}")
+    by_note = {x["note"]: x["key"] for x in D["sentences"]}
+    lit = sum(1 for l in D["loci"] for stn in l.get("stations", [])
+              if (P.get("drill", {}).get(by_note.get((stn.get("links") or {}).get("sentence")), {}) or {}).get("seen"))
+    cols[3].metric("Lanterns lit", f"{lit}/{c['stations']}", help="A station's lantern lights once you have practised its seal sentence. Lanterns never go out.")
 
     home = D["rose"]["home"]
     left, right = st.columns([1.2, 1])
