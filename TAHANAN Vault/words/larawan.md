@@ -1,0 +1,41 @@
+---
+type: "word"
+cat: "noun"
+tl: "larawan"
+en: "picture, image"
+tags:
+  - g/noun
+  - palace3
+cssclasses:
+  - g-noun
+verified: "no"
+---
+
+# larawan
+
+> [!noun] 🟫 Noun · picture, image
+> *larawan* · picture, image.
+
+## Sound
+
+syllables:: la·ra·wan
+
+## Use
+
+A photo, painting or mural. *malaking larawan sa pader* = a big picture on the wall (a mural).
+
+## Sentence
+
+- *Makulay ang malaking larawan sa pader.* · The big picture on the wall is colourful.
+
+## Relations
+
+- locus:: [[Los Angeles]]
+- see-also:: [[pader]]
+- person:: [[Rose]]
+
+## My palace
+
+placed-at::
+sounds-like::
+imago::

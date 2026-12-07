@@ -27,3 +27,17 @@ Thirteen loci, seven stations each. Linked loci share a resonance (see each note
 | [[Palawan]] | Found again (suggested 2026-12-06) |
 | [[Siargao]] | Arrival (suggested 2026-12-06) |
 | [[Tacloban]] | Return |
+
+## Second walk (stations 92–119)
+
+[[Laguna]] (Source) · [[Maynila]] (Gathering) · [[Pampanga]] (Kindred) · [[Cebu]] (Crossing)
+
+## Third walk · [[Amerika]] (stations 120–154)
+
+| Locus | Theme |
+|---|---|
+| [[Morro Bay]] | Landing (1587) |
+| [[Stockton]] | Belonging (Little Manila) |
+| [[San Francisco]] | Shelter (the I-Hotel) |
+| [[Delano]] | Solidarity (the 1965 strike) |
+| [[Los Angeles]] | Remembering (Historic Filipinotown) |

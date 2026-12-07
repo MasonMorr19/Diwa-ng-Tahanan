@@ -27,6 +27,10 @@ verified: "no"
 
 A Russian exile, [[Peter Demens]], ran the [[Orange Belt Railway]] to the Gulf, named the end of the line [[St. Petersburg]], and spent his last years in Alta Loma, now [[Rancho Cucamonga]], next door to [[Ontario]]. Today a [[Jollibee]] stands near each end: one on Park Blvd in [[Pinellas Park]], one at Ontario Mills. Say the Tagalog thread as you walk it: *tren · dalandan · manok · tuwa*.
 
+## Filipino California
+
+The third walk of the palace, [[Amerika]], runs through California: [[Morro Bay]], [[Stockton]], [[San Francisco]], [[Delano]] and [[Los Angeles]], an hour west of [[Ontario]].
+
 ## Where it touches the palace
 
 - [[Pinellas Park]] V (the crossroads): Park Blvd, where the Jollibee is.

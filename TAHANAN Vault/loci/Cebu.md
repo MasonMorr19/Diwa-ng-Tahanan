@@ -24,7 +24,7 @@ theme:: Crossing
 status:: Virtual
 route::
 
-Cebu is where the second walk crosses the sea. Most people here speak Bisaya (Cebuano), a cousin of Tagalog. The last station (119) carries you home to Pasig and Rose.
+Cebu is where the second walk crosses the sea. Most people here speak Bisaya (Cebuano), a cousin of Tagalog. The last station (119) carries you home to Pasig and Rose, or across the Pacific to the third walk ([[Amerika]]).
 
 ## Seed words
 

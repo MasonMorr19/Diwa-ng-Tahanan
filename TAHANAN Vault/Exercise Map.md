@@ -50,6 +50,16 @@ Twenty-two exercise notes, one per group of rules, each tied to a locus and to [
 | 32 | [[ex-32 Kapwa and loob]] | [[maki-pakiki]] · [[ang-pronouns]] · [[kami-ni]] · [[linker]] · [[may-wala]] | [[Bulacan]] | any |
 | 33 | [[ex-33 Talking between nations]] | [[makipag-]] · [[ka-an-nouns]] · [[pagkaka-nouns]] · [[magka-pairs]] · [[mag-an-reciprocal]] | [[Pasig]] | any |
 
+**Third walk ([[Amerika]]):**
+
+| # | Exercise | Grammar | Locus | Station |
+|---|---|---|---|---|
+| 42 | [[ex-42 First landing]] | [[may-wala]] · [[completed]] · [[time-markers]] · [[question-words]] · [[contemplated]] | [[Morro Bay]] | any |
+| 43 | [[ex-43 Little Manila]] | [[an-place-nouns]] · [[connectors]] · [[counting]] · [[an-pattern]] | [[Stockton]] | any |
+| 44 | [[ex-44 The I-Hotel]] | [[gusto-ayaw]] · [[kahit]] · [[question-words]] · [[um-pattern]] | [[San Francisco]] | any |
+| 45 | [[ex-45 Welga]] | [[mang-verbs]] · [[connectors]] · [[question-words]] · [[contemplated]] | [[Delano]] | any |
+| 46 | [[ex-46 Golden heritage]] | [[ma-pattern]] · [[connectors]] · [[question-words]] · [[contemplated]] | [[Los Angeles]] | any |
+
 ## Also new
 
 - [[Rose]]: the hub note. Every locus has one Rose image.
