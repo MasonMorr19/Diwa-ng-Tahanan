@@ -2,7 +2,7 @@
 type: "drill"
 grammar: "question-words"
 seed: 1
-pool: 1121
+pool: 1160
 source: "Tatoeba (CC BY 2.0 FR)"
 tags:
   - drill
@@ -12,88 +12,88 @@ verified: "no"
 # Drill - question-words
 
 > [!question] 🟨 Drill · [[question-words]]
-> 10 gaps, 5 builds and 5 say-it items, drawn from 1121 Tatoeba sentences. Answers fold out below each part.
+> 10 gaps, 5 builds and 5 say-it items, drawn from 1160 Tatoeba sentences. Answers fold out below each part.
 > More sentences: [[Bank - question-words]] · all drills: [[Drills]]
 
 ## Fill the gap
 
-1. Alam ko kung ___ ginusto mong gawin iyon. *(ano/sino/saan/kailan/bakit/paano/ilan/magkano)*  
-   *I know why you wanted to do that.*
-2. ___ mo nalaman? *(ano/sino/saan/kailan/bakit/paano/ilan/magkano)*  
-   *How did you know?*
-3. ___ magugunaw ang mundo? *(ano/sino/saan/kailan/bakit/paano/ilan/magkano)*  
-   *When will Earth meet its end?*
-4. Hindi mawawala ang mga langaw kung ___ may pulot. *(ano/sino/saan/kailan/bakit/paano/ilan/magkano)*  
-   *Around honey, there is no lack of flies.*
-5. Hindi ko alam kung ___ siya. *(ano/sino/saan/kailan/bakit/paano/ilan/magkano)*  
-   *I don't know who he is.*
-6. ___ naman hindi sila magiging masaya? *(ano/sino/saan/kailan/bakit/paano/ilan/magkano)*  
-   *Why wouldn't they be happy?*
-7. Ano'ng ___ na? *(hour; time)*  
+1. ___ hindi ka gumamit ng pay phone? *(ano/sino/saan/kailan/bakit/paano/ilan/magkano)*  
+   *Why didn't you use a pay phone?*
+2. Anong magandang ___ para sa iyo? *(hour; time)*  
+   *When is a good time for you?*
+3. ___ hindi mo sinabi sa mga magulang mo? *(ano/sino/saan/kailan/bakit/paano/ilan/magkano)*  
+   *Why haven't you told your parents?*
+4. Wala kang makitang kamalian sa kahit ___. *(ano/sino/saan/kailan/bakit/paano/ilan/magkano)*  
+   *You never see a fault in anybody.*
+5. ___ ka nakarating dito? *(ano/sino/saan/kailan/bakit/paano/ilan/magkano)*  
+   *How did you get here?*
+6. Maaari mong imbitahin ang kahit na sinong ___ mo. *(want, like (the wanter is in the ng set: *gusto ko*))*  
+   *You may invite anyone you like.*
+7. Anong ___ na po? *(hour; time)*  
    *What time is it?*
-8. ___ ka pumaroon? *(ano/sino/saan/kailan/bakit/paano/ilan/magkano)*  
-   *Why were you there?*
-9. ___ ang nakasama mo? *(ano/sino/saan/kailan/bakit/paano/ilan/magkano)*  
-   *Who was with you?*
-10. Puwede bang samahan kita? "___ hindi?" *(ano/sino/saan/kailan/bakit/paano/ilan/magkano)*  
-   *May I join you? "Why not?"*
+8. ___ hindi ka pumasok? *(ano/sino/saan/kailan/bakit/paano/ilan/magkano)*  
+   *Why don't you enter?*
+9. ___ ito nangyari? *(ano/sino/saan/kailan/bakit/paano/ilan/magkano)*  
+   *Why did this happen?*
+10. ___ ang nakaimbento ng dinamita? *(ano/sino/saan/kailan/bakit/paano/ilan/magkano)*  
+   *Who invented dynamite?*
 
 > [!success]- Answers
-> 1. **bakit** · Alam ko kung bakit ginusto mong gawin iyon. [#8650133](https://tatoeba.org/en/sentences/show/8650133)
-> 2. **Paano** · Paano mo nalaman? [#2298690](https://tatoeba.org/en/sentences/show/2298690)
-> 3. **Kailan** · Kailan magugunaw ang mundo? [#5552564](https://tatoeba.org/en/sentences/show/5552564)
-> 4. **saan** · Hindi mawawala ang mga langaw kung saan may pulot. [#2855019](https://tatoeba.org/en/sentences/show/2855019)
-> 5. **sino** · Hindi ko alam kung sino siya. [#8666421](https://tatoeba.org/en/sentences/show/8666421)
-> 6. **Bakit** · Bakit naman hindi sila magiging masaya? [#2281035](https://tatoeba.org/en/sentences/show/2281035)
-> 7. **oras** · Ano'ng oras na? [#743897](https://tatoeba.org/en/sentences/show/743897)
-> 8. **Bakit** · Bakit ka pumaroon? [#8658405](https://tatoeba.org/en/sentences/show/8658405)
-> 9. **Sino** · Sino ang nakasama mo? [#8654268](https://tatoeba.org/en/sentences/show/8654268)
-> 10. **Bakit** · Puwede bang samahan kita? "Bakit hindi?" [#1667779](https://tatoeba.org/en/sentences/show/1667779)
+> 1. **Bakit** · Bakit hindi ka gumamit ng pay phone? [#2281248](https://tatoeba.org/en/sentences/show/2281248)
+> 2. **oras** · Anong magandang oras para sa iyo? [#2815958](https://tatoeba.org/en/sentences/show/2815958)
+> 3. **Bakit** · Bakit hindi mo sinabi sa mga magulang mo? [#3293579](https://tatoeba.org/en/sentences/show/3293579)
+> 4. **sino** · Wala kang makitang kamalian sa kahit sino. [#1125294](https://tatoeba.org/en/sentences/show/1125294)
+> 5. **Paano** · Paano ka nakarating dito? [#8717958](https://tatoeba.org/en/sentences/show/8717958)
+> 6. **gusto** · Maaari mong imbitahin ang kahit na sinong gusto mo. [#5213915](https://tatoeba.org/en/sentences/show/5213915)
+> 7. **oras** · Anong oras na po? [#2295287](https://tatoeba.org/en/sentences/show/2295287)
+> 8. **Bakit** · Bakit hindi ka pumasok? [#8653995](https://tatoeba.org/en/sentences/show/8653995)
+> 9. **Bakit** · Bakit ito nangyari? [#2898391](https://tatoeba.org/en/sentences/show/2898391)
+> 10. **Sino** · Sino ang nakaimbento ng dinamita? [#8658560](https://tatoeba.org/en/sentences/show/8658560)
 
 ## Build it
 
 Put the tiles in order.
 
-1. sa / aleman / ng / nagtuturo / iyo / wikang / sinong  
-   *Who teaches you German?*
-2. gusto / mong / ano / iyong / gawin  
-   *What is it you want to do?*
-3. sino / magnanakaw / ang  
-   *Who was the thief?*
-4. piloto / lumipad / isang / magaling / sinong / o / mas / langaw / isang  
-   *Who can fly better, a fly or a pilot?*
-5. flatten / curve / talagang / sabihin / ano / ng / ibig / the / ba  
-   *What does it really mean to "flatten the curve"?*
+1. pumunta / iyo / na / sa / sinong / rito / nagsabi  
+   *Who told you to come here?*
+2. para / iyan / ko / kahit / patawad / ano / ang / makumpuni / gagawin  
+   *I'm sorry, I'll do whatever it takes to repair it.*
+3. kahit / akong / huwag / mo / kailan / kausapin / na  
+   *Don't talk to me anymore.*
+4. may / bang / sino / pakialam  
+   *Who cares anyway?*
+5. sasama / sa / ang / iyo / sino  
+   *Who's coming with you?*
 
 > [!success]- Answers
-> 1. Sinong nagtuturo sa iyo ng wikang Aleman? [#2815982](https://tatoeba.org/en/sentences/show/2815982)
-> 2. Ano iyong gusto mong gawin? [#2788135](https://tatoeba.org/en/sentences/show/2788135)
-> 3. Sino ang magnanakaw? [#8654276](https://tatoeba.org/en/sentences/show/8654276)
-> 4. Sinong mas magaling lumipad, isang langaw o isang piloto? [#2281033](https://tatoeba.org/en/sentences/show/2281033)
-> 5. Ano ba talagang ibig sabihin ng "flatten the curve"? [#8768685](https://tatoeba.org/en/sentences/show/8768685)
+> 1. Sinong nagsabi sa iyo na pumunta rito? [#8954456](https://tatoeba.org/en/sentences/show/8954456)
+> 2. Patawad, gagawin ko ang kahit ano para makumpuni iyan. [#2929844](https://tatoeba.org/en/sentences/show/2929844)
+> 3. Huwag mo na akong kausapin kahit kailan. [#2796540](https://tatoeba.org/en/sentences/show/2796540)
+> 4. Sino bang may pakialam? [#8658482](https://tatoeba.org/en/sentences/show/8658482)
+> 5. Sino ang sasama sa iyo? [#8668106](https://tatoeba.org/en/sentences/show/8668106)
 
 ## Say it in Tagalog
 
 Say it out loud first, then check.
 
-1. Who teaches you French?
-2. Who is the tallest of the five?
-3. Why don't you start?
-4. Who wants this?
-5. What is love?
+1. Who's the new head coach?
+2. How did he know?
+3. Where did he go?
+4. I asked Mary what she'd advise.
+5. How to say "apple" in your language?
 
 > [!success]- Answers
-> 1. Sinong nagtuturo sa iyo ng Pranses? [#1936732](https://tatoeba.org/en/sentences/show/1936732)
-> 2. Sino ang pinakamatangkad sa kanilang lima? [#9773575](https://tatoeba.org/en/sentences/show/9773575)
-> 3. Bakit hindi ka magsimula? [#8653998](https://tatoeba.org/en/sentences/show/8653998)
-> 4. Sinong may gusto nito? [#8658461](https://tatoeba.org/en/sentences/show/8658461)
-> 5. Ano ang pag-ibig? [#8635008](https://tatoeba.org/en/sentences/show/8635008)
+> 1. Sino ang bagong pinunong tagasanay? [#8652131](https://tatoeba.org/en/sentences/show/8652131)
+> 2. Paano niya nalaman? [#8719298](https://tatoeba.org/en/sentences/show/8719298)
+> 3. Saan siya pumunta? [#2884504](https://tatoeba.org/en/sentences/show/2884504)
+> 4. Tinanong ko si Mary kung anong maipapayo niya. [#8751097](https://tatoeba.org/en/sentences/show/8751097)
+> 5. Paano sinasabi ang "mansanas" sa wika mo? [#2149842](https://tatoeba.org/en/sentences/show/2149842)
 
 ## Relations
 
 - grammar:: [[question-words]]
 - bank:: [[Bank - question-words]]
 - hub:: [[Drills]]
-- words:: [[alam]], [[ano]], [[bakit]], [[gusto]], [[kailan]], [[kung]], [[lima]], [[masaya]], [[o]], [[oras]], [[paano]], [[saan]], [[sino]], [[turo]]
+- words:: [[ano]], [[bakit]], [[gusto]], [[kailan]], [[kung]], [[oras]], [[paano]], [[para]], [[pasok]], [[patawad]], [[punta]], [[saan]], [[sama]], [[sino]]
 
 *Sentences from Tatoeba (tatoeba.org), CC BY 2.0 FR. Auto-picked: a few may be near misses. ⚠️ Check with a speaker.*

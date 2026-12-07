@@ -2,7 +2,7 @@
 type: "drill"
 grammar: "demonstratives"
 seed: 1
-pool: 975
+pool: 1012
 source: "Tatoeba (CC BY 2.0 FR)"
 tags:
   - drill
@@ -12,88 +12,88 @@ verified: "no"
 # Drill - demonstratives
 
 > [!question] 🟨 Drill · [[demonstratives]]
-> 10 gaps, 5 builds and 5 say-it items, drawn from 975 Tatoeba sentences. Answers fold out below each part.
+> 10 gaps, 5 builds and 5 say-it items, drawn from 1012 Tatoeba sentences. Answers fold out below each part.
 > More sentences: [[Bank - demonstratives]] · all drills: [[Drills]]
 
 ## Fill the gap
 
-1. Gagawin 'yan ni Tom ___ kaya. *(if)*  
-   *Tom will do that if possible.*
-2. Isa sa atin ang dapat gagawa ___. *(ito/iyan/iyon/nito/niyan/niyon/dito/diyan)*  
-   *One of us has to do this.*
-3. Gagawin ko ang kahit ano maliban ___. *(ito/iyan/iyon/nito/niyan/niyon/dito/diyan)*  
-   *I would do anything but that.*
-4. Alanganin kung mapapatunayan natin ___. *(ito/iyan/iyon/nito/niyan/niyon/dito/diyan)*  
-   *I doubt that we'll be able to prove that.*
-5. Bakit ___ nangyayari? *(ito/iyan/iyon/nito/niyan/niyon/dito/diyan)*  
+1. Hindi masarap ang prutas na ___. *(ito/iyan/iyon/nito/niyan/niyon/dito/diyan)*  
+   *This fruit doesn't taste good.*
+2. Paano mo gagawin ___? *(ito/iyan/iyon/nito/niyan/niyon/dito/diyan)*  
+   *How would you do it?*
+3. Bakit ___ nangyayari? *(ito/iyan/iyon/nito/niyan/niyon/dito/diyan)*  
    *Why is this happening?*
-6. Ang tumal ng negosyo sa mag araw na ___. *(ito/iyan/iyon/nito/niyan/niyon/dito/diyan)*  
-   *Business is so slow these days.*
-7. Dapat sumagot ako sa sulat na ___. *(ito/iyan/iyon/nito/niyan/niyon/dito/diyan)*  
-   *I have to reply to this letter.*
-8. Bakit mo ginawa ___ sa akin? *(ito/iyan/iyon/nito/niyan/niyon/dito/diyan)*  
+4. Gagawin ko ang kahit ano maliban ___. *(ito/iyan/iyon/nito/niyan/niyon/dito/diyan)*  
+   *I would do anything but that.*
+5. Saan nalaman ni Tom ___? *(ito/iyan/iyon/nito/niyan/niyon/dito/diyan)*  
+   *Where did Tom learn that?*
+6. Bakit mo ginawa ___ sa akin? *(ito/iyan/iyon/nito/niyan/niyon/dito/diyan)*  
    *Why did you do this to me?*
-9. Paano ___ napunta rito? *(ito/iyan/iyon/nito/niyan/niyon/dito/diyan)*  
-   *How did it get here?*
-10. ___ ang pinakaganap na lingguhang awit! *(ito/iyan/iyon/nito/niyan/niyon/dito/diyan)*  
-   *It's the perfect weekend music!*
+7. Bakit mo ginawa ___? *(ito/iyan/iyon/nito/niyan/niyon/dito/diyan)*  
+   *Why did you do that?*
+8. Ang tumal ng negosyo sa mag araw na ___. *(ito/iyan/iyon/nito/niyan/niyon/dito/diyan)*  
+   *Business is so slow these days.*
+9. Unang beses mo ba ___ sa Hapon? *(ito/iyan/iyon/nito/niyan/niyon/dito/diyan)*  
+   *Is this your first time in Japan?*
+10. ___ mo binili 'yang damit na 'yan? *(where)*  
+   *Where did you buy that dress?*
 
 > [!success]- Answers
-> 1. **kung** · Gagawin 'yan ni Tom kung kaya. [#8635529](https://tatoeba.org/en/sentences/show/8635529)
-> 2. **nito** · Isa sa atin ang dapat gagawa nito. [#1726585](https://tatoeba.org/en/sentences/show/1726585)
-> 3. **iyon** · Gagawin ko ang kahit ano maliban iyon. [#3997189](https://tatoeba.org/en/sentences/show/3997189)
-> 4. **iyan** · Alanganin kung mapapatunayan natin iyan. [#8665873](https://tatoeba.org/en/sentences/show/8665873)
-> 5. **ito** · Bakit ito nangyayari? [#8658433](https://tatoeba.org/en/sentences/show/8658433)
-> 6. **ito** · Ang tumal ng negosyo sa mag araw na ito. [#2815965](https://tatoeba.org/en/sentences/show/2815965)
-> 7. **ito** · Dapat sumagot ako sa sulat na ito. [#2215364](https://tatoeba.org/en/sentences/show/2215364)
-> 8. **ito** · Bakit mo ginawa ito sa akin? [#4661169](https://tatoeba.org/en/sentences/show/4661169)
-> 9. **iyan** · Paano iyan napunta rito? [#2918306](https://tatoeba.org/en/sentences/show/2918306)
-> 10. **Iyon** · Iyon ang pinakaganap na lingguhang awit! [#1856438](https://tatoeba.org/en/sentences/show/1856438)
+> 1. **ito** · Hindi masarap ang prutas na ito. [#1369433](https://tatoeba.org/en/sentences/show/1369433)
+> 2. **iyon** · Paano mo gagawin iyon? [#8667878](https://tatoeba.org/en/sentences/show/8667878)
+> 3. **ito** · Bakit ito nangyayari? [#8658433](https://tatoeba.org/en/sentences/show/8658433)
+> 4. **iyon** · Gagawin ko ang kahit ano maliban iyon. [#3997189](https://tatoeba.org/en/sentences/show/3997189)
+> 5. **iyon** · Saan nalaman ni Tom iyon? [#2842533](https://tatoeba.org/en/sentences/show/2842533)
+> 6. **ito** · Bakit mo ginawa ito sa akin? [#4661169](https://tatoeba.org/en/sentences/show/4661169)
+> 7. **iyon** · Bakit mo ginawa iyon? [#2788132](https://tatoeba.org/en/sentences/show/2788132)
+> 8. **ito** · Ang tumal ng negosyo sa mag araw na ito. [#2815965](https://tatoeba.org/en/sentences/show/2815965)
+> 9. **ito** · Unang beses mo ba ito sa Hapon? [#1727456](https://tatoeba.org/en/sentences/show/1727456)
+> 10. **Saan** · Saan mo binili 'yang damit na 'yan? [#8873488](https://tatoeba.org/en/sentences/show/8873488)
 
 ## Build it
 
 Put the tiles in order.
 
-1. bakit / iyon / ginawa / mo  
-   *Why did you do that?*
-2. ang / radyong / ito / magkano  
+1. ka / napunta / dito / paano  
+   *How did you come here?*
+2. ang / ito / magkano / radyong  
    *How much is this radio?*
-3. alam / na / ko / mo / gusto / iyon / malaman  
-   *You know I want to know it.*
-4. ko / hindi / balang / kailan / pero / iyan / alam / magaganap / araw  
-   *I don't know when, but it'll happen someday.*
-5. lupang / ito / ang / at / akin / bahay  
-   *This house and this land are mine.*
+3. bumili / tomas / yata / interesadong / ang / kundi / wala / si / nito  
+   *It's unlikely that anyone other than Tom would be interested in buying this.*
+4. iyon / kalayo / gaano  
+   *How far is it?*
+5. na / sa / buhay / pagod / na / ako / ito  
+   *I'm tired of living this life.*
 
 > [!success]- Answers
-> 1. Bakit mo ginawa iyon? [#2788132](https://tatoeba.org/en/sentences/show/2788132)
+> 1. Paano ka napunta dito? [#8719265](https://tatoeba.org/en/sentences/show/8719265)
 > 2. Magkano ang radyong ito? [#2852018](https://tatoeba.org/en/sentences/show/2852018)
-> 3. Alam mo na gusto ko malaman iyon. [#2800130](https://tatoeba.org/en/sentences/show/2800130)
-> 4. Hindi ko alam kailan, pero magaganap iyan balang araw. [#3049363](https://tatoeba.org/en/sentences/show/3049363)
-> 5. Akin ang bahay at lupang ito! [#1125029](https://tatoeba.org/en/sentences/show/1125029)
+> 3. Wala yata kundi si Tomas ang interesadong bumili nito. [#1625411](https://tatoeba.org/en/sentences/show/1625411)
+> 4. Gaano kalayo iyon? [#8670390](https://tatoeba.org/en/sentences/show/8670390)
+> 5. Pagod na ako sa buhay na ito. [LASER 617](https://github.com/facebookresearch/LASER/tree/main/data/tatoeba/v1)
 
 ## Say it in Tagalog
 
 Say it out loud first, then check.
 
-1. The elevators in this building are often out of order.
-2. Why do you allow Mary to do this to you?
-3. Who are those for?
-4. I'll eat here.
-5. It was impossible for me to answer this question.
+1. How do you prepare this dish?
+2. I want that shirt too.
+3. I don't want to live here.
+4. At that time, my house was still being built.
+5. It took me three days to read this book.
 
 > [!success]- Answers
-> 1. Madalas sira ang mga elevator sa gusaling ito. [#9771813](https://tatoeba.org/en/sentences/show/9771813)
-> 2. Bakit mo hinahayaang gawin sa iyo ito ni Mary? [#2290910](https://tatoeba.org/en/sentences/show/2290910)
-> 3. Para kanino ang mga iyon? [#8668937](https://tatoeba.org/en/sentences/show/8668937)
-> 4. Dito ako kakain. [#746766](https://tatoeba.org/en/sentences/show/746766)
-> 5. Para sa akin, imposibleng sagutin ang tanong ito. [#2808591](https://tatoeba.org/en/sentences/show/2808591)
+> 1. Paano lutuin ito? [#2298689](https://tatoeba.org/en/sentences/show/2298689)
+> 2. Ako rin, gusto ko ng damit na iyan. [#2763539](https://tatoeba.org/en/sentences/show/2763539)
+> 3. Ayaw kong manirahan dito. [#8649928](https://tatoeba.org/en/sentences/show/8649928)
+> 4. Sa panahong iyon, ang aking bahay ay ginagawa pa lamang. [LASER 572](https://github.com/facebookresearch/LASER/tree/main/data/tatoeba/v1)
+> 5. Inabot ako ng tatlong araw sa pagbabasa ng librong ito. [#1125273](https://tatoeba.org/en/sentences/show/1125273)
 
 ## Relations
 
 - grammar:: [[demonstratives]]
 - bank:: [[Bank - demonstratives]]
 - hub:: [[Drills]]
-- words:: [[alam]], [[ano]], [[araw]], [[awit]], [[bahay]], [[bakit]], [[gusto]], [[isa]], [[kailan]], [[kain]], [[kaya]], [[kung]], [[madalas]], [[magkano]], [[paano]], [[para]], [[pero]], [[sulat]]
+- words:: [[ano]], [[araw]], [[ayaw]], [[bahay]], [[bakit]], [[bili]], [[buhay]], [[gaano]], [[gusto]], [[hapon]], [[magkano]], [[masarap]], [[paano]], [[pagod]], [[saan]]
 
 *Sentences from Tatoeba (tatoeba.org), CC BY 2.0 FR. Auto-picked: a few may be near misses. ⚠️ Check with a speaker.*

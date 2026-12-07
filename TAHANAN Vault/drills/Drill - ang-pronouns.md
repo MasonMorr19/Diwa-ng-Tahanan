@@ -2,7 +2,7 @@
 type: "drill"
 grammar: "ang-pronouns"
 seed: 1
-pool: 2891
+pool: 3001
 source: "Tatoeba (CC BY 2.0 FR)"
 tags:
   - drill
@@ -12,88 +12,88 @@ verified: "no"
 # Drill - ang-pronouns
 
 > [!question] 🟨 Drill · [[ang-pronouns]]
-> 10 gaps, 5 builds and 5 say-it items, drawn from 2891 Tatoeba sentences. Answers fold out below each part.
+> 10 gaps, 5 builds and 5 say-it items, drawn from 3001 Tatoeba sentences. Answers fold out below each part.
 > More sentences: [[Bank - ang-pronouns]] · all drills: [[Drills]]
 
 ## Fill the gap
 
-1. Nagtrabaho ___ na parang mga bubuyog. *(ako/ka/ikaw/siya/kami/tayo/kayo/sila)*  
-   *They worked like bees.*
-2. May sakit ___ ba? *(ako/ka/ikaw/siya/kami/tayo/kayo/sila)*  
-   *Are you ill?*
-3. Dumating ___ sa Tokyo sa edad na 18. *(ako/ka/ikaw/siya/kami/tayo/kayo/sila)*  
-   *She came to Tokyo at the age of 18.*
-4. Nanginginig ___ sa takot. *(ako/ka/ikaw/siya/kami/tayo/kayo/sila)*  
-   *She was trembling with fear.*
-5. Gusto kong kamayan ___. *(ako/ka/ikaw/siya/kami/tayo/kayo/sila)*  
-   *I want to shake his hand.*
-6. Paano ___ makakapunta sa estasyon ng pulis? *(ako/ka/ikaw/siya/kami/tayo/kayo/sila)*  
-   *How can I get to the police station?*
-7. Sumasakay ___ ng bus papuntang trabaho? *(ako/ka/ikaw/siya/kami/tayo/kayo/sila)*  
-   *Does he go to work by bus?*
-8. Sana'y ako'y ___. *(bird)*  
-   *I wish I were a bird.*
-9. Magliliwaliw ___ ba ngayong gabi? *(ako/ka/ikaw/siya/kami/tayo/kayo/sila)*  
-   *Are you going out tonight?*
-10. Bakit hindi ___ tumulong? *(ako/ka/ikaw/siya/kami/tayo/kayo/sila)*  
-   *Why don't you help?*
+1. Binigyan ___ ng lolo ko ng regalo sa aking kaarawan. *(ako/ka/ikaw/siya/kami/tayo/kayo/sila)*  
+   *My grandfather gave me a birthday present.*
+2. Kailangan ___ namin dito ngayon din. *(ako/ka/ikaw/siya/kami/tayo/kayo/sila)*  
+   *We need you to get here ASAP.*
+3. Kailan ___ darating? *(ako/ka/ikaw/siya/kami/tayo/kayo/sila)*  
+   *When will you arrive?*
+4. Dahil ___ ay nagsisisi, patatawarin kita. *(ako/ka/ikaw/siya/kami/tayo/kayo/sila)*  
+   *As you are sorry, I'll forgive you.*
+5. Talagang maraming tao'y kilala ___. *(ako/ka/ikaw/siya/kami/tayo/kayo/sila)*  
+   *Very many people know him.*
+6. Parang medyo mahihirapan kang matagpo ___ ngayon. *(ako/ka/ikaw/siya/kami/tayo/kayo/sila)*  
+   *It seems hard for you to see him today.*
+7. Nagbabakasyon ___ sa dalampasigan. *(ako/ka/ikaw/siya/kami/tayo/kayo/sila)*  
+   *I am taking a holiday at the beach.*
+8. Kung ___ sa'yo, ilalagay ko ang pera sa banko. *(ako/ka/ikaw/siya/kami/tayo/kayo/sila)*  
+   *If I were you, I'd put the money in a bank.*
+9. Kung pagod ___, hayaan mo siyang matulog. *(ako/ka/ikaw/siya/kami/tayo/kayo/sila)*  
+   *If he is tired, let him sleep.*
+10. ___ ay nakakalangoy nang mas malayo kaysa sa akin. *(ako/ka/ikaw/siya/kami/tayo/kayo/sila)*  
+   *She can swim further than I can.*
 
 > [!success]- Answers
-> 1. **sila** · Nagtrabaho sila na parang mga bubuyog. [#2842528](https://tatoeba.org/en/sentences/show/2842528)
-> 2. **ka** · May sakit ka ba? [#2339339](https://tatoeba.org/en/sentences/show/2339339)
-> 3. **siya** · Dumating siya sa Tokyo sa edad na 18. [#2929830](https://tatoeba.org/en/sentences/show/2929830)
-> 4. **siya** · Nanginginig siya sa takot. [#1122271](https://tatoeba.org/en/sentences/show/1122271)
-> 5. **siya** · Gusto kong kamayan siya. [#2788129](https://tatoeba.org/en/sentences/show/2788129)
-> 6. **ako** · Paano ako makakapunta sa estasyon ng pulis? [#743851](https://tatoeba.org/en/sentences/show/743851)
-> 7. **siya** · Sumasakay siya ng bus papuntang trabaho? [#2917761](https://tatoeba.org/en/sentences/show/2917761)
-> 8. **ibon** · Sana'y ako'y ibon. [#1885839](https://tatoeba.org/en/sentences/show/1885839)
-> 9. **ka** · Magliliwaliw ka ba ngayong gabi? [#9773600](https://tatoeba.org/en/sentences/show/9773600)
-> 10. **ka** · Bakit hindi ka tumulong? [#8653999](https://tatoeba.org/en/sentences/show/8653999)
+> 1. **ako** · Binigyan ako ng lolo ko ng regalo sa aking kaarawan. [#743935](https://tatoeba.org/en/sentences/show/743935)
+> 2. **ka** · Kailangan ka namin dito ngayon din. [#5296227](https://tatoeba.org/en/sentences/show/5296227)
+> 3. **ka** · Kailan ka darating? [#2298692](https://tatoeba.org/en/sentences/show/2298692)
+> 4. **ikaw** · Dahil ikaw ay nagsisisi, patatawarin kita. [#3049392](https://tatoeba.org/en/sentences/show/3049392)
+> 5. **siya** · Talagang maraming tao'y kilala siya. [#2103142](https://tatoeba.org/en/sentences/show/2103142)
+> 6. **siya** · Parang medyo mahihirapan kang matagpo siya ngayon. [#1422930](https://tatoeba.org/en/sentences/show/1422930)
+> 7. **ako** · Nagbabakasyon ako sa dalampasigan. [#1599990](https://tatoeba.org/en/sentences/show/1599990)
+> 8. **ako** · Kung ako sa'yo, ilalagay ko ang pera sa banko. [#761004](https://tatoeba.org/en/sentences/show/761004)
+> 9. **siya** · Kung pagod siya, hayaan mo siyang matulog. [#5214022](https://tatoeba.org/en/sentences/show/5214022)
+> 10. **Siya** · Siya ay nakakalangoy nang mas malayo kaysa sa akin. [#2794638](https://tatoeba.org/en/sentences/show/2794638)
 
 ## Build it
 
 Put the tiles in order.
 
-1. kayo / tulong / ng / magdala  
-   *Bring help.*
-2. mahirap / ay / kami / titser / pinagbalaan / na / ng / test / ang / magiging  
-   *The teacher warned us that the test would be hard.*
-3. aking / lolo / kaarawan / ako / ko / binigyan / ng / ng / regalo / sa  
-   *My grandfather gave me a birthday present.*
-4. saan / ka / ng / magaaral / aleman  
-   *Where are you going to learn German?*
-5. babalik / medya / nang / y / alas / ako / 6  
-   *I'll be back at six-thirty.*
+1. naninigarilyo / ka / ba / pero / ako / may / paumanhin / posporo / hindi  
+   *Do you have a match? I'm sorry, but I don't smoke.*
+2. ka / hindi / pa / ka / na / handa / mabilis / kahit  
+   *Even though you're quick, you're still not ready.*
+3. ko / siya / gusto  
+   *I like her.*
+4. bagyo / ng / nahuli / dahil / kami  
+   *We were late because of the storm.*
+5. tatlong / nang / ako / gabi / sa / nagising / beses  
+   *I awoke three times in the night.*
 
 > [!success]- Answers
-> 1. Magdala kayo ng tulong. [#5214585](https://tatoeba.org/en/sentences/show/5214585)
-> 2. Pinagbalaan kami ng titser na ang test ay magiging mahirap. [#1876197](https://tatoeba.org/en/sentences/show/1876197)
-> 3. Binigyan ako ng lolo ko ng regalo sa aking kaarawan. [#743935](https://tatoeba.org/en/sentences/show/743935)
-> 4. Saan ka magaaral ng Aleman? [#4491576](https://tatoeba.org/en/sentences/show/4491576)
-> 5. Babalik ako nang alas 6 y medya. [#1370967](https://tatoeba.org/en/sentences/show/1370967)
+> 1. May posporo ka ba? Paumanhin pero hindi ako naninigarilyo. [#2782087](https://tatoeba.org/en/sentences/show/2782087)
+> 2. Kahit na mabilis ka, hindi ka pa handa. [#2480867](https://tatoeba.org/en/sentences/show/2480867)
+> 3. Gusto ko siya. [#8670876](https://tatoeba.org/en/sentences/show/8670876)
+> 4. Nahuli kami dahil ng bagyo. [#1851467](https://tatoeba.org/en/sentences/show/1851467)
+> 5. Nagising ako nang tatlong beses sa gabi. [#1643030](https://tatoeba.org/en/sentences/show/1643030)
 
 ## Say it in Tagalog
 
 Say it out loud first, then check.
 
-1. He's writing a long letter.
-2. Stay where you are.
-3. We are sorry about the bad weather.
-4. Come along with us if you like.
-5. She sells medicine in the pharmacy.
+1. Why don't you sing?
+2. It sounds like she is going to Kashgar.
+3. Do you speak French at home?
+4. You never smile.
+5. We didn't help him, so he did it off his own bat.
 
 > [!success]- Answers
-> 1. Nagsusulat siya ng mahabang liham. [#1122270](https://tatoeba.org/en/sentences/show/1122270)
-> 2. Manatili kung nasaan ka. [#8666296](https://tatoeba.org/en/sentences/show/8666296)
-> 3. Nanghihingi kami ng paumanhin dahil sa masamang panahon. [#743849](https://tatoeba.org/en/sentences/show/743849)
-> 4. Sumama ka sa amin kung gusto mo. [#1945030](https://tatoeba.org/en/sentences/show/1945030)
-> 5. Siya ay nagbebenta ng gamot sa botika. [#743673](https://tatoeba.org/en/sentences/show/743673)
+> 1. Bakit hindi ka kumanta? [#8653997](https://tatoeba.org/en/sentences/show/8653997)
+> 2. Mukhang pupunta siya ng Kashgar. [#746949](https://tatoeba.org/en/sentences/show/746949)
+> 3. Nagsasalita ka ba ng Pranses sa bahay? [#9773671](https://tatoeba.org/en/sentences/show/9773671)
+> 4. Kailanman ay hindi ka ngumiti. [#8655410](https://tatoeba.org/en/sentences/show/8655410)
+> 5. Hindi namin siya tinulungan, kaya ginawa niya mag-isa. [#743905](https://tatoeba.org/en/sentences/show/743905)
 
 ## Relations
 
 - grammar:: [[ang-pronouns]]
 - bank:: [[Bank - ang-pronouns]]
 - hub:: [[Drills]]
-- words:: [[bakit]], [[balik]], [[bigay]], [[dahil]], [[dating]], [[gabi]], [[gamot]], [[gusto]], [[ibon]], [[kung]], [[liham]], [[lolo]], [[mahirap]], [[nasaan]], [[paano]], [[paumanhin]], [[saan]], [[sakit]], [[sama]], [[takot]], [[trabaho]], [[tulong]]
+- words:: [[bagyo]], [[bahay]], [[bakit]], [[bigay]], [[dahil]], [[dalampasigan]], [[dating]], [[gabi]], [[gusto]], [[kailan]], [[kailanman]], [[kanta]], [[kaya]], [[kilala]], [[kung]], [[lolo]], [[mabilis]], [[malayo]], [[ngayon]], [[ngiti]], [[pagod]], [[paumanhin]], [[pero]], [[punta]], [[tulong]]
 
 *Sentences from Tatoeba (tatoeba.org), CC BY 2.0 FR. Auto-picked: a few may be near misses. ⚠️ Check with a speaker.*

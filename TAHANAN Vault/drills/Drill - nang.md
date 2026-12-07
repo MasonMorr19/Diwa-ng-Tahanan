@@ -2,7 +2,7 @@
 type: "drill"
 grammar: "nang"
 seed: 1
-pool: 359
+pool: 375
 source: "Tatoeba (CC BY 2.0 FR)"
 tags:
   - drill
@@ -12,88 +12,88 @@ verified: "no"
 # Drill - nang
 
 > [!question] 🟨 Drill · [[nang]]
-> 10 gaps, 5 builds and 5 say-it items, drawn from 359 Tatoeba sentences. Answers fold out below each part.
+> 10 gaps, 5 builds and 5 say-it items, drawn from 375 Tatoeba sentences. Answers fold out below each part.
 > More sentences: [[Bank - nang]] · all drills: [[Drills]]
 
 ## Fill the gap
 
-1. Kamuntik ko ___ nalimutan ang payong ko sa tren. *(nang)*  
-   *I almost left my umbrella on the train.*
-2. Mag-isa si Tom sa Biyernes ___ gabi. *(nang)*  
-   *Tom was alone on Friday night.*
-3. Nagluto ang kusinero para sa pamilya ___ maraming taon. *(nang)*  
+1. Gusto kong tumira ___ hindi malayo sa estasyon. *(nang)*  
+   *I want to live close to the station.*
+2. Nagluto ang kusinero para sa pamilya ___ maraming taon. *(nang)*  
    *The cook served the family for many years.*
-4. Inaresto si Tom noong Lunes ___ umaga. *(nang)*  
-   *Tom got arrested Monday morning.*
-5. Kainin mo ang sopas mo ___ walang ingay. *(nang)*  
-   *Have your soup without making noise.*
-6. Bakit di mo sabihin sa kanya ___ diretso? *(nang)*  
-   *Why don't you tell her directly?*
-7. Matutuwa ka ___ nagbabasa. *(nang)*  
-   *You will derive much pleasure from reading.*
-8. Gusto kong magbiyahe ___ magsarili. *(nang)*  
-   *I like to travel by myself.*
-9. Maglalabing-pitong taon na ako ___ kasunod na linggo. *(nang)*  
-   *I will be seventeen next week.*
-10. Tumanaw ako sa dagat ___ ilang oras. *(nang)*  
-   *I gazed at the sea for hours.*
+3. Balak kong mag-aral sa Australia ___ tatlong taon. *(nang)*  
+   *I plan to study in Australia for three years.*
+4. Huwag matulog ___ nakasindi ang ilaw. *(nang)*  
+   *Don't sleep with the light left on.*
+5. Tinapos niya ang buhay niya ___ tumalon sa tulay. *(nang)*  
+   *He ended his life by jumping off a bridge.*
+6. Binili ko ito ___ sampung dolyar. *(nang)*  
+   *I bought it for ten dollars.*
+7. ___ nagbabasa ako, kumililing ang telepono. *(nang)*  
+   *The telephone rang while I was reading.*
+8. Paalis ang tren ___ alas nuwebe. *(nang)*  
+   *This train leaves at nine o'clock.*
+9. Huwag bumilad sa araw ___ matagal. *(nang)*  
+   *Don't stay in the sun too long.*
+10. Dumating si Tomas ___ kalahating oras na maaga. *(nang)*  
+   *Tom arrived half an hour early.*
 
 > [!success]- Answers
-> 1. **nang** · Kamuntik ko nang nalimutan ang payong ko sa tren. [#1854133](https://tatoeba.org/en/sentences/show/1854133)
-> 2. **nang** · Mag-isa si Tom sa Biyernes nang gabi. [#2804862](https://tatoeba.org/en/sentences/show/2804862)
-> 3. **nang** · Nagluto ang kusinero para sa pamilya nang maraming taon. [#2927737](https://tatoeba.org/en/sentences/show/2927737)
-> 4. **nang** · Inaresto si Tom noong Lunes nang umaga. [#8656116](https://tatoeba.org/en/sentences/show/8656116)
-> 5. **nang** · Kainin mo ang sopas mo nang walang ingay. [#2946500](https://tatoeba.org/en/sentences/show/2946500)
-> 6. **nang** · Bakit di mo sabihin sa kanya nang diretso? [#1827467](https://tatoeba.org/en/sentences/show/1827467)
-> 7. **nang** · Matutuwa ka nang nagbabasa. [#1879312](https://tatoeba.org/en/sentences/show/1879312)
-> 8. **nang** · Gusto kong magbiyahe nang magsarili. [#1689466](https://tatoeba.org/en/sentences/show/1689466)
-> 9. **nang** · Maglalabing-pitong taon na ako nang kasunod na linggo. [#1651557](https://tatoeba.org/en/sentences/show/1651557)
-> 10. **nang** · Tumanaw ako sa dagat nang ilang oras. [#1654268](https://tatoeba.org/en/sentences/show/1654268)
+> 1. **nang** · Gusto kong tumira nang hindi malayo sa estasyon. [#1710644](https://tatoeba.org/en/sentences/show/1710644)
+> 2. **nang** · Nagluto ang kusinero para sa pamilya nang maraming taon. [#2927737](https://tatoeba.org/en/sentences/show/2927737)
+> 3. **nang** · Balak kong mag-aral sa Australia nang tatlong taon. [#8751086](https://tatoeba.org/en/sentences/show/8751086)
+> 4. **nang** · Huwag matulog nang nakasindi ang ilaw. [#3045505](https://tatoeba.org/en/sentences/show/3045505)
+> 5. **nang** · Tinapos niya ang buhay niya nang tumalon sa tulay. [#1874143](https://tatoeba.org/en/sentences/show/1874143)
+> 6. **nang** · Binili ko ito nang sampung dolyar. [#746929](https://tatoeba.org/en/sentences/show/746929)
+> 7. **Nang** · Nang nagbabasa ako, kumililing ang telepono. [#1360279](https://tatoeba.org/en/sentences/show/1360279)
+> 8. **nang** · Paalis ang tren nang alas nuwebe. [#1694392](https://tatoeba.org/en/sentences/show/1694392)
+> 9. **nang** · Huwag bumilad sa araw nang matagal. [#2945035](https://tatoeba.org/en/sentences/show/2945035)
+> 10. **nang** · Dumating si Tomas nang kalahating oras na maaga. [#1659763](https://tatoeba.org/en/sentences/show/1659763)
 
 ## Build it
 
 Put the tiles in order.
 
-1. nang / siya / sa / ilang / otel / tumigil / araw  
-   *She stayed at the hotel for several days.*
-2. sa / patakbo / siya / nang / kwarto / ay / pumasok  
-   *She burst into the room.*
-3. ko / nang / naman / gumagana / ang / relo / maayos  
-   *My watch is running all right.*
-4. nabigyan / mo / ka / gamot / ng / ng / dosis / nang / oras  
-   *It's time you had a dose of your medicine.*
-5. maaga / niya / nang / pumunta / mas / pinilit / kaming  
-   *He compelled us to come earlier.*
+1. sopas / kainin / ang / nang / walang / ingay / mo / mo  
+   *Have your soup without making noise.*
+2. husto / ba / mo / bakit / sinasaktan / nang / ako  
+   *Why do you hurt me so much?*
+3. inaasahan / kaaga / na / ganito / darating / nang / ka / ko / hindi  
+   *I didn't expect you to come so soon.*
+4. salamat / tren / limang / namin / lindol / nang / oras / sa / tumigil / ang  
+   *Our train stopped for five hours owing to the earthquake.*
+5. payong / nang / tren / ko / nalimutan / ko / ang / kamuntik / sa  
+   *I almost left my umbrella on the train.*
 
 > [!success]- Answers
-> 1. Tumigil siya sa otel nang ilang araw. [#1711861](https://tatoeba.org/en/sentences/show/1711861)
-> 2. Siya ay pumasok sa kwarto nang patakbo. [#2766743](https://tatoeba.org/en/sentences/show/2766743)
-> 3. Gumagana naman nang maayos ang relo ko. [#746787](https://tatoeba.org/en/sentences/show/746787)
-> 4. Oras nang nabigyan ka ng dosis ng gamot mo. [#1812133](https://tatoeba.org/en/sentences/show/1812133)
-> 5. Pinilit niya kaming pumunta nang mas maaga. [#2290834](https://tatoeba.org/en/sentences/show/2290834)
+> 1. Kainin mo ang sopas mo nang walang ingay. [#2946500](https://tatoeba.org/en/sentences/show/2946500)
+> 2. Bakit mo ba ako sinasaktan nang husto? [LASER 231](https://github.com/facebookresearch/LASER/tree/main/data/tatoeba/v1)
+> 3. Hindi ko inaasahan na darating ka nang ganito kaaga. [#2281111](https://tatoeba.org/en/sentences/show/2281111)
+> 4. Tumigil nang limang oras ang tren namin salamat sa lindol. [#751108](https://tatoeba.org/en/sentences/show/751108)
+> 5. Kamuntik ko nang nalimutan ang payong ko sa tren. [#1854133](https://tatoeba.org/en/sentences/show/1854133)
 
 ## Say it in Tagalog
 
 Say it out loud first, then check.
 
-1. A trucker nearly froze to death on the road.
-2. I bought it for ten dollars.
-3. Get ready quickly.
-4. Keep your room as neat as you can.
-5. This train leaves at nine o'clock.
+1. Tom waited by himself.
+2. I need to eat healthier food.
+3. I like to travel by myself.
+4. The time bomb exploded with a loud noise.
+5. I think I should go in alone.
 
 > [!success]- Answers
-> 1. May nakatrak na kamuntik nang namatay sa lamig sa kalye. [#2056608](https://tatoeba.org/en/sentences/show/2056608)
-> 2. Binili ko ito nang sampung dolyar. [#746929](https://tatoeba.org/en/sentences/show/746929)
-> 3. Maghanda ka nang mabilis. [#1716788](https://tatoeba.org/en/sentences/show/1716788)
-> 4. Dapat maayos ang kuwarto mo nang kaya mong maayos. [#1442682](https://tatoeba.org/en/sentences/show/1442682)
-> 5. Paalis ang tren nang alas nuwebe. [#1694392](https://tatoeba.org/en/sentences/show/1694392)
+> 1. Naghintay si Tom nang mag-isa. [#8658323](https://tatoeba.org/en/sentences/show/8658323)
+> 2. Kailangan kong kumain nang mas masustansiya. [#8664455](https://tatoeba.org/en/sentences/show/8664455)
+> 3. Gusto kong magbiyahe nang magsarili. [#1689466](https://tatoeba.org/en/sentences/show/1689466)
+> 4. Pumutok nang malakas ang bomba ng oras. [#1500152](https://tatoeba.org/en/sentences/show/1500152)
+> 5. Sa tingin ko kailangan kong pumasok nang mag-isa. [#2944971](https://tatoeba.org/en/sentences/show/2944971)
 
 ## Relations
 
 - grammar:: [[nang]]
 - bank:: [[Bank - nang]]
 - hub:: [[Drills]]
-- words:: [[Biyernes]], [[Linggo]], [[Lunes]], [[araw]], [[bakit]], [[basa]], [[bili]], [[diretso]], [[gabi]], [[gamot]], [[gusto]], [[ingay]], [[kaya]], [[lamig]], [[luto]], [[maayos]], [[mabilis]], [[oras]], [[para]], [[pasok]], [[punta]], [[tren]], [[umaga]]
+- words:: [[araw]], [[bakit]], [[balak]], [[basa]], [[bili]], [[buhay]], [[dating]], [[gusto]], [[hintay]], [[ilaw]], [[ingay]], [[kain]], [[luto]], [[malakas]], [[malayo]], [[oras]], [[para]], [[pasok]], [[salamat]], [[tingin]], [[tren]], [[tulay]]
 
 *Sentences from Tatoeba (tatoeba.org), CC BY 2.0 FR. Auto-picked: a few may be near misses. ⚠️ Check with a speaker.*

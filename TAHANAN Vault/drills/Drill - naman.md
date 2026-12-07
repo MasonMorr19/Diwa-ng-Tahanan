@@ -19,8 +19,8 @@ verified: "no"
 
 1. Alam niya ang Pranses, at mas ___ ang Ingles. *(naman)*  
    *She knows French, and even more English.*
-2. Huwag mo na akong hintayin. "Hindi ___ talaga kita hihintayin." *(naman)*  
-   *Don't wait for me. "I wasn't going to wait for you."*
+2. "Huwag mo na akong hintayin." "Hindi ___ talaga kita hihintayin." *(naman)*  
+   *"Don't wait for me." "I wasn't going to wait for you."*
 3. Mabait ___ siyang tinuro sa akin ang tigilan ng bus. *(naman)*  
    *He was kind enough to take me to the bus stop.*
 4. Suwerte mo ___! *(naman)*  
@@ -40,7 +40,7 @@ verified: "no"
 
 > [!success]- Answers
 > 1. **naman** · Alam niya ang Pranses, at mas naman ang Ingles. [#1663684](https://tatoeba.org/en/sentences/show/1663684)
-> 2. **naman** · Huwag mo na akong hintayin. "Hindi naman talaga kita hihintayin." [#2290871](https://tatoeba.org/en/sentences/show/2290871)
+> 2. **naman** · "Huwag mo na akong hintayin." "Hindi naman talaga kita hihintayin." [#2290871](https://tatoeba.org/en/sentences/show/2290871)
 > 3. **naman** · Mabait naman siyang tinuro sa akin ang tigilan ng bus. [#1625412](https://tatoeba.org/en/sentences/show/1625412)
 > 4. **naman** · Suwerte mo naman! [#1715584](https://tatoeba.org/en/sentences/show/1715584)
 > 5. **naman** · Wala naman talagang may kasaysayan. [#1656160](https://tatoeba.org/en/sentences/show/1656160)

@@ -2,7 +2,7 @@
 type: "drill"
 grammar: "possession"
 seed: 1
-pool: 460
+pool: 486
 source: "Tatoeba (CC BY 2.0 FR)"
 tags:
   - drill
@@ -12,88 +12,88 @@ verified: "no"
 # Drill - possession
 
 > [!question] 🟨 Drill · [[possession]]
-> 10 gaps, 5 builds and 5 say-it items, drawn from 460 Tatoeba sentences. Answers fold out below each part.
+> 10 gaps, 5 builds and 5 say-it items, drawn from 486 Tatoeba sentences. Answers fold out below each part.
 > More sentences: [[Bank - possession]] · all drills: [[Drills]]
 
 ## Fill the gap
 
-1. Importante ___ sa iyo ang mag-aral ng dayuhang wika. *(so that; for)*  
-   *It is important for you to learn a foreign language.*
-2. Puwede muna sa amin si Tom ___ gusto niya *(if)*  
-   *Tom can stay with us if he wants to.*
-3. ___ ka nagsasalita sa kanya na parang siya ay matanda? *(why)*  
-   *Why do you talk about him as if he were an old man?*
+1. Huwag kang humingi ng ___ sa akin. *(help)*  
+   *Don't ask me for help.*
+2. Sumigaw siya sa kanya, ___ hindi niya narinig. *(but)*  
+   *She shouted to him, but he didn't hear her.*
+3. Huwag kang tatanong sa akin ___ anong iniisip ni Tom. *(if)*  
+   *Don't ask me what Tom is thinking.*
 4. Hindi ako ___ sa kanya. *(anger)*  
    *I'm not angry with him.*
-5. Ako ay kumikindat sa kanya, ___ hindi siya nakatingin. *(but)*  
-   *I am winking at him, but he's not looking.*
-6. Nag-alay ako ng pagkain ___ sa kanya. *(so that; for)*  
-   *I provided him with food.*
-7. Di sila pumalakpak ___ sa amin. *(so that; for)*  
-   *They did not clap for us.*
-8. Nagdala sila sa akin ng ilang ___. *(book)*  
-   *They bring some books to me.*
-9. Ano'ng binili mo ___ sa kanya noong Pasko? *(so that; for)*  
-   *What have you bought her for Christmas?*
-10. Ibig sabihin wala kang sinabing kahit ___ sa kanya? *(what)*  
-   *You mean you didn't tell him anything?*
+5. ___ mo ginawa ito sa akin? *(why)*  
+   *Why did you do this to me?*
+6. ___ di mo sabihin sa kanya nang diretso? *(why)*  
+   *Why don't you tell her directly?*
+7. Lahat may ___ sa kaniya. *(want, like (the wanter is in the ng set: *gusto ko*))*  
+   *Everyone likes her.*
+8. Hindi na siya ___ para sa akin. *(root: ngiti)*  
+   *She doesn't smile for me anymore.*
+9. Bantayan mo ang bata ___ sa akin nang saglit. *(so that; for)*  
+   *Keep an eye on the child for me for a moment.*
+10. ___ mo ba kung kanino ang kotseng iyan? *(know)*  
+   *Do you know whose is this car here?*
 
 > [!success]- Answers
-> 1. **para** · Importante para sa iyo ang mag-aral ng dayuhang wika. [#2153689](https://tatoeba.org/en/sentences/show/2153689)
-> 2. **kung** · Puwede muna sa amin si Tom kung gusto niya [#7894327](https://tatoeba.org/en/sentences/show/7894327)
-> 3. **Bakit** · Bakit ka nagsasalita sa kanya na parang siya ay matanda? [#2929893](https://tatoeba.org/en/sentences/show/2929893)
+> 1. **tulong** · Huwag kang humingi ng tulong sa akin. [#8656140](https://tatoeba.org/en/sentences/show/8656140)
+> 2. **pero** · Sumigaw siya sa kanya, pero hindi niya narinig. [#3033103](https://tatoeba.org/en/sentences/show/3033103)
+> 3. **kung** · Huwag kang tatanong sa akin kung anong iniisip ni Tom. [#8656153](https://tatoeba.org/en/sentences/show/8656153)
 > 4. **galit** · Hindi ako galit sa kanya. [#8671184](https://tatoeba.org/en/sentences/show/8671184)
-> 5. **pero** · Ako ay kumikindat sa kanya, pero hindi siya nakatingin. [#2802087](https://tatoeba.org/en/sentences/show/2802087)
-> 6. **para** · Nag-alay ako ng pagkain para sa kanya. [#1619108](https://tatoeba.org/en/sentences/show/1619108)
-> 7. **para** · Di sila pumalakpak para sa amin. [#1650968](https://tatoeba.org/en/sentences/show/1650968)
-> 8. **libro** · Nagdala sila sa akin ng ilang libro. [#2823906](https://tatoeba.org/en/sentences/show/2823906)
-> 9. **para** · Ano'ng binili mo para sa kanya noong Pasko? [#743679](https://tatoeba.org/en/sentences/show/743679)
-> 10. **ano** · Ibig sabihin wala kang sinabing kahit ano sa kanya? [#1856444](https://tatoeba.org/en/sentences/show/1856444)
+> 5. **Bakit** · Bakit mo ginawa ito sa akin? [#4661169](https://tatoeba.org/en/sentences/show/4661169)
+> 6. **Bakit** · Bakit di mo sabihin sa kanya nang diretso? [#1827467](https://tatoeba.org/en/sentences/show/1827467)
+> 7. **gusto** · Lahat may gusto sa kaniya. [#8635343](https://tatoeba.org/en/sentences/show/8635343)
+> 8. **ngumingiti** · Hindi na siya ngumingiti para sa akin. [#1713970](https://tatoeba.org/en/sentences/show/1713970)
+> 9. **para** · Bantayan mo ang bata para sa akin nang saglit. [#2763651](https://tatoeba.org/en/sentences/show/2763651)
+> 10. **Alam** · Alam mo ba kung kanino ang kotseng iyan? [LASER 259](https://github.com/facebookresearch/LASER/tree/main/data/tatoeba/v1)
 
 ## Build it
 
 Put the tiles in order.
 
-1. di / sa / akin / ka / ba't / sumama  
-   *Why don't you come with me?*
-2. mananatili / akin / sa / mo / ipaalam / saan / ka / kung  
-   *Let me know where you're staying.*
-3. nakakainis / sa / na / advertiser / yung / tumawag / amin  
-   *The annoying advertiser called my house.*
-4. habang / akin / sa / nakaupo / siya'y / sa / nakamasid / sahig  
-   *Seated on the floor, she watches me.*
-5. takot / sa / di / iyo / ako  
-   *I'm not afraid of you.*
+1. sulat / binasa / mga / ko / mong / akin / muli / pinadala / ang / sa  
+   *I was rereading the letters you sent to me.*
+2. sa / tula / kanya / niya / ang / binasa  
+   *He read the poem to her.*
+3. ng / siyang / humihiram / akin / palagi / sa / pera  
+   *He always borrows money from me.*
+4. akin / masyadong / itong / maliit / t-shirt / sa  
+   *This T-shirt is too small for me.*
+5. niyan / nagbigay / sa / akin / walang  
+   *Nobody gave me that.*
 
 > [!success]- Answers
-> 1. Ba't di ka sumama sa akin? [#1764909](https://tatoeba.org/en/sentences/show/1764909)
-> 2. Ipaalam mo sa akin kung saan ka mananatili. [#5361256](https://tatoeba.org/en/sentences/show/5361256)
-> 3. Tumawag yung nakakainis na advertiser sa amin. [#761014](https://tatoeba.org/en/sentences/show/761014)
-> 4. Habang nakaupo sa sahig, siya'y nakamasid sa akin. [#1073615](https://tatoeba.org/en/sentences/show/1073615)
-> 5. Di ako takot sa iyo. [#2073341](https://tatoeba.org/en/sentences/show/2073341)
+> 1. Binasa ko muli ang mga sulat mong pinadala sa akin. [#1851474](https://tatoeba.org/en/sentences/show/1851474)
+> 2. Binasa niya ang tula sa kanya. [#1358211](https://tatoeba.org/en/sentences/show/1358211)
+> 3. Palagi siyang humihiram ng pera sa akin. [#1122439](https://tatoeba.org/en/sentences/show/1122439)
+> 4. Masyadong maliit itong T-shirt sa akin. [#1122376](https://tatoeba.org/en/sentences/show/1122376)
+> 5. Walang nagbigay sa akin niyan. [#5974991](https://tatoeba.org/en/sentences/show/5974991)
 
 ## Say it in Tagalog
 
 Say it out loud first, then check.
 
-1. He served me coffee.
-2. Can you find your way home?
-3. You've done so much for me.
-4. She is angry with me.
-5. Don't ask me for help.
+1. This key is not mine.
+2. Why do you talk about him as if he were an old man?
+3. Why don't you believe us?
+4. I wrote a song for you.
+5. It is important for you to learn a foreign language.
 
 > [!success]- Answers
-> 1. Naghain siya ng kape para sa akin. [#1826952](https://tatoeba.org/en/sentences/show/1826952)
-> 2. Alam mo ba ang daan pauwi sa inyo? [#2281232](https://tatoeba.org/en/sentences/show/2281232)
-> 3. Marami ka nang nagawa para sa akin. [#9770808](https://tatoeba.org/en/sentences/show/9770808)
-> 4. Galit siya sa akin. [#749683](https://tatoeba.org/en/sentences/show/749683)
-> 5. Huwag kang humingi ng tulong sa akin. [#8656140](https://tatoeba.org/en/sentences/show/8656140)
+> 1. Hindi akin ang susi na ito. [#5214094](https://tatoeba.org/en/sentences/show/5214094)
+> 2. Bakit ka nagsasalita sa kanya na parang siya ay matanda? [#2929893](https://tatoeba.org/en/sentences/show/2929893)
+> 3. Bakit hindi ka maniwala sa amin? [#8654019](https://tatoeba.org/en/sentences/show/8654019)
+> 4. Nagsulat ako ng kanta para sa iyo. [#1838899](https://tatoeba.org/en/sentences/show/1838899)
+> 5. Importante para sa iyo ang mag-aral ng dayuhang wika. [#2153689](https://tatoeba.org/en/sentences/show/2153689)
 
 ## Relations
 
 - grammar:: [[possession]]
 - bank:: [[Bank - possession]]
 - hub:: [[Drills]]
-- words:: [[alam]], [[ano]], [[bakit]], [[bili]], [[daan]], [[galit]], [[gusto]], [[habang]], [[kape]], [[kung]], [[libro]], [[para]], [[pero]], [[saan]], [[sama]], [[takot]], [[tawag]], [[tulong]]
+- words:: [[alam]], [[bakit]], [[basa]], [[bigay]], [[diretso]], [[galit]], [[gusto]], [[kanino]], [[kanta]], [[kung]], [[maliit]], [[ngiti]], [[palagi]], [[para]], [[pero]], [[sigaw]], [[sulat]], [[susi]], [[tulong]]
 
 *Sentences from Tatoeba (tatoeba.org), CC BY 2.0 FR. Auto-picked: a few may be near misses. ⚠️ Check with a speaker.*

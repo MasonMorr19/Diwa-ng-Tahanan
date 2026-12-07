@@ -2,7 +2,7 @@
 type: "drill"
 grammar: "quantity-words"
 seed: 1
-pool: 382
+pool: 396
 source: "Tatoeba (CC BY 2.0 FR)"
 tags:
   - drill
@@ -12,88 +12,88 @@ verified: "no"
 # Drill - quantity-words
 
 > [!question] 🟨 Drill · [[quantity-words]]
-> 10 gaps, 5 builds and 5 say-it items, drawn from 382 Tatoeba sentences. Answers fold out below each part.
+> 10 gaps, 5 builds and 5 say-it items, drawn from 396 Tatoeba sentences. Answers fold out below each part.
 > More sentences: [[Bank - quantity-words]] · all drills: [[Drills]]
 
 ## Fill the gap
 
-1. Merong kaaya-aya at di-kaaya-aya sa ___ ng bagay. *(lahat/marami/kaunti/bawat/ilan)*  
-   *There are pros and cons to anything.*
-2. Gusto ng ___ ang malalaking pizza. *(lahat/marami/kaunti/bawat/ilan)*  
-   *Everyone likes big pizzas.*
-3. ___ na ang oras natin. *(lahat/marami/kaunti/bawat/ilan)*  
-   *We're short on time.*
-4. Ilang kromosoma meron ang ___? *(person, people)*  
+1. Ang ___ ng bansa ay may kani-kanilang wika. *(lahat/marami/kaunti/bawat/ilan)*  
+   *Every nation has its own language.*
+2. Magtiyaga para maging simple ang ___. *(lahat/marami/kaunti/bawat/ilan)*  
+   *Strive to simplify everything.*
+3. Hindi ___ ng maraming prutas ang tatay ko. *(root: kain)*  
+   *My father does not eat much fruit.*
+4. ___ naming matuto ng ilang mga awit na Kastila. *(want, like (the wanter is in the ng set: *gusto ko*))*  
+   *We want to learn some Spanish songs.*
+5. Nagtalumpati ang pangulo sa maraming ___. *(person, people)*  
+   *The president addressed a large audience.*
+6. Ilang kargang labada natapos mo ngayong ___? *(sun; day)*  
+   *How many loads of laundry did you do today?*
+7. Ilang kromosoma meron ang ___? *(person, people)*  
    *How many chromosomes does a human being have?*
-5. Nakilala siya ng ___ sa loob ng teatro. *(lahat/marami/kaunti/bawat/ilan)*  
-   *Many in the theater recognized him.*
-6. ___ bagong lengguwahe'y parang laro. *(lahat/marami/kaunti/bawat/ilan)*  
-   *Every new language is like a game.*
-7. Maraming batang lalaki ang pumunta sa ___. *(war)*  
-   *Many young men went to war.*
-8. Gumawa siya ng kape para sa ___ kami. *(lahat/marami/kaunti/bawat/ilan)*  
-   *She made coffee for all of us.*
-9. Maraming libro ang pina-publish ___ taon. *(lahat/marami/kaunti/bawat/ilan)*  
-   *A lot of books are published every year.*
-10. Gusto ng ___ ang kaligayahan. *(lahat/marami/kaunti/bawat/ilan)*  
-   *Everybody desires happiness.*
+8. Hindi ko maintindihan bakit kailangan ang ___ ng mga ito. *(lahat/marami/kaunti/bawat/ilan)*  
+   *I don't understand why all of these are necessary.*
+9. Noon, nangingisda ako nang ilang ___ tuwing bakasyon. *(hour; time)*  
+   *I used to fish for hours on holidays.*
+10. Ngunit tao silang ___. *(lahat/marami/kaunti/bawat/ilan)*  
+   *But they are all people.*
 
 > [!success]- Answers
-> 1. **lahat** · Merong kaaya-aya at di-kaaya-aya sa lahat ng bagay. [#2281245](https://tatoeba.org/en/sentences/show/2281245)
-> 2. **lahat** · Gusto ng lahat ang malalaking pizza. [#1834005](https://tatoeba.org/en/sentences/show/1834005)
-> 3. **Kaunti** · Kaunti na ang oras natin. [#1850404](https://tatoeba.org/en/sentences/show/1850404)
-> 4. **tao** · Ilang kromosoma meron ang tao? [#1821305](https://tatoeba.org/en/sentences/show/1821305)
-> 5. **marami** · Nakilala siya ng marami sa loob ng teatro. [#2820117](https://tatoeba.org/en/sentences/show/2820117)
-> 6. **Bawat** · Bawat bagong lengguwahe'y parang laro. [#2084009](https://tatoeba.org/en/sentences/show/2084009)
-> 7. **digmaan** · Maraming batang lalaki ang pumunta sa digmaan. [#743767](https://tatoeba.org/en/sentences/show/743767)
-> 8. **lahat** · Gumawa siya ng kape para sa lahat kami. [#1915757](https://tatoeba.org/en/sentences/show/1915757)
-> 9. **bawat** · Maraming libro ang pina-publish bawat taon. [#1824157](https://tatoeba.org/en/sentences/show/1824157)
-> 10. **lahat** · Gusto ng lahat ang kaligayahan. [#743707](https://tatoeba.org/en/sentences/show/743707)
+> 1. **lahat** · Ang lahat ng bansa ay may kani-kanilang wika. [#2416655](https://tatoeba.org/en/sentences/show/2416655)
+> 2. **lahat** · Magtiyaga para maging simple ang lahat. [#1816078](https://tatoeba.org/en/sentences/show/1816078)
+> 3. **kumakain** · Hindi kumakain ng maraming prutas ang tatay ko. [#2932124](https://tatoeba.org/en/sentences/show/2932124)
+> 4. **Gusto** · Gusto naming matuto ng ilang mga awit na Kastila. [#2763370](https://tatoeba.org/en/sentences/show/2763370)
+> 5. **tao** · Nagtalumpati ang pangulo sa maraming tao. [#2281105](https://tatoeba.org/en/sentences/show/2281105)
+> 6. **araw** · Ilang kargang labada natapos mo ngayong araw? [#8689862](https://tatoeba.org/en/sentences/show/8689862)
+> 7. **tao** · Ilang kromosoma meron ang tao? [#1821305](https://tatoeba.org/en/sentences/show/1821305)
+> 8. **lahat** · Hindi ko maintindihan bakit kailangan ang lahat ng mga ito. [#2422384](https://tatoeba.org/en/sentences/show/2422384)
+> 9. **oras** · Noon, nangingisda ako nang ilang oras tuwing bakasyon. [#1626758](https://tatoeba.org/en/sentences/show/1626758)
+> 10. **lahat** · Ngunit tao silang lahat. [#2290800](https://tatoeba.org/en/sentences/show/2290800)
 
 ## Build it
 
 Put the tiles in order.
 
-1. ang / masaya / ba / lahat  
-   *Is everybody happy?*
-2. para / sa / lahat / dapat / ang / kasya / pagkain  
-   *There should be enough food for everybody.*
-3. mantikilya / maraming / popcorn / na / gusto / ang / tomas / ni  
-   *Tom likes popcorn with lots of butter.*
-4. ilang / nang / noon / bakasyon / oras / nangingisda / tuwing / ako  
-   *I used to fish for hours on holidays.*
-5. maraming / kumakain / prutas / tatay / ng / hindi / ang / ko  
-   *My father does not eat much fruit.*
+1. ang / gusto / ng / ito / lahat / ko  
+   *I like all of these.*
+2. akwaryum / maraming / isda / sa / pambihirang  
+   *There are many rare fish at the aquarium.*
+3. bagay / at / lahat / kaaya-aya / ng / merong / di-kaaya-aya / sa  
+   *There are pros and cons to anything.*
+4. sa / para / sapat / pagkain / lahat / ang  
+   *There will be enough food for everyone.*
+5. lahat / bulaklak / ang / magkamukha / niyong  
+   *All those flowers look alike.*
 
 > [!success]- Answers
-> 1. Masaya ba ang lahat? [#3897838](https://tatoeba.org/en/sentences/show/3897838)
-> 2. Dapat kasya ang pagkain para sa lahat. [#8772958](https://tatoeba.org/en/sentences/show/8772958)
-> 3. Gusto ni Tomas ang popcorn na maraming mantikilya. [#1780792](https://tatoeba.org/en/sentences/show/1780792)
-> 4. Noon, nangingisda ako nang ilang oras tuwing bakasyon. [#1626758](https://tatoeba.org/en/sentences/show/1626758)
-> 5. Hindi kumakain ng maraming prutas ang tatay ko. [#2932124](https://tatoeba.org/en/sentences/show/2932124)
+> 1. Gusto ko ang lahat ng ito. [#8772937](https://tatoeba.org/en/sentences/show/8772937)
+> 2. Maraming pambihirang isda sa akwaryum. [#2333769](https://tatoeba.org/en/sentences/show/2333769)
+> 3. Merong kaaya-aya at di-kaaya-aya sa lahat ng bagay. [#2281245](https://tatoeba.org/en/sentences/show/2281245)
+> 4. Sapat ang pagkain para sa lahat. [#8776078](https://tatoeba.org/en/sentences/show/8776078)
+> 5. Magkamukha ang lahat niyong bulaklak. [#1901546](https://tatoeba.org/en/sentences/show/1901546)
 
 ## Say it in Tagalog
 
 Say it out loud first, then check.
 
-1. Tell the world I'm coming home.
-2. But they are all people.
-3. Sorry, I've got my hands full now.
-4. All those flowers look alike.
-5. He is like a parrot that says everything I say.
+1. Thank you very much for all you have done.
+2. Sorry, I've got my hands full now.
+3. How many referees are there in a soccer game?
+4. Most salt bread nowadays is not salty anymore.
+5. Everything is getting expensive.
 
 > [!success]- Answers
-> 1. Sabihin mo sa lahat na uuwi na ako. [#2945046](https://tatoeba.org/en/sentences/show/2945046)
-> 2. Ngunit tao silang lahat. [#2290800](https://tatoeba.org/en/sentences/show/2290800)
-> 3. Pasensya na, medyo marami akong gagawin ngayon. [#747074](https://tatoeba.org/en/sentences/show/747074)
-> 4. Magkamukha ang lahat niyong bulaklak. [#1901546](https://tatoeba.org/en/sentences/show/1901546)
-> 5. Para siyang loro na nangongopya ng lahat ng sinasabi ko. [#1855734](https://tatoeba.org/en/sentences/show/1855734)
+> 1. Salamat nang marami sa lahat ng ginawa niyo. [#1856478](https://tatoeba.org/en/sentences/show/1856478)
+> 2. Pasensya na, medyo marami akong gagawin ngayon. [#747074](https://tatoeba.org/en/sentences/show/747074)
+> 3. Ilang referee ang nasa isang laro ng soccer? [#2281176](https://tatoeba.org/en/sentences/show/2281176)
+> 4. Maraming pandesal ngayon ay hindi na maalat. [#2762007](https://tatoeba.org/en/sentences/show/2762007)
+> 5. Nagiging mahal ang lahat. [#1662489](https://tatoeba.org/en/sentences/show/1662489)
 
 ## Relations
 
 - grammar:: [[quantity-words]]
 - bank:: [[Bank - quantity-words]]
 - hub:: [[Drills]]
-- words:: [[bagay]], [[bulaklak]], [[digmaan]], [[gusto]], [[kain]], [[kape]], [[laro]], [[libro]], [[loob]], [[masaya]], [[ngayon]], [[oras]], [[para]], [[pasensya]], [[punta]], [[tao]], [[tatay]], [[uwi]]
+- words:: [[araw]], [[awit]], [[bagay]], [[bakit]], [[bansa]], [[bulaklak]], [[gusto]], [[isda]], [[kain]], [[laro]], [[maalat]], [[mahal]], [[ngayon]], [[oras]], [[para]], [[pasensya]], [[salamat]], [[tao]], [[tatay]]
 
 *Sentences from Tatoeba (tatoeba.org), CC BY 2.0 FR. Auto-picked: a few may be near misses. ⚠️ Check with a speaker.*
