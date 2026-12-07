@@ -645,7 +645,7 @@ R.rehiyon = {
       ${w.rose_line && w.rose_line.length ? `<p class="rose-image">${esc(w.rose_line[0])} ${ctx.spk(w.rose_line[0])}<br><span class="small muted">${esc(w.rose_line[1] || '')}</span></p>` : ''}
       ${w.note ? `<p class="small muted">${esc(w.note)}</p>` : ''}
       ${w.image ? `<img src="${esc(w.image)}" alt="${esc(w.word)}" style="max-width:100%;max-height:340px;border-radius:12px;margin-top:10px" onerror="this.remove()">` : ''}
-      <p class="small muted" style="margin-top:10px">${esc(w.source)}${w.verified === 'no' ? ' · not yet verified' : ''}</p>`;
+      <p class="small muted" style="margin-top:10px">${esc(w.source)}</p>`;
     if (quiz) {
       if (list.length < 2) { view.innerHTML = head + '<div class="panel empty">Need at least two words for a quiz.</div>'; return; }
       const ans = list[Math.floor(Math.random() * list.length)];

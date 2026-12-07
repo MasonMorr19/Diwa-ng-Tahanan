@@ -625,7 +625,7 @@ def page_regional():
             img = (HERE / "web" / w["image"]).resolve()
             if img.exists():
                 st.image(str(img), width=320)
-        st.caption(w["source"] + (" · not yet verified" if w["verified"] == "no" else ""))
+        st.caption(w["source"])
 
     if st.toggle("Quiz me"):
         if len(pool) < 2:
