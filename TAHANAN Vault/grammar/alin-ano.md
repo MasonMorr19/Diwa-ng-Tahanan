@@ -32,4 +32,5 @@ verified: "no"
 - station:: [[Cabagan]] VI
 - sources:: [[Grammar sources]]
 - bank:: [[Bank - alin-ano]] (334 Tatoeba sentences)
+- drill:: [[Drill - alin-ano]]
 - person:: [[Rose]]

@@ -36,4 +36,5 @@ verified: "no"
 - station:: [[Tacloban]] IV
 - sources:: [[Grammar sources]]
 - bank:: [[Bank - pag-nouns]] (237 Tatoeba sentences)
+- drill:: [[Drill - pag-nouns]]
 - person:: [[Rose]]

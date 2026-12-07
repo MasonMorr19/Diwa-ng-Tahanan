@@ -29,3 +29,4 @@ verified: "no"
 - contrasts:: [[pa]]
 - not-to-confuse:: [[linker]]
 - bank:: [[Bank - na]] (102 Tatoeba sentences)
+- drill:: [[Drill - na]]

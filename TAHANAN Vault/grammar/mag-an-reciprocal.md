@@ -44,4 +44,5 @@ verified: "no"
 - station:: [[Boracay]] II
 - sources:: [[Grammar sources]]
 - bank:: [[Bank - mag-an-reciprocal]] (40 Tatoeba sentences)
+- drill:: [[Drill - mag-an-reciprocal]]
 - person:: [[Rose]]

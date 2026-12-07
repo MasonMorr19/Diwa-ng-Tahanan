@@ -36,4 +36,5 @@ verified: "no"
 - station:: [[Bohol]] VII
 - sources:: [[Grammar sources]]
 - bank:: [[Bank - pag-upon]] (109 Tatoeba sentences)
+- drill:: [[Drill - pag-upon]]
 - person:: [[Rose]]

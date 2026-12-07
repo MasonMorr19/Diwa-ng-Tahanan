@@ -36,4 +36,5 @@ verified: "no"
 - station:: [[Baguio]] III
 - sources:: [[Grammar sources]]
 - bank:: [[Bank - sana]] (50 Tatoeba sentences)
+- drill:: [[Drill - sana]]
 - person:: [[Rose]]

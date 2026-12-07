@@ -48,3 +48,4 @@ verified: "no"
 - feeling:: [[lito]]
 - sound-twin:: [[Sound twins]]
 - bank:: [[Bank - nang]] (359 Tatoeba sentences)
+- drill:: [[Drill - nang]]

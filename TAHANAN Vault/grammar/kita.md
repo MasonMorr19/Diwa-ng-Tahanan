@@ -32,5 +32,6 @@ When *ko* (I, ng set) would meet *ikaw* (you, ang set), they fuse into *kita*.
 - phrases:: [[Love language]], [[Introductions]]
 - words:: [[mahal]], [[gusto]], [[isip]]
 - bank:: [[Bank - kita]] (96 Tatoeba sentences)
+- drill:: [[Drill - kita]]
 - person:: [[Rose]]
 - sound-twin:: [[Sound twins]]

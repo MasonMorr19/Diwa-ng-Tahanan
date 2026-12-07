@@ -35,4 +35,5 @@ verified: "no"
 - station:: [[Cabagan]] III
 - sources:: [[Grammar sources]]
 - bank:: [[Bank - possession]] (460 Tatoeba sentences)
+- drill:: [[Drill - possession]]
 - person:: [[Rose]]

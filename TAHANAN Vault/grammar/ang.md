@@ -32,3 +32,4 @@ verified: "no"
 - part-of:: [[focus]]
 - pronoun-set:: [[ang-pronouns]]
 - bank:: [[Bank - ang]] (2982 Tatoeba sentences)
+- drill:: [[Drill - ang]]

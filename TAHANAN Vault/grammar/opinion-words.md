@@ -37,4 +37,5 @@ verified: "no"
 - station:: [[Zambales]] III
 - sources:: [[Grammar sources]]
 - bank:: [[Bank - opinion-words]] (125 Tatoeba sentences)
+- drill:: [[Drill - opinion-words]]
 - person:: [[Rose]]

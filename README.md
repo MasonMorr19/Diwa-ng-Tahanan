@@ -137,6 +137,7 @@ To move your practice progress, use **export progress** in the browser app. That
 | `words/` | 392 | `word` | roots with forms tables, `## Sound` syllables, Rose sentence, relations, palace fields |
 | `sentences/` | 228 | `sentence` | every word coloured by its job, English, rules, locus, level 1–3 |
 | `sentence-bank/` | 87 | `sentence-bank` | Tatoeba sentences per grammar note (20 shown + cover-and-recall), and a food theme bank |
+| `drills/` | 75 | `drill`, `hub` | One practice drill per grammar note from the sentence bank (fill the gap, build it, say it in Tagalog), made by `tools/make_drills.py` |
 | `phrases/` | 27 | `phrases` | phrase sets by situation (greetings, love language, at the table, at the carinderia …) |
 | `exercises/` | 34 | `exercise` | ex-01 … ex-34, sections A–F, answers in a folded `[!success]` callout |
 | `loci/` | 13 | `locus` | the 13 palace places, each with 7 station seals |
@@ -238,6 +239,7 @@ The **Major System** (`pegs/Major System.md`) maps sounds to digits in both Taga
 | **Words** | `words/`, `Word Index` | Verb roots carry focus × aspect tables. Every word has syllables for the audio, a Rose sentence and a palace slot. Spanish and Chinese loanwords have their own notes. |
 | **Sentences** | `sentences/`, `Sentence Index`, `Rose Practice Sentences` | Colour-coded word by word, levels 1–3, each tied to a locus and its rules. |
 | **Sentence bank** | `sentence-bank/`, `Sentence Bank` | 86 grammar banks + 1 food theme bank from Tatoeba, auto-tagged and marked ⚠️ where they may be near misses. |
+| **Drills** | `drills/`, `Drills` | 74 drills, ~1,400 items. `py tools\make_drills.py` rewrites them (`--seed N` for a fresh set); `py tools\make_drills.py --quiz ang` runs a quick quiz in the terminal. |
 | **Phrase sets** | `phrases/`, `Phrase Bank` | Casual vs polite (*po*) pairs in 16 situations, plus 27 sets with *Say it in beats*. |
 | **Exercises** | `exercises/`, `Exercise Map` | 34 exercises, each tied to a locus and a list of rules. |
 | **Study guides** | `study/` | S01–S09: goals, minutes, tick-off tasks, *Check yourself* fold-outs, beats and an Obsidian canvas map. |
@@ -414,7 +416,7 @@ None of the Tagalog has been checked by a teacher yet.
 
 ## Roadmap
 
-- **Drill generator**: build drills from `_data/tatoeba/tags.tsv` by grammar tag, vault word and level.
+- ~~**Drill generator**~~ done: `tools/make_drills.py` writes `drills/`. Next: an app room that reads the drill notes.
 - **More regional wings**: Bisaya and Ilocano next to Kapampangan.
 - **Teacher pass**: turn `verified: "no"` into `"yes"`, one note at a time.
 - **Your own seals**: replace proposed station images with real memories.

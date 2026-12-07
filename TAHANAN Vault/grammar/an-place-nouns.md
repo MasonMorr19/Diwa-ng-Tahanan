@@ -35,4 +35,5 @@ verified: "no"
 - station:: [[Cabagan]] II
 - sources:: [[Grammar sources]]
 - bank:: [[Bank - an-place-nouns]] (82 Tatoeba sentences)
+- drill:: [[Drill - an-place-nouns]]
 - person:: [[Rose]]

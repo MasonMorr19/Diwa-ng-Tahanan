@@ -27,3 +27,4 @@ verified: "no"
 - part-of:: [[particle-placement]]
 - contrasts:: [[na]]
 - bank:: [[Bank - pa]] (208 Tatoeba sentences)
+- drill:: [[Drill - pa]]

@@ -32,3 +32,4 @@ verified: "no"
 - aspect:: [[completed]], [[incompleted]], [[contemplated]]
 - uses:: [[reduplication]]
 - bank:: [[Bank - an-pattern]] (472 Tatoeba sentences)
+- drill:: [[Drill - an-pattern]]

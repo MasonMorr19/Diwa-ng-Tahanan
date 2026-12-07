@@ -35,3 +35,4 @@ verified: "no"
 - size:: [[Long high tall]]
 - study-guide:: [[S05 Feelings flavours weather]]
 - bank:: [[Bank - ma-pattern]] (86 Tatoeba sentences)
+- drill:: [[Drill - ma-pattern]]

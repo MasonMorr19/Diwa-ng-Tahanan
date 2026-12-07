@@ -42,3 +42,4 @@ verified: "no"
 - pairs-with:: [[ang-pronouns]], [[sa-pronouns]]
 - fused:: [[kita]]
 - bank:: [[Bank - ng-pronouns]] (2572 Tatoeba sentences)
+- drill:: [[Drill - ng-pronouns]]

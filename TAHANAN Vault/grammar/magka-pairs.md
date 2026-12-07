@@ -40,4 +40,5 @@ verified: "no"
 - station:: [[Boracay]] I
 - sources:: [[Grammar sources]]
 - bank:: [[Bank - magka-pairs]] (52 Tatoeba sentences)
+- drill:: [[Drill - magka-pairs]]
 - person:: [[Rose]]

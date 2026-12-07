@@ -30,3 +30,4 @@ verified: "no"
 - see-also:: [[nandito]]
 - phrases:: [[Where I am]]
 - bank:: [[Bank - nasa]] (99 Tatoeba sentences)
+- drill:: [[Drill - nasa]]

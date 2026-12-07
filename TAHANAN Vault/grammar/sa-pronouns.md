@@ -35,3 +35,4 @@ verified: "no"
 - marker:: [[sa]]
 - pairs-with:: [[ang-pronouns]], [[ng-pronouns]]
 - bank:: [[Bank - sa-pronouns]] (427 Tatoeba sentences)
+- drill:: [[Drill - sa-pronouns]]

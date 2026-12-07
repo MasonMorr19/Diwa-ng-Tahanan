@@ -34,3 +34,4 @@ Each compound is already a picture: a hand holding on to a house, a king's cloth
 - loanword:: [[Spanish loanwords]]
 - practice:: [[ex-22 Love lines and compounds]]
 - bank:: [[Bank - compound-words]] (554 Tatoeba sentences)
+- drill:: [[Drill - compound-words]]

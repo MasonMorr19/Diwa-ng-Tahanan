@@ -41,3 +41,4 @@ verified: "no"
 - used-in:: [[actor-focus]]
 - pairs-with:: [[ng-pronouns]], [[sa-pronouns]]
 - bank:: [[Bank - ang-pronouns]] (2891 Tatoeba sentences)
+- drill:: [[Drill - ang-pronouns]]

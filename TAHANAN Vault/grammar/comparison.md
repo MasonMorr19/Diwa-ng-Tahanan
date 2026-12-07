@@ -45,4 +45,5 @@ verified: "no"
 - station:: [[Marilao]] IV, [[Caloocan]] IV
 - sources:: [[Grammar sources]]
 - bank:: [[Bank - comparison]] (192 Tatoeba sentences)
+- drill:: [[Drill - comparison]]
 - person:: [[Rose]]

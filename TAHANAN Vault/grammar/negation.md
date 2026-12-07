@@ -44,4 +44,5 @@ verified: "no"
 - station:: [[Zambales]] I
 - sources:: [[Grammar sources]]
 - bank:: [[Bank - negation]] (1135 Tatoeba sentences)
+- drill:: [[Drill - negation]]
 - person:: [[Rose]]

@@ -22,3 +22,4 @@ verified: "no"
 
 - see-also:: [[ng-sound]], [[linker]]
 - bank:: [[Bank - mga]] (660 Tatoeba sentences)
+- drill:: [[Drill - mga]]

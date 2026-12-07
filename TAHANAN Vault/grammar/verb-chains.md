@@ -37,4 +37,5 @@ first verb (any aspect) + pronoun + **-ng/na** + second verb (basic form)
 - station:: [[Siargao]] VII
 - sources:: [[Grammar sources]]
 - bank:: [[Bank - verb-chains]] (267 Tatoeba sentences)
+- drill:: [[Drill - verb-chains]]
 - person:: [[Rose]]

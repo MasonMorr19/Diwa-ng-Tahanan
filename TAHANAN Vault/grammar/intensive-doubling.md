@@ -44,4 +44,5 @@ The linker joins the two halves: *-ng* after a vowel, *na* after a consonant. Se
 - station:: [[Boracay]] IV
 - sources:: [[Grammar sources]]
 - bank:: [[Bank - intensive-doubling]] (77 Tatoeba sentences)
+- drill:: [[Drill - intensive-doubling]]
 - person:: [[Rose]]
