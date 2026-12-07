@@ -34,6 +34,7 @@ syllables:: da·ig·dig
 ## Relations
 
 - sanga:: [[Sanga 33 - Agham at kaalaman]]
+- kasingkahulugan:: [[mundo]]
 - person:: [[Rose]]
 
 ## My palace

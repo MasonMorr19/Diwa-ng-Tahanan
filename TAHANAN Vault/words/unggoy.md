@@ -34,6 +34,8 @@ syllables:: ung·goy
 ## Relations
 
 - sanga:: [[Sanga 10 - Hayop at halaman]]
+- uri-ng:: [[hayop]]
+- nasa:: [[gubat]]
 - person:: [[Rose]]
 
 ## My palace

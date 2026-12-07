@@ -32,6 +32,7 @@ Thick peanut stew of oxtail and vegetables, eaten with *bagoong* (shrimp paste).
 ## Relations
 
 - sanga:: [[Sanga 05 - Pagkain at inumin]]
+- uri-ng:: [[ulam]]
 - phrases:: [[Sweets and kilig lines]]
 - see-also:: [[masarap]]
 - person:: [[Rose]]

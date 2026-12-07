@@ -29,6 +29,7 @@ verified: "no"
 ## Relations
 
 - sanga:: [[Sanga 04 - Kapwa at pakikitungo]]
+- kasingkahulugan:: [[panauhin]]
 - pattern:: [[um-pattern]], [[in-pattern]]
 - focus:: [[actor-focus]], [[object-focus]]
 - aspect:: [[aspect]]

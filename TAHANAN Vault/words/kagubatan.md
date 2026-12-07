@@ -33,6 +33,7 @@ syllables:: ka·gu·ba·tan
 ## Relations
 
 - sanga:: [[Sanga 10 - Hayop at halaman]]
+- kasingkahulugan:: [[gubat]]
 - person:: [[Rose]]
 
 ## My palace

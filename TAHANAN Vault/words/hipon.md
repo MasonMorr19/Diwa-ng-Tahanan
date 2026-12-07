@@ -32,6 +32,7 @@ syllables:: hi·pon
 
 - sanga:: [[Sanga 05 - Pagkain at inumin]]
 - sanga:: [[Sanga 10 - Hayop at halaman]]
+- uri-ng:: [[hayop]]
 - locus:: [[Saint Malo]]
 - grammar:: [[mang-verbs]]
 - see-also:: [[isda]]

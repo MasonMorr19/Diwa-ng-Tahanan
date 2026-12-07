@@ -28,6 +28,7 @@ syllables:: tren
 ## Relations
 
 - sanga:: [[Sanga 14 - Sasakyan at paglalakbay]]
+- uri-ng:: [[sasakyan]]
 - map:: [[Two Coasts]]
 - see-also:: [[biyahe]], [[Spanish loanwords]]
 - person:: [[Rose]]

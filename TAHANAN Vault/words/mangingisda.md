@@ -34,6 +34,7 @@ syllables:: ma·ngi·ngis·da
 
 - sanga:: [[Sanga 15 - Trabaho at hanapbuhay]]
 - sanga:: [[Sanga 17 - Bukid at dagat]]
+- nasa:: [[dagat]]
 - person:: [[Rose]]
 
 ## My palace

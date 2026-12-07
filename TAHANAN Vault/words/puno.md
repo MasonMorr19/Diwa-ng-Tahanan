@@ -24,6 +24,7 @@ syllables:: pu·no
 ## Relations
 
 - sanga:: [[Sanga 10 - Hayop at halaman]]
+- uri-ng:: [[halaman]]
 - phrases:: [[Long high tall]]
 - see-also:: [[mataas]], [[bunga]]
 - sound-twin:: [[Sound twins]]

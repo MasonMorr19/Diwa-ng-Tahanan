@@ -34,6 +34,7 @@ syllables:: lit·ra·to
 ## Relations
 
 - sanga:: [[Sanga 25 - Teknolohiya at balita]]
+- kasingkahulugan:: [[larawan]]
 - person:: [[Rose]]
 
 ## My palace

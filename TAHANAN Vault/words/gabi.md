@@ -22,6 +22,7 @@ verified: "no"
 ## Relations
 
 - sanga:: [[Sanga 11 - Oras at kalendaryo]]
+- kasalungat:: [[araw]] (day vs night)
 - see-also:: [[kapayapaan]]
 - phrases:: [[Greetings]], [[Time words]]
 - prev:: [[hapon]]

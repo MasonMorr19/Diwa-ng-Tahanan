@@ -26,6 +26,7 @@ syllables:: pa·ni·ki
 ## Relations
 
 - sanga:: [[Sanga 10 - Hayop at halaman]]
+- uri-ng:: [[hayop]]
 - kapampangan:: [[talibatab (Kap)]] · map [[Cousin words]]
 - see-also:: [[gabi]], [[puno]]
 - person:: [[Rose]]

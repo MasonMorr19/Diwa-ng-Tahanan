@@ -33,6 +33,7 @@ syllables:: sam·pa·gu·i·ta
 ## Relations
 
 - sanga:: [[Sanga 10 - Hayop at halaman]]
+- uri-ng:: [[bulaklak]]
 - person:: [[Rose]]
 
 ## My palace

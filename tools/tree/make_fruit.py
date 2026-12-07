@@ -17,6 +17,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 from idioms_data import IDIOMS, EXPRESSIONS, SOURCES, WAITING
 from anthro_data import WORDS
+import net
 from scheme import TWIGS, BRANCHES
 
 VAULT = HERE.parent.parent / "TAHANAN Vault"
@@ -147,7 +148,7 @@ def plan():
     for e in EXPRESSIONS:
         files[VAULT / "pahayag" / f"{safe(e[0])}.md"] = idiom_note(e, "pahayag", names)
     for w in WORDS:
-        files[VAULT / "words" / f"{w[0]}.md"] = word_note(w, names)
+        files[VAULT / "words" / f"{w[0]}.md"] = net.tag(word_note(w, names), w[0])
     files[VAULT / "sawikain" / "Sawikain.md"] = hub("idiom", IDIOMS)
     files[VAULT / "pahayag" / "Pahayag.md"] = hub("pahayag", EXPRESSIONS)
     # fail loudly on a clash with a hand-made note anywhere in the vault

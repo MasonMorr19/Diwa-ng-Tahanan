@@ -34,6 +34,7 @@ syllables:: tag·la·mig
 ## Relations
 
 - sanga:: [[Sanga 09 - Panahon at langit]]
+- kasalungat:: [[tag-init]]
 - person:: [[Rose]]
 
 ## My palace

@@ -31,6 +31,7 @@ From Spanish *barco*. A small boat is a *bangka*; a big ship is a *barko*.
 ## Relations
 
 - sanga:: [[Sanga 14 - Sasakyan at paglalakbay]]
+- uri-ng:: [[sasakyan]]
 - locus:: [[Cebu]]
 - family:: [[bangka]], [[sakay]]
 - loan:: Spanish · map [[Spanish loanwords]]

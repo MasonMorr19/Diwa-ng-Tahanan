@@ -33,6 +33,7 @@ syllables:: tu·ta
 ## Relations
 
 - sanga:: [[Sanga 10 - Hayop at halaman]]
+- uri-ng:: [[aso]]
 - person:: [[Rose]]
 
 ## My palace

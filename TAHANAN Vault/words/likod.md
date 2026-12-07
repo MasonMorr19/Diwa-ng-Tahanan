@@ -34,6 +34,8 @@ syllables:: li·kod
 ## Relations
 
 - sanga:: [[Sanga 01 - Katawan at kalusugan]]
+- kasalungat:: [[harap]]
+- bahagi-ng:: [[katawan]]
 - person:: [[Rose]]
 
 ## My palace

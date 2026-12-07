@@ -29,6 +29,7 @@ syllables:: ma·lung·gay
 ## Relations
 
 - sanga:: [[Sanga 05 - Pagkain at inumin]]
+- uri-ng:: [[gulay]]
 - see-also:: [[gulay]], [[sabaw]]
 - source:: [[Vlog sources]]
 - person:: [[Rose]]

@@ -33,6 +33,7 @@ syllables:: pa·ha·ya·gan
 ## Relations
 
 - sanga:: [[Sanga 25 - Teknolohiya at balita]]
+- kasingkahulugan:: [[dyaryo]]
 - person:: [[Rose]]
 
 ## My palace

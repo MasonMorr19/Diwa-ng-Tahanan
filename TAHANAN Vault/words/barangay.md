@@ -32,6 +32,7 @@ From *balangay*, the boat early communities sailed in: one boat, one village. Ev
 
 - sanga:: [[Sanga 13 - Lugar at direksyon]]
 - sanga:: [[Sanga 34 - Pamayanan at kapakanan]]
+- bahagi-ng:: [[bayan]]
 - family:: [[nayon]], [[sitio]], [[purok]] · map [[Places within places]]
 - history:: [[Old barangay]]
 - hub:: [[Mga Pook]]

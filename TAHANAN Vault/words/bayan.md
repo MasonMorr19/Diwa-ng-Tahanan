@@ -24,6 +24,7 @@ syllables:: ba·yan
 - sanga:: [[Sanga 13 - Lugar at direksyon]]
 - sanga:: [[Sanga 30 - Agham-tao]]
 - sanga:: [[Sanga 34 - Pamayanan at kapakanan]]
+- bahagi-ng:: [[lalawigan]]
 - history:: [[Kasaysayan]]
 - compound:: [[balikbayan]]
 - grammar:: [[compound-words]]

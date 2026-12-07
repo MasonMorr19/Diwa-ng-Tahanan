@@ -34,6 +34,7 @@ syllables:: a·ma
 ## Relations
 
 - sanga:: [[Sanga 03 - Pamilya at kamag-anak]]
+- kasingkahulugan:: [[tatay]]
 - person:: [[Rose]]
 
 ## My palace

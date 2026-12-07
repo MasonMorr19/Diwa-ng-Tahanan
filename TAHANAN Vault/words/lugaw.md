@@ -29,6 +29,7 @@ syllables:: lu·gaw
 ## Relations
 
 - sanga:: [[Sanga 05 - Pagkain at inumin]]
+- gawa-sa:: [[bigas]]
 - table:: [[Hapag web]], [[At the table]]
 - see-also:: [[bigas]], [[sabaw]], [[Marilao]]
 - culture:: [[Kain tayo - food and care]]

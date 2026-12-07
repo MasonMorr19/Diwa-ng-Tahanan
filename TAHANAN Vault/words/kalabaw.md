@@ -30,6 +30,8 @@ syllables:: ka·la·baw
 
 - sanga:: [[Sanga 10 - Hayop at halaman]]
 - sanga:: [[Sanga 17 - Bukid at dagat]]
+- uri-ng:: [[hayop]]
+- nasa:: [[bukid]]
 - see-also:: [[bukid]], [[palay]], [[tiyaga]]
 - source:: [[Vlog sources]]
 - person:: [[Rose]]

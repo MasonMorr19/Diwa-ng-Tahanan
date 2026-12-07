@@ -33,6 +33,7 @@ syllables:: tab·la
 ## Relations
 
 - sanga:: [[Sanga 32 - Gawaan at enerhiya]]
+- gawa-sa:: [[kahoy]]
 - person:: [[Rose]]
 
 ## My palace

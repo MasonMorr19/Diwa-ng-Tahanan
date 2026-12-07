@@ -16,6 +16,7 @@ import argparse, re, sys
 from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
+import net
 from scheme import BRANCHES
 from rose_lines import ROSE
 from fruit import FRUIT
@@ -156,7 +157,7 @@ def plan():
         files[PUNO / f"{bname(code)}.md"] = branch_note(code, rows)
     for w, bs in word_branches().items():
         p = VAULT / "words" / f"{w}.md"
-        files[p] = tag_word(p.read_text(encoding="utf-8"), bs)
+        files[p] = net.tag(tag_word(p.read_text(encoding="utf-8"), bs), w)
     return files
 
 

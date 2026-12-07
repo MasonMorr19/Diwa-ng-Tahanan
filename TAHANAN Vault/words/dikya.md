@@ -28,6 +28,8 @@ syllables:: dik·ya
 ## Relations
 
 - sanga:: [[Sanga 10 - Hayop at halaman]]
+- uri-ng:: [[hayop]]
+- nasa:: [[dagat]]
 - station:: [[Zambales]] V
 - grammar:: [[if-sentences]]
 - see-also:: [[alon]], [[dalampasigan]]

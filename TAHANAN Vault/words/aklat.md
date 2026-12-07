@@ -34,6 +34,7 @@ syllables:: ak·lat
 ## Relations
 
 - sanga:: [[Sanga 18 - Pag-aaral at wika]]
+- kasingkahulugan:: [[libro]]
 - person:: [[Rose]]
 
 ## My palace

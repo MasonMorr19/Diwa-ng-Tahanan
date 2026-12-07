@@ -24,3 +24,5 @@ imago::
 ## Relations
 
 - sanga:: [[Sanga 18 - Pag-aaral at wika]]
+- kasingkahulugan:: [[aklat]]
+- nasa:: [[silid-aklatan]]

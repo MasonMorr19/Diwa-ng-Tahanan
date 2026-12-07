@@ -33,6 +33,7 @@ syllables:: pre·si·den·te
 ## Relations
 
 - sanga:: [[Sanga 22 - Pamahalaan at batas]]
+- kasingkahulugan:: [[pangulo]]
 - person:: [[Rose]]
 
 ## My palace

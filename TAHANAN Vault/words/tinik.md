@@ -34,6 +34,7 @@ syllables:: ti·nik
 ## Relations
 
 - sanga:: [[Sanga 10 - Hayop at halaman]]
+- bahagi-ng:: [[rosas]]
 - person:: [[Rose]]
 
 ## My palace

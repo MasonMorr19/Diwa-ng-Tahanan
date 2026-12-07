@@ -44,6 +44,7 @@ As a verb (class **mag**): pray.
 ## Relations
 
 - sanga:: [[Sanga 20 - Pananampalataya at paniniwala]]
+- kasingkahulugan:: [[panalangin]]
 - person:: [[Rose]]
 
 ## My palace

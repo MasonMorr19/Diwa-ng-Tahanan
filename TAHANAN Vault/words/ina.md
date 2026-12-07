@@ -34,6 +34,7 @@ syllables:: i·na
 ## Relations
 
 - sanga:: [[Sanga 03 - Pamilya at kamag-anak]]
+- kasingkahulugan:: [[nanay]]
 - person:: [[Rose]]
 
 ## My palace

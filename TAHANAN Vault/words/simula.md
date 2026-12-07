@@ -18,6 +18,7 @@ verified: "no"
 ## Relations
 
 - sanga:: [[Sanga 11 - Oras at kalendaryo]]
+- kasalungat:: [[tapos]]
 - seed-of:: [[Pinellas Park]]
 - opposite:: [[pinagmulan]] · map [[Opposites]]
 - root-family:: [[mula]] · map [[Root families]]

@@ -34,6 +34,7 @@ syllables:: nars
 ## Relations
 
 - sanga:: [[Sanga 15 - Trabaho at hanapbuhay]]
+- nasa:: [[ospital]]
 - person:: [[Rose]]
 
 ## My palace

@@ -18,6 +18,7 @@ verified: "no"
 ## Relations
 
 - sanga:: [[Sanga 05 - Pagkain at inumin]]
+- uri-ng:: [[ulam]]
 - flavours:: [[Flavours]]
 - sentence:: [[Nagluluto si Rose ng adobo]]
 - peg-number:: **49** · map [[Peg words]]

@@ -34,6 +34,7 @@ syllables:: bi·tu·in
 ## Relations
 
 - sanga:: [[Sanga 33 - Agham at kaalaman]]
+- nasa:: [[langit]]
 - person:: [[Rose]]
 
 ## My palace

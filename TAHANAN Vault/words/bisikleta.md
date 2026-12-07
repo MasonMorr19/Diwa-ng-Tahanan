@@ -34,6 +34,7 @@ syllables:: bi·sik·le·ta
 ## Relations
 
 - sanga:: [[Sanga 14 - Sasakyan at paglalakbay]]
+- uri-ng:: [[sasakyan]]
 - person:: [[Rose]]
 
 ## My palace

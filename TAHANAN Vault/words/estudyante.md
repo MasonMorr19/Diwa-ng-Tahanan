@@ -34,6 +34,7 @@ syllables:: es·tud·yan·te
 ## Relations
 
 - sanga:: [[Sanga 15 - Trabaho at hanapbuhay]]
+- nasa:: [[paaralan]]
 - person:: [[Rose]]
 
 ## My palace

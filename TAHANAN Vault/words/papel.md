@@ -34,6 +34,7 @@ syllables:: pa·pel
 ## Relations
 
 - sanga:: [[Sanga 18 - Pag-aaral at wika]]
+- gawa-sa:: [[kahoy]]
 - person:: [[Rose]]
 
 ## My palace

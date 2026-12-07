@@ -32,6 +32,7 @@ A small settlement inside a rural barangay, often far from the barangay centre. 
 
 - sanga:: [[Sanga 13 - Lugar at direksyon]]
 - sanga:: [[Sanga 34 - Pamayanan at kapakanan]]
+- bahagi-ng:: [[barangay]]
 - family:: [[barangay]], [[purok]]
 - hub:: [[Mga Pook]]
 - grammar:: [[place-nesting]]

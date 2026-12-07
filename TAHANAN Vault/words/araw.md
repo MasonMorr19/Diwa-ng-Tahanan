@@ -29,6 +29,7 @@ syllables:: a·raw
 
 - sanga:: [[Sanga 09 - Panahon at langit]]
 - sanga:: [[Sanga 33 - Agham at kaalaman]]
+- kasalungat:: [[gabi]] (day vs night)
 - phrases:: [[Weather]], [[Time words]]
 - peg:: [[Major System]]
 - compound:: [[bunga]] (*bungang araw*), [[madaling araw]], [[balang araw]]

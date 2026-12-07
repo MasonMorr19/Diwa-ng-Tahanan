@@ -30,6 +30,7 @@ syllables:: pa·na·la·ngin
 ## Relations
 
 - sanga:: [[Sanga 20 - Pananampalataya at paniniwala]]
+- kasingkahulugan:: [[dasal]]
 - kapampangan:: [[pangadi (Kap)]] · map [[Cousin words]]
 - see-also:: [[kapayapaan]], [[kaluluwa]]
 - person:: [[Rose]]

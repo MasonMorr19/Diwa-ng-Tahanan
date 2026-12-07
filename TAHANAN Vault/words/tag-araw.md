@@ -34,6 +34,7 @@ syllables:: tag·a·raw
 ## Relations
 
 - sanga:: [[Sanga 09 - Panahon at langit]]
+- kasingkahulugan:: [[tag-init]]
 - person:: [[Rose]]
 
 ## My palace

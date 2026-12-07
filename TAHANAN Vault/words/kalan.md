@@ -18,6 +18,7 @@ verified: "no"
 ## Relations
 
 - sanga:: [[Sanga 05 - Pagkain at inumin]]
+- nasa:: [[kusina]]
 - seed-of:: [[Caloocan]], [[Bulacan]]
 - landscape:: [[Landscape words]] (light and fire)
 

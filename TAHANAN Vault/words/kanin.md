@@ -18,6 +18,7 @@ verified: "no"
 ## Relations
 
 - sanga:: [[Sanga 05 - Pagkain at inumin]]
+- gawa-sa:: [[bigas]]
 - kapampangan:: [[nasi (Kap)]] · map [[Cousin words]]
 
 ## My palace

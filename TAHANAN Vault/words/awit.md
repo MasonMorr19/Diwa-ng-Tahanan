@@ -30,6 +30,7 @@ Kapampangan *gósu* is a special song for the dead on the eve of All Saints' Day
 ## Relations
 
 - sanga:: [[Sanga 19 - Sining at libangan]]
+- kasingkahulugan:: [[kanta]]
 - kapampangan:: [[gosu (Kap)]] · map [[Cousin words]]
 - see-also:: [[kanta]], [[yumao]], [[madla]]
 - person:: [[Rose]]

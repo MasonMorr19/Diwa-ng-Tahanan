@@ -29,6 +29,7 @@ syllables:: tin·da
 ## Relations
 
 - sanga:: [[Sanga 16 - Pera at kalakalan]]
+- kasalungat:: [[bili]]
 - see-also:: [[mag-pattern]], [[tindahan]], [[Palengke at sari-sari - market and corner store]]
 - source:: [[Vlog sources]]
 - person:: [[Rose]]

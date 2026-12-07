@@ -28,6 +28,7 @@ syllables:: i·bon
 ## Relations
 
 - sanga:: [[Sanga 10 - Hayop at halaman]]
+- uri-ng:: [[hayop]]
 - culture:: [[Cordillera calendars]]
 - family:: [[awit]], [[paruparo]]
 - person:: [[Rose]]

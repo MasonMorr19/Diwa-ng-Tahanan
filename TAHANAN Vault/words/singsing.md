@@ -29,6 +29,7 @@ syllables:: sing·sing
 
 - sanga:: [[Sanga 04 - Kapwa at pakikitungo]]
 - sanga:: [[Sanga 07 - Damit at palamuti]]
+- gawa-sa:: [[ginto]]
 - station:: [[Palawan]] VII
 - grammar:: [[nasaan-saan]], [[hanggang]]
 - see-also:: [[hanap]], [[iwan]]

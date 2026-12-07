@@ -34,6 +34,7 @@ syllables:: da·mo
 ## Relations
 
 - sanga:: [[Sanga 10 - Hayop at halaman]]
+- uri-ng:: [[halaman]]
 - person:: [[Rose]]
 
 ## My palace

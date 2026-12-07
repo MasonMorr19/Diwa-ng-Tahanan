@@ -24,6 +24,7 @@ verified: "no"
 - sanga:: [[Sanga 02 - Damdamin at loob]]
 - sanga:: [[Sanga 04 - Kapwa at pakikitungo]]
 - sanga:: [[Sanga 16 - Pera at kalakalan]]
+- kasalungat:: [[mura]] (price: dear vs cheap)
 - see-also:: [[Rose]]
 - phrases:: [[Love language]]
 - grammar:: [[kita]]

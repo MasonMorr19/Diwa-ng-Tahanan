@@ -34,6 +34,7 @@ syllables:: pas·yen·te
 ## Relations
 
 - sanga:: [[Sanga 01 - Katawan at kalusugan]]
+- nasa:: [[ospital]]
 - person:: [[Rose]]
 
 ## My palace

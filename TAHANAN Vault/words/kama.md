@@ -34,6 +34,7 @@ syllables:: ka·ma
 ## Relations
 
 - sanga:: [[Sanga 06 - Bahay at gamit]]
+- nasa:: [[silid]]
 - person:: [[Rose]]
 
 ## My palace

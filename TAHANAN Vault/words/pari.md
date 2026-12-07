@@ -33,6 +33,7 @@ syllables:: pa·ri
 ## Relations
 
 - sanga:: [[Sanga 15 - Trabaho at hanapbuhay]]
+- nasa:: [[simbahan]]
 - person:: [[Rose]]
 
 ## My palace

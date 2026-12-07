@@ -34,6 +34,7 @@ syllables:: bi·log
 ## Relations
 
 - sanga:: [[Sanga 28 - Katangian]]
+- uri-ng:: [[hugis]]
 - person:: [[Rose]]
 
 ## My palace

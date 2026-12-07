@@ -31,6 +31,7 @@ syllables:: ka·hel
 ## Relations
 
 - sanga:: [[Sanga 28 - Katangian]]
+- uri-ng:: [[kulay]]
 - locus:: [[Maynila]]
 - family:: [[kulay]], [[dalandan]]
 - sentence:: [[Kulay kahel ang langit sa Manila Bay]]

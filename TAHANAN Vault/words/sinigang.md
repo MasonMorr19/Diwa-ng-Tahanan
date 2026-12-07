@@ -29,6 +29,7 @@ syllables:: si·ni·gang
 ## Relations
 
 - sanga:: [[Sanga 05 - Pagkain at inumin]]
+- uri-ng:: [[ulam]]
 - table:: [[Hapag web]], [[At the table]]
 - see-also:: [[maasim]], [[sabaw]], [[ulam]]
 - culture:: [[Kain tayo - food and care]]

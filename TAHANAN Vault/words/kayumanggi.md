@@ -34,6 +34,7 @@ syllables:: ka·yu·mang·gi
 ## Relations
 
 - sanga:: [[Sanga 28 - Katangian]]
+- uri-ng:: [[kulay]]
 - person:: [[Rose]]
 
 ## My palace

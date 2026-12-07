@@ -34,6 +34,7 @@ syllables:: ku·ko
 ## Relations
 
 - sanga:: [[Sanga 01 - Katawan at kalusugan]]
+- bahagi-ng:: [[kamay]]
 - person:: [[Rose]]
 
 ## My palace

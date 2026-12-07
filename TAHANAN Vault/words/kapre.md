@@ -36,6 +36,7 @@ A huge cigar-smoking giant in old balete trees. Children are told not to play ne
 ## Relations
 
 - sanga:: [[Sanga 20 - Pananampalataya at paniniwala]]
+- nasa:: [[puno]]
 - see-also:: [[puno]], [[tikbalang]]
 - person:: [[Rose]]
 

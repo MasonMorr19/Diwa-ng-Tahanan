@@ -22,6 +22,7 @@ verified: "no"
 ## Relations
 
 - sanga:: [[Sanga 10 - Hayop at halaman]]
+- uri-ng:: [[bulaklak]]
 - see-also:: [[Rose]], [[Cabagan]]
 - history:: [[Tinapay at rosas]]
 
