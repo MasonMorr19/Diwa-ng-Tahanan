@@ -683,13 +683,21 @@ R.kultura = {
     const g = q.get('g') || groups[0] || '';
     const items = col[g] || [];
     const cur = items.find((x) => x.name === arg) || items[0];
+    const P = ctx.P;
+    const src = cur && cur.meta ? [cur.meta.source, cur.meta.sources].filter(Boolean).join('; ') : '';
     view.innerHTML = `<p class="eyebrow">Kultura · stories, culture and the side wings</p><h1>The rooms beyond the grammar</h1>
     <p class="sub">Folktales, proverbs, the timeline, philosophy and the regional and side-wing notes. This room fills by itself as notes arrive in stories/, kultura/, media/ and side-wing/.</p>
     <div class="row" style="margin-bottom:12px">${groups.map((k) => `<a class="btn ${k === g ? 'primary' : ''}" href="#/kultura?g=${encodeURIComponent(k)}">${esc(NAMES[k] || k)} (${col[k].length})</a>`).join('') || '<span class="muted">No story or culture notes yet.</span>'}</div>
     ${cur ? `<div class="grid" style="grid-template-columns:minmax(220px,300px) minmax(0,1fr)"><div class="panel"><div class="list">${items.map((x) => `<button class="${x.name === cur.name ? 'on' : ''}" data-k="${esc(x.name)}">${esc(x.name)}<small>${esc(x.meta.wing || x.type)}${x.meta.locus ? ' · ' + esc(x.meta.locus) : ''}</small></button>`).join('')}</div></div>
       <div class="panel"><p class="eyebrow">${esc(cur.type)}</p><h2>${esc(cur.name)}</h2>
         ${cur.vocab.length ? `<details class="callout" open><summary>Vocabulary (${cur.vocab.length})</summary><div class="note-body"><table><tbody>${cur.vocab.map((v) => `<tr><td>${esc(v.tl)} ${spk(v.tl)}</td><td>${esc(v.en)}</td></tr>`).join('')}</tbody></table></div></details>` : ''}
-        <div class="note-body">${cur.html}</div></div></div>` : ''}`;
+        <div class="note-body">${cur.html}</div>
+        ${src ? `<p class="small muted" style="margin-top:12px"><b>Where this comes from:</b> ${esc(src)}</p>` : ''}
+        <details class="callout"><summary>Loob muna · the inside view first</summary>
+          <p class="small muted">First say how a Filipino would explain this, in their own words and terms. Only then compare it with your own world, and notice what your view might miss.</p>
+          ${[['inside', 'From the inside', 'How would a lola, a vendor or a friend explain it?'], ['outside', 'From my side', 'What does it remind me of at home, and where does that comparison fail?']].map(([k, l, h]) => `<label class="small" style="display:block;margin-top:8px"><b>${l}</b> <span class="muted">${h}</span><textarea data-emic="${k}" rows="2" style="width:100%;margin-top:4px">${esc(((P.teach || {})['k:' + cur.name] || {})[k] || '')}</textarea></label>`).join('')}
+        </details></div></div>` : ''}`;
+    view.querySelectorAll('textarea[data-emic]').forEach((ta) => { ta.oninput = () => { P.teach = P.teach || {}; const t = P.teach['k:' + cur.name] = P.teach['k:' + cur.name] || {}; t[ta.dataset.emic] = ta.value; t.date = new Date().toISOString().slice(0, 10); ctx.saveP(); }; });
     view.querySelectorAll('[data-k]').forEach((b) => { b.onclick = () => { location.hash = `#/kultura/${encodeURIComponent(b.dataset.k)}?g=${encodeURIComponent(g)}`; }; });
   },
 };

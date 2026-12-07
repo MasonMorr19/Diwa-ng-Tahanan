@@ -477,11 +477,36 @@ function viewLibrary(kind, sel, q) {
     <div class="panel">${cur ? `<p class="eyebrow">${esc(cur.cat || kind)}</p><h2>${esc(isG ? cur.name : cur.tl)} ${isG ? '' : spk(cur.tl)}</h2>
       ${isG ? '' : `<p class="small"><span class="bay" style="font-size:1.4rem">${esc(cur.baybayin)}</span> &nbsp; <span class="pill">Major, Tagalog sounds: ${esc(cur.major_tl || '–')}</span><span class="pill">English sounds: ${esc(cur.major_en || '–')}</span> <a class="small" href="#/pegs?w=${encodeURIComponent(cur.tl)}">open in the encoder</a></p>`}
       <div class="note-body">${cur.html}</div>
-      <div class="row" style="margin-top:14px">${isG ? `<a class="btn" href="#/drill?rule=${encodeURIComponent(cur.name)}&all=1">Drill sentences that use this</a>` : ''}</div>` : ''}</div>
+      <div class="row" style="margin-top:14px">${isG ? `<a class="btn" href="#/drill?rule=${encodeURIComponent(cur.name)}&all=1">Drill sentences that use this</a>` : ''}</div>
+      ${isG ? teachBack(cur.name) : ''}` : ''}</div>
   </div>`;
   const nav = (name) => { const p = new URLSearchParams(); if ($('#q').value) p.set('q', $('#q').value); if ($('#cat').value) p.set('cat', $('#cat').value); location.hash = `#/${kind}/${encodeURIComponent(name || '')}${p.toString() ? '?' + p : ''}`; };
   view.querySelectorAll('[data-item]').forEach((b) => { b.onclick = () => nav(b.dataset.item); });
   $('#q').onchange = () => nav(''); $('#cat').onchange = () => nav('');
+  bindTeach();
+}
+
+/* ---------------- Turo: teach it back (Feynman) ---------------- */
+const TEACH = [
+  ['simple', 'Say it simply', 'Explain this rule in one or two sentences, as if to a 12-year-old.'],
+  ['example', 'Your own example', 'One Tagalog sentence from your own life that uses it.'],
+  ['gap', 'Where does it get fuzzy?', 'Name the exact spot you are unsure about. That is the next thing to look up.'],
+  ['breaks', 'A sentence that breaks it', 'A sentence that seems to break the rule, or that tricks you. Why does it?'],
+];
+function teachBack(name) {
+  P.teach = P.teach || {};
+  const t = P.teach[name] || {};
+  const done = Object.values(P.teach).filter((x) => x && x.simple).length;
+  return `<details class="callout teach" ${t.simple ? '' : 'open'}><summary>Turo · teach it back${t.simple ? ' ✓' : ''}</summary>
+    <p class="small muted">If you can explain it simply, you understand it. If you can't, you have found your next question. ${done} of ${D.grammar.length} rules taught back so far.</p>
+    ${TEACH.map(([k, label, hint]) => `<label class="small" style="display:block;margin-top:10px"><b>${label}</b> <span class="muted">${hint}</span>
+      <textarea data-teach="${k}" data-tname="${esc(name)}" rows="2" style="width:100%;margin-top:4px">${esc(t[k] || '')}</textarea></label>`).join('')}
+    <p class="small muted" id="teachSaved">${t.date ? 'Last written ' + esc(t.date) : 'Saved in this browser as you type.'}</p></details>`;
+}
+function bindTeach() {
+  view.querySelectorAll('textarea[data-teach]').forEach((ta) => {
+    ta.oninput = () => { P.teach = P.teach || {}; const n = ta.dataset.tname; const t = P.teach[n] = P.teach[n] || {}; t[ta.dataset.teach] = ta.value; t.date = today(); saveP(); };
+  });
 }
 
 /* ---------------- Rose check ---------------- */
