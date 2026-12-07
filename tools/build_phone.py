@@ -4,7 +4,7 @@
   python3 tools/build_phone.py            # next version: V_1 -> V_1.1 -> V_1.2 ...
   python3 tools/build_phone.py --same     # rebuild with the current version
 
-Writes a folder (default /tmp/diwa-phone) that is published with the
+Writes a folder (default /home/user/diwa-phone) that is published with the
 artifact tool's publish_files: index.html, tahanan-app.html, rooms.js,
 data/app_data.js, fonts/tahanan-fonts.css, map/ph-map.js.
 
@@ -34,7 +34,7 @@ def bump(v):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--same", action="store_true", help="keep the current version")
-    ap.add_argument("--out", default="/tmp/diwa-phone")
+    ap.add_argument("--out", default="/home/user/diwa-phone")
     a = ap.parse_args()
     vf = PHONE / "VERSION"
     ver = vf.read_text().strip()
