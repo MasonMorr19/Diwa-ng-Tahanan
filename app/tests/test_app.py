@@ -88,6 +88,21 @@ class VaultBuild(unittest.TestCase):
             self.assertTrue(p["nasa_tl"].startswith("Nasa "), p["name"])
             self.assertIsNotNone(p["geo"]["lat"], p["name"])
 
+    def test_learn_more_links_and_barangay_outlines(self):
+        d = self.data
+        learn = d["learn"]
+        for L in d["loci"]:
+            self.assertTrue(learn.get(L["name"]), L["name"])
+        self.assertTrue(all(x["u"].startswith("https://") for v in learn.values() for x in v))
+        self.assertTrue(any("lawphil.net" in x["u"] for x in learn.get("Usapang pangkapayapaan", [])))
+        self.assertTrue(all(p.get("html") for p in d["pook"]))
+        js = (build_data.HERE / "web" / "map" / "ph-barangays.js").read_text(encoding="utf-8")
+        self.assertTrue(js.lstrip().startswith("/*") and "window.DIWA_BRGY" in js)
+        codes = [p["psgc"] for p in d["pook"] if p["psgc"]]
+        found = [c for c in codes if '"p":"%s"' % c in js]
+        self.assertGreaterEqual(len(found), len(codes) - 2, set(codes) - set(found))
+        self.assertIn('class="ext"', build_data.inline_html("see [KWF](https://kwfdiksiyonaryo.ph/)"))
+
     def test_rose_check_has_no_loose_notes(self):
         rc = self.data["rose_check"]
         self.assertEqual(rc["score"]["tied"], rc["score"]["total"], [e["note"] for e in rc["loose"]])

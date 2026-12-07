@@ -374,11 +374,11 @@ R.map = {
     if (!BASES[baseKey]) baseKey = 'none';
     const base = BASES[baseKey], online = baseKey !== 'none';
     view.innerHTML = `<p class="eyebrow">Mapa · the palace on the map</p><h1>Where each locus really is</h1>
-    <p class="sub">The islands are drawn from a map that lives inside the app, so this works with no internet and behind any VPN. Drag to move, scroll or pinch to zoom, hover a province for its name, click a place to open it. Gold lines run home to Pasig. Small gold dots are the <i>pook</i>: barangays and villages inside each locus (zoom in).</p>
+    <p class="sub">The islands are drawn from a map that lives inside the app, so this works with no internet and behind any VPN. Drag to move, scroll or pinch to zoom, hover a province for its name, click a place to open it. Gold lines run home to Pasig. Small gold dots are the <i>pook</i>: barangays and villages inside each locus. Zoom in close and the real barangay outlines of each locus town appear: hover one for its name, and the pook glow gold.</p>
     <div class="panel" style="margin-bottom:12px"><div class="row">
       ${away.map((l) => `<button class="btn" data-fly="${esc(l.name)}">Fly to ${esc(l.name)}</button>`).join('')}<button class="btn" data-fly="">Back to the islands</button>
       <label class="chk">Background <select id="mBase">${Object.entries(BASES).map(([k, b]) => `<option value="${k}" ${k === baseKey ? 'selected' : ''}>${esc(b.label)}</option>`).join('')}</select></label></div></div>
-    <div class="grid g2"><div class="panel" id="mapBox" style="min-height:640px;padding:0;overflow:hidden;background:#0b1424"></div><div class="panel locus-panel" id="lp">${ctx.locusPanel(D.rose.home)}</div></div>
+    <div class="grid g2"><div class="panel" id="mapBox" style="height:clamp(420px,78vh,760px);align-self:start;position:sticky;top:8px;padding:0;overflow:hidden;background:#0b1424"></div><div class="panel locus-panel" id="lp">${ctx.locusPanel(D.rose.home)}</div></div>
     ${timelineHTML(ctx, events)}`;
     const box = document.getElementById('mapBox');
     const showLocus = (n, pk) => {
@@ -422,11 +422,30 @@ R.map = {
         }).addTo(map);
         map.attributionControl.addAttribution('Shapes: Natural Earth');
       }
+      // Barangay outlines of every locus town (map/ph-barangays.js, made by tools/fetch_sources.py): shown from zoom 11
+      const BR = window.DIWA_BRGY;
+      if (BR) {
+        map.createPane('brgy').style.zIndex = 405;
+        const byCode = new Map(pooks.filter((p) => p.psgc).map((p) => [p.psgc, p]));
+        const pookOf = (f) => byCode.get(f.properties.p) || pooks.find((p) => p.locus === f.properties.l && p.name.toLowerCase() === f.properties.n.replace(/\s*\(.*\)$/, '').toLowerCase());
+        const brgy = L.geoJSON(BR, {
+          pane: 'brgy', renderer: L.canvas({ pane: 'brgy', padding: 0.3 }),
+          style: (f) => { const p = pookOf(f); return { color: p ? '#ffd98a' : '#a8e0d2', weight: p ? 2.2 : 1, opacity: 0.9, fillColor: p ? '#e6c374' : '#0b1424', fillOpacity: p ? 0.55 : 0.35 }; },
+          onEachFeature: (f, layer) => {
+            const p = pookOf(f);
+            layer.bindTooltip(`<b>${esc(f.properties.n)}</b> · barangay · ${esc(f.properties.t)}${p ? ' · ⌂ pook' : ''}`, { sticky: true, className: 'diwa-tip' });
+            layer.on('click', () => showLocus(f.properties.l, p ? p.name : ''));
+          },
+        });
+        const showB = () => { const on = map.getZoom() >= 11; if (on && !map.hasLayer(brgy)) brgy.addTo(map); else if (!on && map.hasLayer(brgy)) map.removeLayer(brgy); };
+        map.on('zoomend', showB); showB();
+        map.attributionControl.addAttribution('Barangays: PSA, NAMRIA (CC BY-IGO)');
+      }
       const home = pts.find((l) => l.name === D.rose.home);
       ph.forEach((l) => { if (home && l !== home) L.polyline([[home.geo.lat, home.geo.lon], [l.geo.lat, l.geo.lon]], { color: '#c6a15b', weight: 1.2, opacity: 0.6, dashArray: '4 4', interactive: false }).addTo(map); });
       pts.forEach((l) => {
         const isHome = l === home;
-        const m = L.circleMarker([l.geo.lat, l.geo.lon], { radius: isHome ? 10 : 7, color: '#0b1424', weight: 2, fillColor: isHome ? '#d98a9a' : '#5cc0a8', fillOpacity: 1 }).addTo(map);
+        const m = L.circleMarker([l.geo.lat, l.geo.lon], { radius: isHome ? 10 : 7, color: '#0b1424', weight: 2, fillColor: isHome ? '#d98a9a' : '#5cc0a8', fillOpacity: 1, pane: 'markerPane' }).addTo(map);
         const dir = { Caloocan: 'left', Bulacan: 'top', Marilao: 'left' }[l.name] || 'right';
         const off = { left: [-8, 0], top: [0, -8], right: [8, 0] }[dir];
         m.bindTooltip(`<b>${esc(l.name)}</b>${l.baybayin ? ` <span class="bay">${esc(l.baybayin)}</span>` : ''}`, { permanent: true, direction: dir, offset: off, className: 'diwa-tip' + (dir !== 'right' ? ' near-home' : '') });
@@ -436,7 +455,7 @@ R.map = {
       });
       // Pook: barangay and nayon inside each locus, as small gold diamonds
       pooks.forEach((p) => {
-        const m = L.circleMarker([p.geo.lat, p.geo.lon], { radius: 4, color: '#0b1424', weight: 1.5, fillColor: '#e6c374', fillOpacity: 1 }).addTo(map);
+        const m = L.circleMarker([p.geo.lat, p.geo.lon], { radius: 4, color: '#0b1424', weight: 1.5, fillColor: '#e6c374', fillOpacity: 1, pane: 'markerPane' }).addTo(map);
         m.bindTooltip(`<b>${esc(p.name)}</b> · ${esc(p.kind)} · ${esc(p.locus)}`, { direction: 'top', offset: [0, -4], className: 'diwa-tip' });
         m.on('click', () => { showLocus(p.locus, p.name); map.flyTo([p.geo.lat, p.geo.lon], Math.max(map.getZoom(), 12), { duration: 0.8 }); });
       });
@@ -453,7 +472,7 @@ R.map = {
     };
     document.getElementById('mBase').onchange = (e) => { localStorage.setItem('diwa-map-base', e.target.value); ctx.rerender ? ctx.rerender() : window.dispatchEvent(new HashChangeEvent('hashchange')); };
     loadOnce('vendor/leaflet/leaflet.css', true)
-      .then(() => Promise.all([loadOnce('vendor/leaflet/leaflet.js'), loadOnce('map/ph-map.js').catch(() => null)]))
+      .then(() => Promise.all([loadOnce('vendor/leaflet/leaflet.js'), loadOnce('map/ph-map.js').catch(() => null), loadOnce('map/ph-barangays.js').catch(() => null)]))
       .then(draw)
       .catch((e) => { console.warn('map fallback', e); fallback(); });
   },

@@ -126,6 +126,7 @@ footer{margin-top:40px;color:var(--capiz-dim);font-size:calc(12px*var(--fz,1));t
 .leaflet-container.leaflet-container{background:#0b1424;font-family:var(--sans)}
 .leaflet-tooltip{font-family:var(--sans)}
 #mapBox.far .near-home{display:none}
+.leaflet-container .leaflet-pane svg,.leaflet-container .leaflet-pane canvas{max-width:none!important;max-height:none!important}
 /* Fit any screen at any text size: nothing is ever wider than the window */
 html,body{max-width:100%}body{overflow-x:clip}
 .boxes{flex-wrap:wrap}
@@ -143,6 +144,7 @@ details.pook summary{cursor:pointer;list-style:revert}
 details.pook[open]{background:rgba(92,140,130,.1)}
 .pook-room .rn{font-size:calc(12px*var(--fz,1))}
 .pook-pill{margin-top:4px}
+.learn{margin:10px 0;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline}.learn a.ext,a.ext{color:#8fd0c0;text-decoration:underline;text-underline-offset:2px;overflow-wrap:anywhere}
 </style>
 </head>
 <body>
@@ -192,16 +194,24 @@ function reg(list, type, getTitle) { (list || []).forEach((x) => { NOTES[x.name 
 reg(D.regional, 'regional-word', (x) => x.word + (x.en ? ' · ' + x.en : ''));
 reg(D.grammar, 'grammar'); reg(D.words, 'word', (w) => w.tl + (w.en ? ' · ' + w.en : '')); reg(D.loci, 'locus');
 reg(D.people, 'person'); reg(D.guides, 'guide'); reg(D.chains, 'chain'); reg(D.bridges, 'bridge');
+reg(D.pook, 'pook', (p) => p.name + ' · ' + p.kind + ' in ' + p.locus);
+Object.values(D.collections || {}).forEach((list) => list.forEach((x) => { if (!NOTES[x.name]) NOTES[x.name] = { type: x.type, html: x.html, title: x.name }; }));
 (D.sentences || []).forEach((s) => { if (s.html && s.note && !NOTES[s.note]) NOTES[s.note] = { type: 'sentence', html: s.html, title: s.tl }; });
 NOTES['Rose'] = { type: 'person', html: D.rose.html, title: 'Rose' };
 const EXN = {}; (D.exercises || []).forEach((e) => { EXN[e.name] = e; });
 
+// "Learn more": links out to Wiktionary, Wikipedia, KWF and the note's own learn:: lines (need internet)
+function learnLinks(name, small) {
+  const L = (D.learn || {})[name];
+  if (!L || !L.length) return '';
+  return `<div class="learn${small ? ' small' : ''}"><span class="eyebrow">Learn more · online</span> ${L.map((x) => `<a class="ext" href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.t)} ↗</a>`).join(' ')}</div>`;
+}
 function openNote(name) {
   if (EXN[name]) { location.hash = '#/exercises/' + encodeURIComponent(name); return; }
   const n = NOTES[name];
   $('#noteType').textContent = n ? n.type : 'not in the app yet';
   $('#noteTitle').textContent = n ? n.title : name;
-  $('#noteBody').innerHTML = n ? n.html : '<p class="muted">This note is linked from the vault but has no page yet. Create it in Obsidian and run the build again.</p>';
+  $('#noteBody').innerHTML = (n ? n.html : '<p class="muted">This note is linked from the vault but has no page yet. Create it in Obsidian and run the build again.</p>') + learnLinks(name);
   const dlg = $('#noteDlg'); if (!dlg.open) dlg.showModal();
   dlg.scrollTop = 0;
 }
@@ -233,7 +243,7 @@ const speak = (t) => (window.DIWA_SPEAK ? window.DIWA_SPEAK(t) : null);
 const spk = (t) => `<button class="speak" title="Listen" data-say="${esc(t)}">&#128264;</button>`;
 document.addEventListener('click', (ev) => { const b = ev.target.closest('[data-say]'); if (b) { ev.preventDefault(); speak(b.dataset.say); } });
 const c = D.meta.counts;
-$('#foot').innerHTML = `Built ${esc(D.meta.built)} from <b>${esc(D.meta.vault)}</b> · ${c.notes} notes · edit in Obsidian, run the build, reload · <a href="#" id="exp">export progress</a> · <a href="#" id="imp">import progress</a><input type="file" id="impFile" accept=".json" hidden>`;
+$('#foot').innerHTML = `Built ${esc(D.meta.built)} from <b>${esc(D.meta.vault)}</b> · ${c.notes} notes · edit in Obsidian, run the build, reload · <a href="#" data-note="Pinagmulan">sources and credits</a> · <a href="#" id="exp">export progress</a> · <a href="#" id="imp">import progress</a><input type="file" id="impFile" accept=".json" hidden>`;
 $('#exp').onclick = (e) => { e.preventDefault(); const b = new Blob([JSON.stringify(P, null, 1)], { type: 'application/json' }); const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'progress.json'; a.click(); };
 $('#imp').onclick = (e) => { e.preventDefault(); $('#impFile').click(); };
 $('#impFile').onchange = async (e) => { const f = e.target.files[0]; if (!f) return; try { const x = JSON.parse(await f.text()); P = Object.assign({ drill: {}, exercises: {}, log: [] }, x); saveP(); toast('Progress imported'); route(); } catch (err) { toast('That file is not progress.json'); } };
@@ -300,6 +310,7 @@ function locusPanel(name) {
     <h2 data-note="${esc(l.name)}" style="cursor:pointer">${esc(l.name)} <span class="bay muted" style="font-size:1.1rem">${esc(l.baybayin || '')}</span></h2>
     ${l.rose_image ? `<p class="rose-image">${esc(l.rose_image)}</p>` : ''}
     <p class="small muted">${esc(l.summary)}</p>
+    ${learnLinks(l.name, true)}
     ${proverbFor(l.name)}
     <div>${l.seeds.map((w) => `<button class="pill" data-note="${esc(w)}">${esc(w)}</button>`).join('')}</div>
     <div class="row" style="margin-top:12px">${ex}<a class="btn" href="#/drill?locus=${encodeURIComponent(l.name)}">Drill ${sent} sentence${sent === 1 ? '' : 's'} here</a></div>
@@ -320,6 +331,7 @@ function pookPanel(pooks) {
       <p class="small"><span class="tl-line">${esc(p.nasa_tl)}</span> ${spk(p.nasa_tl)} <span class="muted">${esc(p.nasa_en)}</span></p>
       <p class="small muted">${esc(p.summary)}</p>
       <div class="small note-body">${p.facts_html}</div>
+      ${learnLinks(p.name, true)}
       <div class="row"><button class="btn" data-note="${esc(p.name)}">Read the note</button>${p.geo.lat != null ? `<a class="btn" href="#/mapa?pook=${encodeURIComponent(p.name)}">On the map</a>` : ''}</div>
       <div class="stations">${p.rooms.map(room).join('')}</div></details>`).join('')
     + `<p class="small muted">Three rooms each: the door (<i>pintuan</i>), the main room (<i>sala</i>) and the window (<i>bintana</i>). <a href="#" data-note="Mga Pook">All pook</a> · <a href="#" data-note="place-nesting">nasa … ng</a></p></div>`;

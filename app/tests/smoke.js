@@ -25,6 +25,15 @@ const ROUTES = ['', 'drill', 'forge', 'voice', 'study', 'exercises', 'nest', 'ma
   await page.goto(INDEX + '#/map'); await page.waitForTimeout(1500);
   const shapes = await page.locator('#mapBox path.leaflet-interactive').count();
   if (shapes < 50) errors.push(`#/map: only ${shapes} shapes drawn offline`);
+  if (!(await page.evaluate(() => !!(window.DIWA_BRGY && window.DIWA_BRGY.features.length > 1000)))) errors.push('#/map: barangay outlines did not load');
+  // pook open from the map and their note opens with learn-more links
+  await page.goto(INDEX + '#/map?pook=Kapitolyo'); await page.waitForTimeout(1500);
+  const brgy = await page.locator('.leaflet-brgy-pane canvas').count();
+  if (!brgy) errors.push('#/map?pook=: barangay outlines not drawn at zoom 12');
+  await page.locator('#pook-Kapitolyo [data-note="Kapitolyo"]').click(); await page.waitForTimeout(200);
+  const dlg = await page.locator('#noteDlg').innerText();
+  if (!/Learn more/i.test(dlg) || /not in the app yet/.test(dlg)) errors.push('pook note: no page or no learn-more links');
+  await page.locator('#noteClose').click();
   // progress survives a reload
   await page.goto(INDEX + '#/study'); await page.waitForTimeout(400);
   const box = page.locator('[data-t]').first();

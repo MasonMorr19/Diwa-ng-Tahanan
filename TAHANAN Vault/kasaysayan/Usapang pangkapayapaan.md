@@ -50,6 +50,7 @@ AP via PBS NewsHour, 28 November 2023 (Oslo joint statement); Wikipedia, *Commun
 ## Relations
 
 - hub:: [[Kasaysayan]]
+- learn:: [RA 7636 (1992) on Lawphil](https://lawphil.net/statutes/repacts/ra1992/ra_7636_1992.html) · [[Pinagmulan]]
 - locus:: [[Marilao]]
 - person:: [[Rose]]
 - diplomacy:: [[Moro diplomacy]], [[Diplomasya]]

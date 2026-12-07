@@ -43,6 +43,7 @@ Freedom was the goal; peace is what freedom is for. *Kalayaan* → [[kapayapaan]
 ## Relations
 
 - hub:: [[Kasaysayan]]
+- learn:: [Ang Katipunan, Project Gutenberg](https://www.gutenberg.org/ebooks/14205) · [[Pinagmulan]]
 - locus:: [[Maynila]]
 - also:: [[Caloocan]]
 - person:: [[Rose]]

@@ -53,4 +53,5 @@ Public domain: short passages may be quoted, with the source.
 ## Relations
 
 - hub:: [[Aklatan]]
+- learn:: [The 1913 Tagalog text on marxists.org](https://www.marxists.org/tagalog/malatesta/1884/dalawangmagbubukid.htm) · [[Pinagmulan]]
 - debate:: [[Balagtasan]]

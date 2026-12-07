@@ -70,7 +70,9 @@ Diwa-ng-Tahanan/
 │   ├── health.yml            vault health report + app build + compile check, posted on every PR
 │   └── app.yml               unit tests + offline Playwright smoke test of every room
 ├── tools/
-│   └── vault_health.py       counts notes, links, stations, steps to Rose, weak and broken links
+│   ├── vault_health.py       counts notes, links, stations, steps to Rose, weak and broken links
+│   ├── fetch_sources.py      refreshes the PSGC list and barangay outlines, cut to the palace towns
+│   └── build_phone.py        builds the phone copy (private artifact), bumps tools/phone/VERSION
 ├── TAHANAN Vault/            the Obsidian vault (open this folder as a vault)
 ├── app/                      the study apps, built from the vault (details in app/README.md)
 │   ├── build_data.py         vault → app/data/app_data.json + app_data.js, runs the Rose check
@@ -88,6 +90,7 @@ Diwa-ng-Tahanan/
 │       ├── tahanan-app.html  the six classic modules, generated from tahanan-app.original.html
 │       ├── fonts/            Philippine script fonts (copied from the vault on build)
 │       ├── map/ph-map.js     Natural Earth province shapes for the offline map
+│       ├── map/ph-barangays.js  barangay outlines of the 20 palace towns (PSA/NAMRIA, made by fetch_sources.py)
 │       └── vendor/leaflet/   local copy of Leaflet, so the map needs no CDN
 └── hermes/                   skills for Hermes Agent (tutor, inbox, vault rules)
 ```
@@ -323,7 +326,7 @@ Everything is described in detail in **[`app/README.md`](app/README.md)**. In sh
 | **Parirala** | Every phrase set with audio, beats and an English-first quiz. |
 | **Exercises** | Write your answers (saved), open the answer key, tick *done*. |
 | **Pugad** | From the wide world to the hearth: places nested inside places, down to the loci and their pook. |
-| **Mapa** | Interactive offline map of the Philippines, with an optional Esri satellite, terrain or grey background. Small gold dots are the 34 **pook**; click one to open its rooms (or link straight to one with `#/map?pook=Kapitolyo`). Below it, a **history timeline**: slide through the years and click an event to fly to its locus. |
+| **Mapa** | Interactive offline map of the Philippines, with an optional Esri satellite, terrain or grey background. Small gold dots are the 34 **pook**; click one to open its rooms (or link straight to one with `#/map?pook=Kapitolyo`). Zoom in past level 11 and the **real barangay outlines** of every locus town appear (1,382 barangays in 20 towns): hover one for its name, click it to open its locus, and the pook glow gold on their own barangay, joined by PSGC code. Below it, a **history timeline**: slide through the years and click an event to fly to its locus. |
 | **Balagtasan** | The debates side by side, *Panig 1* and *Panig 2*, with audio. Write your synthesis, then open the lakandiwa's and note what each of you kept. Saved in your progress. |
 | **Mga Peg** | Major System encoder, Tagalog and English side by side. |
 | **Baybayin** | Live transliteration + a reading quiz from your own words. |
@@ -450,7 +453,13 @@ The app plays those clips first and falls back to the browser voice. Syllables a
 
 ### Offline by design
 
-The app never needs a CDN. Leaflet, the map shapes and the fonts all ship in `app/web/`. The online map backgrounds are opt-in.
+The app never needs a CDN. Leaflet, the map shapes, the barangay outlines and the fonts all ship in `app/web/`. The online map backgrounds are opt-in.
+
+**Online sources, three ways in** (full list with terms in the vault note `Pinagmulan.md`, opened from "sources and credits" at the bottom of every page):
+
+1. **Bundled**: PSA place codes (PSGC) and PSA/NAMRIA barangay outlines, Natural Earth provinces, Tatoeba sentences, Noto script fonts, your recorded audio. `python3 tools/fetch_sources.py` refreshes the PSGC list and the outlines on any computer that reaches github.com and pypi.org (they change every quarter).
+2. **Learn more ↗ links**: every single-word Tagalog note links to Wiktionary and the KWF Diksiyonaryo; Bisaya and Kapampangan words to a Wiktionary search; each locus to its Wikipedia article; pook, places, history, culture and concept notes to a Wikipedia search. They show in the note window, the locus panel and each pook, and open only when tapped.
+3. **Your own links**: a line `learn:: [label](https://...)` in any note adds a link. Markdown links in notes are now clickable too (the Tatoeba numbers in the sentence bank, the Gutenberg shelf and the Lawphil laws in `Pinagmulan`).
 
 ---
 
@@ -533,7 +542,10 @@ node app/tests/fit.js                         # every room fits 320–768 px scr
 | Material | Source | Licence / terms |
 |---|---|---|
 | Tatoeba sentences (`_data/tatoeba/`, `sentence-bank/`) | [Tatoeba](https://tatoeba.org), English–Tagalog export of 2021-03-26 | CC BY 2.0 FR; each row links to its sentence page |
-| Province shapes (`app/web/map/`) | [Natural Earth](https://www.naturalearthdata.com) | public domain |
+| Province shapes (`app/web/map/ph-map.js`) | [Natural Earth](https://www.naturalearthdata.com) | public domain |
+| Barangay outlines (`app/web/map/ph-barangays.js`) | PSA and NAMRIA 2023, via OCHA/HDX and [barangay-boundaries-repository](https://github.com/bendlikeabamboo/barangay-boundaries-repository) v2026.4.13.0 | CC BY-IGO 3.0 (credit PSA, NAMRIA, OCHA); simplified to about 500 m |
+| Place codes (`pook/`, `_data/psgc/`) | PSA PSGC 3rd quarter 2026, via the `barangay` package on PyPI | Philippine government work, no copyright (RA 8293 §176); credit PSA |
+| Learn-more links | Wiktionary, Wikipedia, KWF Diksiyonaryo, Project Gutenberg, Lawphil | linked only, nothing copied |
 | Map library (`app/web/vendor/leaflet/`) | [Leaflet](https://leafletjs.com) | BSD-2-Clause |
 | Optional map backgrounds | Esri World Imagery, World Topo, Light Gray | Esri terms of use; online only, off by default |
 | Script fonts (`_fonts/`) | Google Noto Sans Tagalog, Hanunoo, Buhid, Tagbanwa | SIL Open Font License |
@@ -548,7 +560,8 @@ None of the Tagalog has been checked by a teacher yet.
 ## Roadmap
 
 - ~~**Drill generator**~~ done: `tools/make_drills.py` writes `drills/`. Next: an app room that reads the drill notes.
-- **More regional wings**: Bisaya and Ilocano next to Kapampangan.
+- **More regional wings**: ~~Bisaya~~ done (76 words, `rehiyon/bisaya/`); Ilocano next.
+- **More open data** (see `Pinagmulan` and the research notes): Wiktionary words via kaikki.org, Wikidata facts and NHCP markers by PSGC code, Lingua Libre recordings. They need a network that reaches those sites, so they wait for `fetch_sources.py` to grow on the PC.
 - **Your own seals**: replace proposed station images with real memories.
 - **Vlogger transcripts**: mine NoteGPT transcripts of Filipino vlogs for everyday phrases, without adding the videos themselves to the vault.
 - ~~**Marxist and labour wing**~~ done (library, labour words, ideas, S10 Praxis, the labour arc on the timeline, two reading lessons, debates B08 to B10). Next: more Tagalog workers' texts as reading lessons when a public-domain copy turns up.

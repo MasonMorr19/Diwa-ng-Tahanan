@@ -148,6 +148,14 @@ def strip_md(text: str) -> str:
     return re.sub(r"\s+", " ", text).strip()
 
 
+EXTLINK = re.compile(r"\[([^\]\n]+)\]\((https?://[^)\s]+)\)")
+
+
+def _ext(h: str) -> str:
+    """[label](https://...) -> a link that opens in a new tab (the text is already escaped)."""
+    return EXTLINK.sub(lambda m: f'<a class="ext" href="{m.group(2)}" target="_blank" rel="noopener">{m.group(1)}</a>', h)
+
+
 def inline_html(text: str) -> str:
     """One line of Obsidian markdown -> safe HTML: [[a|b]] becomes a clickable note link, *x* italic, **x** bold."""
     out, last = [], 0
@@ -157,7 +165,7 @@ def inline_html(text: str) -> str:
         out.append(f'<a class="wl" data-note="{html.escape(target)}">{html.escape(label)}</a>')
         last = m.end()
     out.append(html.escape(text[last:]))
-    h = "".join(out)
+    h = _ext("".join(out))
     h = re.sub(r"^#+\s*", "", h)
     h = re.sub(r"`([^`]+)`", r"<code>\1</code>", h)
     h = re.sub(r"\*\*([^*]+)\*\*", r"<b>\1</b>", h)
@@ -238,7 +246,7 @@ def _inline_html(s: str) -> str:
         target, label = m.group(1).strip(), (m.group(2) or m.group(1)).strip()
         return f'<a class="wl" data-note="{html.escape(target)}">{label}</a>'
 
-    s = WIKILINK.sub(wl, s)
+    s = _ext(WIKILINK.sub(wl, s))
     s = re.sub(r"`([^`]+)`", r"<code>\1</code>", s)
     s = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", s)
     s = re.sub(r"(?<![\w*])\*([^*\n]+)\*(?![\w*])", r"<em>\1</em>", s)
@@ -812,9 +820,63 @@ def build_pook(notes):
             "psgc": str(m.get("psgc", "") or ""), "summary": first_callout(n.body),
             "nasa_tl": nm.group(1) if nm else strip_md(nasa), "nasa_en": nm.group(2) if nm else "",
             "geo": {"lat": float(lat) if lat not in (None, "") else None, "lon": float(lon) if lon not in (None, "") else None},
-            "facts_html": md_to_html(facts), "rooms": rooms,
+            "facts_html": md_to_html(facts), "rooms": rooms, "html": md_to_html(drop_title(n.body)),
         })
     return sorted(out, key=lambda p: (p["parent_station"], p["name"]))
+
+
+# "Learn more" links: the app works offline, these open the wider web when there is one.
+WIKI = "https://en.wikipedia.org/wiki/"
+WIKI_SEARCH = "https://en.wikipedia.org/w/index.php?search="
+WIKT = "https://en.wiktionary.org/wiki/"
+WIKT_SEARCH = "https://en.wiktionary.org/w/index.php?search="
+KWF = "https://kwfdiksiyonaryo.ph/"
+LOCUS_WIKI = {
+    "Pinellas Park": "Pinellas_Park,_Florida", "Bulacan": "Bulacan", "Marilao": "Marilao", "Caloocan": "Caloocan",
+    "Pasig": "Pasig", "Baguio": "Baguio", "Zambales": "Zambales", "Boracay": "Boracay", "Bohol": "Bohol",
+    "Cabagan": "Cabagan", "Palawan": "Palawan", "Siargao": "Siargao", "Tacloban": "Tacloban",
+    "Laguna": "Calamba,_Laguna", "Maynila": "Tondo,_Manila", "Pampanga": "Pampanga", "Cebu": "Cebu",
+}
+WIKT_LANG = {"Bisaya": ("Cebuano", "Cebuano"), "Kapampangan": ("Kapampangan", "Kapampangan")}
+SEARCH_TYPES = {"place", "history", "diplomacy", "culture", "concept"}
+
+
+def _q(s: str) -> str:
+    from urllib.parse import quote
+    return quote(s.strip(), safe="")
+
+
+def build_learn(notes, pook):
+    """{note name: [{t: label, u: url}]} for words, regional words, loci, pook, places and history.
+    Any note can add its own with a line  learn:: [label](https://...)."""
+    out = {}
+    add = lambda name, t, u: out.setdefault(name, []).append({"t": t, "u": u})
+    single = re.compile(r"^[A-Za-zÀ-ÿ'\-]+$")
+    for n in notes.values():
+        m = n.meta
+        if n.type == "word":
+            tl = str(m.get("tl") or n.name).strip()
+            if single.match(tl):
+                add(n.name, "Wiktionary · Tagalog", WIKT + _q(tl.lower()) + "#Tagalog")
+            add(n.name, "KWF Diksiyonaryo (search there)", KWF)
+        elif n.type == "regional-word":
+            lang = str(m.get("lang") or "")
+            w = str(m.get("word") or n.name).strip()
+            if lang in WIKT_LANG and single.match(w):
+                add(n.name, "Wiktionary · " + WIKT_LANG[lang][0] + " (search)", WIKT_SEARCH + _q(w.lower()))
+        elif n.type == "locus" and n.name in LOCUS_WIKI:
+            add(n.name, "Wikipedia · " + LOCUS_WIKI[n.name].replace("_", " "), WIKI + LOCUS_WIKI[n.name])
+        elif n.type in SEARCH_TYPES:
+            add(n.name, "Wikipedia (search)", WIKI_SEARCH + _q(n.name.split(" - ")[0]))
+        for line in n.body.splitlines():
+            mm = re.match(r"^\s*(?:[-*]\s+)?learn::\s*(.+)$", line)
+            if mm:
+                for lm in EXTLINK.finditer(mm.group(1)):
+                    add(n.name, lm.group(1), lm.group(2))
+    for p in pook:
+        town = re.sub(r"^(lungsod|bayan|lalawigan)\s+ng\s+", "", p.get("unit", "")).strip()
+        add(p["name"], "Wikipedia (search)", WIKI_SEARCH + _q(f"{p['name']} {town}".strip()))
+    return out
 
 
 def build_collections(notes):
@@ -948,6 +1010,7 @@ def build(vault: Path):
     collections = build_collections(notes)
     regional = build_regional(notes, vault)
     pook = build_pook(notes)
+    learn = build_learn(notes, pook)
     phrases = build_phrases(notes)
     study = build_study(notes, vault)
     audio = audio_index(vault)
@@ -972,7 +1035,7 @@ def build(vault: Path):
         "loci": loci, "sentences": sentences, "exercises": exercises, "grammar": grammar,
         "words": words, "people": people, "chains": chains, "bridges": bridges,
         "guides": guides, "rose_check": check, "index": index,
-        "collections": collections, "regional": regional, "pook": pook, "phrases": phrases, "study": study, "audio": audio, "major": major, "verbs": [w["name"] for w in verbs],
+        "collections": collections, "regional": regional, "pook": pook, "learn": learn, "phrases": phrases, "study": study, "audio": audio, "major": major, "verbs": [w["name"] for w in verbs],
         # Drop-in replacements for the hard-coded lists in tahanan-app.html
         "app": {
             "LOCI": [{"name": L["name"], "theme": L["theme"], "seeds": ", ".join(L["seeds"])} for L in loci],
