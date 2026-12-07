@@ -80,6 +80,11 @@ Written for this vault from words that already have notes, so you can read them 
 | [[M01 Miss na kita]] | I miss you already | 100% | [[Pasig]] |
 | [[M02 Tubig para sa lahat]] | Water for everyone | 99% | [[Bulacan]] |
 | [[M03 Ngayon]] | Now | 98% | [[Pasig]] |
+| [[M04 Ang unang paglapag]] | The first landing | most | [[Morro Bay]] |
+| [[M05 Si Manong sa kainan]] | Manong at the diner | most | [[Stockton]] |
+| [[M06 Kapit-bisig]] | Arm in arm | most | [[San Francisco]] |
+| [[M07 Tubig sa welga]] | Water at the strike | most | [[Delano]] |
+| [[M08 Ang larawan sa pader]] | The picture on the wall | most | [[Los Angeles]] |
 
 ## Threads to follow
 
