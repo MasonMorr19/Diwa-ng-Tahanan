@@ -34,4 +34,5 @@ Spelling: *paki-* joins the root with no hyphen (*pakisulat*), and roots ending 
 - station:: [[Marilao]] (asking for help in the hospital)
 - sources:: [[Grammar sources]]
 - bank:: [[Bank - paki-requests]] (107 Tatoeba sentences)
+- drill:: [[Drill - paki-requests]]
 - person:: [[Rose]]

@@ -50,4 +50,5 @@ Clock time and money usually use Spanish numbers: *alas-tres* (three o'clock), *
 - station:: [[Zambales]] VI
 - sources:: [[Grammar sources]]
 - bank:: [[Bank - counting]] (504 Tatoeba sentences)
+- drill:: [[Drill - counting]]
 - person:: [[Rose]]

@@ -35,3 +35,4 @@ The object is now definite (“the fish”), and the actor moves to the ng prono
 - actor-pronouns:: [[ng-pronouns]]
 - contrasts:: [[actor-focus]]
 - bank:: [[Bank - object-focus]] (421 Tatoeba sentences)
+- drill:: [[Drill - object-focus]]

@@ -32,4 +32,5 @@ verified: "no"
 - station:: [[Palawan]] VI
 - sources:: [[Grammar sources]]
 - bank:: [[Bank - nasaan-saan]] (125 Tatoeba sentences)
+- drill:: [[Drill - nasaan-saan]]
 - person:: [[Rose]]

@@ -42,4 +42,5 @@ verified: "no"
 - station:: [[Baguio]] I
 - sources:: [[Grammar sources]]
 - bank:: [[Bank - quantity-words]] (382 Tatoeba sentences)
+- drill:: [[Drill - quantity-words]]
 - person:: [[Rose]]

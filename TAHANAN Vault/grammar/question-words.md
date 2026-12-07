@@ -34,3 +34,4 @@ verified: "no"
 - words:: [[sino]], [[kailan]]
 - phrases:: [[Asking the way]]
 - bank:: [[Bank - question-words]] (1121 Tatoeba sentences)
+- drill:: [[Drill - question-words]]

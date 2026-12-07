@@ -26,3 +26,4 @@ verified: "no"
 - used-by:: [[um-pattern]], [[mag-pattern]], [[ma-pattern]], [[in-pattern]], [[an-pattern]]
 - examples:: [[dahan-dahan]], [[kaagad]], [[iyak]], [[feeling-words]]
 - bank:: [[Bank - reduplication]] (64 Tatoeba sentences)
+- drill:: [[Drill - reduplication]]

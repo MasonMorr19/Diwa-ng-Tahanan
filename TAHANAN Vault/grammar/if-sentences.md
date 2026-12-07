@@ -40,4 +40,5 @@ verified: "no"
 - station:: [[Zambales]] V
 - sources:: [[Grammar sources]]
 - bank:: [[Bank - if-sentences]] (373 Tatoeba sentences)
+- drill:: [[Drill - if-sentences]]
 - person:: [[Rose]]

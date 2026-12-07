@@ -38,4 +38,5 @@ verified: "no"
 - station:: [[Cabagan]] I, [[Palawan]] I
 - sources:: [[Grammar sources]]
 - bank:: [[Bank - position-words]] (102 Tatoeba sentences)
+- drill:: [[Drill - position-words]]
 - person:: [[Rose]]

@@ -37,4 +37,5 @@ verified: "no"
 - station:: [[Marilao]] III (*Huwag kang mag-alala*)
 - sources:: [[Grammar sources]]
 - bank:: [[Bank - huwag]] (194 Tatoeba sentences)
+- drill:: [[Drill - huwag]]
 - person:: [[Rose]]

@@ -44,4 +44,5 @@ verified: "no"
 - station:: [[Cabagan]] VII
 - sources:: [[Grammar sources]]
 - bank:: [[Bank - mang-verbs]] (204 Tatoeba sentences)
+- drill:: [[Drill - mang-verbs]]
 - person:: [[Rose]]

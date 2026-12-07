@@ -10,6 +10,7 @@ verified: "no"
 
 > [!example] 🟨 9,000 real sentences, sorted by grammar
 > 9,030 Tagalog sentences with English, from the open Tatoeba project. A script matched each one to the grammar notes it uses (8,952 matched at least one) and to the vault words in it (4,893 use at least one word note). Each grammar note now has a **bank** link to its page here.
+> Practice with them in [[Drills]]: one drill per grammar note (fill the gap, build it, say it), made by `tools/make_drills.py`.
 
 > [!warning] ⚠️ Read with care
 > Tatoeba sentences are written by volunteers and are not teacher-checked. The grammar tags come from patterns, not a person, so a few rows are near misses. One you will notice: for *-um-* and *-in-* verbs the plain form (*umalis*, to leave) looks the same as the completed form (*umalis*, left), so some rows in [[Bank - completed]] are really plain forms after *gusto* or *kailangan*. Spotting those is good practice.

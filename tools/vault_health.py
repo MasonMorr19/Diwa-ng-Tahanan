@@ -24,7 +24,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_VAULT = ROOT / "TAHANAN Vault"
 ROSE = "Rose"
 WIKILINK = re.compile(r"(!?)\[\[([^\]|#^]+)(?:[#^][^\]|]*)?(?:\|[^\]]*)?\]\]")
-HUB_TYPES = {"index", "map", "moc", "hub", "sentence-bank"}
+HUB_TYPES = {"index", "map", "moc", "hub", "sentence-bank", "drill"}
 STAIRS = ("I", "II", "III", "IV", "V", "VI", "VII")
 
 

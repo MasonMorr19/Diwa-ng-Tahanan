@@ -36,4 +36,5 @@ verified: "no"
 - station:: [[Boracay]] V
 - sources:: [[Grammar sources]]
 - bank:: [[Bank - sequence-words]] (127 Tatoeba sentences)
+- drill:: [[Drill - sequence-words]]
 - person:: [[Rose]]

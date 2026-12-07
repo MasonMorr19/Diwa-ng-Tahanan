@@ -41,4 +41,5 @@ verified: "no"
 - station:: [[Bohol]] V
 - sources:: [[Grammar sources]]
 - bank:: [[Bank - ma-involuntary]] (86 Tatoeba sentences)
+- drill:: [[Drill - ma-involuntary]]
 - person:: [[Rose]]

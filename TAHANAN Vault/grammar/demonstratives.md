@@ -34,4 +34,5 @@ verified: "no"
 - station:: [[Bohol]] IV
 - sources:: [[Grammar sources]]
 - bank:: [[Bank - demonstratives]] (975 Tatoeba sentences)
+- drill:: [[Drill - demonstratives]]
 - person:: [[Rose]]

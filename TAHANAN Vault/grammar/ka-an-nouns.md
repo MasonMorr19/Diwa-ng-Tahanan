@@ -44,4 +44,5 @@ The words a peace-focused learner needs most are *ka-an* nouns: [[kapayapaan]], 
 - practice:: [[ex-33 Talking between nations]]
 - sources:: [[Grammar sources]]
 - bank:: [[Bank - ka-an-nouns]] (88 Tatoeba sentences)
+- drill:: [[Drill - ka-an-nouns]]
 - person:: [[Rose]]

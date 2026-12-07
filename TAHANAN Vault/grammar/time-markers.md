@@ -38,4 +38,5 @@ verified: "no"
 - station:: [[Baguio]] II
 - sources:: [[Grammar sources]]
 - bank:: [[Bank - time-markers]] (340 Tatoeba sentences)
+- drill:: [[Drill - time-markers]]
 - person:: [[Rose]]
