@@ -511,7 +511,7 @@ The app never needs a CDN. Leaflet, the map shapes, the barangay outlines and th
 
 ## Monthsary posts
 
-On the 1st of every month (we became official on **1 August 2026**, so 1 January 2027 is the 5th), `tools/monthsary/` makes an Instagram carousel for Rose: up to 20 portrait tiles (1080 × 1350) that squeeze the vault into small bilingual lessons, with Bisaya, Kapampangan and Baybayin where they fit. Every tile ends on a line to Rose, and the last tile ends on *kapayapaan*.
+On the 1st of every month, `tools/monthsary/` makes an Instagram carousel for Rose: up to 20 portrait tiles (1080 × 1350) that squeeze the vault into small bilingual lessons, with Bisaya, Kapampangan and Baybayin where they fit. Every tile ends on a line to Rose, and the last tile ends on *kapayapaan*.
 
 ```sh
 python3 tools/monthsary/monthsary.py --png                  # the next monthsary, PNGs too (needs Node + Playwright)
@@ -525,8 +525,6 @@ Output goes to `monthsary/<yyyy-mm>/` (ignored by git): `tiles.html` (open it in
 **What changes each month by itself:** the cover count (*ikalimang buwan*, and *unang taon* on each anniversary), the proverb of the month (from `salawikain/`), this month's first Friday, the "this month" tile, the twelve-month wheel, and seasonal tiles: ber months (Sept–Jan), Bonifacio (Nov–Jan), Rizal (Dec, Jan, June).
 
 **Files:** `calendar_ph.py` (holidays and moving feasts: Easter, Sacred Heart, Heroes Day, first Fridays, each checked in two sources), `content.py` (the tiles; add new lesson tiles here), `style.py` (look), `tiles_html.py`, `captions.py`, `render.js` (screenshots; fails if text overflows a tile). The vault note `kultura/Mga petsa - the Filipino year.md` holds the same calendar for study.
-
-**Privacy:** Rose is the only person named. The build stops if any other person's name or a private place appears on a tile.
 
 ---
 
