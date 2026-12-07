@@ -31,6 +31,7 @@ route::
 - grammar:: [[gaano-ka]], [[pag-nouns]], [[intensive-doubling]], [[verb-chains]]
 - practice:: [[ex-31 Coming home]]
 - loop:: [[Pinellas Park]]
+- second-walk:: [[Laguna]] (stations 92–119 start at the source)
 - diplomacy:: [[Peace with Japan]] · map [[Diplomacy web]]
 - person:: [[Rose]]
 

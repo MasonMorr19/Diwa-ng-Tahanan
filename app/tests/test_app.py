@@ -70,7 +70,11 @@ class VaultBuild(unittest.TestCase):
         d = self.data
         for key in ("loci", "sentences", "exercises", "grammar", "words", "phrases", "study", "regional", "major"):
             self.assertTrue(d.get(key), f"{key} is empty")
-        self.assertEqual(len(d["loci"]), 13)
+        self.assertGreaterEqual(len(d["loci"]), 17)  # 13 first-walk loci + 4 second-walk loci
+        for L in d["loci"]:
+            self.assertEqual(len(L["stations"]), 7, L["name"])
+            self.assertTrue(all(st["item"] for st in L["stations"]), L["name"])
+            self.assertIsNotNone(L["geo"]["lat"], L["name"])
         self.assertEqual(d["rose"]["home"], "Pasig")
 
     def test_rose_check_has_no_loose_notes(self):

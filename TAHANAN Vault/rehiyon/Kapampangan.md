@@ -68,6 +68,7 @@ The pictures in `_media/kapampangan/` and the example sentences belong to @kapam
 
 ## Relations
 
+- locus:: [[Pampanga]] (the Kindred locus, stations 106–112)
 - next-door:: [[Bulacan]]
 - practice:: [[ex-16 Kapampangan bridge]]
 - also:: [[Rice in 12 languages]], [[Limbúlan]]

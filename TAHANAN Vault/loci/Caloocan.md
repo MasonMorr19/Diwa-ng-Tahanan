@@ -29,6 +29,7 @@ route::
 - balagtasan:: [[B03 Salita o Gawa]]
 - history:: [[Katipunan]]
 - hearth:: [[Pasig]]
+- neighbour:: [[Maynila]] (Tondo, where the Katipunan began) · chain [[Maynila to Caloocan]]
 - culture:: [[Loob - the inner self]]
 - diplomacy:: [[Felipe Agoncillo]], [[Heriverto Zarcal]] · map [[Diplomacy web]]
 - culture-life:: [[Palengke at sari-sari - market and corner store]]

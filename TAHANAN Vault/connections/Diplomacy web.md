@@ -32,6 +32,10 @@ verified: "no"
 | [[Palawan]] | the 1521 treaty with Tuan Maamud; pearl divers abroad | [[Moro diplomacy]], [[Heriverto Zarcal]] | [[kasunduan]] |
 | [[Siargao]] | Mindanao's sultans who stayed free | [[Moro diplomacy]] | [[tiwala]] |
 | [[Tacloban]] | peace and pardon after the war | [[Peace with Japan]] | [[patawad]] |
+| [[Laguna]] | the oldest document: a debt cleared before witnesses from several towns | [[Laguna Copperplate Inscription]] | [[utang]] |
+| [[Maynila]] | Tondo, an old trading port; Binondo's Chinese merchants next door ⚠️ general reference | [[Tondo]] | [[kalakal]] |
+| [[Pampanga]] | two languages as neighbours: the border is a bridge | [[Cousin words]] | [[kapitbahay]] |
+| [[Cebu]] | Humabon's welcome and Lapulapu's refusal, 1521 | [[Mactan 1521]], [[Moro diplomacy]] | [[kalayaan]] |
 
 ## From war to treaty
 

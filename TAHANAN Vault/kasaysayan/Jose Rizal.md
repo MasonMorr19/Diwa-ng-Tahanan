@@ -3,7 +3,7 @@ type: "history"
 cat: "noun"
 title_tl: "Si Rizal at ang panulat"
 year: "1861–1896"
-locus: "Pasig"
+locus: "Laguna"
 tags:
   - history
 cssclasses:
@@ -44,7 +44,8 @@ Rizal chose the pen over the sword: reform through words. → [[kapayapaan]]
 ## Relations
 
 - hub:: [[Kasaysayan]]
-- locus:: [[Pasig]]
+- locus:: [[Laguna]]
+- also:: [[Pasig]]
 - person:: [[Rose]]
 - related:: [[Katipunan]], [[Mix-ups]]
 - grammar:: [[completed]]
