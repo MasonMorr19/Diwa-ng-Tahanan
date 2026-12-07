@@ -24,9 +24,9 @@ ocm: "190 Language, 200 Communication, 870 Education"
 
 ### 18.1 Paaralan · School
 
-3 of 20 words · bare · 133 Tatoeba sentences touch it
+17 of 20 words · full · 133 Tatoeba sentences touch it
 
-- dahon:: [[guro]], [[aral]], [[turo]]
+- dahon:: [[guro]], [[aral]], [[turo]], [[paaralan]], [[eskuwela]], [[klase]], [[pagsusulit]], [[takdang-aralin]], [[lapis]], [[papel]], [[silid-aralan]], [[unibersidad]], [[diksiyonaryo]], [[tanong]], [[sagot]], [[aklat]], [[marka]]
 - bunga:: [[nagsusunog ng kilay]]
 
 ### 18.2 Wika at salita · Language and words

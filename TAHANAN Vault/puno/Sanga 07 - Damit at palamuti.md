@@ -24,15 +24,15 @@ ocm: "290 Clothing, 300 Adornment"
 
 ### 07.1 Kasuotan · Clothes
 
-1 of 25 words · bare · 60 Tatoeba sentences touch it
+17 of 25 words · growing · 60 Tatoeba sentences touch it
 
-- dahon:: [[tela]]
+- dahon:: [[tela]], [[damit]], [[sapatos]], [[tsinelas]], [[pantalon]], [[palda]], [[kamiseta]], [[sumbrero]], [[medyas]], [[dyaket]], [[bestida]], [[payong]], [[bulsa]], [[butones]], [[uniporme]], [[kurbata]], [[bag]]
 
 ### 07.2 Palamuti · Jewellery and adornment
 
-1 of 10 words · bare · 58 Tatoeba sentences touch it
+7 of 10 words · growing · 58 Tatoeba sentences touch it
 
-- dahon:: [[singsing]]
+- dahon:: [[singsing]], [[hikaw]], [[relo]], [[alahas]], [[pabango]], [[perlas]], [[korona]]
 
 ## Tulay · bridge leaves
 

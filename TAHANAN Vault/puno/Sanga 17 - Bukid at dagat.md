@@ -30,9 +30,9 @@ ocm: "240 Agriculture, 220 Food quest (fishing)"
 
 ### 17.2 Pangingisda · Fishing
 
-3 of 15 words · bare · 41 Tatoeba sentences touch it
+5 of 15 words · thin · 41 Tatoeba sentences touch it
 
-- dahon:: [[isda]], [[bangka]], [[paraw]]
+- dahon:: [[isda]], [[bangka]], [[paraw]], [[mangingisda]], [[pangingisda]]
 
 ## Tulay · bridge leaves
 
@@ -43,6 +43,7 @@ These words also hang on another branch. Each one is a path across the tree.
 - [[isda]] → [[Sanga 05 - Pagkain at inumin]], [[Sanga 10 - Hayop at halaman]]
 - [[kalabaw]] → [[Sanga 10 - Hayop at halaman]]
 - [[magsasaka]] → [[Sanga 15 - Trabaho at hanapbuhay]]
+- [[mangingisda]] → [[Sanga 15 - Trabaho at hanapbuhay]]
 - [[palay]] → [[Sanga 10 - Hayop at halaman]]
 - [[paraw]] → [[Sanga 14 - Sasakyan at paglalakbay]]
 

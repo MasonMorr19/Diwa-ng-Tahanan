@@ -24,9 +24,9 @@ ocm: "590 Family, 600 Kinship"
 
 ### 03.1 Magulang at anak · Parents and children
 
-3 of 15 words · bare · 146 Tatoeba sentences touch it
+12 of 15 words · full · 146 Tatoeba sentences touch it
 
-- dahon:: [[nanay]], [[tatay]], [[bunso]]
+- dahon:: [[nanay]], [[tatay]], [[bunso]], [[anak]], [[ina]], [[ama]], [[magulang]], [[sanggol]], [[bata]], [[asawa]], [[pamilya]], [[tito]]
 - bunga:: [[haligi ng tahanan]], [[ilaw ng tahanan]]
 
 ### 03.2 Kapatid at pinsan · Siblings and cousins

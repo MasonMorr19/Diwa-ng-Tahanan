@@ -54,7 +54,7 @@ These words also hang on another branch. Each one is a path across the tree.
 - [[handaan]] → [[Sanga 05 - Pagkain at inumin]]
 - [[harana]] → [[Sanga 02 - Damdamin at loob]], [[Sanga 04 - Kapwa at pakikitungo]]
 - [[langoy]] → [[Sanga 26 - Galaw]]
-- [[larawan]] → [[Sanga 06 - Bahay at gamit]]
+- [[larawan]] → [[Sanga 06 - Bahay at gamit]], [[Sanga 25 - Teknolohiya at balita]]
 - [[lechon]] → [[Sanga 05 - Pagkain at inumin]]
 
 ## Bunga · fruit

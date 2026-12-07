@@ -49,7 +49,7 @@ These words also hang on another branch. Each one is a path across the tree.
 - [[halaga]] → [[Sanga 12 - Bilang at sukat]]
 - [[kahirapan]] → [[Sanga 34 - Pamayanan at kapakanan]]
 - [[magkano]] → [[Sanga 29 - Mga salitang pandugtong]]
-- [[mahal]] → [[Sanga 02 - Damdamin at loob]]
+- [[mahal]] → [[Sanga 02 - Damdamin at loob]], [[Sanga 04 - Kapwa at pakikitungo]]
 - [[mahirap]] → [[Sanga 28 - Katangian]]
 - [[palengke]] → [[Sanga 13 - Lugar at direksyon]]
 - [[tindahan]] → [[Sanga 13 - Lugar at direksyon]]

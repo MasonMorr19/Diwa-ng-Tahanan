@@ -47,7 +47,7 @@ These words also hang on another branch. Each one is a path across the tree.
 - [[apoy]] → [[Sanga 32 - Gawaan at enerhiya]]
 - [[bukid]] → [[Sanga 17 - Bukid at dagat]]
 - [[ginto]] → [[Sanga 28 - Katangian]]
-- [[kahoy]] → [[Sanga 32 - Gawaan at enerhiya]]
+- [[kahoy]] → [[Sanga 10 - Hayop at halaman]], [[Sanga 32 - Gawaan at enerhiya]]
 
 ## Bunga · fruit
 
