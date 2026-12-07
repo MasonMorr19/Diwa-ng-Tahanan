@@ -30,6 +30,7 @@ route::
 - grammar:: [[respect-pronouns]], [[occupation-words]], [[demonstratives]], [[ma-involuntary]], [[pag-upon]]
 - practice:: [[ex-27 Respect in Bohol]]
 - culture:: [[Sandugo]] · map [[Diplomacy web]]
+- culture-life:: [[Pamamanhikan at harana - courtship and feasts]]
 - person:: [[Rose]]
 
 ## Stations

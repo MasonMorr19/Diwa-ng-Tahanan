@@ -24,15 +24,15 @@ verified: "no"
 
 ## Rice and dishes
 
-[[bigas]] · [[kanin]] · [[ulam]] · [[sabaw]] · [[adobo]] · [[sinigang]] · [[lugaw]] · [[pansit]] · [[lumpia]] · [[kakanin]] · [[tinapay]]
+[[bigas]] · [[kanin]] · [[ulam]] · [[sabaw]] · [[adobo]] · [[sinigang]] · [[lugaw]] · [[pansit]] · [[lumpia]] · [[kakanin]] · [[tinapay]] · [[lechon]]
 
 ## From the market
 
-[[isda]] · [[manok]] · [[baboy]] · [[itlog]] · [[gulay]] · [[prutas]] · [[mangga]] · [[saging]] · [[niyog]] · [[alimango]]
+[[isda]] · [[manok]] · [[baboy]] · [[itlog]] · [[gulay]] · [[sitaw]] · [[ampalaya]] · [[malunggay]] · [[kamote]] · [[ube]] · [[sili]] · [[prutas]] · [[mangga]] · [[saging]] · [[niyog]] · [[alimango]]
 
 ## The pantry
 
-[[asin]] · [[asukal]] · [[suka]] · [[toyo]] · [[bawang]] · [[sibuyas]]
+[[asin]] · [[asukal]] · [[suka]] · [[toyo]] · [[bawang]] · [[sibuyas]] · [[gata]]
 
 ## Cooking verbs
 
@@ -53,6 +53,6 @@ verified: "no"
 ## Relations
 
 - hub:: [[Connections]]
-- culture:: [[Kain tayo - food and care]], [[Kultura]]
+- culture:: [[Kain tayo - food and care]], [[Kultura]], [[Palengke at sari-sari - market and corner store]]
 - locus:: [[Bulacan]]
 - person:: [[Rose]]

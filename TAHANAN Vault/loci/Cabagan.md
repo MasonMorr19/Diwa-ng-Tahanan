@@ -29,6 +29,7 @@ route::
 - grammar:: [[position-words]], [[an-place-nouns]], [[possession]], [[alin-ano]], [[mang-verbs]]
 - practice:: [[ex-28 Rose's garden]]
 - culture:: [[Palay at bigas]] · map [[Diplomacy web]]
+- culture-life:: [[Buhay probinsya - province life]]
 - person:: [[Rose]]
 
 ## Stations

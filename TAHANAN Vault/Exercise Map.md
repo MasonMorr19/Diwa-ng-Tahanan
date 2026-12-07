@@ -36,6 +36,7 @@ Twenty-two exercise notes, one per group of rules, each tied to a locus and to [
 | 20 | [[ex-20 Feelings and flavours]] | [[feeling-words]] · [[ma-pattern]] · [[stress-and-glottal-stop]] | [[Bulacan]] | 4 |
 | 21 | [[ex-21 Time days and numbers]] | [[aspect]] · [[completed]] · [[contemplated]] | [[Pasig]] | 4 |
 | 22 | [[ex-22 Love lines and compounds]] | [[kita]] · [[gusto-ayaw]] · [[compound-words]] | [[Pasig]] | any |
+| 35 | [[ex-35 Buhay probinsya]] | [[um-pattern]] · [[mag-pattern]] · [[po-opo]] · [[counting]] · [[si-ni-kay]] | [[Cabagan]] | any |
 | 34 | [[ex-34 Kain tayo]] | [[paki-requests]] · [[mag-pattern]] · [[an-pattern]] · [[i-pattern]] · [[po-opo]] · [[counting]] | [[Bulacan]] | any |
 | 23 | [[ex-23 Requests, warnings and comparisons]] | [[paki-requests]] · [[huwag]] · [[comparison]] · [[recently-completed]] · [[maging]] · [[perception-verbs]] · [[kami-ni]] | [[Marilao]] | any |
 | 24 | [[ex-24 Cold mountain mornings]] | [[quantity-words]] · [[time-markers]] · [[sana]] · [[exclamations]] · [[connectors]] · [[i-pattern]] | [[Baguio]] | any |
