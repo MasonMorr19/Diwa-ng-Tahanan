@@ -56,6 +56,8 @@ verified: "no"
 
 ## Relations
 
+
+- learn:: [Tagalog books on Project Gutenberg](https://www.gutenberg.org/browse/languages/tl) · [[Pinagmulan]]
 - words:: [[Paggawa at puhunan]]
 - concept:: [[Dialectics]] · ideas [[Kaisipan]]
 - history:: [[Kasaysayan]]

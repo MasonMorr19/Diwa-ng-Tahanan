@@ -44,6 +44,7 @@ Rizal chose the pen over the sword: reform through words. → [[kapayapaan]]
 ## Relations
 
 - hub:: [[Kasaysayan]]
+- learn:: [Noli Me Tangere in Tagalog, Project Gutenberg](https://www.gutenberg.org/ebooks/20228) · [[Pinagmulan]]
 - locus:: [[Laguna]]
 - also:: [[Pasig]]
 - person:: [[Rose]]

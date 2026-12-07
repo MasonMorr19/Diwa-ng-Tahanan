@@ -6,7 +6,7 @@
 
 Writes a folder (default /home/user/diwa-phone) that is published with the
 artifact tool's publish_files: index.html, tahanan-app.html, rooms.js,
-data/app_data.js, fonts/tahanan-fonts.css, map/ph-map.js.
+data/app_data.js, fonts/tahanan-fonts.css, map/ph-map.js, map/ph-barangays.js.
 
 Differences from the PC app, all on purpose:
 - data is loaded from data/app_data.js (no ../)
@@ -70,6 +70,7 @@ def main():
     (out / "rooms.js").write_text(r, encoding="utf-8")
     shutil.copy(PHONE / "tahanan-fonts.css", out / "fonts" / "tahanan-fonts.css")
     shutil.copy(WEB / "map" / "ph-map.js", out / "map" / "ph-map.js")
+    shutil.copy(WEB / "map" / "ph-barangays.js", out / "map" / "ph-barangays.js")
 
     s = (ROOT / "app" / "data" / "app_data.js").read_text(encoding="utf-8")
     i, j = s.index("{"), s.rindex("}")

@@ -52,4 +52,5 @@ Public domain: short passages may be quoted, with the source.
 ## Relations
 
 - hub:: [[Aklatan]]
+- learn:: [RA 3844 on Lawphil](https://lawphil.net/statutes/repacts/ra1963/ra_3844_1963.html) · [[Pinagmulan]]
 - history:: [[Kasaysayan]]

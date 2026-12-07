@@ -47,6 +47,8 @@ Open [[02 Learning Path]] and do the first unticked step. That is all.
 
 **Sentence Bank:** [[Sentence Bank]] (9,030 Tatoeba sentences sorted by grammar, 86 banks in `sentence-bank/`)
 
+**Sources and credits:** [[Pinagmulan]] (every outside dataset, its terms, a shelf of free Tagalog books, and how to refresh them)
+
 **Drills:** [[Drills]] (74 practice drills made from the bank: fill the gap, build it, say it in Tagalog; `tools/make_drills.py`)
 
 **Culture and diplomacy:** [[Kultura]] (kapwa, loob, peace pacts, rice, calendars) · [[Diplomasya]] · map [[Diplomacy web]] · [[ex-32 Kapwa and loob]] · [[ex-33 Talking between nations]]
