@@ -279,7 +279,7 @@ Everything is described in detail in **[`app/README.md`](app/README.md)**. In sh
 
 | Room | What it does |
 |---|---|
-| **Tahanan** | Rose at the centre with the 13 loci. Walk any locus's seven stations, see each seal, or auto-walk the whole palace. |
+| **Tahanan** | Rose at the centre with the 13 loci. Walk any locus's seven stations, see each seal, or auto-walk the whole palace. The counters show sentences, exercises, stations filled and **lanterns lit**: a station's lantern lights once you have practised its seal sentence, and it never goes out. |
 | **Pagsasanay** | Sentence drill with five Leitner boxes. Three modes: Tagalog → English, English → Tagalog, and build the sentence. Filter by rule, locus, Rose or peace. |
 | **Hurno** | Verb forge: every root as a focus × aspect grid with Baybayin; *Quiz me* hides forms. |
 | **Tinig** | Listen and speak: a recorded neural voice or the browser voice, microphone scoring, shadowing and syllable-by-syllable playback. |
@@ -308,6 +308,85 @@ Everything is described in detail in **[`app/README.md`](app/README.md)**. In sh
 | **Grammar Pegs** | Two decks: 24 Tagalog rules on the palace's Tagalog peg words (*tuwa, ina, ama …*), and 30 English agreement rules (Tie, Noah, Ham …). |
 
 This file is **generated**: edit `tahanan-app.original.html`, then run `python app/tools/patch_classic.py`.
+
+### The six modules: a guided tour
+
+Open **Six modules** from the app's top bar (or `app/web/tahanan-app.html`). Every module has a **How to use** box at the top; it opens by itself the first time. Use **A−/A+** in the top bar to change the text size (it is shared with the main app).
+
+A gentle first week: day 1 Genii Loci, day 2 Palace Builder (one locus), day 3 Wheels, day 4 Grammar Pegs, day 5 Chain, day 6 Contraction Walk, day 7 rest or walk the palace.
+
+#### Genii Loci
+
+Six guardians watch over the palace. Each one is a helper you invent, so the people in your life can stay private.
+
+1. Pick a guardian card (Tala, Dakila, Ilog, Lakan, Kova, Balik). Read its virtue and the Tagalog line under it out loud.
+2. Give it a codename, a locus from the dropdown, and a ring of closeness: kaibigan, kapatid, tagapayo, kasama or kapwa.
+3. Fill **Role** (what it does in the palace) and **Notes** (what keeps its story alive). One sentence each is enough.
+4. Say the ring's saying, like *Mano po* for tagapayo, and open the **Ugali** panel to read the value the guardian keeps.
+
+*Everything saves to this browser by itself. **Reset all to defaults** starts over.*
+
+#### Contraction Walk
+
+Seven slow steps from noticing a place to planning your return. It is a reflection walk, not a test.
+
+1. Start at step I (*Narito*, I am here). Read the Tagalog step name and the sentence starter, e.g. *Ito ang ___.*
+2. Name a locus for the step, then finish the starter in Tagalog in the reflection box. Short and real beats long and perfect.
+3. Press **Next** through step VII (*Magbalak*, *Babalik ako sa ___*).
+4. At the Fountain and Mirror, look back over all seven answers and write the pattern you see.
+
+*Nothing is timed or graded. **Clear this walk** starts a fresh one.*
+
+#### Chain
+
+A web of threads between your places and between grammar rules. Each thread is a reason one thing calls up another.
+
+1. Choose a mode at the top: **Palace** (places), **Tagalog grammar** (how the rules lean on each other, e.g. *ang* to *ng*), or **English agreement**.
+2. Click a node or a thread to read why the two are linked.
+3. In Palace mode, add your own thread: pick **From**, **To**, a resonance word (pines, water, hearth) and a type, then **Add to the chain**.
+4. Try to say the link out loud: *Ang ilog sa Pasig ay parang ...*
+
+*Threads you add save to this browser. **Remove this thread** deletes one.*
+
+#### Palace Builder
+
+All 13 loci and 91 stations, already filled with the seals from your vault. Make each station your own.
+
+1. Choose a locus, then open a station. The seal (statue, action, peg, sentence) is shown under it.
+2. Picture the statue doing the action at that spot. Say the station sentence aloud twice.
+3. Change the item, meaning, sound or image if a better one comes to you. What you type wins over the vault version.
+4. Tick **Watered today** when you have walked a station, and use **Walk this locus** to hear all seven in order.
+
+***Sync with the spreadsheet** copies your stations out or pastes them back in.*
+
+#### Wheels
+
+Three wheels (root, focus, aspect) that turn one verb root into its forms, then into sentences.
+
+1. On **Spin**, turn the root, focus and aspect wheels with ‹ and ›, or press **Spin the wheels** for a random set. Read the form aloud.
+2. Go to **Form drill**: type the form the wheels ask for and press **Check**. Use **Hint** if stuck.
+3. Go to **Sentence drill**: build the sentence (the places are your loci), then **Next sentence**.
+4. Keep **Reference** open when a pattern feels slippery: it shows how each pattern makes its three aspects.
+
+*Good first roots: *kain*, *sakay*, *luto*, *akyat*.*
+
+#### Grammar Pegs
+
+Each grammar rule hangs on a peg word from the Major System, so a station number calls up a rule.
+
+1. Start on the **Tagalog grammar** deck (24 rules). Use the filter chips to pick markers, verbs, aspect or particles.
+2. Read a card: the number, its peg word, and the rule. Picture the peg word doing the rule.
+3. Turn on **Quiz mode**: see the number or peg, say the rule, then flip to check.
+4. Switch to **English agreement** (30 rules) only when you want the English side.
+
+*Cards you mark as known are saved to this browser.*
+
+### Text size and phones
+
+- **A− / A+** in the top bar of both the main app and the six modules makes all text smaller or bigger (five steps, starting one step above normal). The choice is remembered in that browser and shared by both pages.
+- Both pages adapt to phone screens: the menus wrap, the panels stack, and nothing scrolls sideways. This was checked at iPhone 13 size.
+- To use it on a phone without a computer, the app can be put online as a **private claude.ai artifact** that only you can open. Drilling, the palace, the map, the six modules and Baybayin work there. Three things don't work in an artifact: microphone scoring, the *Export progress* download, and progress that reliably survives (the browser may clear it).
+- The vault itself is already on the phone as `Remote_Tahanan` in Obsidian, and the drill notes in `drills/` work there.
 
 ### Streamlit (`app/streamlit_app.py`)
 
@@ -372,6 +451,7 @@ node app/tests/smoke.js                       # needs `npm i playwright` and Chr
 - **Small, frequent commits.** Every vault or app change is committed and pushed straight away, on a `claude/...` branch with a pull request.
 - **Green, then merge.** When the Health check and App workflows pass, the PR is merged with a merge commit, so the many small commits stay in the history.
 - **PC first, repo second.** Vault edits land in the Obsidian vault on the PC first. The repo is updated to match, and both sides are md5-checked before and after each update.
+- **The README grows with the project.** Every PR that changes what the vault or app can do also updates this README in the same PR.
 - **Ownership.** One working thread owns `TAHANAN Vault/`, `tools/vault_health.py` and `health.yml`. Another owns `app/` and `app.yml`. Whoever touches the other side says so.
 
 ---
