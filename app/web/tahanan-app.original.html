@@ -191,7 +191,7 @@ html{font-size:calc(100%*var(--fz,1.15))}
 #mod-genii .reset-btn:hover { border-color: var(--ember); color: var(--ember); }
 #mod-genii .grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(310px, 100%), 1fr));
     gap: 18px;
   }
 #mod-genii .genii-card {
@@ -234,7 +234,7 @@ html{font-size:calc(100%*var(--fz,1.15))}
 #mod-genii .genii-virtue { font-size: calc(13px*var(--fz,1)); line-height: 1.5; color: var(--capiz); background: rgba(230,195,116,.07); border-left: 2px solid var(--brass); padding: 6px 10px; border-radius: 4px; }
 #mod-genii .genii-virtue .dim, #mod-genii .ring-say .dim { color: var(--capiz-dim); font-size: calc(12px*var(--fz,1)); }
 #mod-genii .ring-say { font-size: calc(12.5px*var(--fz,1)); margin-top: 4px; }
-#mod-genii .values-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; margin-top: 10px; text-align: left; }
+#mod-genii .values-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(220px, 100%), 1fr)); gap: 10px; margin-top: 10px; text-align: left; }
 #mod-genii .value-item { font-size: calc(13px*var(--fz,1)); background: rgba(92,140,130,.08); border-radius: 8px; padding: 8px 10px; }
 #mod-genii .value-item p { margin: 4px 0 0; color: var(--capiz-dim); font-size: calc(12.5px*var(--fz,1)); line-height: 1.5; }
 #mod-genii .default-function {
@@ -569,7 +569,7 @@ html{font-size:calc(100%*var(--fz,1.15))}
 #mod-pegs .quiz-toggle input { accent-color: var(--brass); }
 #mod-pegs .progress-note { text-align: center; font-family: 'IBM Plex Mono', monospace; font-size: calc(11px*var(--fz,1)); color: var(--capiz-dim); margin-bottom: 22px; }
 #mod-pegs .progress-note strong { color: var(--brass-bright); }
-#mod-pegs .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 14px; }
+#mod-pegs .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(270px, 100%), 1fr)); gap: 14px; }
 #mod-pegs .pegs-card {
     background: var(--panel); border: 1px solid var(--panel-edge); border-radius: 12px; padding: 16px 16px 14px;
     display: flex; flex-direction: column; gap: 8px; transition: opacity 0.2s, border-color 0.2s;
@@ -768,6 +768,14 @@ html{font-size:calc(100%*var(--fz,1.15))}
 #mod-walk .station-hint .hint-tag { font-family: 'IBM Plex Mono', monospace; font-size: calc(10px*var(--fz,1)); letter-spacing: 0.08em; text-transform: uppercase; color: var(--brass); margin-bottom: 4px; }
 #mod-walk .station-hint .hint-item { font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 600; font-size: 1.3rem; color: var(--capiz); }
 #mod-walk .station-hint .hint-imago { font-size: calc(12.5px*var(--fz,1)); color: var(--capiz-dim); line-height: 1.55; margin-top: 4px; }
+/* Fit any screen at any text size: nothing is ever wider than the window */
+html, body { max-width: 100%; }
+body { overflow-x: clip; }
+*, *::before, *::after { box-sizing: border-box; }
+img, svg, canvas, input, select, textarea, button { max-width: 100%; }
+p, li, td, th, h1, h2, h3, h4, .genii-card, .mode-btn { overflow-wrap: anywhere; }
+#mod-chain .mode-toggle { flex-wrap: wrap; }
+@media (max-width: 420px) { #mod-chain .mode-btn { padding: 7px 12px; } #mod-genii .genii-card { padding: 16px 14px 18px; } }
 </style>
 </head>
 <body>
