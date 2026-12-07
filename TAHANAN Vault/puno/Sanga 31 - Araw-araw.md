@@ -1,0 +1,57 @@
+---
+type: "sanga"
+cat: "noun"
+tags:
+  - tree
+cssclasses:
+  - g-noun
+verified: "no"
+sanga: "31"
+ocm: "510 Living standards and routines"
+---
+
+# Sanga 31 · Araw-araw
+
+> [!noun] 🌳 Daily routines
+> OCM 510 Living standards and routines. One branch of the [[Tagalog Tree]].
+
+## Ugat · the root
+
+- *Pagkagising ko, si Rose ang una kong naiisip.* · When I wake up, Rose is the first one I think of.
+- person:: [[Rose]]
+
+## Mga sangay · twigs
+
+### 31.1 Gising hanggang tulog · From waking to sleeping
+
+6 of 20 words · thin · 151 Tatoeba sentences touch it
+
+- dahon:: [[gising]], [[tulog]], [[ligo]], [[almusal]], [[antok]], [[pagod]]
+
+### 31.2 Lakad at bilin · Errands and plans
+
+2 of 15 words · bare · 53 Tatoeba sentences touch it
+
+- dahon:: [[balak]], [[lakad]]
+
+## Tulay · bridge leaves
+
+These words also hang on another branch. Each one is a path across the tree.
+
+- [[almusal]] → [[Sanga 05 - Pagkain at inumin]]
+- [[antok]] → [[Sanga 01 - Katawan at kalusugan]]
+- [[balak]] → [[Sanga 27 - Isip at pananalita]]
+- [[gising]] → [[Sanga 26 - Galaw]]
+- [[lakad]] → [[Sanga 26 - Galaw]]
+- [[ligo]] → [[Sanga 01 - Katawan at kalusugan]]
+- [[pagod]] → [[Sanga 01 - Katawan at kalusugan]]
+- [[tulog]] → [[Sanga 26 - Galaw]]
+
+## Bunga · fruit
+
+- bunga:: [[What I'm doing now]]
+
+## Relations
+
+- tree:: [[Tagalog Tree]]
+- report:: [[Gap report]]

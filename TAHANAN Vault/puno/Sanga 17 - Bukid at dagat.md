@@ -1,0 +1,56 @@
+---
+type: "sanga"
+cat: "noun"
+tags:
+  - tree
+cssclasses:
+  - g-noun
+verified: "no"
+sanga: "17"
+ocm: "240 Agriculture, 220 Food quest (fishing)"
+---
+
+# Sanga 17 · Bukid at dagat
+
+> [!noun] 🌳 Farm and sea
+> OCM 240 Agriculture, 220 Food quest (fishing). One branch of the [[Tagalog Tree]].
+
+## Ugat · the root
+
+- *Galing sa bukid ang bigas na niluto ni Rose.* · The rice Rose cooked comes from the farm.
+- person:: [[Rose]]
+
+## Mga sangay · twigs
+
+### 17.1 Pagsasaka · Farming
+
+9 of 25 words · thin · 21 Tatoeba sentences touch it
+
+- dahon:: [[ani]], [[bungkal]], [[tanim]], [[pitas]], [[palay]], [[bigas]], [[bukid]], [[kalabaw]], [[magsasaka]]
+
+### 17.2 Pangingisda · Fishing
+
+3 of 15 words · bare · 38 Tatoeba sentences touch it
+
+- dahon:: [[isda]], [[bangka]], [[paraw]]
+
+## Tulay · bridge leaves
+
+These words also hang on another branch. Each one is a path across the tree.
+
+- [[bangka]] → [[Sanga 14 - Sasakyan at paglalakbay]]
+- [[bukid]] → [[Sanga 08 - Lupa at tubig]]
+- [[isda]] → [[Sanga 05 - Pagkain at inumin]], [[Sanga 10 - Hayop at halaman]]
+- [[kalabaw]] → [[Sanga 10 - Hayop at halaman]]
+- [[magsasaka]] → [[Sanga 15 - Trabaho at hanapbuhay]]
+- [[palay]] → [[Sanga 10 - Hayop at halaman]]
+- [[paraw]] → [[Sanga 14 - Sasakyan at paglalakbay]]
+
+## Bunga · fruit
+
+- bunga:: [[Palay at bigas]], [[Buhay probinsya - province life]]
+
+## Relations
+
+- tree:: [[Tagalog Tree]]
+- report:: [[Gap report]]

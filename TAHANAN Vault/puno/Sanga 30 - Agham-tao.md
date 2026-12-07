@@ -1,0 +1,73 @@
+---
+type: "sanga"
+cat: "noun"
+tags:
+  - tree
+cssclasses:
+  - g-noun
+verified: "no"
+sanga: "30"
+ocm: "100-120 Orientation and methods, 180 Total culture, 550 Individuation"
+---
+
+# Sanga 30 · Agham-tao
+
+> [!noun] 🌳 Anthropology: studying people
+> OCM 100-120 Orientation and methods, 180 Total culture, 550 Individuation. One branch of the [[Tagalog Tree]].
+
+## Ugat · the root
+
+- *Itinuro sa akin ni Rose ang kahulugan ng kapwa.* · Rose taught me what kapwa means.
+- person:: [[Rose]]
+
+## Mga sangay · twigs
+
+### 30.1 Kultura at kaugalian · Culture and custom
+
+7 of 20 words · thin · 6 Tatoeba sentences touch it
+
+- dahon:: [[katutubo]], [[pamana]], [[pamahiin]], [[mano]], [[kamayan]], [[bayanihan]], [[pasalubong]]
+
+### 30.2 Pagkakakilanlan · Identity and belonging
+
+7 of 15 words · thin · 6 Tatoeba sentences touch it
+
+- dahon:: [[pangalan]], [[tao]], [[bayan]], [[bansa]], [[pinagmulan]], [[balikbayan]], [[katutubo]]
+
+### 30.3 Mga konseptong Pilipino · Filipino value concepts
+
+10 of 20 words · growing · 13 Tatoeba sentences touch it
+
+- dahon:: [[kapwa]], [[loob]], [[hiya]], [[utang]], [[malasakit]], [[dangal]], [[tiwala]], [[pakikibaka]], [[pananaw]], [[kanlungan]]
+
+## Tulay · bridge leaves
+
+These words also hang on another branch. Each one is a path across the tree.
+
+- [[balikbayan]] → [[Sanga 14 - Sasakyan at paglalakbay]], [[Sanga 34 - Pamayanan at kapakanan]]
+- [[bansa]] → [[Sanga 13 - Lugar at direksyon]], [[Sanga 22 - Pamahalaan at batas]]
+- [[bayan]] → [[Sanga 13 - Lugar at direksyon]]
+- [[bayanihan]] → [[Sanga 04 - Kapwa at pakikitungo]], [[Sanga 34 - Pamayanan at kapakanan]]
+- [[dangal]] → [[Sanga 02 - Damdamin at loob]]
+- [[hiya]] → [[Sanga 02 - Damdamin at loob]]
+- [[kamayan]] → [[Sanga 05 - Pagkain at inumin]]
+- [[kanlungan]] → [[Sanga 23 - Digmaan at kapayapaan]], [[Sanga 34 - Pamayanan at kapakanan]]
+- [[kapwa]] → [[Sanga 04 - Kapwa at pakikitungo]]
+- [[loob]] → [[Sanga 02 - Damdamin at loob]], [[Sanga 13 - Lugar at direksyon]]
+- [[malasakit]] → [[Sanga 04 - Kapwa at pakikitungo]]
+- [[mano]] → [[Sanga 04 - Kapwa at pakikitungo]]
+- [[pakikibaka]] → [[Sanga 24 - Kasaysayan at lipunan]]
+- [[pamahiin]] → [[Sanga 20 - Pananampalataya at paniniwala]]
+- [[pananaw]] → [[Sanga 33 - Agham at kaalaman]]
+- [[pasalubong]] → [[Sanga 04 - Kapwa at pakikitungo]], [[Sanga 34 - Pamayanan at kapakanan]]
+- [[tiwala]] → [[Sanga 04 - Kapwa at pakikitungo]]
+- [[utang]] → [[Sanga 04 - Kapwa at pakikitungo]], [[Sanga 16 - Pera at kalakalan]]
+
+## Bunga · fruit
+
+- bunga:: [[Kultura]], [[Kapwa - shared self]], [[Loob - the inner self]], [[Culture sources]]
+
+## Relations
+
+- tree:: [[Tagalog Tree]]
+- report:: [[Gap report]]
