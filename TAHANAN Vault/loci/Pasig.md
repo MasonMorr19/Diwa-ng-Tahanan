@@ -27,6 +27,8 @@ route::
 
 ## Relations
 
+- salawikain:: [[Ang tulog na hipon, tinatangay ng agos]]
+- balagtasan:: [[B01 Ilog o Dagat]]
 - history:: [[Jose Rizal]]
 - water:: [[Zambales]]
 - hearth:: [[Bulacan]]

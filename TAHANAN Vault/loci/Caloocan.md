@@ -25,6 +25,8 @@ route::
 
 ## Relations
 
+- salawikain:: [[Nasa Diyos ang awa, nasa tao ang gawa]]
+- balagtasan:: [[B03 Salita o Gawa]]
 - history:: [[Katipunan]]
 - hearth:: [[Pasig]]
 - culture:: [[Loob - the inner self]]

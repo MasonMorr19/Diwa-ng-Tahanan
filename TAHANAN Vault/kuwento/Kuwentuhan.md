@@ -71,6 +71,16 @@ verified: "no"
 | [[K38 Dalawang Alamat ng Sampaguita]] | Two Sampaguita Legends | legend (two versions) | [[sequence-words]] · [[connectors]] | [[Bulacan]] |
 | [[K39 Sampaguita]] | Sampaguita | short story (Maria Elena Paterno, tr. Barrios) | [[connectors]] · [[incompleted]] | [[Pasig]] |
 
+## My own short stories (known words only)
+
+Written for this vault from words that already have notes, so you can read them before the book. Each shows how many of its words you have met.
+
+| Story | English | Known words | Locus |
+|---|---|---|---|
+| [[M01 Miss na kita]] | I miss you already | 100% | [[Pasig]] |
+| [[M02 Tubig para sa lahat]] | Water for everyone | 99% | [[Bulacan]] |
+| [[M03 Ngayon]] | Now | 98% | [[Pasig]] |
+
 ## Threads to follow
 
 - **Peace and war:** [[K02 Kung Bakit Walang Kaibigan ang Paniki]] (a peace pact, and the friend who would not choose) · [[K38 Dalawang Alamat ng Sampaguita]] (love parted by war) · [[K30 Ang Babaeng Nakaputi sa Balete Drive]] (the disappeared). See [[Peace thread]].

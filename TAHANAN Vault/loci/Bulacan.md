@@ -25,6 +25,8 @@ route::
 
 ## Relations
 
+- salawikain:: [[Kapag may tiyaga, may nilaga]]
+- balagtasan:: [[B04 Sarili o Kapwa]]
 - history:: [[Malolos Republic]]
 - contains:: [[Marilao]]
 - hometown:: [[Pasig]]

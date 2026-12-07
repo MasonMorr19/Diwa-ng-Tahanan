@@ -25,6 +25,7 @@ route::
 
 ## Relations
 
+- salawikain:: [[Ang matapat na kaibigan, tunay na maaasahan]]
 - fellowship:: [[Boracay]]
 - place:: [[Chocolate Hills]]
 - grammar:: [[respect-pronouns]], [[occupation-words]], [[demonstratives]], [[ma-involuntary]], [[pag-upon]]

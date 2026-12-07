@@ -25,6 +25,8 @@ route::
 
 ## Relations
 
+- salawikain:: [[Pagkahaba-haba man ng prusisyon, sa simbahan din ang tuloy]]
+- balagtasan:: [[B02 Umaga o Gabi]]
 - return:: [[Pinellas Park]]
 - place:: [[Baguio Cathedral]]
 - grammar:: [[quantity-words]], [[time-markers]], [[sana]], [[exclamations]], [[connectors]], [[i-pattern]]

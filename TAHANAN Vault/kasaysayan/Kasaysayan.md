@@ -18,6 +18,7 @@ verified: "no"
 | [[Jose Rizal]] | 1861–1896 | [[Pasig]] (capital of Rizal province until 1975) | the pen |
 | [[Katipunan]] | 1892–1897 | [[Caloocan]] (Bonifacio Monument) | *anak ng bayan* |
 | [[Kartilya ng Katipunan]] | 1896 | [[Caloocan]] | *dangal*, *kapwa* |
+| [[Bayan Ko]] | 1929 | [[Bulacan]] (the poet's Santa Maria) | a reading lesson: the caged bird |
 | [[Malolos Republic]] | 1899 | [[Bulacan]] (Barasoain Church) | home becomes nation |
 | [[Anakbayan]] | 1998– | [[Caloocan]] | *makibaka*, the *maki-* prefix |
 | [[Tinapay at rosas]] | 1911–1912 | [[Pinellas Park]] | bread and roses: Rose binds |

@@ -25,6 +25,8 @@ route::
 
 ## Relations
 
+- salawikain:: [[Kung ano ang puno, siya rin ang bunga]]
+- balagtasan:: [[B05 Tinapay o Rosas]]
 - history:: [[Tinapay at rosas]]
 - two-coasts:: [[Two Coasts]], [[St. Petersburg]], [[Jollibee]]
 - family:: [[tatay]], [[nanay]]

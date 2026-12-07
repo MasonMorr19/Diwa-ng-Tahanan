@@ -50,6 +50,8 @@ Culture is how people do diplomacy without calling it that. Next: [[Diplomasya]]
 ## Relations
 
 - history:: [[Kasaysayan]]
+- debate:: [[Balagtasan]] · map [[Dialectics]]
+- proverbs:: [[Salawikain]]
 - hub:: [[00 Start Here]], [[Connections]]
 - diplomacy:: [[Diplomasya]], [[Diplomacy web]]
 - grammar:: [[maki-pakiki]], [[makipag-]], [[ka-an-nouns]], [[pagkaka-nouns]]
