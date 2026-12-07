@@ -53,7 +53,7 @@ ocm: "800 Numbers and measures (calendar)"
 These words also hang on another branch. Each one is a path across the tree.
 
 - [[bukas]] → [[Sanga 26 - Galaw]]
-- [[buwan]] → [[Sanga 09 - Panahon at langit]]
+- [[buwan]] → [[Sanga 09 - Panahon at langit]], [[Sanga 33 - Agham at kaalaman]]
 
 ## Bunga · fruit
 

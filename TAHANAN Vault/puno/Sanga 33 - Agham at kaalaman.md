@@ -24,9 +24,9 @@ ocm: "810 Sciences and humanities"
 
 ### 33.1 Agham · Science and nature study
 
-0 of 15 words · bare · 53 Tatoeba sentences touch it
+14 of 15 words · full · 53 Tatoeba sentences touch it
 
-- dahon:: *(empty: a gap to fill)*
+- dahon:: [[agham]], [[siyensiya]], [[planeta]], [[mundo]], [[daigdig]], [[bituin]], [[araw]], [[buwan]], [[hangin]], [[tubig]], [[kalikasan]], [[matematika]], [[kalawakan]], [[sansinukob]]
 
 ### 33.2 Kaalaman · Knowledge and ideas
 
@@ -38,10 +38,14 @@ ocm: "810 Sciences and humanities"
 
 These words also hang on another branch. Each one is a path across the tree.
 
+- [[araw]] → [[Sanga 09 - Panahon at langit]]
+- [[buwan]] → [[Sanga 09 - Panahon at langit]], [[Sanga 11 - Oras at kalendaryo]]
+- [[hangin]] → [[Sanga 09 - Panahon at langit]]
 - [[isip]] → [[Sanga 02 - Damdamin at loob]], [[Sanga 27 - Isip at pananalita]]
 - [[kamalayan]] → [[Sanga 02 - Damdamin at loob]]
 - [[pananaw]] → [[Sanga 30 - Agham-tao]]
 - [[totoo]] → [[Sanga 28 - Katangian]]
+- [[tubig]] → [[Sanga 05 - Pagkain at inumin]]
 
 ## Relations
 

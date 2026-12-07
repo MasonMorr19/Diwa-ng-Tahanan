@@ -36,17 +36,19 @@ ocm: "130 Geography (climate)"
 
 ### 09.3 Tag-ulan at tag-araw · Seasons and disasters
 
-2 of 15 words · bare · 25 Tatoeba sentences touch it
+9 of 15 words · growing · 25 Tatoeba sentences touch it
 
-- dahon:: [[bagyo]], [[baha]]
+- dahon:: [[bagyo]], [[baha]], [[tag-araw]], [[tag-init]], [[lindol]], [[sunog]], [[taglamig]], [[niyebe]], [[panahon]]
 
 ## Tulay · bridge leaves
 
 These words also hang on another branch. Each one is a path across the tree.
 
+- [[araw]] → [[Sanga 33 - Agham at kaalaman]]
 - [[bagyo]] → [[Sanga 34 - Pamayanan at kapakanan]]
 - [[baha]] → [[Sanga 34 - Pamayanan at kapakanan]]
-- [[buwan]] → [[Sanga 11 - Oras at kalendaryo]]
+- [[buwan]] → [[Sanga 11 - Oras at kalendaryo]], [[Sanga 33 - Agham at kaalaman]]
+- [[hangin]] → [[Sanga 33 - Agham at kaalaman]]
 - [[langit]] → [[Sanga 20 - Pananampalataya at paniniwala]]
 
 ## Bunga · fruit

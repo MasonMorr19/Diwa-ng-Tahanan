@@ -24,23 +24,27 @@ ocm: "640 State, 650 Government, 660 Political behaviour, 670 Law, 680 Offences"
 
 ### 22.1 Pamahalaan · Government
 
-3 of 20 words · bare · 15 Tatoeba sentences touch it
+15 of 20 words · growing · 15 Tatoeba sentences touch it
 
-- dahon:: [[batas]], [[bansa]], [[madla]]
+- dahon:: [[batas]], [[bansa]], [[madla]], [[pamahalaan]], [[pangulo]], [[presidente]], [[halalan]], [[mamamayan]], [[buwis]], [[karapatan]], [[kalayaan]], [[watawat]], [[politika]], [[hari]], [[reyna]]
 
 ### 22.2 Batas at krimen · Law, crime and police
 
-2 of 15 words · bare · 23 Tatoeba sentences touch it
+12 of 15 words · full · 23 Tatoeba sentences touch it
 
-- dahon:: [[husga]], [[katarungan]]
+- dahon:: [[husga]], [[katarungan]], [[pulis]], [[magnanakaw]], [[krimen]], [[kulungan]], [[batas]], [[abogado]], [[ebidensiya]], [[kasalanan]], [[biktima]], [[parusa]]
 - bunga:: [[halang ang bituka]]
 
 ## Tulay · bridge leaves
 
 These words also hang on another branch. Each one is a path across the tree.
 
+- [[abogado]] → [[Sanga 15 - Trabaho at hanapbuhay]]
 - [[bansa]] → [[Sanga 13 - Lugar at direksyon]], [[Sanga 30 - Agham-tao]]
+- [[hari]] → [[Sanga 24 - Kasaysayan at lipunan]]
 - [[husga]] → [[Sanga 27 - Isip at pananalita]]
+- [[kalayaan]] → [[Sanga 24 - Kasaysayan at lipunan]]
+- [[pulis]] → [[Sanga 15 - Trabaho at hanapbuhay]]
 
 ## Bunga · fruit
 

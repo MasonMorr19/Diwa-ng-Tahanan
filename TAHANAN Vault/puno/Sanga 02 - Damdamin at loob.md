@@ -62,7 +62,7 @@ These words also hang on another branch. Each one is a path across the tree.
 - [[kaluluwa]] → [[Sanga 20 - Pananampalataya at paniniwala]]
 - [[kamalayan]] → [[Sanga 33 - Agham at kaalaman]]
 - [[loob]] → [[Sanga 13 - Lugar at direksyon]], [[Sanga 30 - Agham-tao]]
-- [[mahal]] → [[Sanga 16 - Pera at kalakalan]]
+- [[mahal]] → [[Sanga 04 - Kapwa at pakikitungo]], [[Sanga 16 - Pera at kalakalan]]
 - [[pasensya]] → [[Sanga 04 - Kapwa at pakikitungo]]
 
 ## Bunga · fruit

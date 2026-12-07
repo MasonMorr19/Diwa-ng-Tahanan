@@ -24,9 +24,9 @@ ocm: "140 Human biology, 750 Sickness"
 
 ### 01.1 Bahagi ng katawan · Body parts
 
-7 of 40 words · bare · 213 Tatoeba sentences touch it
+29 of 40 words · growing · 213 Tatoeba sentences touch it
 
-- dahon:: [[buhok]], [[dugo]], [[mukha]], [[palad]], [[puso]], [[tiyan]], [[ulo]]
+- dahon:: [[buhok]], [[dugo]], [[mukha]], [[palad]], [[puso]], [[tiyan]], [[ulo]], [[kamay]], [[mata]], [[tenga]], [[ilong]], [[bibig]], [[ngipin]], [[dila]], [[leeg]], [[balikat]], [[braso]], [[kuko]], [[likod]], [[baywang]], [[binti]], [[paa]], [[tuhod]], [[balat]], [[buto]], [[baga]], [[pisngi]], [[katawan]], [[lalamunan]]
 - bunga:: [[buto't balat]]
 
 ### 01.2 Pandama · The senses
@@ -44,15 +44,16 @@ ocm: "140 Human biology, 750 Sickness"
 
 ### 01.4 Linis at ayos · Hygiene and grooming
 
-3 of 15 words · bare · 52 Tatoeba sentences touch it
+9 of 15 words · growing · 52 Tatoeba sentences touch it
 
-- dahon:: [[ligo]], [[hugas]], [[linis]]
+- dahon:: [[ligo]], [[hugas]], [[linis]], [[sabon]], [[tuwalya]], [[banyo]], [[palikuran]], [[salamin]], [[gupit]]
 
 ## Tulay · bridge leaves
 
 These words also hang on another branch. Each one is a path across the tree.
 
 - [[antok]] → [[Sanga 31 - Araw-araw]]
+- [[buto]] → [[Sanga 10 - Hayop at halaman]]
 - [[hugas]] → [[Sanga 06 - Bahay at gamit]]
 - [[ligo]] → [[Sanga 31 - Araw-araw]]
 - [[linis]] → [[Sanga 06 - Bahay at gamit]]

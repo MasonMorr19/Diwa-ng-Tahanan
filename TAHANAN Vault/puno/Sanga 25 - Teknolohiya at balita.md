@@ -24,15 +24,22 @@ ocm: "200 Communication, 410 Tools"
 
 ### 25.1 Teknolohiya · Phones, computers and machines
 
-0 of 15 words · bare · 70 Tatoeba sentences touch it
+12 of 15 words · full · 70 Tatoeba sentences touch it
 
-- dahon:: *(empty: a gap to fill)*
+- dahon:: [[telepono]], [[selpon]], [[kompyuter]], [[internet]], [[telebisyon]], [[radyo]], [[kamera]], [[makina]], [[larawan]], [[litrato]], [[mensahe]], [[email]]
 
 ### 25.2 Balita at media · News and media
 
-0 of 10 words · bare · 37 Tatoeba sentences touch it
+7 of 10 words · growing · 37 Tatoeba sentences touch it
 
-- dahon:: *(empty: a gap to fill)*
+- dahon:: [[balita]], [[pahayagan]], [[dyaryo]], [[magasin]], [[pelikula]], [[palabas]], [[ulat]]
+
+## Tulay · bridge leaves
+
+These words also hang on another branch. Each one is a path across the tree.
+
+- [[larawan]] → [[Sanga 06 - Bahay at gamit]], [[Sanga 19 - Sining at libangan]]
+- [[makina]] → [[Sanga 32 - Gawaan at enerhiya]]
 
 ## Relations
 

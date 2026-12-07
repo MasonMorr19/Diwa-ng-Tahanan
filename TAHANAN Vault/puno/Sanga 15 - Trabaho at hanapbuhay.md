@@ -24,9 +24,9 @@ ocm: "460 Labour, 470 Business, (occupations)"
 
 ### 15.1 Mga hanapbuhay · Occupations
 
-6 of 30 words · bare · 82 Tatoeba sentences touch it
+27 of 30 words · full · 82 Tatoeba sentences touch it
 
-- dahon:: [[guro]], [[magsasaka]], [[magbubukid]], [[manggagawa]], [[panadero]], [[sakada]]
+- dahon:: [[guro]], [[magsasaka]], [[magbubukid]], [[manggagawa]], [[panadero]], [[sakada]], [[doktor]], [[nars]], [[pulis]], [[abogado]], [[drayber]], [[tsuper]], [[mangingisda]], [[estudyante]], [[mag-aaral]], [[kusinero]], [[karpintero]], [[sundalo]], [[artista]], [[mang-aawit]], [[manunulat]], [[pari]], [[dentista]], [[bumbero]], [[katulong]], [[empleyado]], [[amo]]
 
 ### 15.2 Sa trabaho · At work
 
@@ -45,10 +45,13 @@ ocm: "460 Labour, 470 Business, (occupations)"
 
 These words also hang on another branch. Each one is a path across the tree.
 
+- [[abogado]] → [[Sanga 22 - Pamahalaan at batas]]
 - [[gawa]] → [[Sanga 32 - Gawaan at enerhiya]]
 - [[guro]] → [[Sanga 18 - Pag-aaral at wika]]
 - [[magsasaka]] → [[Sanga 17 - Bukid at dagat]]
+- [[mangingisda]] → [[Sanga 17 - Bukid at dagat]]
 - [[opisina]] → [[Sanga 13 - Lugar at direksyon]]
+- [[pulis]] → [[Sanga 22 - Pamahalaan at batas]]
 - [[sakada]] → [[Sanga 34 - Pamayanan at kapakanan]]
 
 ## Bunga · fruit

@@ -29,6 +29,7 @@ syllables:: bu·wan
 
 - sanga:: [[Sanga 09 - Panahon at langit]]
 - sanga:: [[Sanga 11 - Oras at kalendaryo]]
+- sanga:: [[Sanga 33 - Agham at kaalaman]]
 - culture:: [[Cordillera calendars]]
 - grammar:: [[time-markers]]
 - family:: [[araw]]

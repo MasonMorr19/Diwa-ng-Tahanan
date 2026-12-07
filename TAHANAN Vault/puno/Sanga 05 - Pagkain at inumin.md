@@ -73,6 +73,8 @@ These words also hang on another branch. Each one is a path across the tree.
 - [[kamayan]] → [[Sanga 30 - Agham-tao]]
 - [[lechon]] → [[Sanga 19 - Sining at libangan]]
 - [[manok]] → [[Sanga 10 - Hayop at halaman]]
+- [[niyog]] → [[Sanga 10 - Hayop at halaman]]
+- [[tubig]] → [[Sanga 33 - Agham at kaalaman]]
 
 ## Bunga · fruit
 

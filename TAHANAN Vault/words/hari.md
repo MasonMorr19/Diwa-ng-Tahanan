@@ -21,6 +21,7 @@ syllables:: ha·ri
 
 ## Relations
 
+- sanga:: [[Sanga 22 - Pamahalaan at batas]]
 - sanga:: [[Sanga 24 - Kasaysayan at lipunan]]
 - compound:: [[bahaghari]]
 - grammar:: [[compound-words]]

@@ -30,9 +30,9 @@ ocm: "510 Living standards and routines"
 
 ### 31.2 Lakad at bilin · Errands and plans
 
-2 of 15 words · bare · 56 Tatoeba sentences touch it
+5 of 15 words · thin · 56 Tatoeba sentences touch it
 
-- dahon:: [[balak]], [[lakad]]
+- dahon:: [[balak]], [[lakad]], [[plano]], [[bakasyon]], [[pahinga]]
 
 ## Tulay · bridge leaves
 

@@ -37,9 +37,9 @@ ocm: "570 Interpersonal relations, 580 Marriage"
 
 ### 04.3 Ligawan at kasal · Courtship and marriage
 
-2 of 20 words · bare · 68 Tatoeba sentences touch it
+11 of 20 words · growing · 68 Tatoeba sentences touch it
 
-- dahon:: [[harana]], [[singsing]]
+- dahon:: [[harana]], [[singsing]], [[kasal]], [[nobyo]], [[nobya]], [[kasintahan]], [[pag-ibig]], [[diborsyo]], [[mahal]], [[petsa]], [[pangako]]
 - bunga:: [[kabiyak ng dibdib]], [[matamis ang dila]], [[namamangka sa dalawang ilog]]
 
 ### 04.4 Utang na loob at pakikisama · Reciprocity and getting along
@@ -59,6 +59,7 @@ These words also hang on another branch. Each one is a path across the tree.
 - [[kapitbahay]] → [[Sanga 34 - Pamayanan at kapakanan]]
 - [[kapwa]] → [[Sanga 30 - Agham-tao]]
 - [[kumusta]] → [[Sanga 29 - Mga salitang pandugtong]]
+- [[mahal]] → [[Sanga 02 - Damdamin at loob]], [[Sanga 16 - Pera at kalakalan]]
 - [[malasakit]] → [[Sanga 30 - Agham-tao]]
 - [[mano]] → [[Sanga 30 - Agham-tao]]
 - [[padala]] → [[Sanga 34 - Pamayanan at kapakanan]]

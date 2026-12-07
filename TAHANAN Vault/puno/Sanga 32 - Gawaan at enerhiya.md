@@ -30,9 +30,9 @@ ocm: "320 Basic materials, 330 Building, 370 Energy, 400 Machines"
 
 ### 32.2 Kuryente at makina · Electricity, fuel and machines
 
-2 of 12 words · bare · 32 Tatoeba sentences touch it
+7 of 12 words · growing · 32 Tatoeba sentences touch it
 
-- dahon:: [[ilaw]], [[apoy]]
+- dahon:: [[ilaw]], [[apoy]], [[kuryente]], [[gasolina]], [[makina]], [[enerhiya]], [[kandila]]
 
 ## Tulay · bridge leaves
 
@@ -42,7 +42,8 @@ These words also hang on another branch. Each one is a path across the tree.
 - [[gawa]] → [[Sanga 15 - Trabaho at hanapbuhay]]
 - [[giba]] → [[Sanga 26 - Galaw]]
 - [[ilaw]] → [[Sanga 06 - Bahay at gamit]]
-- [[kahoy]] → [[Sanga 08 - Lupa at tubig]]
+- [[kahoy]] → [[Sanga 08 - Lupa at tubig]], [[Sanga 10 - Hayop at halaman]]
+- [[makina]] → [[Sanga 25 - Teknolohiya at balita]]
 - [[pader]] → [[Sanga 06 - Bahay at gamit]]
 - [[tatag]] → [[Sanga 26 - Galaw]]
 

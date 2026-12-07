@@ -30,9 +30,9 @@ ocm: "340 Structures, 350 Equipment of buildings, 410 Tools"
 
 ### 06.2 Kasangkapan · Furniture
 
-2 of 15 words · bare · 51 Tatoeba sentences touch it
+9 of 15 words · growing · 51 Tatoeba sentences touch it
 
-- dahon:: [[mesa]], [[upuan]]
+- dahon:: [[mesa]], [[upuan]], [[kama]], [[silya]], [[aparador]], [[kumot]], [[kurtina]], [[banig]], [[bangko]]
 
 ### 06.3 Gamit sa bahay · Household objects
 
@@ -53,7 +53,7 @@ These words also hang on another branch. Each one is a path across the tree.
 - [[baraha]] → [[Sanga 19 - Sining at libangan]]
 - [[hugas]] → [[Sanga 01 - Katawan at kalusugan]]
 - [[ilaw]] → [[Sanga 32 - Gawaan at enerhiya]]
-- [[larawan]] → [[Sanga 19 - Sining at libangan]]
+- [[larawan]] → [[Sanga 19 - Sining at libangan]], [[Sanga 25 - Teknolohiya at balita]]
 - [[linis]] → [[Sanga 01 - Katawan at kalusugan]]
 - [[pader]] → [[Sanga 32 - Gawaan at enerhiya]]
 - [[tela]] → [[Sanga 07 - Damit at palamuti]]

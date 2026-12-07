@@ -38,6 +38,8 @@ ocm: "170 History and culture change, 560 Social stratification"
 
 These words also hang on another branch. Each one is a path across the tree.
 
+- [[hari]] → [[Sanga 22 - Pamahalaan at batas]]
+- [[kalayaan]] → [[Sanga 22 - Pamahalaan at batas]]
 - [[pakikibaka]] → [[Sanga 30 - Agham-tao]]
 
 ## Bunga · fruit

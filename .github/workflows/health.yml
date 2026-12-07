@@ -21,6 +21,7 @@ jobs:
       - name: Tagalog Tree is up to date
         run: |
           python3 tools/tree/make_fruit.py --check
+          python3 tools/tree/make_leaves.py --check
           python3 tools/tree/grow.py --check
 
       - name: App builds from the vault

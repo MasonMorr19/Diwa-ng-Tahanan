@@ -32,6 +32,7 @@ A photo, painting or mural. *malaking larawan sa pader* = a big picture on the w
 
 - sanga:: [[Sanga 06 - Bahay at gamit]]
 - sanga:: [[Sanga 19 - Sining at libangan]]
+- sanga:: [[Sanga 25 - Teknolohiya at balita]]
 - locus:: [[Los Angeles]]
 - see-also:: [[pader]]
 - person:: [[Rose]]
