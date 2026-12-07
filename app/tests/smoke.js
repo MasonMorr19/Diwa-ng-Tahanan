@@ -41,6 +41,18 @@ const ROUTES = ['', 'drill', 'forge', 'voice', 'study', 'exercises', 'nest', 'ma
     await box.check(); await page.reload(); await page.waitForTimeout(400);
     if (!(await page.locator('[data-t]').first().isChecked())) errors.push('#/study: tick was not saved');
   }
+  // clicking inside a room keeps your place on the page; a new room starts at the top
+  await page.setViewportSize({ width: 1280, height: 700 });
+  await page.goto(INDEX + '#/words'); await page.waitForTimeout(400);
+  await page.evaluate(() => window.scrollTo(0, 300)); await page.waitForTimeout(100);
+  await page.locator('.list button[data-item]').nth(15).click(); await page.waitForTimeout(300);
+  const kept = await page.evaluate(() => scrollY);
+  if (kept < 100) errors.push(`#/words: clicking a word jumped to the top (scrollY ${kept})`);
+  await page.evaluate(() => { location.hash = '#/exercises'; }); await page.waitForTimeout(300);
+  if (await page.evaluate(() => scrollY) !== 0) errors.push('#/exercises: a new room did not start at the top');
+  // English body is 2pt smaller than Tagalog's base; Tagalog word headings keep their size
+  const fz = await page.evaluate(() => { const r = parseFloat(getComputedStyle(document.documentElement).fontSize); return { root: r, body: parseFloat(getComputedStyle(document.body).fontSize) }; });
+  if (Math.abs(fz.root - fz.body - 8 / 3) > 0.05) errors.push(`English body is not 2pt smaller (root ${fz.root}px, body ${fz.body}px)`);
   await browser.close();
   if (errors.length) { console.error('\nFAILED\n' + errors.join('\n')); process.exit(1); }
   console.log(`\nAll ${ROUTES.length} rooms opened offline without errors; map drew ${shapes} shapes.`);
