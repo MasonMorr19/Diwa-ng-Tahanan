@@ -39,17 +39,20 @@ verified: "no"
 | [[Hudhud]] | the Ifugao chanted story | [[Baguio]] |
 | [[Bahay at silong]] | houses on posts and the space beneath | [[Bulacan]] |
 | [[Kain tayo - food and care]] | food as care: rice, meals, kamayan, carinderia | [[Bulacan]] |
+| [[Buhay probinsya - province life]] | fire, farm, paths, floods and neighbours | [[Cabagan]] |
+| [[Palengke at sari-sari - market and corner store]] | buying a little at a time; street food | [[Caloocan]] |
+| [[Pamamanhikan at harana - courtship and feasts]] | families meet, serenades, lechon, mano po | [[Bohol]] |
 
 ## Where it leads
 
-Culture is how people do diplomacy without calling it that. Next: [[Diplomasya]] and the full map [[Diplomacy web]]. Sources: [[Culture sources]]. Stories to read with all this: [[Kuwentuhan]].
+Culture is how people do diplomacy without calling it that. Next: [[Diplomasya]] and the full map [[Diplomacy web]]. Sources: [[Culture sources]] and the YouTube [[Vlog sources]]. Stories to read with all this: [[Kuwentuhan]].
 
 ## Relations
 
 - hub:: [[00 Start Here]], [[Connections]]
 - diplomacy:: [[Diplomasya]], [[Diplomacy web]]
 - grammar:: [[maki-pakiki]], [[makipag-]], [[ka-an-nouns]], [[pagkaka-nouns]]
-- practice:: [[ex-32 Kapwa and loob]], [[ex-33 Talking between nations]], [[ex-34 Kain tayo]]
+- practice:: [[ex-32 Kapwa and loob]], [[ex-33 Talking between nations]], [[ex-34 Kain tayo]], [[ex-35 Buhay probinsya]]
 - table:: [[Hapag web]], [[At the table]]
 - peace-thread:: [[Peace thread]]
 - person:: [[Rose]]

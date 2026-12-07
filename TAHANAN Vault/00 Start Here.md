@@ -49,6 +49,8 @@ Open [[02 Learning Path]] and do the first unticked step. That is all.
 
 **Culture and diplomacy:** [[Kultura]] (kapwa, loob, peace pacts, rice, calendars) · [[Diplomasya]] · map [[Diplomacy web]] · [[ex-32 Kapwa and loob]] · [[ex-33 Talking between nations]]
 
+**Province life (from vlogs):** [[Buhay probinsya - province life]] · [[Palengke at sari-sari - market and corner store]] · [[Pamamanhikan at harana - courtship and feasts]] · [[ex-35 Buhay probinsya]] · sources [[Vlog sources]]
+
 **Food and the table:** [[Kain tayo - food and care]] · map [[Hapag web]] · [[At the table]] · [[At the carinderia]] · [[Bank - At the table]] · [[ex-34 Kain tayo]]
 
 **Stories:** [[Kuwentuhan]] (companion notes for 40 stories from Joi Barrios, beginning to advanced, in `kuwento/`)

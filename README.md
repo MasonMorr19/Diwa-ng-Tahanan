@@ -241,7 +241,7 @@ The **Major System** (`pegs/Major System.md`) maps sounds to digits in both Taga
 | **Phrase sets** | `phrases/`, `Phrase Bank` | Casual vs polite (*po*) pairs in 16 situations, plus 27 sets with *Say it in beats*. |
 | **Exercises** | `exercises/`, `Exercise Map` | 34 exercises, each tied to a locus and a list of rules. |
 | **Study guides** | `study/` | S01–S09: goals, minutes, tick-off tasks, *Check yourself* fold-outs, beats and an Obsidian canvas map. |
-| **Culture** | `kultura/` | Kapwa and loob, peace pacts, rice, calendars, houses, and *Kain tayo*: food and care. |
+| **Culture** | `kultura/` | Kapwa and loob, peace pacts, rice, calendars, houses, *Kain tayo* (food and care), province life, the market and sari-sari store, courtship and feasts. Vlog references are listed by title in `Vlog sources`. |
 | **Diplomacy** | `diplomasya/`, `connections/Diplomacy web` | Every locus has a diplomacy thread, from war to treaty. |
 | **Stories** | `kuwento/`, `Kuwentuhan` | Companion notes for 39 stories, beginner to advanced: own summary, key words, grammar and questions. No book text. |
 | **Food** | `connections/Hapag web`, `At the table`, `At the carinderia`, ex-34 | Meals, dishes, pantry, cooking verbs, taste and table manners. |
@@ -298,12 +298,12 @@ Everything is described in detail in **[`app/README.md`](app/README.md)**. In sh
 
 | Module | What it does |
 |---|---|
-| **Genii Loci** | Codenamed guardians for each place, with rings of closeness (*kaibigan, kapatid, tagapayo, kasama, kapwa*). |
-| **Contraction Walk** | Seven reflective steps, *To Be … To Intend*, each with an *At the table* prompt, ending at a mirror. |
-| **Chain** | Links between loci drawn from the vault's `chains/` notes (fixed, reversed, fluid). |
-| **Palace Builder** | Build stations on the vault's loci. |
-| **Wheels** | Spin verb × focus × aspect × pronoun into sentences, including food verbs (*kain, tikim, ihaw, prito, hain …*). |
-| **Grammar Pegs** | Peg images (Tie, Noah, Ham …) for the 30 English subject–verb agreement rules. |
+| **Genii Loci** | Codenamed guardians, each with a Filipino virtue and saying, rings of closeness (*kaibigan … kapwa*) with a phrase for each ring, and a panel of values (*bayanihan, pakikisama, paggalang …*). |
+| **Contraction Walk** | Seven reflective steps, *To Be … To Intend*, each with its Tagalog name, a Tagalog sentence starter and an *At the table* prompt, ending at a mirror. |
+| **Chain** | Links between loci from the vault's `chains/` notes (every locus is linked), plus a Tagalog grammar mode and the English agreement mode. |
+| **Palace Builder** | All 13 loci; each station starts from the vault's seal (item, meaning, image, statue, action, peg, sentence) and can be made your own. |
+| **Wheels** | Spin verb × focus × aspect × pronoun into sentences, including food verbs (*tikim, ihaw, prito, hain …*) and province verbs (*sakay, tanim, ani, tinda, igib …*). |
+| **Grammar Pegs** | Two decks: 24 Tagalog rules on the palace's Tagalog peg words (*tuwa, ina, ama …*), and 30 English agreement rules (Tie, Noah, Ham …). |
 
 This file is **generated**: edit `tahanan-app.original.html`, then run `python app/tools/patch_classic.py`.
 

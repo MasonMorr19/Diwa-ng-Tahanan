@@ -179,3 +179,16 @@ From [[Kultura]] and [[Diplomasya]].
 - [[Ano ang ulam natin ngayon]]
 - [[Magkano po ang isang order ng adobo]]
 - [[Nagsalo ang mga sundalo sa iisang dahon ng saging]]
+
+## Province life (from the vlogs)
+
+- [[Sumakay kami ng tricycle papunta sa palengke]]
+- [[Pabili po ng kape]]
+- [[Nagtanim si Lola ng kalabasa]]
+- [[Bumaha na naman sa bahay nila]]
+- [[Nagmano ang mga bata kay Lolo]]
+- [[Kinanta niya ang harana sa ilalim ng bintana]]
+- [[Bukas ang gate para sa lahat ng bisita]]
+- [[Pansit ang handa namin para humaba ang buhay]]
+- [[May solar panel sila kaya may ilaw sa gabi]]
+- [[Magkano po ang isang kilo ng bangus]]
