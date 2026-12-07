@@ -834,7 +834,7 @@ R.balagtasan = {
         ${hub ? `<p class="small" style="margin-top:10px"><a data-note="${esc(hub.name)}">What is a balagtasan?</a> · <a data-note="Dialectics">Dialectics map</a></p>` : ''}</div>
       <div class="panel">
         <p class="eyebrow">Paksa · ${esc(m.locus || '')} · level ${esc(m.level || '1')}</p>
-        <h2>${esc(m.title_tl || cur.name)} <span class="muted" style="font-size:1rem">${esc(m.title_en || '')}</span></h2>
+        <h2 class="tlh">${esc(m.title_tl || cur.name)} <span class="muted" style="font-size:1rem">${esc(m.title_en || '')}</span></h2>
         <div class="grid g2" style="margin-top:12px">
           <div class="callout"><div class="callout-title">Panig 1 · thesis · ${esc(p1.title)}</div>${verse(p1)}</div>
           <div class="callout" style="border-left-color:#5cc0a8"><div class="callout-title">Panig 2 · antithesis · ${esc(p2.title)}</div>${verse(p2)}</div>

@@ -18,10 +18,16 @@
   --ph:'Tahanan PH Scripts';--serif:var(--ph),'Cormorant Garamond',Georgia,serif;--sans:var(--ph),'Inter',system-ui,sans-serif;--mono:var(--ph),'IBM Plex Mono',ui-monospace,monospace;
 }
 *{box-sizing:border-box}
+/* English body text and big headings 2pt smaller (--en-down). Small labels, tabs and subheadings (h3, h4) keep their size. */
+:root{--en-down:2pt}
 html{font-size:calc(100%*var(--fz,1.15))}
-/* Tagalog a step larger than English (--tlz) */
+body{font-size:calc(1rem - var(--en-down))}
+h3{font-size:calc(1.17em + 1.17*var(--en-down))}h4{font-size:calc(1em + var(--en-down))}
+/* Tagalog a step larger than English (--tlz), measured from the size before the 2pt cut (--tl-back) */
 :root{--tlz:1.15}
-.note-body td:first-child,.note-body strong,.note-body b,.note-body li>em,.note-body p>em,.tile,.built,.station .it,.pill[data-note],.list button>b{font-size:calc(1em*var(--tlz))}
+.note-body,.station{--tl-back:var(--en-down)}.note-body table,.note-body h3,.note-body h4{--tl-back:0px}
+.note-body td:first-child,.note-body strong,.note-body b,.note-body li>em,.note-body p>em,.tile,.built,.station .it,.pill[data-note],.list button>b{font-size:calc((1em + var(--tl-back,0px))*var(--tlz))}
+.tlh{font-size:1.5rem!important}.card .prompt.tlh{font-size:clamp(1.6rem,3.6vw,2.4rem)!important}
 .list button{font-size:calc(15px*var(--fz,1))}.bay{font-size:1.25em}
 .textsize{display:inline-flex;gap:4px}.textsize button{font:inherit;font-size:calc(13px*var(--fz,1));color:var(--capiz,#f1ead9);background:transparent;border:1px solid var(--panel-edge,#2a3752);border-radius:8px;padding:4px 9px;cursor:pointer}.textsize button:hover{border-color:var(--brass,#c6a15b)}
 @media (max-width:600px){.wrap{padding:14px 12px 60px}header.top{gap:10px}nav.tabs{margin-left:0}nav.tabs.subnav{justify-content:flex-start;margin-top:0}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.panel{padding:14px}.station{grid-template-columns:34px 1fr}.row{flex-wrap:wrap}}
@@ -46,8 +52,8 @@ nav.tabs.subnav a{font-size:calc(12px*var(--fz,1));padding:5px 10px}
 .seal b{font-family:var(--mono);font-weight:500;font-size:calc(10.5px*var(--fz,1));color:var(--brass);letter-spacing:.06em;text-transform:uppercase;margin-right:4px}
 nav.tabs a .tl{display:block;font-family:var(--mono);font-size:calc(9.5px*var(--fz,1));letter-spacing:.08em;opacity:.8}
 h1,h2,h3{font-family:var(--serif);font-weight:600;color:var(--capiz);margin:0 0 10px}
-h1{font-style:italic;font-size:clamp(1.8rem,4vw,2.6rem)}
-h2{font-size:1.5rem}
+h1{font-style:italic;font-size:calc(clamp(1.8rem,4vw,2.6rem) - var(--en-down))}
+h2{font-size:calc(1.5rem - var(--en-down))}
 .eyebrow{font-family:var(--mono);font-size:calc(11px*var(--fz,1));letter-spacing:.16em;text-transform:uppercase;color:var(--brass);margin:0 0 8px}
 .sub{color:var(--capiz-dim);max-width:640px;line-height:1.55;margin:0 0 18px}
 .panel{background:linear-gradient(180deg,#131c33 0%,#0d1526 100%);border:1px solid var(--panel-edge);border-radius:16px;padding:20px}
@@ -79,10 +85,10 @@ label.chk{font-size:calc(13px*var(--fz,1));color:var(--capiz-dim);display:flex;g
 .station{display:grid;grid-template-columns:44px 1fr;gap:10px;padding:10px;border:1px solid var(--panel-edge);border-radius:10px;background:var(--night-2)}
 .station .rn{font-family:var(--serif);font-size:1.3rem;color:var(--brass);text-align:center}
 .station .st{font-size:calc(12px*var(--fz,1));color:var(--capiz-dim)} .station .it{font-weight:600}
-.rose-image{font-family:var(--serif);font-style:italic;font-size:1.15rem;color:var(--rose);margin:6px 0 10px;line-height:1.4}
+.rose-image{font-family:var(--serif);font-style:italic;font-size:calc(1.15rem - var(--en-down));color:var(--rose);margin:6px 0 10px;line-height:1.4}
 /* drill */
 .card{min-height:240px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:30px 20px}
-.card .prompt{font-family:var(--serif);font-size:clamp(1.6rem,3.6vw,2.4rem);line-height:1.25}
+.card .prompt{font-family:var(--serif);font-size:calc(clamp(1.6rem,3.6vw,2.4rem) - var(--en-down));line-height:1.25}
 .card .answer{margin-top:16px;font-size:1.05rem;color:var(--brass-bright);min-height:1.5em}
 .card .meta{margin-top:14px}
 .tiles{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px;min-height:44px}
@@ -93,7 +99,7 @@ label.chk{font-size:calc(13px*var(--fz,1));color:var(--capiz-dim);display:flex;g
 .boxes span{font-family:var(--mono);font-size:calc(11px*var(--fz,1));padding:4px 8px;border-radius:6px;background:var(--night-2);border:1px solid var(--panel-edge)}
 .ok{color:#9cc7bd}.bad{color:#e0a08c}
 /* notes */
-.note-body{line-height:1.6;font-size:calc(14.5px*var(--fz,1))}
+.note-body{line-height:1.6;font-size:calc(14.5px*var(--fz,1) - var(--en-down))}
 .note-body table{border-collapse:collapse;margin:10px 0;width:100%;font-size:calc(13.5px*var(--fz,1))}
 .note-body th,.note-body td{border:1px solid var(--panel-edge);padding:6px 8px;text-align:left;vertical-align:top}
 .note-body th{background:var(--panel);font-weight:600}
@@ -101,8 +107,8 @@ label.chk{font-size:calc(13px*var(--fz,1));color:var(--capiz-dim);display:flex;g
 .note-body a.wl{cursor:pointer;text-decoration:none;border-bottom:1px dotted var(--brass)}
 .note-body code{font-family:var(--mono);font-size:calc(12.5px*var(--fz,1));background:var(--night-2);padding:1px 5px;border-radius:5px}
 .callout{border-left:3px solid var(--brass);background:var(--night-2);border-radius:8px;padding:10px 14px;margin:10px 0}
-.callout-title{font-weight:600;margin-bottom:4px}
-details.callout summary{cursor:pointer;font-weight:600;color:var(--brass-bright)}
+.callout-title{font-weight:600;margin-bottom:4px;font-size:calc(1em + var(--en-down))}
+details.callout summary{cursor:pointer;font-weight:600;color:var(--brass-bright);font-size:calc(1em + var(--en-down))}
 .c-success{border-color:var(--verdigris)} .c-warning{border-color:var(--ember)}
 .field{font-size:calc(13px*var(--fz,1));margin:2px 0}.field .k{font-family:var(--mono);color:var(--brass)}.field i{color:var(--capiz-dim)}
 .list{display:grid;gap:6px;max-height:70vh;overflow:auto;padding-right:4px}
@@ -307,7 +313,7 @@ function locusPanel(name) {
     + ['statue', 'action', 'peg', 'sentence'].filter((k) => s[k]).map((k) => `<div class="seal note-body"><b>${k}</b>${H(s, k)}${k === 'sentence' ? ' ' + spk(s[k]) : ''}</div>`).join('')
     + `</div></div>`).join('');
   return `<p class="eyebrow">Locus · ${esc(l.theme || 'theme open')}${l.name === D.rose.home ? ' · Rose’s home' : ''}</p>
-    <h2 data-note="${esc(l.name)}" style="cursor:pointer">${esc(l.name)} <span class="bay muted" style="font-size:1.1rem">${esc(l.baybayin || '')}</span></h2>
+    <h2 class="tlh" data-note="${esc(l.name)}" style="cursor:pointer">${esc(l.name)} <span class="bay muted" style="font-size:1.1rem">${esc(l.baybayin || '')}</span></h2>
     ${l.rose_image ? `<p class="rose-image">${esc(l.rose_image)}</p>` : ''}
     <p class="small muted">${esc(l.summary)}</p>
     ${learnLinks(l.name, true)}
@@ -495,7 +501,7 @@ function showCard() {
     return;
   }
   const front = m === 'tl' ? s.tl : s.en, back = m === 'tl' ? s.en : s.tl;
-  el.innerHTML = `${counter}<div class="prompt">${esc(front)} ${m === 'tl' ? spk(s.tl) : ''}</div><div class="answer" id="ans"></div>
+  el.innerHTML = `${counter}<div class="prompt${m === 'tl' ? ' tlh' : ''}">${esc(front)} ${m === 'tl' ? spk(s.tl) : ''}</div><div class="answer" id="ans"></div>
     <div class="row" id="acts" style="justify-content:center;margin-top:12px"><button class="btn primary" id="show">Show (space)</button></div>${tags}`;
   const reveal = () => {
     $('#ans').innerHTML = esc(back) + (m === 'en' ? ' ' + spk(s.tl) : '') + (s.note && NOTES[s.note] ? ` <a class="small" data-note="${esc(s.note)}">${s.src === 'words' ? 'open the word' : s.src === 'phrases' ? 'open the set' : 'word by word'}</a>` : '');
@@ -557,7 +563,7 @@ function viewLibrary(kind, sel, q) {
   <div class="grid" style="grid-template-columns:minmax(220px,300px) minmax(0,1fr)">
     <div class="panel"><div class="row" style="margin-bottom:10px"><input type="search" id="q" placeholder="Search" value="${esc(q.get('q') || '')}" style="flex:1"><select id="cat"><option value="">All</option>${cats.map((x) => `<option ${x === cat ? 'selected' : ''}>${esc(x)}</option>`).join('')}</select></div>
       <div class="list">${shown.map((x) => `<button class="${cur && cur.name === x.name ? 'on' : ''}" data-item="${esc(x.name)}">${esc(isG ? x.name : x.tl)}<small>${esc(isG ? x.cat : (x.en || x.cat))}</small></button>`).join('') || '<p class="muted small">Nothing matches.</p>'}</div></div>
-    <div class="panel">${cur ? `<p class="eyebrow">${esc(cur.cat || kind)}</p><h2>${esc(isG ? cur.name : cur.tl)} ${isG ? '' : spk(cur.tl)}</h2>
+    <div class="panel">${cur ? `<p class="eyebrow">${esc(cur.cat || kind)}</p><h2${isG ? '' : ' class="tlh"'}>${esc(isG ? cur.name : cur.tl)} ${isG ? '' : spk(cur.tl)}</h2>
       ${isG ? '' : `<p class="small"><span class="bay" style="font-size:1.4rem">${esc(cur.baybayin)}</span> &nbsp; <span class="pill">Major, Tagalog sounds: ${esc(cur.major_tl || '–')}</span><span class="pill">English sounds: ${esc(cur.major_en || '–')}</span> <a class="small" href="#/pegs?w=${encodeURIComponent(cur.tl)}">open in the encoder</a></p>`}
       <div class="note-body">${cur.html}</div>
       <div class="row" style="margin-top:14px">${isG ? `<a class="btn" href="#/drill?rule=${encodeURIComponent(cur.name)}&all=1">Drill sentences that use this</a>` : ''}</div>
@@ -605,8 +611,10 @@ function viewRose() {
 }
 
 /* ---------------- router ---------------- */
+let lastTop = null;
 function route() {
   const h = location.hash.replace(/^#\/?/, '');
+  const keepY = window.scrollY;
   const [path, qs] = h.split('?');
   const q = new URLSearchParams(qs || '');
   const [top, arg] = path.split('/').map((x) => decodeURIComponent(x || ''));
@@ -618,7 +626,9 @@ function route() {
   else if (top === 'rose') viewRose();
   else if (ROOMS[top]) ROOMS[top].render(CTX, arg, q);
   else viewHome(q);
-  window.scrollTo(0, 0);
+  // Clicking inside a room keeps your place on the page; only a new room starts at the top.
+  window.scrollTo(0, top === lastTop ? keepY : 0);
+  lastTop = top;
 }
 const CTX = { D, $, esc, view, NOTES, openNote, toast, today, logToday, saveP, spk, speak, get P() { return P; }, locusPanel, palaceSVG };
 window.addEventListener('hashchange', () => { stopWalk(); route(); });

@@ -35,7 +35,10 @@ st.markdown(
     """<style>
     .block-container{padding-top:2rem}
     html{font-size:18px}
-    p,li,td,th,label,.stMarkdown{font-size:1.08rem;line-height:1.6}
+    /* English 2pt smaller in body text and big headings; Tagalog (bold, prompts) keeps its size */
+    p,li,td,th,label,.stMarkdown{font-size:calc(1.08rem - 2pt);line-height:1.6}
+    p strong,li strong,td strong,p b,li b{font-size:calc(1em + 2pt)}
+    h1{font-size:calc(2.75rem - 2pt)!important}h2{font-size:calc(2.25rem - 2pt)!important}
     h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif}
     .rose-img{font-family:Georgia,serif;font-style:italic;color:#c0607a;font-size:1.1rem}
     .prompt{font-family:Georgia,serif;font-size:2.1rem;text-align:center;padding:1.2rem 0}
