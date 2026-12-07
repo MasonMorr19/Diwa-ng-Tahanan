@@ -24,9 +24,9 @@ ocm: "840 Reproduction, 850 Infancy, 860 Socialisation, 760 Death"
 
 ### 21.1 Pagsilang at paglaki · Birth and growing up
 
-5 of 15 words · thin · 157 Tatoeba sentences touch it
+7 of 15 words · thin · 157 Tatoeba sentences touch it
 
-- dahon:: [[isinilang]], [[kabataan]], [[matanda]], [[buhay]], [[binyag]]
+- dahon:: [[isinilang]], [[kabataan]], [[matanda]], [[buhay]], [[binyag]], [[laki]], [[tanda]]
 - bunga:: [[may magandang hinaharap]], [[lihi]]
 
 ### 21.2 Kamatayan at pag-alala · Death and remembrance
@@ -40,9 +40,11 @@ ocm: "840 Reproduction, 850 Infancy, 860 Socialisation, 760 Death"
 
 These words also hang on another branch. Each one is a path across the tree.
 
+- [[laki]] → [[Sanga 12 - Bilang at sukat]]
 - [[limot]] → [[Sanga 27 - Isip at pananalita]]
 - [[matanda]] → [[Sanga 03 - Pamilya at kamag-anak]]
 - [[sementeryo]] → [[Sanga 13 - Lugar at direksyon]]
+- [[tanda]] → [[Sanga 27 - Isip at pananalita]]
 
 ## Relations
 

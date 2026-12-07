@@ -24,9 +24,9 @@ ocm: "320 Basic materials, 330 Building, 370 Energy, 400 Machines"
 
 ### 32.1 Paggawa ng bahay · Building and repair
 
-5 of 15 words · thin · 13 Tatoeba sentences touch it
+6 of 15 words · thin · 13 Tatoeba sentences touch it
 
-- dahon:: [[gawa]], [[giba]], [[tatag]], [[kahoy]], [[pader]]
+- dahon:: [[gawa]], [[giba]], [[tatag]], [[kahoy]], [[pader]], [[tayo]]
 
 ### 32.2 Kuryente at makina · Electricity, fuel and machines
 

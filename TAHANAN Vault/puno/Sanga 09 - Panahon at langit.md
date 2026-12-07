@@ -24,9 +24,9 @@ ocm: "130 Geography (climate)"
 
 ### 09.1 Panahon · Weather
 
-12 of 25 words · thin · 133 Tatoeba sentences touch it
+13 of 25 words · growing · 133 Tatoeba sentences touch it
 
-- dahon:: [[ulan]], [[hangin]], [[ulap]], [[init]], [[lamig]], [[ginaw]], [[maaraw]], [[maulan]], [[maulap]], [[mahangin]], [[mabagyo]], [[hamog]]
+- dahon:: [[ulan]], [[hangin]], [[ulap]], [[init]], [[lamig]], [[ginaw]], [[maaraw]], [[maulan]], [[maulap]], [[mahangin]], [[mabagyo]], [[hamog]], [[kidlat]]
 
 ### 09.2 Langit at bituin · Sky, sun, moon and stars
 
@@ -36,9 +36,9 @@ ocm: "130 Geography (climate)"
 
 ### 09.3 Tag-ulan at tag-araw · Seasons and disasters
 
-9 of 15 words · growing · 25 Tatoeba sentences touch it
+10 of 15 words · growing · 25 Tatoeba sentences touch it
 
-- dahon:: [[bagyo]], [[baha]], [[tag-araw]], [[tag-init]], [[lindol]], [[sunog]], [[taglamig]], [[niyebe]], [[panahon]]
+- dahon:: [[bagyo]], [[baha]], [[tag-araw]], [[tag-init]], [[lindol]], [[sunog]], [[taglamig]], [[niyebe]], [[kidlat]], [[panahon]]
 
 ## Tulay · bridge leaves
 

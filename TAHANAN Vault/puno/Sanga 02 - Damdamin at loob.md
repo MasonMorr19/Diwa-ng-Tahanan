@@ -38,9 +38,9 @@ ocm: "150 Behaviour processes, 820 Ideas about nature and people"
 
 ### 02.3 Pag-ibig at pananabik · Love and longing
 
-7 of 20 words · thin · 87 Tatoeba sentences touch it
+9 of 20 words · thin · 87 Tatoeba sentences touch it
 
-- dahon:: [[mahal]], [[yakap]], [[kilig]], [[miss]], [[sabik]], [[harana]], [[pangarap]]
+- dahon:: [[mahal]], [[yakap]], [[kilig]], [[miss]], [[sabik]], [[harana]], [[pangarap]], [[halik]], [[selos]]
 - bunga:: [[tampo]], [[lambing]]
 
 ### 02.4 Loob at pagkatao · Inner self and character
@@ -55,6 +55,7 @@ ocm: "150 Behaviour processes, 820 Ideas about nature and people"
 These words also hang on another branch. Each one is a path across the tree.
 
 - [[dangal]] → [[Sanga 30 - Agham-tao]]
+- [[halik]] → [[Sanga 04 - Kapwa at pakikitungo]]
 - [[harana]] → [[Sanga 04 - Kapwa at pakikitungo]], [[Sanga 19 - Sining at libangan]]
 - [[hinahon]] → [[Sanga 23 - Digmaan at kapayapaan]]
 - [[hiya]] → [[Sanga 30 - Agham-tao]]
