@@ -22,13 +22,14 @@ Diplomacy makes the most connections, but Rose binds everything.
 7. [Learning material](#learning-material)
 8. [Connection maps](#connection-maps)
 9. [The app](#the-app)
-10. [Hermes agent skills](#hermes-agent-skills)
-11. [Health checks, tests and CI](#health-checks-tests-and-ci)
-12. [How changes are made](#how-changes-are-made)
-13. [Conventions for anyone editing](#conventions-for-anyone-editing)
-14. [Privacy, sources and licences](#privacy-sources-and-licences)
-15. [Roadmap](#roadmap)
-16. [Glossary](#glossary)
+10. [Monthsary posts](#monthsary-posts)
+11. [Hermes agent skills](#hermes-agent-skills)
+12. [Health checks, tests and CI](#health-checks-tests-and-ci)
+13. [How changes are made](#how-changes-are-made)
+14. [Conventions for anyone editing](#conventions-for-anyone-editing)
+15. [Privacy, sources and licences](#privacy-sources-and-licences)
+16. [Roadmap](#roadmap)
+17. [Glossary](#glossary)
 
 ---
 
@@ -72,7 +73,8 @@ Diwa-ng-Tahanan/
 ├── tools/
 │   ├── vault_health.py       counts notes, links, stations, steps to Rose, weak and broken links
 │   ├── fetch_sources.py      refreshes the PSGC list and barangay outlines, cut to the palace towns
-│   └── build_phone.py        builds the phone copy (private artifact), bumps tools/phone/VERSION
+│   ├── build_phone.py        builds the phone copy (private artifact), bumps tools/phone/VERSION
+│   └── monthsary/            makes the monthly Instagram carousel for Rose (tiles, caption, check list)
 ├── TAHANAN Vault/            the Obsidian vault (open this folder as a vault)
 ├── app/                      the study apps, built from the vault (details in app/README.md)
 │   ├── build_data.py         vault → app/data/app_data.json + app_data.js, runs the Rose check
@@ -463,6 +465,27 @@ The app never needs a CDN. Leaflet, the map shapes, the barangay outlines and th
 
 ---
 
+## Monthsary posts
+
+On the 1st of every month (we became official on **1 August 2026**, so 1 January 2027 is the 5th), `tools/monthsary/` makes an Instagram carousel for Rose: up to 20 portrait tiles (1080 × 1350) that squeeze the vault into small bilingual lessons, with Bisaya, Kapampangan and Baybayin where they fit. Every tile ends on a line to Rose, and the last tile ends on *kapayapaan*.
+
+```sh
+python3 tools/monthsary/monthsary.py --png                  # the next monthsary, PNGs too (needs Node + Playwright)
+python3 tools/monthsary/monthsary.py --date 2027-02-01      # any month; HTML + caption only
+python3 tools/monthsary/monthsary.py --date 2027-02-01 --clean   # hide the ⚠️ marks once a speaker has checked them
+python3 -m unittest discover -v tools/monthsary              # tests
+```
+
+Output goes to `monthsary/<yyyy-mm>/` (ignored by git): `tiles.html` (open it in a browser to see every tile), `tile-01.png …`, `caption.txt` (paste into Instagram) and `review.md` (the ⚠️ lines to check with a speaker, plus the date sources).
+
+**What changes each month by itself:** the cover count (*ikalimang buwan*, and *unang taon* on each anniversary), the proverb of the month (from `salawikain/`), this month's first Friday, the "this month" tile, the twelve-month wheel, and seasonal tiles: ber months (Sept–Jan), Bonifacio (Nov–Jan), Rizal (Dec, Jan, June).
+
+**Files:** `calendar_ph.py` (holidays and moving feasts: Easter, Sacred Heart, Heroes Day, first Fridays, each checked in two sources), `content.py` (the tiles; add new lesson tiles here), `style.py` (look), `tiles_html.py`, `captions.py`, `render.js` (screenshots; fails if text overflows a tile). The vault note `kultura/Mga petsa - the Filipino year.md` holds the same calendar for study.
+
+**Privacy:** Rose is the only person named. The build stops if any other person's name or a private place appears on a tile.
+
+---
+
 ## Hermes agent skills
 
 `hermes/` teaches [Hermes Agent](https://hermes-agent.nousresearch.com) how this vault works:
@@ -482,7 +505,7 @@ Hermes writes **only** to `TAHANAN Vault/_drafts/hermes/`; drafts are merged by 
 | Workflow | Runs | Fails when |
 |---|---|---|
 | **Health check** (`health.yml`) | `tools/vault_health.py`, `app/build_data.py`, `py_compile` on all Python, `node --check` on all JS. Posts the report on the PR. | front matter is left unclosed, two notes share a name, a note shape the app reads is broken, or the build or compile fails. Broken links and weak notes are reported, not failed. |
-| **App** (`app.yml`) | `python -m unittest discover app/tests`, a full build, then `node app/tests/smoke.js`: headless Chromium opens every room offline; then `node app/tests/fit.js`: every room fits phone and tablet screens. | any test or room fails |
+| **App** (`app.yml`) | `python -m unittest discover app/tests` and `tools/monthsary`, a full build, then `node app/tests/smoke.js`: headless Chromium opens every room offline; then `node app/tests/fit.js`: every room fits phone and tablet screens. | any test or room fails |
 
 The health report covers:
 
