@@ -337,10 +337,13 @@ Rose is the roots (each branch opens with a Rose sentence), grammar is the trunk
 
 `puno/Gap report.md` compares each twig with a target word count and counts the Tatoeba sentences that touch it, so you can see where vocabulary is thin. Change `tools/tree/leaves.py` (which word hangs where) or `tools/tree/scheme.py` (branches, twigs, targets), then run:
 
+New nouns come from `tools/tree/nouns_data.py` (candidates per twig). `make_leaves.py` makes a word note only when a sentence pair in the vault's Tatoeba bank uses the word with that meaning, and quotes up to two short pairs as examples. Pairs on heavy topics are skipped, because the app is gentle and often shared. Candidates without that evidence wait in `puno/Naghihintay.md`.
+
 Idioms, culture-bound expressions and anthropology words live as data in `tools/tree/idioms_data.py` and `tools/tree/anthro_data.py` (every entry lists its sources). `make_fruit.py` writes them into `sawikain/`, `pahayag/` and `words/`; it only overwrites notes it made itself (`made-by: tree`) and stops on a name clash.
 
 ```
 python3 tools/tree/make_fruit.py    # write idioms, expressions and anthropology words
+python3 tools/tree/make_leaves.py   # write nouns that have Tatoeba evidence
 python3 tools/tree/grow.py          # rewrite puno/ and the sanga:: lines on word notes
 python3 tools/tree/grow.py --check  # exit 1 if the vault is out of date
 python3 tools/tree/report.py        # print the gap table
