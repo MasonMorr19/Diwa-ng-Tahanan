@@ -1,0 +1,89 @@
+#!/usr/bin/env python3
+"""Tagalog Tree gap report: how full is each branch and twig?
+
+    python3 tools/tree/report.py [--out report.md]
+
+Counts, per twig: vault word notes hung there (leaves.py), by part of speech,
+and how many Tatoeba sentence pairs mention one of the twig's English keywords
+(a rough measure of how much practice material already exists). Compares the
+word count with the twig's target (scheme.py) and gives a status:
+bare < 25 %, thin < 50 %, growing < 80 %, full >= 80 %.
+Standard library only; deterministic.
+"""
+import argparse, csv, re, sys
+from pathlib import Path
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+from scheme import BRANCHES
+from leaves import LEAVES
+
+VAULT = HERE.parent.parent / "TAHANAN Vault"
+MULTI = ["leche flan", "madaling araw", "balang araw", "panginoong maylupa"]
+
+
+def leaves_of(code):
+    s, out = LEAVES.get(code, ""), []
+    for m in MULTI:
+        if m in s:
+            out.append(m); s = s.replace(m, "")
+    return out + [w.replace("_", " ") for w in s.split()]
+
+
+def pos_of(word):
+    p = VAULT / "words" / f"{word}.md"
+    if not p.exists():
+        raise SystemExit(f"leaves.py names a word with no note: {word}")
+    m = re.search(r'^cat:\s*"?(\w+)', p.read_text(encoding="utf-8"), re.M)
+    return m.group(1) if m else "?"
+
+
+def tatoeba_rows():
+    with open(VAULT / "_data/tatoeba/tags.tsv", encoding="utf-8") as f:
+        return [r["english"].lower() for r in csv.DictReader(f, delimiter="\t")]
+
+
+def status(have, target):
+    r = have / target if target else 1
+    return "bare" if r < .25 else "thin" if r < .5 else "growing" if r < .8 else "full"
+
+
+def build():
+    eng = tatoeba_rows()
+    rows = []
+    for code, (tl, en, ocm, twigs) in BRANCHES.items():
+        for tc, ttl, ten, target, kw in twigs:
+            words = leaves_of(tc)
+            pos = {}
+            for w in words:
+                k = pos_of(w); pos[k] = pos.get(k, 0) + 1
+            pat = re.compile(r"\b(" + "|".join(map(re.escape, kw.split())) + r")\b")
+            sent = sum(1 for e in eng if pat.search(e))
+            rows.append(dict(branch=code, btl=tl, ben=en, ocm=ocm, twig=tc, tl=ttl, en=ten,
+                             target=target, have=len(words), pos=pos, sent=sent,
+                             status=status(len(words), target)))
+    return rows
+
+
+def markdown(rows):
+    out = ["# Tagalog Tree gap report", "",
+           "| Twig | Tagalog | English | Words | Target | Status | n / v / d | Tatoeba sentences |",
+           "|---|---|---|---:|---:|---|---|---:|"]
+    last = None
+    for r in rows:
+        if r["branch"] != last:
+            out.append(f"| **{r['branch']}** | **{r['btl']}** | **{r['ben']}** · OCM {r['ocm']} | | | | | |")
+            last = r["branch"]
+        p = r["pos"]
+        out.append(f"| {r['twig']} | {r['tl']} | {r['en']} | {r['have']} | {r['target']} | {r['status']} | "
+                   f"{p.get('noun',0)} / {p.get('verb',0)} / {p.get('descriptor',0)+p.get('adjective',0)} | {r['sent']} |")
+    have = sum(min(r["have"], r["target"]) for r in rows); tgt = sum(r["target"] for r in rows)
+    out += ["", f"Filled: {have} of {tgt} target slots ({100*have//tgt} %)."]
+    return "\n".join(out)
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser(); ap.add_argument("--out")
+    a = ap.parse_args()
+    md = markdown(build())
+    if a.out: Path(a.out).write_text(md + "\n", encoding="utf-8")
+    print(md)
