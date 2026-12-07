@@ -28,6 +28,8 @@ syllables:: a·sin
 
 ## Relations
 
+- culture:: [[Mga pamahiin - beliefs elders pass on]] (don't borrow salt at night)
+
 - table:: [[Hapag web]], [[At the table]]
 - see-also:: [[maalat]], [[asukal]], [[Flavours]]
 - culture:: [[Kain tayo - food and care]]

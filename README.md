@@ -37,13 +37,13 @@ Diplomacy makes the most connections, but Rose binds everything.
 
 | | |
 |---|---|
-| Notes in the vault | **1,080** Markdown notes, about **15,700** links between them |
+| Notes in the vault | **1,583** Markdown notes, about **22,300** links between them |
 | Memory palace | **17** loci × **7** stairs = **119** stations, all filled (first walk 1–91, second walk 92–119) |
 | Grammar | **92** grammar notes, each with a colour, examples and a sentence bank |
-| Words | **392** word notes, plus **59** Kapampangan words in the Rehiyon wing |
-| Sentences | **228** colour-coded sentence notes and **9,030** tagged Tatoeba sentences in **87** banks |
-| Practice | **34** exercises with folded answer keys, **27** phrase sets, **9** interactive study guides |
-| Reading | **39** story companions (Joi Barrios), **12** culture notes, **10** diplomacy notes |
+| Words | **534** word notes, plus **140** regional words (Kapampangan, Bisaya) in the Rehiyon wing |
+| Sentences | **266** colour-coded sentence notes and **9,030** tagged Tatoeba sentences in **87** banks |
+| Practice | **42** exercises with folded answer keys, **33** phrase sets, **10** interactive study guides |
+| Reading | **39** story companions (Joi Barrios) + 3 own stories, **17** culture notes, **10** diplomacy notes |
 | Ties to Rose | every note is at most **3 steps** from Rose; **0** broken links |
 | App | browser app (16 rooms) + six classic modules + private Streamlit app, fully offline |
 
@@ -143,8 +143,8 @@ To move your practice progress, use **export progress** in the browser app. That
 | `sentences/` | 228 | `sentence` | every word coloured by its job, English, rules, locus, level 1–3 |
 | `sentence-bank/` | 87 | `sentence-bank` | Tatoeba sentences per grammar note (20 shown + cover-and-recall), and a food theme bank |
 | `drills/` | 75 | `drill`, `hub` | One practice drill per grammar note from the sentence bank (fill the gap, build it, say it in Tagalog), made by `tools/make_drills.py` |
-| `phrases/` | 28 | `phrases` | phrase sets by situation (greetings, love language, at the table, at the carinderia …) |
-| `exercises/` | 34 | `exercise` | ex-01 … ex-34, sections A–F, answers in a folded `[!success]` callout |
+| `phrases/` | 33 | `phrases` | phrase sets by situation (greetings, love language, at the table, at the carinderia, just now and later, words of strength, hugot lines, sweets, love in the Visayas …) |
+| `exercises/` | 42 | `exercise` | ex-01 … ex-41, sections A–F, answers in a folded `[!success]` callout |
 | `loci/` | 17 | `locus` | the 17 palace places, each with 7 station seals |
 | `pook/` | 35 | `pook` + hub | 34 sub-loci (2 per locus: a real **barangay** or a **nayon**), 3 rooms each, plus the hub `Mga Pook` |
 | `study/` | 11 | `study-guide` | S01–S10 interactive guides + hub; canvas maps in `study/maps/`, a links PDF |
@@ -154,14 +154,14 @@ To move your practice progress, use **export progress** in the browser app. That
 | `balagtasan/` | 11 | `balagtasan`, `hub` | ten debates in verse: thesis (*Panig 1*), antithesis (*Panig 2*) and the lakandiwa's synthesis, each tied to a locus; the hub tells the 1924 history |
 | `salawikain/` | 14 | `salawikain`, `hub` | thirteen proverbs, one seal per locus, shown in the palace panel |
 | `connections/` | 17 | `map` | Paggawa at puhunan, Dialectics, Opposites, Root families, Sound twins, Peg words, Cousin words, Landscape words, Peace thread, Diplomacy web, Hapag web, Mix-ups, Loanword roads, Respect ladder, Time river, Feelings compass |
-| `kultura/` | 14 | `culture`, `hub` | kapwa, loob, the pakikipagkapwa ladder, dap-ay, bodong, sandugo, rice, calendars, hudhud, houses, food and care |
+| `kultura/` | 20 | `culture`, `hub` | kapwa, loob, the pakikipagkapwa ladder, dap-ay, bodong, sandugo, rice, calendars, hudhud, houses, food and care, the Filipino year, *pamahiin* (beliefs elders pass on) |
 | `diplomasya/` | 10 | `diplomacy` | public, people-to-people, economic and defence diplomacy, destination image, Moro diplomacy, envoys, peace with Japan |
 | `kuwento/` | 43 | `story` | companions for 39 Joi Barrios stories (own summaries, words, questions), 3 short stories of my own written only from words you already have (M01–M03), and the Kuwentuhan hub |
 | `chains/` | 9 | `chain` | links between loci (fixed, reversed or fluid) that feed the Chain module |
 | `side-wing/` | 9 | `bridge` | war and Chinita bridges, each ending on a peace word |
 | `places/` | 16 | `place` | real places behind the loci (Two Coasts map, Chocolate Hills, San Juanico Bridge …) |
 | `people/` | 8 | `person` | Rose, Belle and codenamed guardians (private) |
-| `rehiyon/` | 139 | `regional-word` | Kapampangan wing: 59 words, the Limbúlan seasons, *Rice in 12 languages* (private); **Bisaya wing**: 76 Cebuano words with Tagalog cousins and the `Bisaya` hub |
+| `rehiyon/` | 139 | `regional-word` | Kapampangan wing: 59 words, the Limbúlan seasons, *Rice in 12 languages* (private); **Bisaya wing**: 81 Cebuano words with Tagalog cousins and the `Bisaya` hub |
 | `baybayin/`, `pegs/` | 3 | `script`, `peg-system` | Baybayin chart and practice; the Tagalog and English Major System |
 | `_data/tatoeba/` | | | `tags.tsv`: 9,030 English–Tagalog pairs with grammar tags and vault-word links |
 | `_fonts/` | | | Noto Sans Tagalog, Hanunoo, Buhid and Tagbanwa + `tahanan-fonts.css` |
@@ -267,10 +267,10 @@ The **Major System** (`pegs/Major System.md`) maps sounds to digits in both Taga
 | **Sentences** | `sentences/`, `Sentence Index`, `Rose Practice Sentences` | Colour-coded word by word, levels 1–3, each tied to a locus and its rules. |
 | **Sentence bank** | `sentence-bank/`, `Sentence Bank` | 86 grammar banks + 1 food theme bank from Tatoeba, auto-tagged and marked ⚠️ where they may be near misses. |
 | **Drills** | `drills/`, `Drills` | 74 drills, ~1,400 items. `py tools\make_drills.py` rewrites them (`--seed N` for a fresh set); `py tools\make_drills.py --quiz ang` runs a quick quiz in the terminal. |
-| **Phrase sets** | `phrases/`, `Phrase Bank` | Casual vs polite (*po*) pairs in 16 situations, plus 27 sets with *Say it in beats*. |
-| **Exercises** | `exercises/`, `Exercise Map` | 34 exercises, each tied to a locus and a list of rules. |
+| **Phrase sets** | `phrases/`, `Phrase Bank` | Casual vs polite (*po*) pairs in 16 situations, plus 32 sets with *Say it in beats*. The December photo batch added **Just now and later** (*kakauwi ko lang*, *kanina pa ako rito*, *sa susunod na lang*), **Words of strength** (*Huwag kang mag-alala. Kasama mo ako.*), **Hugot lines** (nine lines pulled from the heart, each a grammar lesson), **Sweets and kilig lines** (halo-halo, taho, leche flan, ube halaya, bibingka and four food puns) and **Love in the Visayas** (Cebuano and Hiligaynon next to Tagalog). Practice: `ex-41`. |
+| **Exercises** | `exercises/`, `Exercise Map` | 42 exercises, each tied to a locus and a list of rules. |
 | **Study guides** | `study/` | S01–S10 (S10 *Praxis*: reflect, act, reflect again): goals, minutes, tick-off tasks, *Check yourself* fold-outs, beats and an Obsidian canvas map. |
-| **Culture** | `kultura/` | Kapwa and loob, peace pacts, rice, calendars, houses, *Kain tayo* (food and care), province life, the market and sari-sari store, courtship and feasts. Vlog references are listed by title in `Vlog sources`. |
+| **Culture** | `kultura/` | Kapwa and loob, peace pacts, rice, calendars, houses, *Kain tayo* (food and care), province life, the market and sari-sari store, courtship and feasts, and *Mga pamahiin* (tikbalang weddings, no whistling at night, salt and itchy palms: inside view first, two sources each). Vlog references are listed by title in `Vlog sources`. |
 | **Diplomacy** | `diplomasya/`, `connections/Diplomacy web` | Every locus has a diplomacy thread, from war to treaty. |
 | **Stories** | `kuwento/`, `Kuwentuhan` | Companion notes for 39 stories, beginner to advanced: own summary, key words, grammar and questions. No book text. Plus M01 *Miss na kita*, M02 *Tubig para sa lahat* and M03 *Ngayon*: beginner stories built from vault words (*ngayon, tubig, ikaw, miss*), each showing what share of its words you already know. |
 | **Balagtasan** | `balagtasan/`, `connections/Dialectics` | Debates in verse: *Ilog o Dagat, Umaga o Gabi, Salita o Gawa, Sarili o Kapwa, Tinapay o Rosas, Galit o Patawad, Kahapon o Bukas*, and from the labour wing *Sahod o Dangal, Lupa o Puhunan, Reporma o Rebolusyon* (synthesis: peace with justice). Write your own synthesis before the lakandiwa speaks. The hub explains thesis → antithesis → synthesis (Hegel, Marx) honestly. |
@@ -281,7 +281,7 @@ The **Major System** (`pegs/Major System.md`) maps sounds to digits in both Taga
 | **Labour words** | `connections/Paggawa at puhunan`, 40 words tagged `labour` | Work, money, land, class, struggle and change, with root families (*gawa → paggawa → manggagawa*) and new mix-ups (*uri* kind/class, *tubo* profit/pipe/sugarcane, *masa* masses/dough, *kasama* companion/comrade/tenant). They join the word drill. |
 | **Mix-ups** | `connections/Mix-ups`, phrase set `On and off, open and close`, words tagged `mixup` | Literal-translation traps and words English needs a sentence for (*kilig, sayang, pasalubong*). Shows in Parirala and Kultura. |
 | **Food** | `connections/Hapag web`, `At the table`, `At the carinderia`, ex-34 | Meals, dishes, pantry, cooking verbs, taste and table manners. |
-| **Regional** | `rehiyon/kapampangan/`, `Kapampangan`, `Limbúlan`, `rehiyon/bisaya/`, `Bisaya` | Kapampangan words with Tagalog cousins (`connections/Cousin words`). **Bisaya** (Cebuano): 76 everyday words in 11 themes (greetings, people, food, nature, numbers, questions, heart and peace...), first phrases, and `connections/Bisaya cousins` with three patterns to listen for: the kept *l* (*bulan*/*buwan*, *dalan*/*daan*, *uli*/*uwi*), false friends (*bukid* = mountain, *langgam* = bird) and words that are simply the same. *Kalinaw* is Bisaya for peace. Practice: `ex-40 Bisaya bridge`. Lives at the Cebu locus. |
+| **Regional** | `rehiyon/kapampangan/`, `Kapampangan`, `Limbúlan`, `rehiyon/bisaya/`, `Bisaya` | Kapampangan words with Tagalog cousins (`connections/Cousin words`). **Bisaya** (Cebuano): 81 everyday words in 11 themes (greetings, people, food, nature, numbers, questions, heart and peace, and feelings such as *gikapoy* tired and *bagag nawong* thick-faced), first phrases, and `connections/Bisaya cousins` with three patterns to listen for: the kept *l* (*bulan*/*buwan*, *dalan*/*daan*, *uli*/*uwi*), false friends (*bukid* = mountain, *langgam* = bird) and words that are simply the same. *Kalinaw* is Bisaya for peace. Practice: `ex-40 Bisaya bridge`. Lives at the Cebu locus. |
 | **Scripts** | `baybayin/` | Baybayin chart and practice; the app converts any text. |
 
 ---
@@ -577,7 +577,7 @@ node app/tests/fit.js                         # every room fits 320–768 px scr
 | Script fonts (`_fonts/`) | Google Noto Sans Tagalog, Hanunoo, Buhid, Tagbanwa | SIL Open Font License |
 | Audio (`_audio/`, made locally) | Microsoft Edge neural voices via `edge-tts` | personal study use |
 | Grammar books, anthropology papers, Joi Barrios stories | uploaded by the owner | summarised in our own words only |
-| Phrase screenshots (@tagalogtayoph, @vocalecta, kapampangan.words) | social posts | paraphrased; credited in each note |
+| Phrase screenshots (@tagalogtayoph, @vocalecta, kapampangan.words, @ronssszs, @ling_app) | social posts | paraphrased; credited in each note; the images themselves are not in the repo |
 
 None of the Tagalog has been checked by a teacher yet.
 
