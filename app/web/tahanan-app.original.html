@@ -225,6 +225,12 @@
     letter-spacing: 0.02em;
   }
 #mod-genii input.codename-input:focus { border-bottom-color: var(--brass); }
+#mod-genii .genii-virtue { font-size: 13px; line-height: 1.5; color: var(--capiz); background: rgba(230,195,116,.07); border-left: 2px solid var(--brass); padding: 6px 10px; border-radius: 4px; }
+#mod-genii .genii-virtue .dim, #mod-genii .ring-say .dim { color: var(--capiz-dim); font-size: 12px; }
+#mod-genii .ring-say { font-size: 12.5px; margin-top: 4px; }
+#mod-genii .values-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; margin-top: 10px; text-align: left; }
+#mod-genii .value-item { font-size: 13px; background: rgba(92,140,130,.08); border-radius: 8px; padding: 8px 10px; }
+#mod-genii .value-item p { margin: 4px 0 0; color: var(--capiz-dim); font-size: 12.5px; line-height: 1.5; }
 #mod-genii .default-function {
     font-style: italic;
     color: var(--capiz-dim);
@@ -411,6 +417,10 @@
     font-family: 'Cormorant Garamond', serif; font-weight: 600; font-style: italic;
     font-size: 2rem; margin: 0 0 14px; color: var(--capiz);
   }
+#mod-walk p.step-tl { margin: -6px 0 14px; color: var(--capiz-dim); font-size: 13.5px; }
+#mod-walk p.step-tl .tl { color: var(--brass); font-style: italic; font-size: 15px; }
+#mod-walk p.step-starter { font-size: 13.5px; color: var(--capiz-dim); margin: 10px 0 4px; }
+#mod-walk p.step-starter strong { color: var(--capiz); font-weight: 600; }
 #mod-walk p.step-prompt { color: var(--capiz-dim); font-size: 14.5px; line-height: 1.65; margin: 0 0 22px; }
 #mod-walk label.field-label {
     font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase;
@@ -533,6 +543,8 @@
 #mod-pegs .eyebrow { font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--brass); margin: 0 0 12px; }
 #mod-pegs h1.title { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-style: italic; font-size: clamp(2rem, 5vw, 3rem); margin: 0 0 12px; color: var(--capiz); }
 #mod-pegs .sub { max-width: 580px; margin: 0 auto; color: var(--capiz-dim); font-size: 14.5px; line-height: 1.65; }
+#mod-pegs .deck-row { margin-bottom: 0; }
+#mod-pegs .deck-btn.active { background: var(--brass); color: #0b111c; }
 #mod-pegs .controls { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px; margin: 26px 0 22px; }
 #mod-pegs .filter-btn {
     font-family: 'IBM Plex Mono', monospace; font-size: 10.5px; letter-spacing: 0.05em; text-transform: uppercase;
@@ -631,6 +643,9 @@
 #mod-palace .pal-st-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; }
 #mod-palace .pal-st-stair { font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 600; font-size: 1.15rem; color: var(--capiz); }
 #mod-palace .pal-st-slot { font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.05em; text-transform: uppercase; color: var(--brass); }
+#mod-palace .pal-seal { margin: 8px 0 6px; padding: 8px 10px; border-radius: 6px; background: rgba(230,195,116,.06); border-left: 2px solid var(--brass); font-size: 12.5px; line-height: 1.55; color: var(--capiz-dim); }
+#mod-palace .pal-seal-h { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--brass); margin-bottom: 3px; }
+#mod-palace .pal-seal-k { display: inline-block; min-width: 62px; color: var(--capiz); font-style: italic; }
 #mod-palace .pal-st-foot { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-top: 4px; }
 #mod-palace .pal-st-water { font-size: 11.5px; color: #7c8499; font-style: italic; }
 #mod-palace .pal-mini { font-size: 11.5px; padding: 5px 10px; border-radius: 7px; border: 1px solid var(--panel-edge); background: transparent; color: var(--capiz-dim); cursor: pointer; }
@@ -802,6 +817,9 @@
     <section class="legend">
       <h3>The Ring of the Centurion</h3>
       <div class="legend-row" id="legend-row"></div>
+      <h3 style="margin-top:22px">Ugali · values the guardians keep</h3>
+      <div class="values-grid"><div class="value-item"><span class="term">bayanihan</span> · community spirit<p>Neighbours put up the tent and cook for a family feast, unpaid.</p></div><div class="value-item"><span class="term">pakikisama</span> · getting along<p>You join in, share the table and keep the peace in the group.</p></div><div class="value-item"><span class="term">pagbabahagi</span> · sharing<p>A neighbour lets the children pick fruit from the tree: it is their way of giving.</p></div><div class="value-item"><span class="term">paggalang</span> · respect<p>Mano po: you press an elder’s hand to your forehead for a blessing; po and opo in every reply.</p></div><div class="value-item"><span class="term">malasakit</span> · caring as if it were your own<p>Someone checks that you have eaten, that you got home, that you are well.</p></div><div class="value-item"><span class="term">utang na loob</span> · a debt of gratitude<p>Help is remembered for years and returned when the time comes.</p></div><div class="value-item"><span class="term">hiya</span> · propriety, shyness<p>People are careful not to stand out or shame anyone, so they may go quiet with strangers.</p></div><div class="value-item"><span class="term">pagkamatiisin</span> · endurance<p>Floods come, the furniture goes up on wheels, and life starts again the next day.</p></div></div>
+      <p class="footnote">⚠️ Values are described in everyday terms, not by a teacher; every family lives them a little differently.</p>
       <p class="footnote">Seal 17 organizes the palace's persons into five rings of closeness, from kaibigan at the outer edge to kapwa — the shared inner self — at the center. Seal 15 constructs each guardian through its chambers: a person is produced, a head selected, a vestment given, an operation prescribed, a case perpetuated. TAHANAN extends this to six chambers, one per genius, so that no guardian's story requires the practitioner's real identity to be told.</p>
     </section>
 
@@ -811,20 +829,20 @@
 
 (function () {
   const GENII = [
-    { id: 'tala',   numeral: 'I',   chamberDesc: 'produces a person',        defaultFn: 'Guardian of the Pines Thread',        defaultCodename: 'TALA' },
-    { id: 'dakila', numeral: 'II',  chamberDesc: 'selects the head',         defaultFn: 'Co-guardian of the Pines Thread',     defaultCodename: 'DAKILA' },
-    { id: 'ilog',   numeral: 'III', chamberDesc: 'vestments of a body',      defaultFn: 'Guardian of Pasig, the river',        defaultCodename: 'ILOG' },
-    { id: 'lakan',  numeral: 'IV',  chamberDesc: 'prescribed operations',    defaultFn: 'Guardian of Caloocan, the inner light', defaultCodename: 'LAKAN' },
-    { id: 'kova',   numeral: 'V',   chamberDesc: 'perpetuated cases',        defaultFn: 'Guardian of Zambales, the coves',     defaultCodename: 'KOVA' },
-    { id: 'balik',  numeral: 'VI',  chamberDesc: 'standings of man',         defaultFn: 'Guardian of Tacloban, the return',    defaultCodename: 'BALIK' },
+    { id: 'tala',   numeral: 'I',   chamberDesc: 'produces a person',        defaultFn: 'Guardian of the Pines Thread',        defaultCodename: 'TALA', virtue: "pag-asa", virtueEn: "hope", line: "May pag-asa pa.", lineEn: "There is still hope." },
+    { id: 'dakila', numeral: 'II',  chamberDesc: 'selects the head',         defaultFn: 'Co-guardian of the Pines Thread',     defaultCodename: 'DAKILA', virtue: "dangal", virtueEn: "dignity, honour", line: "Iniingatan niya ang dangal ng iba.", lineEn: "He or she guards the dignity of others." },
+    { id: 'ilog',   numeral: 'III', chamberDesc: 'vestments of a body',      defaultFn: 'Guardian of Pasig, the river',        defaultCodename: 'ILOG', virtue: "tiyaga", virtueEn: "patience, perseverance", line: "Sa tiyaga, may nilaga.", lineEn: "With patience, there is stew (good things come to the patient)." },
+    { id: 'lakan',  numeral: 'IV',  chamberDesc: 'prescribed operations',    defaultFn: 'Guardian of Caloocan, the inner light', defaultCodename: 'LAKAN', virtue: "lakas ng loob", virtueEn: "courage", line: "Lakasan mo ang loob mo.", lineEn: "Be brave." },
+    { id: 'kova',   numeral: 'V',   chamberDesc: 'perpetuated cases',        defaultFn: 'Guardian of Zambales, the coves',     defaultCodename: 'KOVA', virtue: "bukas-palad", virtueEn: "open-handed generosity", line: "Bukas ang pinto, bukas ang palad.", lineEn: "An open door, an open hand." },
+    { id: 'balik',  numeral: 'VI',  chamberDesc: 'standings of man',         defaultFn: 'Guardian of Tacloban, the return',    defaultCodename: 'BALIK', virtue: "utang na loob", virtueEn: "a debt of gratitude", line: "Hindi ko malilimutan ang utang na loob ko.", lineEn: "I will not forget what I owe you." },
   ];
 
   const RINGS = [
-    { n: 1, tag: 'kaibigan', en: 'friend',              color: 'var(--ring1)' },
-    { n: 2, tag: 'kapatid',  en: 'sibling-close',        color: 'var(--ring2)' },
-    { n: 3, tag: 'tagapayo', en: 'counselor',            color: 'var(--ring3)' },
-    { n: 4, tag: 'kasama',   en: 'companion',            color: 'var(--ring4)' },
-    { n: 5, tag: 'kapwa',    en: 'kindred / shared self', color: 'var(--ring5)' },
+    { n: 1, tag: 'kaibigan', en: 'friend',              color: 'var(--ring1)', say: 'Kumusta ka, kaibigan?', sayEn: 'How are you, friend?' },
+    { n: 2, tag: 'kapatid',  en: 'sibling-close',        color: 'var(--ring2)', say: 'Kumain ka na ba?', sayEn: 'Have you eaten? (care between siblings)' },
+    { n: 3, tag: 'tagapayo', en: 'counselor',            color: 'var(--ring3)', say: 'Mano po.', sayEn: 'Your blessing, please (pressing an elder\u2019s hand to the forehead).' },
+    { n: 4, tag: 'kasama',   en: 'companion',            color: 'var(--ring4)', say: 'Tulungan tayo!', sayEn: 'Let\u2019s help each other! (bayanihan)' },
+    { n: 5, tag: 'kapwa',    en: 'kindred / shared self', color: 'var(--ring5)', say: 'Hindi ka iba sa akin.', sayEn: 'You are not other to me.' },
   ];
 
   const STORAGE_KEY = 'genii-loci-config';
@@ -902,11 +920,12 @@
           <input class="text-input codename-input" data-field="codename" value="${escapeAttr(s.codename)}" aria-label="Codename" />
         </div>
         <div class="default-function">${g.defaultFn}</div>
+        ${g.virtue ? `<div class="genii-virtue"><span class="term">${g.virtue}</span> · ${g.virtueEn}<br><em>${g.line}</em> <span class="dim">${g.lineEn}</span></div>` : ''}
 
         <div class="ring-block">
           ${ringDialSVG(g.id, s.ring)}
           <div class="ring-info">
-            <div class="ring-label">Ring ${s.ring} — <span class="term">${ring.tag}</span> (${ring.en})</div>
+            <div class="ring-label">Ring ${s.ring} — <span class="term">${ring.tag}</span> (${ring.en})</div>${ring.say ? `<div class="ring-say"><em>${ring.say}</em> <span class="dim">${ring.sayEn}</span></div>` : ''}
             <div class="ring-chips">${chipsHTML(g.id, s.ring)}</div>
           </div>
         </div>
@@ -969,7 +988,7 @@
     card.querySelector('.ring-block').innerHTML = `
       ${ringDialSVG(id, level)}
       <div class="ring-info">
-        <div class="ring-label">Ring ${level} — <span class="term">${ring.tag}</span> (${ring.en})</div>
+        <div class="ring-label">Ring ${level} — <span class="term">${ring.tag}</span> (${ring.en})</div>${ring.say ? `<div class="ring-say"><em>${ring.say}</em> <span class="dim">${ring.sayEn}</span></div>` : ''}
         <div class="ring-chips">${chipsHTML(id, level)}</div>
       </div>
     `;
@@ -992,7 +1011,7 @@
     row.innerHTML = RINGS.map(r => `
       <div class="legend-item">
         <span class="legend-dot" style="background:${r.color}"></span>
-        <span class="legend-text">Ring ${r.n} — <span class="term">${r.tag}</span> · ${r.en}</span>
+        <span class="legend-text">Ring ${r.n} — <span class="term">${r.tag}</span> · ${r.en}${r.say ? ` · <em>${r.say}</em>` : ''}</span>
       </div>
     `).join('');
   }
@@ -1041,13 +1060,13 @@
 
 (function () {
   const STEPS = [
-    { roman: 'I',   term: 'To Be',         prompt: 'Before anything is built, something simply is. Name the place, and let that be enough.', taste: 'Ano ang amoy dito? What does this place smell like when someone is cooking?' },
-    { roman: 'II',  term: 'To Live',       prompt: 'Where does this place still breathe — what in it moves, grows, or changes with the seasons?', taste: 'What is in season here: mangga in the dry months, sinigang when the rain comes?' },
-    { roman: 'III', term: 'To Think',      prompt: 'What does this place make you consider, weigh, or turn over in your mind?', taste: 'Who cooks here, and who is fed first?' },
-    { roman: 'IV',  term: 'To Imagine',    prompt: 'What image rises here — a shape, a color, a face you can almost see?', taste: 'Picture one dish on the table here. What colour is it, and who is reaching for it?' },
-    { roman: 'V',   term: 'To Reason',     prompt: 'What connects this place to another? Follow the thread; do not force it.', taste: 'Which dish from this place also lives somewhere else? Follow it.' },
-    { roman: 'VI',  term: 'To Understand', prompt: 'What do you know now about this place that you did not know before?', taste: 'What did a meal here teach you? (Kumain ka na? can mean I thought of you.)' },
-    { roman: 'VII', term: 'To Intend',     prompt: 'What do you mean to do with this, the next time you are here — in mind or in body?', taste: 'Who will you invite next time? Kain tayo!' },
+    { roman: 'I',   term: 'To Be', tl: "Narito", tlEn: "it is here", starter: "Ito ang ___.", starterEn: "This is the ___.",         prompt: 'Before anything is built, something simply is. Name the place, and let that be enough.', taste: 'Ano ang amoy dito? What does this place smell like when someone is cooking?' },
+    { roman: 'II',  term: 'To Live', tl: "Mabuhay", tlEn: "to live", starter: "May ___ dito.", starterEn: "There is ___ here.",       prompt: 'Where does this place still breathe — what in it moves, grows, or changes with the seasons?', taste: 'What is in season here: mangga in the dry months, sinigang when the rain comes?' },
+    { roman: 'III', term: 'To Think', tl: "Mag-isip", tlEn: "to think", starter: "Naiisip ko ang ___.", starterEn: "I think of the ___.",      prompt: 'What does this place make you consider, weigh, or turn over in your mind?', taste: 'Who cooks here, and who is fed first?' },
+    { roman: 'IV',  term: 'To Imagine', tl: "Mangarap", tlEn: "to dream, imagine", starter: "Nakikita ko ang ___.", starterEn: "I can see the ___.",    prompt: 'What image rises here — a shape, a color, a face you can almost see?', taste: 'Picture one dish on the table here. What colour is it, and who is reaching for it?' },
+    { roman: 'V',   term: 'To Reason', tl: "Mangatwiran", tlEn: "to reason", starter: "Parang ___ ang ___.", starterEn: "The ___ is like ___.",     prompt: 'What connects this place to another? Follow the thread; do not force it.', taste: 'Which dish from this place also lives somewhere else? Follow it.' },
+    { roman: 'VI',  term: 'To Understand', tl: "Umunawa", tlEn: "to understand", starter: "Alam ko na ngayon na ___.", starterEn: "Now I know that ___.", prompt: 'What do you know now about this place that you did not know before?', taste: 'What did a meal here teach you? (Kumain ka na? can mean I thought of you.)' },
+    { roman: 'VII', term: 'To Intend', tl: "Magbalak", tlEn: "to plan, intend", starter: "Babalik ako sa ___.", starterEn: "I will come back to ___.",     prompt: 'What do you mean to do with this, the next time you are here — in mind or in body?', taste: 'Who will you invite next time? Kain tayo!' },
   ];
 
   const STORAGE_KEY = 'contraction-walk-state';
@@ -1147,11 +1166,13 @@
     panel.innerHTML = `
       <div class="step-tag">Step ${s.roman} of VII</div>
       <h2 class="step-term">${s.term}</h2>
+      ${s.tl ? `<p class="step-tl"><span class="tl">${s.tl}</span> · ${s.tlEn} <span class="warn" title="Tagalog for the stair names is a suggestion">⚠️</span></p>` : ''}
       <p class="step-prompt">${s.prompt}</p>
       ${s.taste ? `<p class="step-prompt" style="font-size:.92em;opacity:.8"><em>At the table:</em> ${s.taste}</p>` : ''}
       <label class="field-label">Which place holds this step today?</label>
       <input class="text-input" id="locus-input" placeholder="Name a locus…" value="${escapeAttr(data.locus)}" />
       <div class="station-hint" id="walk-station-hint"></div>
+      ${s.starter ? `<p class="step-starter">Say it in Tagalog: <strong>${s.starter}</strong> <span>${s.starterEn}</span></p>` : ''}
       <label class="field-label">Reflection</label>
       <textarea class="text-input" id="reflection-input" placeholder="Write whatever this step brings up…">${escapeHTML(data.reflection)}</textarea>
       <div class="nav-row">
@@ -1256,7 +1277,8 @@
 
   <div class="mode-toggle" role="tablist" aria-label="Chain mode">
     <button type="button" class="mode-btn active" id="mode-palace-btn" role="tab" aria-selected="true">Palace</button>
-    <button type="button" class="mode-btn" id="mode-grammar-btn" role="tab" aria-selected="false">Grammar</button>
+    <button type="button" class="mode-btn" id="mode-tagalog-btn" role="tab" aria-selected="false">Tagalog grammar</button>
+    <button type="button" class="mode-btn" id="mode-grammar-btn" role="tab" aria-selected="false">English agreement</button>
   </div>
   <p class="mode-desc" id="mode-desc">Showing the palace's loci, linked by similitudo.</p>
 
@@ -1354,12 +1376,40 @@
   const TYPE_COLOR = { fixed: 'var(--brass)', reversed: 'var(--verdigris)', fluid: 'var(--ember)' };
   const TYPE_DASH  = { fixed: 'none', reversed: '7,5', fluid: '1.5,4' };
 
+  // Tagalog mode: the vault's grammar notes, linked by shared logic (read-only).
+  const TAGALOG_LINKS = [
+    { id: 't1', from: "ang", to: "ng", resonance: "topic vs non-topic", type: 'reversed' },
+    { id: 't2', from: "ang", to: "si-ni-kay", resonance: "the same jobs, for names", type: 'fixed' },
+    { id: 't3', from: "ang-pronouns", to: "ng-pronouns", resonance: "ako / ko", type: 'reversed' },
+    { id: 't4', from: "ng-pronouns", to: "sa-pronouns", resonance: "ko / akin", type: 'fixed' },
+    { id: 't5', from: "actor-focus", to: "object-focus", resonance: "who did it / what was done", type: 'reversed' },
+    { id: 't6', from: "object-focus", to: "locative-focus", resonance: "what / where", type: 'fluid' },
+    { id: 't7', from: "um-pattern", to: "mag-pattern", resonance: "two actor-focus affixes", type: 'fluid' },
+    { id: 't8', from: "in-pattern", to: "object-focus", resonance: "-in makes the thing the topic", type: 'fixed' },
+    { id: 't9', from: "an-pattern", to: "locative-focus", resonance: "-an makes the place the topic", type: 'fixed' },
+    { id: 't10', from: "i-pattern", to: "ipag-benefactive", resonance: "the thing moved / the one helped", type: 'fluid' },
+    { id: 't11', from: "completed", to: "incompleted", resonance: "repeat the first syllable", type: 'fixed' },
+    { id: 't12', from: "incompleted", to: "contemplated", resonance: "drop the affix, keep the repeat", type: 'fixed' },
+    { id: 't13', from: "time-markers", to: "aspect", resonance: "when chooses the form", type: 'fixed' },
+    { id: 't14', from: "linker", to: "counting", resonance: "isang, dalawang", type: 'fixed' },
+    { id: 't15', from: "may-wala", to: "negation", resonance: "there is / there is not", type: 'reversed' },
+    { id: 't16', from: "huwag", to: "commands", resonance: "do / don\u2019t", type: 'reversed' },
+    { id: 't17', from: "paki-requests", to: "commands", resonance: "softening an order", type: 'fluid' },
+    { id: 't18', from: "po-opo", to: "respect-pronouns", resonance: "two ways to be polite", type: 'fluid' },
+    { id: 't19', from: "maki-pakiki", to: "makipag-", resonance: "joining in, doing with", type: 'fluid' },
+    { id: 't20', from: "mag-an-reciprocal", to: "magka-pairs", resonance: "two together", type: 'fluid' },
+    { id: 't21', from: "ka-an-nouns", to: "pagkaka-nouns", resonance: "big ideas, shared states", type: 'fluid' },
+    { id: 't22', from: "question-words", to: "ba", resonance: "two ways to ask", type: 'fluid' },
+    { id: 't23', from: "ma-pattern", to: "ma-involuntary", resonance: "a state / it just happened", type: 'fluid' },
+    { id: 't24', from: "ability-verbs", to: "ma-involuntary", resonance: "can do / happened to do", type: 'fluid' },
+  ];
+
   let links = DEFAULT_LINKS.map(l => Object.assign({}, l));
-  let mode = 'palace'; // 'palace' | 'grammar'
+  let mode = 'palace'; // 'palace' | 'grammar' | 'tagalog'
   let selectedId = null;
   let nextId = 100;
 
-  function getLinks() { return mode === 'palace' ? links : GRAMMAR_LINKS; }
+  function getLinks() { return mode === 'palace' ? links : (mode === 'tagalog' ? TAGALOG_LINKS : GRAMMAR_LINKS); }
 
   async function loadState() {
     try {
@@ -1395,7 +1445,7 @@
     const loci = uniqueLoci();
     const cx = mode === 'palace' ? 320 : 380;
     const cy = mode === 'palace' ? 320 : 380;
-    const r  = mode === 'palace' ? 240 : 300;
+    const r  = mode === 'palace' ? 240 : (mode === 'tagalog' ? 262 : 300);
     const pos = {};
     loci.forEach((name, i) => {
       const angle = (i / loci.length) * Math.PI * 2 - Math.PI / 2;
@@ -1409,7 +1459,7 @@
   function renderGraph() {
     const svg = document.getElementById('chain-svg');
     svg.setAttribute('viewBox', mode === 'palace' ? '0 0 640 640' : '0 0 760 760');
-    svg.classList.toggle('grammar-mode', mode === 'grammar');
+    svg.classList.toggle('grammar-mode', mode !== 'palace');
     const pos = computePositions();
     let html = '';
 
@@ -1530,14 +1580,18 @@
     document.getElementById('mode-palace-btn').setAttribute('aria-selected', mode === 'palace');
     document.getElementById('mode-grammar-btn').classList.toggle('active', mode === 'grammar');
     document.getElementById('mode-grammar-btn').setAttribute('aria-selected', mode === 'grammar');
+    document.getElementById('mode-tagalog-btn').classList.toggle('active', mode === 'tagalog');
+    document.getElementById('mode-tagalog-btn').setAttribute('aria-selected', mode === 'tagalog');
     document.getElementById('mode-desc').textContent = mode === 'palace'
       ? "Showing the palace's loci, linked by similitudo."
-      : 'Showing the 30 grammar rules, linked by shared logic — a read-only reference.';
+      : (mode === 'tagalog' ? 'Showing the vault\u2019s Tagalog grammar notes, linked by shared logic: markers, focus, aspect and polite forms. Read-only.'
+        : 'Showing the 30 English agreement rules, linked by shared logic. Read-only.');
     document.getElementById('add-form-card').style.display = mode === 'palace' ? 'block' : 'none';
     renderAll();
   }
   document.getElementById('mode-palace-btn').addEventListener('click', () => switchMode('palace'));
   document.getElementById('mode-grammar-btn').addEventListener('click', () => switchMode('grammar'));
+  document.getElementById('mode-tagalog-btn').addEventListener('click', () => switchMode('tagalog'));
 
   document.getElementById('add-form').addEventListener('submit', (e) => {
     e.preventDefault();
@@ -1572,7 +1626,7 @@
   <header class="hero">
     <p class="eyebrow">Seal 1 — The Field &nbsp;·&nbsp; Seal 4 — The Tree &nbsp;·&nbsp; Seal 12 — The Painter</p>
     <h1 class="title">Palace Builder</h1>
-    <p class="sub">Eleven loci, seven stations each. Give every station a Tagalog item and an image, and the Contraction Walk becomes your review route.</p>
+    <p class="sub"><span id="pal-count-loci">Thirteen</span> loci, seven stations each. Every station starts with the seal from your vault (item, meaning, image, statue, action, peg and sentence). Change anything to make it yours, and the Contraction Walk becomes your review route.</p>
   </header>
 
   <div class="pal-layout">
@@ -1585,8 +1639,8 @@
     <p class="pal-sync-help">Prepare an export, copy it, and paste it into the spreadsheet (Stations go at cell G5 of Palace Tracker; Themes go at cell B5 of Locus Themes). To bring spreadsheet edits back, paste the same columns here and import. Imports replace what is currently stored for those fields.</p>
     <div class="pal-sync-row">
       <select class="sel" id="pal-sync-kind" aria-label="What to sync">
-        <option value="stations">Stations (77 rows)</option>
-        <option value="themes">Themes (11 rows)</option>
+        <option value="stations">Stations (one row per station)</option>
+        <option value="themes">Themes (one row per locus)</option>
       </select>
       <button type="button" class="btn" id="pal-sync-export">Prepare export</button>
       <button type="button" class="btn" id="pal-sync-copy">Copy</button>
@@ -1634,8 +1688,19 @@
   const clean = (s) => String(s == null ? '' : s).replace(/[\t\r\n]+/g, ' ').trim();
 
   function blankStation() { return { item: '', meaning: '', sounds: '', imago: '', reviewed: '' }; }
+  // The vault's own station seals (from ../data/app_data.js), used to fill empty stations.
+  const VAULT_LOCI = {};
+  ((window.TD && TD.loci) || []).forEach((L) => { VAULT_LOCI[L.name] = L; });
+  function vaultStation(name, i) {
+    const L = VAULT_LOCI[name];
+    return (L && L.stations && L.stations[i]) || null;
+  }
   function blankLocus(L) {
-    return { theme: L.theme, seeds: L.seeds, status: 'Virtual', route: '', stations: STAIRS.map(blankStation) };
+    return { theme: L.theme, seeds: L.seeds, status: 'Virtual', route: '', stations: STAIRS.map((_, i) => {
+      const b = blankStation(), v = vaultStation(L.name, i);
+      if (v) ['item', 'meaning', 'sounds', 'imago'].forEach((f) => { b[f] = String(v[f] || ''); });
+      return b;
+    }) };
   }
   function defaultState() {
     const loci = {};
@@ -1665,7 +1730,7 @@
         STAIRS.forEach((_, i) => {
           const st = s.stations[i];
           if (st && typeof st === 'object') {
-            ['item', 'meaning', 'sounds', 'imago', 'reviewed'].forEach((f) => { if (typeof st[f] === 'string') d.stations[i][f] = st[f]; });
+            ['item', 'meaning', 'sounds', 'imago', 'reviewed'].forEach((f) => { if (typeof st[f] === 'string' && (st[f] || !d.stations[i][f])) d.stations[i][f] = st[f]; });
           }
         });
       }
@@ -1763,9 +1828,17 @@
         '<input class="text-input" data-f="sounds" data-i="' + i + '" value="' + esc(s.sounds) + '" placeholder="an English word it echoes" /></div>' +
       '<div class="pal-block"><label class="field-label">Imago</label>' +
         '<textarea class="text-input" data-f="imago" data-i="' + i + '" placeholder="The image standing at this station: sensory, specific, a little strange.">' + esc(s.imago) + '</textarea></div>' +
+      sealHTML(state.selected, i) +
       '<div class="pal-st-foot"><span class="pal-st-water" data-water="' + i + '">' + esc(waterText(s.reviewed)) + '</span>' +
         '<button type="button" class="pal-mini" data-act="water" data-i="' + i + '">Watered today</button></div>' +
     '</div>';
+  }
+
+  function sealHTML(name, i) {
+    const v = vaultStation(name, i);
+    if (!v || !(v.statue || v.action || v.peg || v.sentence)) return '';
+    const row = (k, val) => val ? '<div><span class="pal-seal-k">' + k + '</span> ' + esc(val) + '</div>' : '';
+    return '<div class="pal-seal"><div class="pal-seal-h">Seal from the vault</div>' + row('statue', v.statue) + row('action', v.action) + row('peg', v.peg) + row('sentence', v.sentence) + '</div>';
   }
 
   function renderEditor() {
@@ -1789,7 +1862,8 @@
       '<div class="pal-stations">' + STAIRS.map((_, i) => stationHTML(i, d)).join('') + '</div>';
   }
 
-  function renderAll() { renderList(); renderEditor(); }
+  const NUM_WORDS = ['Zero','One','Two','Three','Four','Five','Six','Seven','Eight','Nine','Ten','Eleven','Twelve','Thirteen','Fourteen','Fifteen','Sixteen','Seventeen','Eighteen','Nineteen','Twenty'];
+  function renderAll() { const c = $('pal-count-loci'); if (c) c.textContent = NUM_WORDS[LOCI.length] || String(LOCI.length); renderList(); renderEditor(); }
 
   function refreshProgress() {
     const d = state.loci[state.selected];
@@ -2031,7 +2105,7 @@
 (function () {
   const root = document.getElementById('mod-wheels');
   const $ = (id) => document.getElementById(id);
-  const DATA = {"verbs": [{"root": "kain", "en": "eat", "cls": "um", "af": ["kumain", "kumakain", "kakain"], "of": ["kinain", "kinakain", "kakainin"], "kind": "obj", "objs": ["isda", "kanin", "tinapay", "adobo", "sinigang", "mangga", "lugaw"], "enf": ["ate", "{be} eating", "will eat"]}, {"root": "inom", "en": "drink", "cls": "um", "af": ["uminom", "umiinom", "iinom"], "of": ["ininom", "iniinom", "iinumin"], "kind": "obj", "objs": ["tubig", "kape", "gatas"], "enf": ["drank", "{be} drinking", "will drink"], "note": "Vowel-initial root: -um- comes before the root. Object focus shifts o to u: inumin."}, {"root": "punta", "en": "go (to)", "cls": "um", "af": ["pumunta", "pumupunta", "pupunta"], "lf": ["pinuntahan", "pinupuntahan", "pupuntahan"], "kind": "place", "prep": "to", "enf": ["went", "{be} going", "will go"], "note": "Locative focus (-an) makes the place the topic: Pinuntahan ko ang Baguio."}, {"root": "balik", "en": "return", "cls": "um", "af": ["bumalik", "bumabalik", "babalik"], "lf": ["binalikan", "binabalikan", "babalikan"], "kind": "place", "prep": "to", "enf": ["returned", "{be} returning", "will return"], "note": "Babalik ako = I will return. Babalikan ko ang Pasig = I will return to Pasig."}, {"root": "uwi", "en": "go home", "cls": "um", "af": ["umuwi", "umuuwi", "uuwi"], "kind": "none", "enf": ["went home", "{be} going home", "will go home"], "note": "Vowel-initial root: um + uwi; the repeated first vowel gives umuuwi."}, {"root": "alis", "en": "leave", "cls": "um", "af": ["umalis", "umaalis", "aalis"], "kind": "none", "enf": ["left", "{be} leaving", "will leave"]}, {"root": "pasok", "en": "go in / enter", "cls": "um", "af": ["pumasok", "pumapasok", "papasok"], "kind": "none", "enf": ["went in", "{be} going in", "will go in"]}, {"root": "kuha", "en": "get / take", "cls": "um", "af": ["kumuha", "kumukuha", "kukuha"], "of": ["kinuha", "kinukuha", "kukunin"], "kind": "obj", "objs": ["tubig", "libro", "tinapay"], "enf": ["got", "{be} getting", "will get"], "note": "Irregular object focus (contemplated): kukunin."}, {"root": "bili", "en": "buy", "cls": "um", "af": ["bumili", "bumibili", "bibili"], "of": ["binili", "binibili", "bibilhin"], "kind": "obj", "objs": ["tinapay", "libro", "isda", "gulay", "prutas"], "enf": ["bought", "{be} buying", "will buy"], "note": "Irregular object focus (contemplated): bibilhin."}, {"root": "tawa", "en": "laugh", "cls": "um", "af": ["tumawa", "tumatawa", "tatawa"], "kind": "none", "enf": ["laughed", "{be} laughing", "will laugh"]}, {"root": "sulat", "en": "write", "cls": "um", "af": ["sumulat", "sumusulat", "susulat"], "kind": "obj", "objs": ["liham"], "enf": ["wrote", "{be} writing", "will write"], "note": "Actor focus only here; object focus has more than one common form (sinulat, isinulat) and is left for later."}, {"root": "luto", "en": "cook", "cls": "mag", "af": ["nagluto", "nagluluto", "magluluto"], "of": ["niluto", "niluluto", "lulutuin"], "kind": "obj", "objs": ["adobo", "kanin", "isda", "sinigang", "gulay"], "enf": ["cooked", "{be} cooking", "will cook"], "note": "Roots beginning with l take ni- for the completed object-focus form. Contemplated: lutuin (o to u)."}, {"root": "lakad", "en": "walk", "cls": "mag", "af": ["naglakad", "naglalakad", "maglalakad"], "kind": "place", "prep": "in", "places": ["Pasig", "Baguio", "Zambales"], "enf": ["walked", "{be} walking", "will walk"]}, {"root": "basa", "en": "read", "cls": "mag", "af": ["nagbasa", "nagbabasa", "magbabasa"], "of": ["binasa", "binabasa", "babasahin"], "kind": "obj", "objs": ["libro", "liham"], "enf": ["read", "{be} reading", "will read"], "note": "Vowel-final root takes -hin in the contemplated object-focus form: basahin. Bumasa also occurs."}, {"root": "aral", "en": "study", "cls": "mag", "af": ["nag-aral", "nag-aaral", "mag-aaral"], "kind": "obj", "objs": ["Tagalog"], "enf": ["studied", "{be} studying", "will study"], "note": "Vowel-initial root keeps a hyphen after mag-."}, {"root": "trabaho", "en": "work", "cls": "mag", "af": ["nagtrabaho", "nagtatrabaho", "magtatrabaho"], "kind": "place", "prep": "in", "places": ["Pasig", "Caloocan"], "enf": ["worked", "{be} working", "will work"], "note": "In a consonant cluster, only the first consonant and vowel repeat: ta-trabaho."}, {"root": "laro", "en": "play", "cls": "mag", "af": ["naglaro", "naglalaro", "maglalaro"], "kind": "obj", "objs": ["basketbol", "baraha"], "enf": ["played", "{be} playing", "will play"]}, {"root": "hanap", "en": "look for", "cls": "mag", "af": ["naghanap", "naghahanap", "maghahanap"], "of": ["hinanap", "hinahanap", "hahanapin"], "kind": "obj", "objs": ["libro", "bahay", "tinapay"], "enf": ["looked for", "{be} looking for", "will look for"]}, {"root": "tulog", "en": "sleep", "cls": "ma", "af": ["natulog", "natutulog", "matutulog"], "kind": "none", "enf": ["slept", "{be} sleeping", "will sleep"]}, {"root": "tikim", "en": "taste", "cls": "um", "af": ["tumikim", "tumitikim", "titikim"], "kind": "obj", "objs": ["sinigang", "adobo", "kape"], "enf": ["tasted", "{be} tasting", "will taste"], "note": "Object focus uses -an and drops the last i: tinikman, tinitikman, titikman. Tikman mo ito = Taste this."}, {"root": "ihaw", "en": "grill", "cls": "mag", "af": ["nag-ihaw", "nag-iihaw", "mag-iihaw"], "of": ["inihaw", "iniihaw", "iihawin"], "kind": "obj", "objs": ["isda", "manok", "baboy"], "enf": ["grilled", "{be} grilling", "will grill"], "note": "Vowel-initial root keeps a hyphen after mag-. Inihaw (grilled) is also a dish name: inihaw na isda."}, {"root": "prito", "en": "fry", "cls": "mag", "af": ["nagprito", "nagpiprito", "magpiprito"], "kind": "obj", "objs": ["itlog", "isda", "manok"], "enf": ["fried", "{be} frying", "will fry"], "note": "In a consonant cluster only the first consonant and vowel repeat: pi-prito. Object forms vary between speakers, so they are left out."}, {"root": "hain", "en": "serve (food)", "cls": "mag", "af": ["naghain", "naghahain", "maghahain"], "kind": "obj", "objs": ["kanin", "ulam", "sinigang"], "enf": ["served", "{be} serving", "will serve"], "note": "The thing served takes i- in object focus: inihain, inihahain, ihahain. Ihain mo na ang kanin = Serve the rice now."}, {"root": "hugas", "en": "wash", "cls": "mag", "af": ["naghugas", "naghuhugas", "maghuhugas"], "kind": "obj", "objs": ["plato", "baso"], "enf": ["washed", "{be} washing", "will wash"], "note": "The thing washed takes -an: hinugasan, hinuhugasan, huhugasan."}, {"root": "almusal", "en": "eat breakfast", "cls": "mag", "af": ["nag-almusal", "nag-aalmusal", "mag-aalmusal"], "kind": "none", "enf": ["ate breakfast", "{be} eating breakfast", "will eat breakfast"], "note": "Meals turn into verbs with mag-: mag-almusal, maghapunan. Lunch is irregular: mananghalian."}, {"root": "hapunan", "en": "eat supper", "cls": "mag", "af": ["naghapunan", "naghahapunan", "maghahapunan"], "kind": "none", "enf": ["ate supper", "{be} eating supper", "will eat supper"]}, {"root": "gutom", "en": "get hungry", "cls": "ma", "af": ["nagutom", "nagugutom", "magugutom"], "kind": "none", "enf": ["got hungry", "{be} getting hungry", "will get hungry"], "note": "Nagugutom ako = I'm (getting) hungry. Plain Gutom ako also works."}, {"root": "busog", "en": "get full", "cls": "ma", "af": ["nabusog", "nabubusog", "mabubusog"], "kind": "none", "enf": ["got full", "{be} getting full", "will get full"], "note": "Busog na ako = I'm full now."}], "nouns": {"isda": ["fish", "the fish"], "kanin": ["rice", "the rice"], "tinapay": ["bread", "the bread"], "adobo": ["adobo", "the adobo"], "tubig": ["water", "the water"], "kape": ["coffee", "the coffee"], "gatas": ["milk", "the milk"], "libro": ["a book", "the book"], "liham": ["a letter", "the letter"], "bahay": ["a house", "the house"], "Tagalog": ["Tagalog", "Tagalog"], "basketbol": ["basketball", "basketball"], "baraha": ["cards", "the cards"], "sinigang": ["sinigang", "the sinigang"], "mangga": ["mangoes", "the mangoes"], "lugaw": ["rice porridge", "the rice porridge"], "gulay": ["vegetables", "the vegetables"], "prutas": ["fruit", "the fruit"], "manok": ["chicken", "the chicken"], "baboy": ["pork", "the pork"], "itlog": ["eggs", "the eggs"], "ulam": ["the dish", "the dish"], "plato": ["the plates", "the plates"], "baso": ["the glasses", "the glasses"]}, "places": ["Baguio", "Pasig", "Caloocan", "Zambales", "Bohol", "Palawan", "Siargao", "Tacloban", "Boracay", "Cabagan"], "pronouns": [["ako", "ko", "akin", "I", "am", "me"], ["ka", "mo", "iyo", "you", "are", "you"], ["siya", "niya", "kanya", "he/she", "is", "him/her"], ["kami", "namin", "amin", "we (not you)", "are", "us"], ["tayo", "natin", "atin", "we (with you)", "are", "us"], ["kayo", "ninyo", "inyo", "you (all)", "are", "you"], ["sila", "nila", "kanila", "they", "are", "them"]]};
+  const DATA = {"verbs": [{"root": "kain", "en": "eat", "cls": "um", "af": ["kumain", "kumakain", "kakain"], "of": ["kinain", "kinakain", "kakainin"], "kind": "obj", "objs": ["isda", "kanin", "tinapay", "adobo", "sinigang", "mangga", "lugaw"], "enf": ["ate", "{be} eating", "will eat"]}, {"root": "inom", "en": "drink", "cls": "um", "af": ["uminom", "umiinom", "iinom"], "of": ["ininom", "iniinom", "iinumin"], "kind": "obj", "objs": ["tubig", "kape", "gatas"], "enf": ["drank", "{be} drinking", "will drink"], "note": "Vowel-initial root: -um- comes before the root. Object focus shifts o to u: inumin."}, {"root": "punta", "en": "go (to)", "cls": "um", "af": ["pumunta", "pumupunta", "pupunta"], "lf": ["pinuntahan", "pinupuntahan", "pupuntahan"], "kind": "place", "prep": "to", "enf": ["went", "{be} going", "will go"], "note": "Locative focus (-an) makes the place the topic: Pinuntahan ko ang Baguio."}, {"root": "balik", "en": "return", "cls": "um", "af": ["bumalik", "bumabalik", "babalik"], "lf": ["binalikan", "binabalikan", "babalikan"], "kind": "place", "prep": "to", "enf": ["returned", "{be} returning", "will return"], "note": "Babalik ako = I will return. Babalikan ko ang Pasig = I will return to Pasig."}, {"root": "uwi", "en": "go home", "cls": "um", "af": ["umuwi", "umuuwi", "uuwi"], "kind": "none", "enf": ["went home", "{be} going home", "will go home"], "note": "Vowel-initial root: um + uwi; the repeated first vowel gives umuuwi."}, {"root": "alis", "en": "leave", "cls": "um", "af": ["umalis", "umaalis", "aalis"], "kind": "none", "enf": ["left", "{be} leaving", "will leave"]}, {"root": "pasok", "en": "go in / enter", "cls": "um", "af": ["pumasok", "pumapasok", "papasok"], "kind": "none", "enf": ["went in", "{be} going in", "will go in"]}, {"root": "kuha", "en": "get / take", "cls": "um", "af": ["kumuha", "kumukuha", "kukuha"], "of": ["kinuha", "kinukuha", "kukunin"], "kind": "obj", "objs": ["tubig", "libro", "tinapay"], "enf": ["got", "{be} getting", "will get"], "note": "Irregular object focus (contemplated): kukunin."}, {"root": "bili", "en": "buy", "cls": "um", "af": ["bumili", "bumibili", "bibili"], "of": ["binili", "binibili", "bibilhin"], "kind": "obj", "objs": ["tinapay", "libro", "isda", "gulay", "prutas"], "enf": ["bought", "{be} buying", "will buy"], "note": "Irregular object focus (contemplated): bibilhin."}, {"root": "tawa", "en": "laugh", "cls": "um", "af": ["tumawa", "tumatawa", "tatawa"], "kind": "none", "enf": ["laughed", "{be} laughing", "will laugh"]}, {"root": "sulat", "en": "write", "cls": "um", "af": ["sumulat", "sumusulat", "susulat"], "kind": "obj", "objs": ["liham"], "enf": ["wrote", "{be} writing", "will write"], "note": "Actor focus only here; object focus has more than one common form (sinulat, isinulat) and is left for later."}, {"root": "luto", "en": "cook", "cls": "mag", "af": ["nagluto", "nagluluto", "magluluto"], "of": ["niluto", "niluluto", "lulutuin"], "kind": "obj", "objs": ["adobo", "kanin", "isda", "sinigang", "gulay"], "enf": ["cooked", "{be} cooking", "will cook"], "note": "Roots beginning with l take ni- for the completed object-focus form. Contemplated: lutuin (o to u)."}, {"root": "lakad", "en": "walk", "cls": "mag", "af": ["naglakad", "naglalakad", "maglalakad"], "kind": "place", "prep": "in", "places": ["Pasig", "Baguio", "Zambales"], "enf": ["walked", "{be} walking", "will walk"]}, {"root": "basa", "en": "read", "cls": "mag", "af": ["nagbasa", "nagbabasa", "magbabasa"], "of": ["binasa", "binabasa", "babasahin"], "kind": "obj", "objs": ["libro", "liham"], "enf": ["read", "{be} reading", "will read"], "note": "Vowel-final root takes -hin in the contemplated object-focus form: basahin. Bumasa also occurs."}, {"root": "aral", "en": "study", "cls": "mag", "af": ["nag-aral", "nag-aaral", "mag-aaral"], "kind": "obj", "objs": ["Tagalog"], "enf": ["studied", "{be} studying", "will study"], "note": "Vowel-initial root keeps a hyphen after mag-."}, {"root": "trabaho", "en": "work", "cls": "mag", "af": ["nagtrabaho", "nagtatrabaho", "magtatrabaho"], "kind": "place", "prep": "in", "places": ["Pasig", "Caloocan"], "enf": ["worked", "{be} working", "will work"], "note": "In a consonant cluster, only the first consonant and vowel repeat: ta-trabaho."}, {"root": "laro", "en": "play", "cls": "mag", "af": ["naglaro", "naglalaro", "maglalaro"], "kind": "obj", "objs": ["basketbol", "baraha"], "enf": ["played", "{be} playing", "will play"]}, {"root": "hanap", "en": "look for", "cls": "mag", "af": ["naghanap", "naghahanap", "maghahanap"], "of": ["hinanap", "hinahanap", "hahanapin"], "kind": "obj", "objs": ["libro", "bahay", "tinapay"], "enf": ["looked for", "{be} looking for", "will look for"]}, {"root": "tulog", "en": "sleep", "cls": "ma", "af": ["natulog", "natutulog", "matutulog"], "kind": "none", "enf": ["slept", "{be} sleeping", "will sleep"]}, {"root": "tikim", "en": "taste", "cls": "um", "af": ["tumikim", "tumitikim", "titikim"], "kind": "obj", "objs": ["sinigang", "adobo", "kape"], "enf": ["tasted", "{be} tasting", "will taste"], "note": "Object focus uses -an and drops the last i: tinikman, tinitikman, titikman. Tikman mo ito = Taste this."}, {"root": "ihaw", "en": "grill", "cls": "mag", "af": ["nag-ihaw", "nag-iihaw", "mag-iihaw"], "of": ["inihaw", "iniihaw", "iihawin"], "kind": "obj", "objs": ["isda", "manok", "baboy"], "enf": ["grilled", "{be} grilling", "will grill"], "note": "Vowel-initial root keeps a hyphen after mag-. Inihaw (grilled) is also a dish name: inihaw na isda."}, {"root": "prito", "en": "fry", "cls": "mag", "af": ["nagprito", "nagpiprito", "magpiprito"], "kind": "obj", "objs": ["itlog", "isda", "manok"], "enf": ["fried", "{be} frying", "will fry"], "note": "In a consonant cluster only the first consonant and vowel repeat: pi-prito. Object forms vary between speakers, so they are left out."}, {"root": "hain", "en": "serve (food)", "cls": "mag", "af": ["naghain", "naghahain", "maghahain"], "kind": "obj", "objs": ["kanin", "ulam", "sinigang"], "enf": ["served", "{be} serving", "will serve"], "note": "The thing served takes i- in object focus: inihain, inihahain, ihahain. Ihain mo na ang kanin = Serve the rice now."}, {"root": "hugas", "en": "wash", "cls": "mag", "af": ["naghugas", "naghuhugas", "maghuhugas"], "kind": "obj", "objs": ["plato", "baso"], "enf": ["washed", "{be} washing", "will wash"], "note": "The thing washed takes -an: hinugasan, hinuhugasan, huhugasan."}, {"root": "almusal", "en": "eat breakfast", "cls": "mag", "af": ["nag-almusal", "nag-aalmusal", "mag-aalmusal"], "kind": "none", "enf": ["ate breakfast", "{be} eating breakfast", "will eat breakfast"], "note": "Meals turn into verbs with mag-: mag-almusal, maghapunan. Lunch is irregular: mananghalian."}, {"root": "hapunan", "en": "eat supper", "cls": "mag", "af": ["naghapunan", "naghahapunan", "maghahapunan"], "kind": "none", "enf": ["ate supper", "{be} eating supper", "will eat supper"]}, {"root": "gutom", "en": "get hungry", "cls": "ma", "af": ["nagutom", "nagugutom", "magugutom"], "kind": "none", "enf": ["got hungry", "{be} getting hungry", "will get hungry"], "note": "Nagugutom ako = I'm (getting) hungry. Plain Gutom ako also works."}, {"root": "busog", "en": "get full", "cls": "ma", "af": ["nabusog", "nabubusog", "mabubusog"], "kind": "none", "enf": ["got full", "{be} getting full", "will get full"], "note": "Busog na ako = I'm full now."}, {"root": "ani", "en": "harvest", "cls": "mag", "af": ["nag-ani", "nag-aani", "mag-aani"], "kind": "obj", "objs": ["palay", "mangga", "gulay"], "enf": ["harvested", "{be} harvesting", "will harvest"], "note": "Vowel-initial root keeps the hyphen: nag-ani. Umani is also heard."}, {"root": "tanim", "en": "plant", "cls": "mag", "af": ["nagtanim", "nagtatanim", "magtatanim"], "kind": "obj", "objs": ["palay", "gulay", "puno"], "enf": ["planted", "{be} planting", "will plant"], "note": "The thing planted takes i- in object focus: itinanim, itinatanim, itatanim."}, {"root": "sakay", "en": "ride", "cls": "um", "af": ["sumakay", "sumasakay", "sasakay"], "kind": "place", "prep": "on the", "places": ["tricycle", "jeep", "bangka", "habal-habal"], "enf": ["rode", "{be} riding", "will ride"], "note": "Sakay na! = Get on! A habal-habal is a motorcycle taxi that can carry several people up a mountain road."}, {"root": "tinda", "en": "sell", "cls": "mag", "af": ["nagtinda", "nagtitinda", "magtitinda"], "kind": "obj", "objs": ["isda", "gulay", "tinapay", "kakanin"], "enf": ["sold", "{be} selling", "will sell"], "note": "Tindahan is a store; a sari-sari store sells a little of everything. Nagbenta (from Spanish vender) also means sold."}, {"root": "dalaw", "en": "visit", "cls": "um", "af": ["dumalaw", "dumadalaw", "dadalaw"], "kind": "place", "prep": "to", "enf": ["paid a visit", "{be} paying a visit", "will pay a visit"], "note": "Dadalaw kami kay Lola = We will visit Grandma (names take kay)."}, {"root": "akyat", "en": "climb", "cls": "um", "af": ["umakyat", "umaakyat", "aakyat"], "kind": "place", "prep": "up to", "places": ["Baguio"], "enf": ["climbed", "{be} climbing", "will climb"], "note": "Vowel-initial root: um + akyat; the repeated vowel gives umaakyat."}, {"root": "buhat", "en": "carry, lift", "cls": "mag", "af": ["nagbuhat", "nagbubuhat", "magbubuhat"], "kind": "obj", "objs": ["kahoy", "tubig", "bigas"], "enf": ["carried", "{be} carrying", "will carry"]}, {"root": "igib", "en": "fetch water", "cls": "um", "af": ["umigib", "umiigib", "iigib"], "kind": "obj", "objs": ["tubig"], "enf": ["fetched", "{be} fetching", "will fetch"], "note": "In the old courtship custom of paninilbihan, a suitor fetched water and chopped wood for the family."}, {"root": "langoy", "en": "swim", "cls": "um", "af": ["lumangoy", "lumalangoy", "lalangoy"], "kind": "none", "enf": ["swam", "{be} swimming", "will swim"]}], "nouns": {"isda": ["fish", "the fish"], "kanin": ["rice", "the rice"], "tinapay": ["bread", "the bread"], "adobo": ["adobo", "the adobo"], "tubig": ["water", "the water"], "kape": ["coffee", "the coffee"], "gatas": ["milk", "the milk"], "libro": ["a book", "the book"], "liham": ["a letter", "the letter"], "bahay": ["a house", "the house"], "Tagalog": ["Tagalog", "Tagalog"], "basketbol": ["basketball", "basketball"], "baraha": ["cards", "the cards"], "sinigang": ["sinigang", "the sinigang"], "mangga": ["mangoes", "the mangoes"], "lugaw": ["rice porridge", "the rice porridge"], "gulay": ["vegetables", "the vegetables"], "prutas": ["fruit", "the fruit"], "manok": ["chicken", "the chicken"], "baboy": ["pork", "the pork"], "itlog": ["eggs", "the eggs"], "ulam": ["the dish", "the dish"], "plato": ["the plates", "the plates"], "baso": ["the glasses", "the glasses"], "palay": ["rice (in the field)", "the rice plants"], "puno": ["a tree", "the tree"], "kakanin": ["rice cakes", "the rice cakes"], "kahoy": ["firewood", "the firewood"], "bigas": ["rice (uncooked)", "the rice"]}, "places": ["Baguio", "Pasig", "Caloocan", "Zambales", "Bohol", "Palawan", "Siargao", "Tacloban", "Boracay", "Cabagan"], "pronouns": [["ako", "ko", "akin", "I", "am", "me"], ["ka", "mo", "iyo", "you", "are", "you"], ["siya", "niya", "kanya", "he/she", "is", "him/her"], ["kami", "namin", "amin", "we (not you)", "are", "us"], ["tayo", "natin", "atin", "we (with you)", "are", "us"], ["kayo", "ninyo", "inyo", "you (all)", "are", "you"], ["sila", "nila", "kanila", "they", "are", "them"]]};
   const VERBS = DATA.verbs;
   const NOUNS = DATA.nouns;
   const PLACES = DATA.places;
@@ -2465,15 +2539,15 @@
   <header class="hero">
     <p class="eyebrow">The Major System &nbsp;·&nbsp; Seal 11 — The Flag</p>
     <h1 class="title">Grammar Pegs</h1>
-    <p class="sub">Thirty rules, thirty peg words. Each scene makes the peg's object act out its rule, so the number itself hands you the meaning. Filter by banner to study one family of rules at a time, or switch on quiz mode to test recall.</p>
+    <p class="sub" id="pegs-sub">Thirty rules, thirty peg words.</p>
   </header>
 
+  <div class="controls deck-row">
+    <button class="filter-btn deck-btn active" data-deck="tl" type="button">Tagalog grammar · 24</button>
+    <button class="filter-btn deck-btn" data-deck="en" type="button">English agreement · 30</button>
+  </div>
   <div class="controls">
-    <button class="filter-btn active" data-filter="all" type="button">All 30</button>
-    <button class="filter-btn" data-filter="singular" type="button">Singular</button>
-    <button class="filter-btn" data-filter="plural" type="button">Plural</button>
-    <button class="filter-btn" data-filter="context" type="button">Context Decides</button>
-    <button class="filter-btn" data-filter="ignore" type="button">Ignore the Distraction</button>
+    <span id="pegs-filters" style="display:contents"></span>
     <label class="quiz-toggle"><input type="checkbox" id="quiz-check" /> Quiz mode</label>
   </div>
 
@@ -2554,6 +2628,43 @@
       scene: 'Of all the mice in the maze, only one mouse actually finds the cheese.' },
   ];
 
+  // Tagalog deck: pegs from the vault's Tagalog Major System (the same peg words as palace stations 1–24).
+  const TL_PEGS = [
+    { n: 1, peg: "tuwa", rule: "ang marks the topic", banner: 'markers', scene: "Joy shines on one face in the photo: ang points at the topic. Masaya ang bata." },
+    { n: 2, peg: "ina", rule: "ng marks \"of\" and the non-topic", banner: 'markers', scene: "Everything of Mother says ng: ang bahay ng ina, the house of Mother." },
+    { n: 3, peg: "ama", rule: "sa marks place and direction", banner: 'markers', scene: "Father points the way: sa is where to and where at. Pumunta si Ama sa palengke." },
+    { n: 4, peg: "araw", rule: "si, ni, kay for names", banner: 'markers', scene: "The sun has a name, so it wears si, ni or kay instead of ang, ng or sa." },
+    { n: 5, peg: "ilaw", rule: "the linker: -ng after a vowel, na after a consonant", banner: 'markers', scene: "A lamp joins two rooms: magandang ilaw, malinis na ilaw." },
+    { n: 6, peg: "ingay", rule: "ang-pronouns: ako, ka, siya, kami, tayo, kayo, sila", banner: 'markers', scene: "The noise is ME: the topic voices shout ako, ka, siya." },
+    { n: 7, peg: "uwak", rule: "ng-pronouns: ko, mo, niya, namin, natin, ninyo, nila", banner: 'markers', scene: "The crow steals ko and mo: owners, and doers in object focus. Kinain ko." },
+    { n: 8, peg: "uhaw", rule: "sa-pronouns: akin, iyo, kanya", banner: 'markers', scene: "The thirsty guest asks: is this water sa akin? For me?" },
+    { n: 9, peg: "apoy", rule: "-um- for actor focus", banner: 'verbs', scene: "The flame jumps inside the word: k-um-ain, like fire inside the pot." },
+    { n: 10, peg: "tasa", rule: "mag- for actor focus", banner: 'verbs', scene: "The cup sits in front of the word, the way mag- sits in front: magluto, nagluto." },
+    { n: 11, peg: "tatay", rule: "-in for object focus", banner: 'verbs', scene: "Father ate it: kinain ni Tatay ang isda. The thing eaten becomes the topic." },
+    { n: 12, peg: "tanaw", rule: "-an for locative focus", banner: 'verbs', scene: "The view is the place: puntahan, pinuntahan. The place you go to becomes the topic." },
+    { n: 13, peg: "tama", rule: "i- for the thing moved or given", banner: 'verbs', scene: "The right answer is handed over: ibigay, ilagay, ihain." },
+    { n: 14, peg: "Tara", rule: "completed aspect", banner: 'aspect', scene: "Tara! We already went: kumain, nagluto, kinain. It happened." },
+    { n: 15, peg: "tulay", rule: "incompleted aspect: repeat the first syllable", banner: 'aspect', scene: "On the bridge every step repeats: ku-ma-kain, nag-lu-luto. It is going on." },
+    { n: 16, peg: "tinga", rule: "contemplated aspect: repeat, no -um- or nag-", banner: 'aspect', scene: "The bit stuck in your teeth will come out later: ka-kain, mag-lu-luto. It will happen. ⚠️ peg" },
+    { n: 17, peg: "tuka", rule: "po and opo", banner: 'particles', scene: "The beak bows low: po and opo are the small words of respect for elders." },
+    { n: 18, peg: "tahi", rule: "ba for yes-or-no questions", banner: 'particles', scene: "Is the stitch closed, ba? Put ba after the first word and a sentence becomes a question." },
+    { n: 19, peg: "tubo", rule: "na and pa: already and still", banner: 'particles', scene: "Water in the tube: na, it is flowing already; pa, there is still more coming." },
+    { n: 20, peg: "unos", rule: "huwag: do not", banner: 'particles', scene: "A storm outside: Huwag kang lumabas! Do not go out." },
+    { n: 21, peg: "init", rule: "may and wala: there is, there is not", banner: 'markers', scene: "A fever: May lagnat ka ba? Wala na. There is, then there is not." },
+    { n: 22, peg: "nanay", rule: "paki-: please", banner: 'particles', scene: "Mom at the table: Pakiabot ng kanin. Please pass the rice." },
+    { n: 23, peg: "inom", rule: "maki- and makipag-: with others", banner: 'verbs', scene: "Drinking together: makiinom, makipag-usap. You join someone else." },
+    { n: 24, peg: "nido", rule: "mga makes things plural", banner: 'markers', scene: "Many eggs in one nest: mga itlog. Mga turns one into many. ⚠️ peg" },
+  ];
+  const DECKS = {
+    en: { pegs: PEGS, key: '', label: 'English agreement', sub: 'Thirty rules, thirty peg words. Each scene makes the peg\u2019s object act out its rule, so the number itself hands you the meaning. Filter by banner to study one family of rules at a time, or switch on quiz mode to test recall.',
+      filters: [['all', 'All 30'], ['singular', 'Singular'], ['plural', 'Plural'], ['context', 'Context Decides'], ['ignore', 'Ignore the Distraction']],
+      names: { singular: 'Singular', plural: 'Plural', context: 'Context Decides', ignore: 'Ignore the Distraction' }, css: {} },
+    tl: { pegs: TL_PEGS, key: 't', label: 'Tagalog grammar', sub: 'Twenty-four Tagalog rules on the Tagalog Major System (1 t, 2 n, 3 m, 4 d/r, 5 l, 6 ng, 7 k/g, 8 h, 9 p/b, 0 s). The peg words are the same ones that stand at palace stations 1 to 24, so station and rule share a picture.',
+      filters: [['all', 'All 24'], ['markers', 'Markers and pronouns'], ['verbs', 'Verbs and focus'], ['aspect', 'Aspect'], ['particles', 'Small words']],
+      names: { markers: 'Markers', verbs: 'Verbs and focus', aspect: 'Aspect', particles: 'Small words' }, css: { markers: 'singular', verbs: 'plural', aspect: 'context', particles: 'ignore' } },
+  };
+  let deck = 'tl';
+
   let known = {};
   let activeFilter = 'all';
   let quizMode = false;
@@ -2576,7 +2687,9 @@
   }
 
   function cardHTML(p) {
-    const isKnown = !!known[p.n];
+    const K = DECKS[deck].key + p.n;
+    const isKnown = !!known[K];
+    const cls = DECKS[deck].css[p.banner] || p.banner;
     return `
       <article class="pegs-card ${isKnown ? 'known' : ''}" data-n="${p.n}" data-banner="${p.banner}">
         <div class="card-top">
@@ -2584,22 +2697,36 @@
             <span class="num">${p.n}</span>
             <span class="peg-word">${p.peg}</span>
           </div>
-          <button class="know-check ${isKnown ? 'checked' : ''}" data-know="${p.n}" aria-label="Mark rule ${p.n} as known" aria-pressed="${isKnown}"></button>
+          <button class="know-check ${isKnown ? 'checked' : ''}" data-know="${K}" aria-label="Mark rule ${p.n} as known" aria-pressed="${isKnown}"></button>
         </div>
-        <span class="banner-chip ${p.banner}">${bannerLabel(p.banner)}</span>
+        <span class="banner-chip ${cls}">${bannerLabel(p.banner)}</span>
         <div class="rule-name">${p.rule}</div>
         <div class="scene">${p.scene}</div>
       </article>
     `;
   }
 
-  function bannerLabel(b) {
-    return { singular: 'Singular', plural: 'Plural', context: 'Context Decides', ignore: 'Ignore the Distraction' }[b];
+  function bannerLabel(b) { return DECKS[deck].names[b] || b; }
+
+  function renderControls() {
+    const c = document.getElementById('pegs-filters');
+    c.innerHTML = DECKS[deck].filters.map(([f, label]) => `<button class="filter-btn ${f === activeFilter ? 'active' : ''}" data-filter="${f}" type="button">${label}</button>`).join('');
+    c.querySelectorAll('.filter-btn').forEach(btn => btn.addEventListener('click', () => {
+      activeFilter = btn.dataset.filter;
+      c.querySelectorAll('.filter-btn').forEach(b => b.classList.toggle('active', b === btn));
+      applyFilter();
+    }));
+    document.querySelectorAll('.deck-btn').forEach(b => b.classList.toggle('active', b.dataset.deck === deck));
+    document.getElementById('pegs-sub').textContent = DECKS[deck].sub;
   }
+  document.querySelectorAll('.deck-btn').forEach(b => b.addEventListener('click', () => {
+    if (b.dataset.deck === deck) return;
+    deck = b.dataset.deck; activeFilter = 'all'; renderControls(); render();
+  }));
 
   function render() {
     const grid = document.getElementById('pegs-grid');
-    grid.innerHTML = PEGS.map(cardHTML).join('');
+    grid.innerHTML = DECKS[deck].pegs.map(cardHTML).join('');
     grid.querySelectorAll('[data-know]').forEach(btn => {
       btn.addEventListener('click', () => {
         const n = btn.dataset.know;
@@ -2623,17 +2750,12 @@
   }
 
   function updateProgress() {
-    const count = Object.values(known).filter(Boolean).length;
-    document.getElementById('progress-note').innerHTML = `<strong>${count}</strong> of 30 marked known`;
+    const d = DECKS[deck];
+    const count = d.pegs.filter(p => known[d.key + p.n]).length;
+    document.getElementById('progress-note').innerHTML = `<strong>${count}</strong> of ${d.pegs.length} marked known`;
   }
 
-  document.querySelectorAll('.filter-btn').forEach(btn => {
-    btn.addEventListener('click', () => {
-      activeFilter = btn.dataset.filter;
-      document.querySelectorAll('.filter-btn').forEach(b => b.classList.toggle('active', b === btn));
-      applyFilter();
-    });
-  });
+  renderControls();
 
   document.getElementById('quiz-check').addEventListener('change', (e) => {
     quizMode = e.target.checked;
