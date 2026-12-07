@@ -107,6 +107,11 @@ details.callout summary{cursor:pointer;font-weight:600;color:var(--brass-bright)
 .field{font-size:calc(13px*var(--fz,1));margin:2px 0}.field .k{font-family:var(--mono);color:var(--brass)}.field i{color:var(--capiz-dim)}
 .list{display:grid;gap:6px;max-height:70vh;overflow:auto;padding-right:4px}
 .list button{all:unset;cursor:pointer;padding:8px 10px;border-radius:8px;border:1px solid transparent;font-size:calc(13.5px*var(--fz,1))}
+.verse p{margin:6px 0}.tl-line{font-size:calc(16px*var(--fz,1)*var(--tlz,1));font-style:italic}
+.timeline{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.tl-ev{all:unset;cursor:pointer;padding:6px 10px;border:1px solid var(--panel-edge);border-radius:8px;font-size:calc(13.5px*var(--fz,1));max-width:260px}
+.tl-ev small{display:block;color:var(--capiz-dim);font-size:calc(11.5px*var(--fz,1))}.tl-ev.on{border-color:var(--brass);background:var(--panel)}.tl-ev[hidden]{display:none}
+.proverb{border-left:3px solid var(--verdigris);padding:6px 10px;margin:10px 0;background:var(--night-2);border-radius:6px}.proverb .tl-line{font-size:calc(15px*var(--fz,1)*var(--tlz,1))}
 .list button:hover,.list button.on{border-color:var(--panel-edge);background:var(--panel)}
 .list button small{display:block;color:var(--capiz-dim);font-size:calc(11.5px*var(--fz,1))}
 dialog{background:var(--night-2);color:var(--capiz);border:1px solid var(--panel-edge);border-radius:16px;max-width:760px;width:92vw;max-height:84vh;padding:22px}
@@ -242,6 +247,22 @@ function palaceSVG(sel) {
     + `<text x="${cx}" y="${cy + 22}" text-anchor="middle" font-size="11" fill="#a9a798" font-family="IBM Plex Mono">kapayapaan</text></svg>`;
   return s;
 }
+function proverbFor(name) {
+  const p = ((D.collections || {}).salawikain || []).find((n) => n.type === 'salawikain' && n.meta.locus === name);
+  if (!p) return '';
+  return `<div class="proverb"><span class="eyebrow">Salawikain · the seal of this place</span><br><span class="tl-line" data-note="${esc(p.name)}" style="cursor:pointer">${esc(p.meta.tl || p.name)}</span> ${spk(p.meta.tl || p.name)}<br><span class="small muted">${esc(p.meta.en || '')}${p.meta.meaning ? ' · ' + esc(p.meta.meaning) : ''}</span></div>`;
+}
+let ROSE_DIST = null;
+function roseDistance(note) {
+  if (!ROSE_DIST) {
+    ROSE_DIST = {};
+    const rc = D.rose_check || {};
+    (rc.direct || []).forEach((e) => { ROSE_DIST[e.note] = 1; });
+    (rc.via || []).forEach((e) => { ROSE_DIST[e.note] = Math.max(2, (e.path || []).length - 1); });
+    (rc.loose || []).forEach((e) => { ROSE_DIST[(e && e.note) || e] = 9; });
+  }
+  return ROSE_DIST[note] || 9;
+}
 function locusPanel(name) {
   const l = D.loci.find((x) => x.name === name) || D.loci.find((x) => x.name === D.rose.home) || D.loci[0];
   const ex = l.exercise ? `<a class="btn" data-note="${esc(l.exercise)}">Open ${esc(l.exercise)}</a>` : '';
@@ -254,6 +275,7 @@ function locusPanel(name) {
     <h2 data-note="${esc(l.name)}" style="cursor:pointer">${esc(l.name)} <span class="bay muted" style="font-size:1.1rem">${esc(l.baybayin || '')}</span></h2>
     ${l.rose_image ? `<p class="rose-image">${esc(l.rose_image)}</p>` : ''}
     <p class="small muted">${esc(l.summary)}</p>
+    ${proverbFor(l.name)}
     <div>${l.seeds.map((w) => `<button class="pill" data-note="${esc(w)}">${esc(w)}</button>`).join('')}</div>
     <div class="row" style="margin-top:12px">${ex}<a class="btn" href="#/drill?locus=${encodeURIComponent(l.name)}">Drill ${sent} sentence${sent === 1 ? '' : 's'} here</a></div>
     <div class="stations">${st}</div>`;
@@ -358,11 +380,11 @@ function viewDrill(q) {
   const cards = drillCards()[src] || drillCards().sentences;
   const rules = [...new Set(cards.flatMap((s) => s.rules))].sort();
   const loci = D.loci.map((l) => l.name);
-  const f = { src, rule: q.get('rule') || '', locus: q.get('locus') || '', rose: q.get('rose') === '1', peace: q.get('peace') === '1', mode: q.get('mode') || 'tl', all: q.get('all') === '1' };
+  const f = { src, rule: q.get('rule') || '', locus: q.get('locus') || '', rose: q.get('rose') === '1', peace: q.get('peace') === '1', mode: q.get('mode') || 'tl', all: q.get('all') === '1', weak: q.get('weak') === '1' };
   if (f.mode === 'build' && src === 'words') f.mode = 'tl';
   let pool = cards.filter((s) => (!f.rule || s.rules.includes(f.rule)) && (!f.locus || s.locus === f.locus) && (!f.rose || s.rose) && (!f.peace || s.peace) && s.en);
   const queue = f.all ? pool.slice() : dueCards(pool);
-  queue.sort((a, b) => cardState(a).box - cardState(b).box || Math.random() - 0.5);
+  queue.sort((a, b) => (f.weak ? roseDistance(b.note) - roseDistance(a.note) : 0) || cardState(a).box - cardState(b).box || Math.random() - 0.5);
   drill = { f, queue, i: 0, shown: false, right: 0, done: 0 };
   view.innerHTML = `
   <p class="eyebrow">Pagsasanay · ${f.src === 'all' ? 'everything' : esc(f.src)} drill</p>
@@ -376,6 +398,7 @@ function viewDrill(q) {
     <label class="chk"><input type="checkbox" id="fRose" ${f.rose ? 'checked' : ''}> with Rose</label>
     <label class="chk"><input type="checkbox" id="fPeace" ${f.peace ? 'checked' : ''}> peace words</label>
     <label class="chk"><input type="checkbox" id="fAll" ${f.all ? 'checked' : ''}> include not-yet-due</label>
+    <label class="chk" title="Cards whose notes sit furthest from Rose in the vault come first, so the loosest links get the most practice."><input type="checkbox" id="fWeak" ${f.weak ? 'checked' : ''}> weak links first</label>
     <span class="muted small" style="margin-left:auto">${queue.length} of ${pool.length} in this set</span>
   </div></div>
   <div class="panel card" id="card"></div>
@@ -384,10 +407,10 @@ function viewDrill(q) {
     const p = new URLSearchParams();
     const v = { src: $('#fSrc').value, rule: $('#fSrc').value === f.src ? $('#fRule').value : '', locus: $('#fLocus').value, mode: $('#fMode').value };
     Object.entries(v).forEach(([k, x]) => { if (x && !(k === 'mode' && x === 'tl') && !(k === 'src' && x === 'sentences')) p.set(k, x); });
-    if ($('#fRose').checked) p.set('rose', '1'); if ($('#fPeace').checked) p.set('peace', '1'); if ($('#fAll').checked) p.set('all', '1');
+    if ($('#fRose').checked) p.set('rose', '1'); if ($('#fPeace').checked) p.set('peace', '1'); if ($('#fAll').checked) p.set('all', '1'); if ($('#fWeak').checked) p.set('weak', '1');
     location.hash = '#/drill' + (p.toString() ? '?' + p : '');
   };
-  ['#fSrc', '#fRule', '#fLocus', '#fMode', '#fRose', '#fPeace', '#fAll'].forEach((id) => { $(id).onchange = upd; });
+  ['#fSrc', '#fRule', '#fLocus', '#fMode', '#fRose', '#fPeace', '#fAll', '#fWeak'].forEach((id) => { $(id).onchange = upd; });
   showCard(); renderBoxes(pool);
 }
 function renderBoxes(pool) {

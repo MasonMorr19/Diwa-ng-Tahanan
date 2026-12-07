@@ -319,6 +319,41 @@ function inFeature(pt, f) {
   const g = f.geometry, polys = g.type === 'Polygon' ? [g.coordinates] : g.coordinates;
   return polys.some((poly) => inRing(pt, poly[0]) && !poly.slice(1).some((h) => inRing(pt, h)));
 }
+
+/* ---------------- Kasaysayan timeline (under the Mapa) ---------------- */
+function timelineEvents(D) {
+  const out = [];
+  Object.entries(D.collections || {}).forEach(([g, list]) => list.forEach((n) => {
+    const y = /(\d{4})/.exec(String((n.meta || {}).year || ''));
+    if (y) out.push({ year: +y[1], label: String(n.meta.year), name: n.name, title: n.meta.title_tl || n.name, locus: n.meta.locus || '', group: g, summary: n.summary || '' });
+  }));
+  return out.sort((a, b) => a.year - b.year || a.name.localeCompare(b.name));
+}
+function timelineHTML(ctx, ev) {
+  if (!ev.length) return '';
+  const { esc } = ctx;
+  const lo = ev[0].year, hi = ev[ev.length - 1].year;
+  const saved = +(localStorage.getItem('diwa-timeline-year') || hi);
+  const y = Math.min(hi, Math.max(lo, saved));
+  return `<div class="panel" style="margin-top:12px"><p class="eyebrow">Kasaysayan · timeline</p>
+    <div class="row"><b id="tlYear" style="font-size:calc(22px*var(--fz,1));min-width:4ch">${y}</b>
+      <input type="range" id="tlRange" min="${lo}" max="${hi}" value="${y}" style="flex:1;min-width:180px" aria-label="Show history up to this year">
+      <span class="muted small">${lo} to ${hi}</span></div>
+    <p class="small muted">Slide through the years. Click an event to see its place on the map.</p>
+    <div id="tlList" class="timeline">${ev.map((e, i) => `<button class="tl-ev" data-i="${i}" ${e.year > y ? 'hidden' : ''}><b>${esc(e.label)}</b> ${esc(e.title)}<small>${esc(e.locus || 'no locus')} · ${esc(e.group)}</small></button>`).join('')}</div></div>`;
+}
+function bindTimeline(ctx, ev, go) {
+  const r = document.getElementById('tlRange');
+  if (!r) return;
+  const show = () => {
+    const y = +r.value; document.getElementById('tlYear').textContent = y; localStorage.setItem('diwa-timeline-year', y);
+    let last = null;
+    document.querySelectorAll('#tlList .tl-ev').forEach((b) => { const e = ev[+b.dataset.i]; b.hidden = e.year > y; b.classList.remove('on'); if (e.year <= y) last = b; });
+    if (last) last.classList.add('on');
+  };
+  r.oninput = show; show();
+  document.querySelectorAll('#tlList .tl-ev').forEach((b) => { b.onclick = () => { const e = ev[+b.dataset.i]; go(e); if (!e.locus) ctx.openNote && ctx.openNote(e.name); }; b.ondblclick = () => ctx.openNote && ctx.openNote(ev[+b.dataset.i].name); });
+}
 R.map = {
   label: 'Mapa', tl: 'map',
   render(ctx) {
@@ -326,6 +361,7 @@ R.map = {
     const pts = D.loci.filter((l) => l.geo && l.geo.lat != null);
     const ph = pts.filter((l) => l.geo.country !== 'USA');
     const away = pts.filter((l) => l.geo.country === 'USA');
+    const events = timelineEvents(D);
     const BASES = {
       none: { label: 'Built-in map only (works offline)' },
       sat: { label: 'Satellite (Esri)', url: 'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', attr: 'Imagery &copy; Esri, Maxar, Earthstar Geographics', op: 0.85 },
@@ -340,9 +376,17 @@ R.map = {
     <div class="panel" style="margin-bottom:12px"><div class="row">
       ${away.map((l) => `<button class="btn" data-fly="${esc(l.name)}">Fly to ${esc(l.name)}</button>`).join('')}<button class="btn" data-fly="">Back to the islands</button>
       <label class="chk">Background <select id="mBase">${Object.entries(BASES).map(([k, b]) => `<option value="${k}" ${k === baseKey ? 'selected' : ''}>${esc(b.label)}</option>`).join('')}</select></label></div></div>
-    <div class="grid g2"><div class="panel" id="mapBox" style="min-height:640px;padding:0;overflow:hidden;background:#0b1424"></div><div class="panel locus-panel" id="lp">${ctx.locusPanel(D.rose.home)}</div></div>`;
+    <div class="grid g2"><div class="panel" id="mapBox" style="min-height:640px;padding:0;overflow:hidden;background:#0b1424"></div><div class="panel locus-panel" id="lp">${ctx.locusPanel(D.rose.home)}</div></div>
+    ${timelineHTML(ctx, events)}`;
     const box = document.getElementById('mapBox');
     const showLocus = (n) => { document.getElementById('lp').innerHTML = ctx.locusPanel(n); };
+    let mapRef = null;
+    bindTimeline(ctx, events, (ev) => {
+      const l = pts.find((x) => x.name === ev.locus);
+      if (!l) return;
+      showLocus(l.name);
+      if (mapRef) mapRef.flyTo([l.geo.lat, l.geo.lon], Math.max(mapRef.getZoom(), 8), { duration: 0.8 });
+    });
     const fallback = () => {
       if (!box.isConnected) return;
       const lat = ph.map((l) => l.geo.lat), lon = ph.map((l) => l.geo.lon);
@@ -355,6 +399,7 @@ R.map = {
       if (!box.isConnected) return;
       const L = window.L, GEO = window.DIWA_GEO;
       const map = L.map(box, { zoomSnap: 0.25, attributionControl: true, preferCanvas: false });
+      mapRef = map;
       map.attributionControl.setPrefix('');
       const islands = L.latLngBounds(ph.map((l) => [l.geo.lat, l.geo.lon])).pad(0.15);
       map.fitBounds(islands);
@@ -678,7 +723,7 @@ R.kultura = {
     const { D, esc, view, spk } = ctx;
     const col = D.collections || {};
     const skip = new Set(['baybayin', 'pegs']);
-    const NAMES = { stories: 'Kuwentuhan · stories', kultura: 'Kultura', media: 'Media', 'side-wing': 'Side wings · War, Chinita, Rehiyon' };
+    const NAMES = { stories: 'Kuwentuhan · stories', kuwento: 'Kuwentuhan · stories', kultura: 'Kultura', balagtasan: 'Balagtasan', salawikain: 'Salawikain · proverbs', kasaysayan: 'Kasaysayan · history', media: 'Media', 'side-wing': 'Side wings · War, Chinita, Rehiyon' };
     const groups = Object.keys(col).filter((k) => !skip.has(k));
     const g = q.get('g') || groups[0] || '';
     const items = col[g] || [];
@@ -699,6 +744,60 @@ R.kultura = {
         </details></div></div>` : ''}`;
     view.querySelectorAll('textarea[data-emic]').forEach((ta) => { ta.oninput = () => { P.teach = P.teach || {}; const t = P.teach['k:' + cur.name] = P.teach['k:' + cur.name] || {}; t[ta.dataset.emic] = ta.value; t.date = new Date().toISOString().slice(0, 10); ctx.saveP(); }; });
     view.querySelectorAll('[data-k]').forEach((b) => { b.onclick = () => { location.hash = `#/kultura/${encodeURIComponent(b.dataset.k)}?g=${encodeURIComponent(g)}`; }; });
+  },
+};
+
+/* ---------------- Balagtasan: thesis, antithesis, the lakandiwa's synthesis ---------------- */
+function mdSections(md) {
+  const out = {}; let cur = '';
+  (md || '').split('\n').forEach((ln) => { const m = /^##\s+(.+)$/.exec(ln); if (m) { cur = m[1].trim(); out[cur] = []; } else if (cur) out[cur].push(ln); });
+  return out;
+}
+function verseLines(lines) {
+  return (lines || []).map((ln) => /^-\s+\*(.+?)\*\s+·\s+(.+)$/.exec(ln.trim())).filter(Boolean).map((m) => ({ tl: m[1], en: m[2] }));
+}
+R.balagtasan = {
+  label: 'Balagtasan', tl: 'debate in verse',
+  render(ctx, arg) {
+    const { D, esc, view, spk, P } = ctx;
+    const list = ((D.collections || {}).balagtasan || []).filter((n) => n.type === 'balagtasan');
+    const hub = ((D.collections || {}).balagtasan || []).find((n) => n.type !== 'balagtasan');
+    const cur = list.find((x) => x.name === arg) || list[0];
+    if (!cur) { view.innerHTML = '<h1>Balagtasan</h1><p class="sub">No debates yet. Add notes to balagtasan/ in the vault.</p>'; return; }
+    const sec = mdSections(cur.md);
+    const pick = (re) => Object.keys(sec).find((k) => re.test(k));
+    const side = (re) => { const k = pick(re); return { title: k ? k.split('·').pop().trim() : '', lines: verseLines(k ? sec[k] : []) }; };
+    const p1 = side(/^Panig 1/i), p2 = side(/^Panig 2/i), lk = side(/^Lakandiwa/i);
+    const whyK = pick(/^Why/i);
+    const why = whyK ? sec[whyK].join(' ').trim() : '';
+    const key = 'b:' + cur.name;
+    const mine = ((P.teach || {})[key] || {});
+    const m = cur.meta || {};
+    const verse = (s) => `<div class="verse">${s.lines.map((l) => `<p><span class="tl-line">${esc(l.tl)}</span> ${spk(l.tl)}<br><span class="muted small">${esc(l.en)}</span></p>`).join('')}</div>`;
+    view.innerHTML = `<p class="eyebrow">Balagtasan · debate in verse</p><h1>Opposites, and the word that holds both</h1>
+    <p class="sub">Two poets argue opposite sides. Before the <b>lakandiwa</b> (the judge) speaks, write your own synthesis: keep what is true in both sides, then compare. Every debate ends on a peace word.</p>
+    <div class="grid" style="grid-template-columns:minmax(220px,280px) minmax(0,1fr)">
+      <div class="panel"><div class="list">${list.map((x) => `<button class="${x.name === cur.name ? 'on' : ''}" data-b="${esc(x.name)}">${esc(x.name)}<small>${esc((x.meta.thesis || '') + ' ↔ ' + (x.meta.antithesis || ''))} · ${esc(x.meta.locus || '')}${(P.teach || {})['b:' + x.name] && (P.teach || {})['b:' + x.name].mine ? ' · ✓' : ''}</small></button>`).join('')}</div>
+        ${hub ? `<p class="small" style="margin-top:10px"><a data-note="${esc(hub.name)}">What is a balagtasan?</a> · <a data-note="Dialectics">Dialectics map</a></p>` : ''}</div>
+      <div class="panel">
+        <p class="eyebrow">Paksa · ${esc(m.locus || '')} · level ${esc(m.level || '1')}</p>
+        <h2>${esc(m.title_tl || cur.name)} <span class="muted" style="font-size:1rem">${esc(m.title_en || '')}</span></h2>
+        <div class="grid g2" style="margin-top:12px">
+          <div class="callout"><div class="callout-title">Panig 1 · thesis · ${esc(p1.title)}</div>${verse(p1)}</div>
+          <div class="callout" style="border-left-color:#5cc0a8"><div class="callout-title">Panig 2 · antithesis · ${esc(p2.title)}</div>${verse(p2)}</div>
+        </div>
+        <label class="small" style="display:block;margin-top:12px"><b>Your synthesis</b> <span class="muted">one sentence, in Tagalog if you can. What is true on both sides?</span>
+          <textarea id="bMine" rows="2" style="width:100%;margin-top:4px">${esc(mine.mine || '')}</textarea></label>
+        <details class="callout" id="bLk"><summary>Lakandiwa · synthesis${m.synthesis ? ' · <b>' + esc(m.synthesis) + '</b>' : ''}</summary>${verse(lk)}
+          ${why ? `<p class="small" style="margin-top:8px"><b>Why this synthesis:</b> ${esc(why.replace(/\[\[([^\]|]+)(\|[^\]]+)?\]\]/g, '$1').replace(/\*/g, ''))}</p>` : ''}</details>
+        <label class="small" style="display:block;margin-top:8px"><b>After reading it</b> <span class="muted">did the lakandiwa keep something you dropped, or the other way round?</span>
+          <textarea id="bAfter" rows="2" style="width:100%;margin-top:4px">${esc(mine.after || '')}</textarea></label>
+        <p class="small muted" style="margin-top:10px"><a data-note="${esc(cur.name)}">Open the full note</a> for words, grammar and questions.</p>
+      </div></div>`;
+    const save = (k, v) => { P.teach = P.teach || {}; const t = P.teach[key] = P.teach[key] || {}; t[k] = v; t.date = new Date().toISOString().slice(0, 10); ctx.saveP(); };
+    document.getElementById('bMine').oninput = (e) => save('mine', e.target.value);
+    document.getElementById('bAfter').oninput = (e) => save('after', e.target.value);
+    view.querySelectorAll('[data-b]').forEach((b) => { b.onclick = () => { location.hash = '#/balagtasan/' + encodeURIComponent(b.dataset.b); }; });
   },
 };
 
