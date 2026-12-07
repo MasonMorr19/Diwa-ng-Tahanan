@@ -25,6 +25,7 @@ syllables:: pa·la·gi
 
 ## Relations
 
+- time-river:: [[Time river]]
 - phrases:: [[How often]]
 - next:: [[madalas]]
 - person:: [[Rose]]

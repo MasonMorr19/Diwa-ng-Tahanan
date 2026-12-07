@@ -142,7 +142,7 @@ To move your practice progress, use **export progress** in the browser app. That
 | `exercises/` | 34 | `exercise` | ex-01 … ex-34, sections A–F, answers in a folded `[!success]` callout |
 | `loci/` | 13 | `locus` | the 13 palace places, each with 7 station seals |
 | `study/` | 10 | `study-guide` | S01–S09 interactive guides + hub; canvas maps in `study/maps/`, a links PDF |
-| `connections/` | 11 | `map` | Opposites, Root families, Sound twins, Peg words, Cousin words, Landscape words, Peace thread, Diplomacy web, Hapag web, Mix-ups |
+| `connections/` | 15 | `map` | Opposites, Root families, Sound twins, Peg words, Cousin words, Landscape words, Peace thread, Diplomacy web, Hapag web, Mix-ups, Loanword roads, Respect ladder, Time river, Feelings compass |
 | `kultura/` | 14 | `culture`, `hub` | kapwa, loob, the pakikipagkapwa ladder, dap-ay, bodong, sandugo, rice, calendars, hudhud, houses, food and care |
 | `diplomasya/` | 10 | `diplomacy` | public, people-to-people, economic and defence diplomacy, destination image, Moro diplomacy, envoys, peace with Japan |
 | `kuwento/` | 40 | `story` | companions for 39 Joi Barrios stories (own summaries, words, questions) + Kuwentuhan hub |
@@ -269,6 +269,10 @@ The **Major System** (`pegs/Major System.md`) maps sounds to digits in both Taga
 | Diplomacy web | every locus ↔ a diplomacy thread |
 | Hapag web | every food word laid out as one table |
 | Mix-ups | where word-for-word fails: *open* the light = turn it on, *kill* it = turn it off, one word for he and she, and sound signs (Baybayin) vs meaning signs (Chinese 戰爭 / 和平) |
+| Loanword roads | words that travelled in: Sanskrit (*guro*), Arabic (*salamat*), Hokkien Chinese (*kuya, ate, lumpia, pansit*), Spanish, English |
+| Respect ladder | *ka* → *kuya/ate* → *po/kayo* → *mano po* |
+| Time river | *kahapon → kanina → ngayon → mamaya → bukas*, with verb aspect |
+| Feelings compass | *loob* feelings: toward others, inside, rising, falling |
 | Two Coasts (`places/`) | Pinellas Park ↔ Ontario |
 
 ---
@@ -397,6 +401,7 @@ Answers are saved in the browser with your other progress (`teach` in `progress.
 
 ### Text size and phones
 
+- **Baybayin and the other Philippine scripts** draw 40% larger than the Latin text around them (`size-adjust` in `_fonts/tahanan-fonts.css`, also in the Obsidian snippet), and Tagalog words in tables, bold text, tiles and lists are one step larger than English.
 - **A− / A+** in the top bar of both the main app and the six modules makes all text smaller or bigger (five steps, starting one step above normal). The choice is remembered in that browser and shared by both pages.
 - Both pages adapt to phone screens: the menus wrap, the panels stack, and nothing scrolls sideways. This was checked at iPhone 13 size.
 - **On the phone** the app lives as a **private claude.ai artifact** that only you can open. `python3 tools/build_phone.py` builds it into `/home/user/diwa-phone` and bumps the version shown under the title (`tools/phone/VERSION`: V_1 → V_1.1 → V_1.2 …); the folder is then republished with the artifact tool. Every PR that changes the vault or app gets a new phone version. Drilling, the palace, the map, the six modules and Baybayin work there. Three things don't work in an artifact: microphone scoring, the *Export progress* download, and progress that reliably survives (the browser may clear it).

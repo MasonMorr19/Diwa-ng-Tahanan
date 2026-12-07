@@ -28,6 +28,7 @@ syllables:: ki·lig
 
 ## Relations
 
+- feelings:: [[Feelings compass]]
 - mixup:: [[Mix-ups]]
 - phrases:: [[On and off, open and close]]
 - related:: [[hiya]]

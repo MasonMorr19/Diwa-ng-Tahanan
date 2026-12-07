@@ -29,6 +29,7 @@ The doubled first syllable is what makes *right now*. When the root starts with 
 
 ## Relations
 
+- feelings:: [[Feelings compass]]
 - pattern:: [[ma-pattern]], [[mag-pattern]], [[reduplication]], [[incompleted]]
 - phrases:: [[Feelings]]
 - practice:: [[ex-20 Feelings and flavours]]

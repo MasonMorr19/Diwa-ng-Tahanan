@@ -27,6 +27,7 @@ syllables:: ta·kot
 
 ## Relations
 
+- feelings:: [[Feelings compass]]
 - phrases:: [[Feelings]]
 - grammar:: [[feeling-words]]
 - contrasts:: [[payapa]]

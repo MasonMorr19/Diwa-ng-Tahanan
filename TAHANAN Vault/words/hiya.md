@@ -27,6 +27,7 @@ syllables:: hi·ya
 
 ## Relations
 
+- feelings:: [[Feelings compass]]
 - mixup:: [[Mix-ups]]
 - phrases:: [[Feelings]]
 - grammar:: [[feeling-words]]

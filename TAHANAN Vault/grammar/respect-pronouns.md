@@ -29,6 +29,7 @@ verified: "no"
 
 ## Relations
 
+- respect:: [[Respect ladder]]
 - family:: [[po-opo]], [[ang-pronouns]], [[ng-pronouns]], [[sa-pronouns]], [[particle-placement]]
 - words:: [[lola]], [[mano]]
 - sentences:: [[Kumain na po ba kayo]]

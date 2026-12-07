@@ -27,6 +27,7 @@ syllables:: ma·ma·ya
 
 ## Relations
 
+- time-river:: [[Time river]]
 - phrases:: [[Time words]]
 - grammar:: [[contemplated]]
 - contrasts:: [[kanina]]

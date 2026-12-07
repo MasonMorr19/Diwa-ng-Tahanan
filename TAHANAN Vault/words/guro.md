@@ -29,6 +29,7 @@ Peg number 74 (g·r): see [[Station prompts]], Palawan IV.
 
 ## Relations
 
+- loan-road:: [[Loanword roads]]
 - kapampangan:: [[mestra (Kap)]] · map [[Cousin words]]
 - see-also:: [[aral]], [[turo]], [[Tagalog]]
 - person:: [[Rose]]

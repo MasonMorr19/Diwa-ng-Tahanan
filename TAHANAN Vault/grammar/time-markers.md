@@ -31,6 +31,7 @@ verified: "no"
 
 ## Relations
 
+- time-river:: [[Time river]]
 - family:: [[incompleted]], [[reduplication]], [[habang]], [[connectors]]
 - words:: [[umaga]], [[gabi]], [[hapon]], [[bukas]], [[kahapon]]
 - phrases:: [[Time words]], [[How often]]

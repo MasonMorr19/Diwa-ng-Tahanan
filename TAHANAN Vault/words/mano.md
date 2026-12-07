@@ -27,6 +27,7 @@ syllables:: ma·no
 
 ## Relations
 
+- respect:: [[Respect ladder]]
 - station:: [[Bohol]] VII
 - grammar:: [[pag-upon]], [[respect-pronouns]], [[po-opo]]
 - see-also:: [[lola]], [[Bohol]]

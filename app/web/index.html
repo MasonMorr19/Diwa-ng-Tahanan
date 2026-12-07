@@ -19,6 +19,10 @@
 }
 *{box-sizing:border-box}
 html{font-size:calc(100%*var(--fz,1.15))}
+/* Tagalog a step larger than English (--tlz) */
+:root{--tlz:1.15}
+.note-body td:first-child,.note-body strong,.note-body b,.note-body li>em,.note-body p>em,.tile,.built,.station .it,.pill[data-note],.list button>b{font-size:calc(1em*var(--tlz))}
+.list button{font-size:calc(15px*var(--fz,1))}.bay{font-size:1.25em}
 .textsize{display:inline-flex;gap:4px}.textsize button{font:inherit;font-size:calc(13px*var(--fz,1));color:var(--capiz,#f1ead9);background:transparent;border:1px solid var(--panel-edge,#2a3752);border-radius:8px;padding:4px 9px;cursor:pointer}.textsize button:hover{border-color:var(--brass,#c6a15b)}
 @media (max-width:600px){.wrap{padding:14px 12px 60px}header.top{gap:10px}nav.tabs{margin-left:0}nav.tabs.subnav{justify-content:flex-start;margin-top:0}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.panel{padding:14px}.station{grid-template-columns:34px 1fr}.row{flex-wrap:wrap}}
 html,body{margin:0;background:var(--night);color:var(--capiz);font-family:var(--sans);-webkit-font-smoothing:antialiased}
@@ -230,8 +234,8 @@ function palaceSVG(sel) {
     s += `<g class="locus-dot" data-locus="${esc(l.name)}" tabindex="0">`
       + `<circle class="dot" cx="${x}" cy="${y}" r="${on ? 11 : 9}" fill="${home ? '#d98a9a' : '#172038'}" stroke="${on ? '#e6c374' : home ? '#d98a9a' : '#5c8c82'}" stroke-width="2"/>`
       + (fill > 0 ? `<circle cx="${x}" cy="${y}" r="4" fill="#e6c374" opacity="${0.3 + 0.7 * fill}"/>` : '')
-      + `<text x="${lx}" y="${ly + dy}" text-anchor="${anchor}" font-size="14" font-weight="600" fill="#f1ead9" font-family="Inter">${esc(l.name)}</text>`
-      + `<text x="${lx}" y="${ly + dy + 15}" text-anchor="${anchor}" font-size="11.5" fill="#a9a798" font-family="Inter">${esc(l.theme || 'theme open')}</text></g>`;
+      + `<text x="${lx}" y="${ly + dy}" text-anchor="${anchor}" font-size="16" font-weight="600" fill="#f1ead9" font-family="Inter">${esc(l.name)}</text>`
+      + `<text x="${lx}" y="${ly + dy + 15}" text-anchor="${anchor}" font-size="13" fill="#a9a798" font-family="Inter">${esc(l.theme || 'theme open')}</text></g>`;
   });
   s += `<circle cx="${cx}" cy="${cy}" r="52" fill="rgba(217,138,154,.14)" stroke="#d98a9a" stroke-width="2"/>`
     + `<text x="${cx}" y="${cy + 2}" text-anchor="middle" font-family="Cormorant Garamond" font-style="italic" font-weight="600" font-size="30" fill="#f1ead9">Rose</text>`
