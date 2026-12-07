@@ -27,6 +27,7 @@ syllables:: bu·kas
 
 ## Relations
 
+- mixup:: [[Mix-ups]]
 - phrases:: [[Time words]]
 - grammar:: [[contemplated]]
 - contrasts:: [[kahapon]]

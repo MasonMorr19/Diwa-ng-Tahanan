@@ -27,6 +27,7 @@ syllables:: pa·ra
 
 ## Relations
 
+- mixup:: [[Mix-ups]]
 - station:: [[Marilao]] V
 - see-also:: [[kaya]], [[kasi]], [[pero]], [[gamot]]
 - person:: [[Rose]]

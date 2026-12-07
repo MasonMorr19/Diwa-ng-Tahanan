@@ -27,6 +27,7 @@ syllables:: hi·ya
 
 ## Relations
 
+- mixup:: [[Mix-ups]]
 - phrases:: [[Feelings]]
 - grammar:: [[feeling-words]]
 - see-also:: [[po-opo]]

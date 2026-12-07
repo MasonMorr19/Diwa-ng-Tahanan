@@ -134,15 +134,15 @@ To move your practice progress, use **export progress** in the browser app. That
 |---|---:|---|---|
 | root (`00 Start Here`, maps, indexes) | 15 | `index`, `guide` | Start Here, Learning Path, Cheatsheet, Grammar Map, Word Index, Sentence Index, Exercise Map, Locus Map, Phrase Bank, Sentence Bank, Station prompts, Color Key |
 | `grammar/` | 93 | `grammar` | one rule per note (markers, focus, aspect, affixes, particles, linkers, questions …) + `Grammar sources` |
-| `words/` | 392 | `word` | roots with forms tables, `## Sound` syllables, Rose sentence, relations, palace fields |
+| `words/` | 422 | `word` | roots with forms tables, `## Sound` syllables, Rose sentence, relations, palace fields |
 | `sentences/` | 228 | `sentence` | every word coloured by its job, English, rules, locus, level 1–3 |
 | `sentence-bank/` | 87 | `sentence-bank` | Tatoeba sentences per grammar note (20 shown + cover-and-recall), and a food theme bank |
 | `drills/` | 75 | `drill`, `hub` | One practice drill per grammar note from the sentence bank (fill the gap, build it, say it in Tagalog), made by `tools/make_drills.py` |
-| `phrases/` | 27 | `phrases` | phrase sets by situation (greetings, love language, at the table, at the carinderia …) |
+| `phrases/` | 28 | `phrases` | phrase sets by situation (greetings, love language, at the table, at the carinderia …) |
 | `exercises/` | 34 | `exercise` | ex-01 … ex-34, sections A–F, answers in a folded `[!success]` callout |
 | `loci/` | 13 | `locus` | the 13 palace places, each with 7 station seals |
 | `study/` | 10 | `study-guide` | S01–S09 interactive guides + hub; canvas maps in `study/maps/`, a links PDF |
-| `connections/` | 10 | `map` | Opposites, Root families, Sound twins, Peg words, Cousin words, Landscape words, Peace thread, Diplomacy web, Hapag web |
+| `connections/` | 11 | `map` | Opposites, Root families, Sound twins, Peg words, Cousin words, Landscape words, Peace thread, Diplomacy web, Hapag web, Mix-ups |
 | `kultura/` | 14 | `culture`, `hub` | kapwa, loob, the pakikipagkapwa ladder, dap-ay, bodong, sandugo, rice, calendars, hudhud, houses, food and care |
 | `diplomasya/` | 10 | `diplomacy` | public, people-to-people, economic and defence diplomacy, destination image, Moro diplomacy, envoys, peace with Japan |
 | `kuwento/` | 40 | `story` | companions for 39 Joi Barrios stories (own summaries, words, questions) + Kuwentuhan hub |
@@ -246,6 +246,7 @@ The **Major System** (`pegs/Major System.md`) maps sounds to digits in both Taga
 | **Culture** | `kultura/` | Kapwa and loob, peace pacts, rice, calendars, houses, *Kain tayo* (food and care), province life, the market and sari-sari store, courtship and feasts. Vlog references are listed by title in `Vlog sources`. |
 | **Diplomacy** | `diplomasya/`, `connections/Diplomacy web` | Every locus has a diplomacy thread, from war to treaty. |
 | **Stories** | `kuwento/`, `Kuwentuhan` | Companion notes for 39 stories, beginner to advanced: own summary, key words, grammar and questions. No book text. |
+| **Mix-ups** | `connections/Mix-ups`, phrase set `On and off, open and close`, words tagged `mixup` | Literal-translation traps and words English needs a sentence for (*kilig, sayang, pasalubong*). Shows in Parirala and Kultura. |
 | **Food** | `connections/Hapag web`, `At the table`, `At the carinderia`, ex-34 | Meals, dishes, pantry, cooking verbs, taste and table manners. |
 | **Regional** | `rehiyon/kapampangan/`, `Kapampangan`, `Limbúlan` | Kapampangan words with Tagalog cousins (`connections/Cousin words`). |
 | **Scripts** | `baybayin/` | Baybayin chart and practice; the app converts any text. |
@@ -267,6 +268,7 @@ The **Major System** (`pegs/Major System.md`) maps sounds to digits in both Taga
 | Peace thread | conflict word → peace word |
 | Diplomacy web | every locus ↔ a diplomacy thread |
 | Hapag web | every food word laid out as one table |
+| Mix-ups | where word-for-word fails: *open* the light = turn it on, *kill* it = turn it off, one word for he and she, and sound signs (Baybayin) vs meaning signs (Chinese 戰爭 / 和平) |
 | Two Coasts (`places/`) | Pinellas Park ↔ Ontario |
 
 ---

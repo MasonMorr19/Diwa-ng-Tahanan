@@ -18,6 +18,8 @@ verified: "no"
 
 War is in the vault only so peace has something to answer.
 
+Traditional **戰爭**, simplified **战争**. 戰 = 戈 (dagger-axe, meaning) + 單 (*dān*, sound); simplified 战 swaps the sound part for 占 (*zhàn*). More in [[Mix-ups]].
+
 Every bridge ends on a peace word: → [[kapayapaan]]
 
 ## Relations
@@ -25,3 +27,4 @@ Every bridge ends on a peace word: → [[kapayapaan]]
 - leads-to:: [[kapayapaan]]
 - heart:: [[Rose]]
 - peace-thread:: [[Peace thread]]
+- mixup:: [[Mix-ups]]
