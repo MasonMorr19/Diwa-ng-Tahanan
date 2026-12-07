@@ -24,13 +24,13 @@ ocm: "(linguistic)"
 
 ### 26.1 Galaw ng katawan · Moving the body
 
-17 of 30 words · growing · 427 Tatoeba sentences touch it
+17 of 30 words · growing · 443 Tatoeba sentences touch it
 
 - dahon:: [[lakad]], [[takbo]], [[akyat]], [[baba]], [[pasok]], [[labas]], [[alis]], [[balik]], [[punta]], [[dating]], [[sakay]], [[sunod]], [[hinto]], [[langoy]], [[kapit]], [[sama]], [[salubong]]
 
 ### 26.2 Hawak at bigay · Handling things
 
-17 of 30 words · growing · 242 Tatoeba sentences touch it
+17 of 30 words · growing · 247 Tatoeba sentences touch it
 
 - dahon:: [[bukas]], [[bigay]], [[kuha]], [[dala]], [[buhat]], [[iwan]], [[hanap]], [[hintay]], [[subok]], [[giba]], [[tatag]], [[tira]], [[tulog]], [[gising]], [[sara]], [[patay]], [[hiram]]
 

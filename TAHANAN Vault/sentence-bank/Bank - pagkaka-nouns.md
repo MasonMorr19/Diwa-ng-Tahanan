@@ -1,7 +1,7 @@
 ---
 type: "sentence-bank"
 grammar: "pagkaka-nouns"
-total: 25
+total: 26
 shown: 20
 source: "Tatoeba (CC BY 2.0 FR)"
 tags:
@@ -12,7 +12,7 @@ verified: "no"
 # Bank - pagkaka-nouns
 
 > [!example] 🟨 Sentence bank · [[pagkaka-nouns]]
-> 25 Tatoeba sentences matched the pattern for [[pagkaka-nouns]]. The 20 below are the shortest ones that use the most vault words.
+> 26 Tatoeba sentences matched the pattern for [[pagkaka-nouns]]. The 20 below are the shortest ones that use the most vault words.
 > ⚠️ Auto-tagged and community-written: a few may be near misses or sound stiff. Check with a speaker before you trust one.
 
 ## Sentences

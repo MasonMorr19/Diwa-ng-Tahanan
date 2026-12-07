@@ -36,6 +36,6 @@ Tagalog has no word for *is* in the present: *Masaya si Rose* = Rose (is) happy.
 - words:: [[guro]], [[payapa]], [[liwanag]]
 - station:: [[Caloocan]] VII (*Magiging maliwanag ang bukas*)
 - sources:: [[Grammar sources]]
-- bank:: [[Bank - maging]] (66 Tatoeba sentences)
+- bank:: [[Bank - maging]] (70 Tatoeba sentences)
 - drill:: [[Drill - maging]]
 - person:: [[Rose]]

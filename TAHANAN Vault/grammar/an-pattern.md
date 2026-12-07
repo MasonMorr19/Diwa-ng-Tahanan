@@ -31,5 +31,5 @@ verified: "no"
 - builds:: [[locative-focus]]
 - aspect:: [[completed]], [[incompleted]], [[contemplated]]
 - uses:: [[reduplication]]
-- bank:: [[Bank - an-pattern]] (472 Tatoeba sentences)
+- bank:: [[Bank - an-pattern]] (477 Tatoeba sentences)
 - drill:: [[Drill - an-pattern]]

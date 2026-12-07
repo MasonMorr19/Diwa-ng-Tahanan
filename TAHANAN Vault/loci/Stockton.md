@@ -53,6 +53,9 @@ My viewpoint: I'm writing from books and web pages, not from people who lived it
 - grammar:: [[may-wala]], [[mag-pattern]], [[an-place-nouns]], [[connectors]], [[counting]], [[an-pattern]]
 - practice:: [[ex-43 Little Manila]]
 - story:: [[M05 Si Manong sa kainan]]
+- history:: [[Welga ng asparagus 1948]]
+- bank:: [[Bank - Work and labour]], [[Bank - Family]]
+- map:: [[Pacific crossings]]
 - person:: [[Rose]]
 
 ## Stations

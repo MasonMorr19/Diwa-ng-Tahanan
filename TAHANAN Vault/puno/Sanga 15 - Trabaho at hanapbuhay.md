@@ -24,13 +24,13 @@ ocm: "460 Labour, 470 Business, (occupations)"
 
 ### 15.1 Mga hanapbuhay · Occupations
 
-6 of 30 words · bare · 77 Tatoeba sentences touch it
+6 of 30 words · bare · 82 Tatoeba sentences touch it
 
 - dahon:: [[guro]], [[magsasaka]], [[magbubukid]], [[manggagawa]], [[panadero]], [[sakada]]
 
 ### 15.2 Sa trabaho · At work
 
-7 of 20 words · thin · 112 Tatoeba sentences touch it
+7 of 20 words · thin · 115 Tatoeba sentences touch it
 
 - dahon:: [[lingkod]], [[trabaho]], [[hanapbuhay]], [[abala]], [[opisina]], [[sahod]], [[gawa]]
 - bunga:: [[mabigat ang kamay]], [[matigas ang katawan]], [[nagbibilang ng poste]]

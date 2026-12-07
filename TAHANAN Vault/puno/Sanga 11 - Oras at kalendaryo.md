@@ -24,27 +24,27 @@ ocm: "800 Numbers and measures (calendar)"
 
 ### 11.1 Bahagi ng araw · Parts of the day
 
-5 of 12 words · thin · 91 Tatoeba sentences touch it
+5 of 12 words · thin · 95 Tatoeba sentences touch it
 
 - dahon:: [[madaling araw]], [[umaga]], [[tanghali]], [[hapon]], [[gabi]]
 - bunga:: [[takipsilim]]
 
 ### 11.2 Araw, linggo, buwan · Days, weeks and months
 
-11 of 25 words · thin · 86 Tatoeba sentences touch it
+11 of 25 words · thin · 91 Tatoeba sentences touch it
 
 - dahon:: [[Lunes]], [[Martes]], [[Miyerkules]], [[Huwebes]], [[Biyernes]], [[Sabado]], [[Linggo]], [[Oktubre]], [[Nobyembre]], [[buwan]], [[oras]]
 
 ### 11.3 Noon at mamaya · Before, now and later
 
-10 of 20 words · growing · 325 Tatoeba sentences touch it
+10 of 20 words · growing · 345 Tatoeba sentences touch it
 
 - dahon:: [[balang araw]], [[simula]], [[kahapon]], [[ngayon]], [[bukas]], [[mamaya]], [[kanina]], [[dati]], [[kaagad]], [[susunod]]
 - bunga:: [[Filipino time]]
 
 ### 11.4 Gaano kadalas · How often
 
-5 of 10 words · growing · 148 Tatoeba sentences touch it
+5 of 10 words · growing · 160 Tatoeba sentences touch it
 
 - dahon:: [[palagi]], [[madalas]], [[minsan]], [[bihira]], [[kailanman]]
 

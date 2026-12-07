@@ -24,19 +24,19 @@ ocm: "(linguistic)"
 
 ### 29.1 Tanong · Question words
 
-13 of 12 words · full · 1423 Tatoeba sentences touch it
+13 of 12 words · full · 1473 Tatoeba sentences touch it
 
 - dahon:: [[ano]], [[sino]], [[saan]], [[nasaan]], [[kailan]], [[bakit]], [[paano]], [[alin]], [[gaano]], [[ilan]], [[kanino]], [[magkano]], [[kumusta]]
 
 ### 29.2 Panghalip · Pronouns
 
-2 of 25 words · bare · 5003 Tatoeba sentences touch it
+2 of 25 words · bare · 5220 Tatoeba sentences touch it
 
 - dahon:: [[anuman]], [[ikaw]]
 
 ### 29.3 Pang-ugnay at partikula · Linkers and particles
 
-11 of 30 words · thin · 617 Tatoeba sentences touch it
+11 of 30 words · thin · 642 Tatoeba sentences touch it
 
 - dahon:: [[at]], [[o]], [[pero]], [[kasi]], [[dahil]], [[kaya]], [[kung]], [[habang]], [[para]], [[tapos]], [[mula]]
 - bunga:: [[basta]]

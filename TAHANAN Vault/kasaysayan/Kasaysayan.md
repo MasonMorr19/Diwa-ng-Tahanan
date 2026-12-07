@@ -40,6 +40,7 @@ verified: "no"
 | [[Cariño 1909]] | 1909 | [[Baguio]] | Ibaloi native title in the US Supreme Court |
 | [[Unang sakada 1906]] | 1906 | [[Hawaii]] | the first sakadas land in Honolulu; Hanapēpē 1924 |
 | [[Saint Malo 1915]] | 1915 | [[Saint Malo]] | the Manilamen's marsh village, lost to a hurricane |
+| [[Welga ng asparagus 1948]] | 1948 | [[Stockton]] | asparagus cutters strike; the road to Delano begins |
 | [[Welga ng Delano 1965]] | 1965 | [[Delano]] | Filipino farmworkers start the grape strike |
 | [[I-Hotel 1977]] | 1977 | [[San Francisco]] | a human chain around the elders' home |
 

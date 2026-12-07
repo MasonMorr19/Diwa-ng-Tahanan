@@ -54,6 +54,9 @@ My viewpoint: I'm writing from books and web pages, not from people who lived it
 - grammar:: [[ang]], [[um-pattern]], [[mang-verbs]], [[ma-pattern]], [[mag-pattern]], [[question-words]], [[ipag-benefactive]]
 - practice:: [[ex-48 Sakada]]
 - story:: [[M10 Ang sulat ng sakada]]
+- bank:: [[Bank - Work and labour]], [[Bank - Travel and transport]]
+- map:: [[Pacific crossings]]
+- chain:: [[Delano to Hawaii]]
 - person:: [[Rose]]
 
 ## Stations

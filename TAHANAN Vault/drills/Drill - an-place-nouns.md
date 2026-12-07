@@ -2,7 +2,7 @@
 type: "drill"
 grammar: "an-place-nouns"
 seed: 1
-pool: 82
+pool: 84
 source: "Tatoeba (CC BY 2.0 FR)"
 tags:
   - drill
@@ -12,88 +12,88 @@ verified: "no"
 # Drill - an-place-nouns
 
 > [!question] 🟨 Drill · [[an-place-nouns]]
-> 10 gaps, 5 builds and 5 say-it items, drawn from 82 Tatoeba sentences. Answers fold out below each part.
+> 10 gaps, 5 builds and 5 say-it items, drawn from 84 Tatoeba sentences. Answers fold out below each part.
 > More sentences: [[Bank - an-place-nouns]] · all drills: [[Drills]]
 
 ## Fill the gap
 
 1. Ang mga ___ ay binibigyan ng mga aklat ng paaralan. *(root: aral)*  
    *The school supplies the students with books.*
-2. ___ ako sa paaralan. *(root: punta)*  
-   *I am going to school.*
-3. Trabaho ng mga ___ ang linisin ang kanilang mga silid-aralan. *(root: aral)*  
-   *It is the students' duty to clean their classrooms.*
-4. ___ ang silid-kainan? *(where)*  
-   *Where is the dining room?*
-5. ___ sila ng gulay sa pamilihan. *(root: bili)*  
-   *They bought vegetables at the market.*
-6. ___ ang kainan? *(where)*  
+2. Sarado ang ___ ngayon. *(store; shop)*  
+   *The shop is closed today.*
+3. ___ ang kainan? *(where)*  
    *Where is the restaurant?*
-7. Ako ay lumiban ___ sa paaralan dahil ako ay nagkasakit. *(from; since; origin)*  
-   *I was absent from school because I was sick.*
-8. ___ ka sa silid-aralan? *(root: kain)*  
-   *Do you eat in the classroom?*
-9. ___ ang aming paaralan sa istasyon. *(near)*  
+4. ___ ako sa paaralan. *(root: punta)*  
+   *I am going to school.*
+5. Trabaho ng mga ___ ang linisin ang kanilang mga silid-aralan. *(root: aral)*  
+   *It is the students' duty to clean their classrooms.*
+6. ___ ba si Tom papuntang eskuwelahan? *(root: lakad)*  
+   *Does Tom walk to school?*
+7. ___ ang silid-tulugan? *(where)*  
+   *Where is the bedroom?*
+8. ___ ang aming paaralan sa istasyon. *(near)*  
    *Our school is near the station.*
-10. Ipinakita niya sa akin ang ___ papunta sa tindahan. *(road; way; to pass through)*  
-   *He showed me the way to the store.*
+9. ___ ako sa paliparan. *(root: punta)*  
+   *I'm going to go to the airport.*
+10. ___ ang silid-kainan? *(where)*  
+   *Where is the dining room?*
 
 > [!success]- Answers
 > 1. **mag-aaral** · Ang mga mag-aaral ay binibigyan ng mga aklat ng paaralan. [#3462207](https://tatoeba.org/en/sentences/show/3462207)
-> 2. **Pupunta** · Pupunta ako sa paaralan. [#8749039](https://tatoeba.org/en/sentences/show/8749039)
-> 3. **mag-aaral** · Trabaho ng mga mag-aaral ang linisin ang kanilang mga silid-aralan. [#2824368](https://tatoeba.org/en/sentences/show/2824368)
-> 4. **Saan** · Saan ang silid-kainan? [#2312419](https://tatoeba.org/en/sentences/show/2312419)
-> 5. **Bumibili** · Bumibili sila ng gulay sa pamilihan. [#5214399](https://tatoeba.org/en/sentences/show/5214399)
-> 6. **Saan** · Saan ang kainan? [#2312336](https://tatoeba.org/en/sentences/show/2312336)
-> 7. **mula** · Ako ay lumiban mula sa paaralan dahil ako ay nagkasakit. [#5361128](https://tatoeba.org/en/sentences/show/5361128)
-> 8. **Kumakain** · Kumakain ka sa silid-aralan? [#2961320](https://tatoeba.org/en/sentences/show/2961320)
-> 9. **Malapit** · Malapit ang aming paaralan sa istasyon. [#5213971](https://tatoeba.org/en/sentences/show/5213971)
-> 10. **daan** · Ipinakita niya sa akin ang daan papunta sa tindahan. [#2298284](https://tatoeba.org/en/sentences/show/2298284)
+> 2. **tindahan** · Sarado ang tindahan ngayon. [LASER 210](https://github.com/facebookresearch/LASER/tree/main/data/tatoeba/v1)
+> 3. **Saan** · Saan ang kainan? [#2312336](https://tatoeba.org/en/sentences/show/2312336)
+> 4. **Pupunta** · Pupunta ako sa paaralan. [#8749039](https://tatoeba.org/en/sentences/show/8749039)
+> 5. **mag-aaral** · Trabaho ng mga mag-aaral ang linisin ang kanilang mga silid-aralan. [#2824368](https://tatoeba.org/en/sentences/show/2824368)
+> 6. **Naglalakad** · Naglalakad ba si Tom papuntang eskuwelahan? [#8658305](https://tatoeba.org/en/sentences/show/8658305)
+> 7. **Saan** · Saan ang silid-tulugan? [#2312448](https://tatoeba.org/en/sentences/show/2312448)
+> 8. **Malapit** · Malapit ang aming paaralan sa istasyon. [#5213971](https://tatoeba.org/en/sentences/show/5213971)
+> 9. **Pupunta** · Pupunta ako sa paliparan. [#8635572](https://tatoeba.org/en/sentences/show/8635572)
+> 10. **Saan** · Saan ang silid-kainan? [#2312419](https://tatoeba.org/en/sentences/show/2312419)
 
 ## Build it
 
 Put the tiles in order.
 
-1. gawa / plastik / ang / upuan / sa  
+1. paglipad / kami / dumating / tatlong / oras / bago / ang / paliparan / sa  
+   *We arrived at the airport three hours before our flight.*
+2. sa / ang / upuan / gawa / plastik  
    *This chair is made of plastic.*
-2. ang / mo / mahahanap / silid-aklatan / sa / libro  
+3. mahahanap / ang / mo / sa / libro / silid-aklatan  
    *You'll find the book in the library.*
-3. ako / paliparan / pupunta / sa  
-   *I'm going to go to the airport.*
-4. pumili / ako / ng / sombrero / tindahan / bagong / sa  
-   *I picked out a new hat at the store.*
-5. ng / isang / nagbabantay / tindahan / sensasyon / anong / ng / klaseng / tanong  
-   *What kind of sensation? asked the salesperson.*
+4. gulay / pamilihan / ng / sa / bumibili / sila  
+   *They bought vegetables at the market.*
+5. sa / niya / ipinakita / papunta / tindahan / ang / daan / akin / sa  
+   *He showed me the way to the store.*
 
 > [!success]- Answers
-> 1. Gawa sa plastik ang upuan. [#1852012](https://tatoeba.org/en/sentences/show/1852012)
-> 2. Mahahanap mo ang libro sa silid-aklatan. [#746806](https://tatoeba.org/en/sentences/show/746806)
-> 3. Pupunta ako sa paliparan. [#8635572](https://tatoeba.org/en/sentences/show/8635572)
-> 4. Pumili ako ng bagong sombrero sa tindahan. [#1843883](https://tatoeba.org/en/sentences/show/1843883)
-> 5. Anong klaseng sensasyon? tanong ng isang nagbabantay ng tindahan. [#4444008](https://tatoeba.org/en/sentences/show/4444008)
+> 1. Dumating kami sa paliparan tatlong oras bago ang paglipad. [#743704](https://tatoeba.org/en/sentences/show/743704)
+> 2. Gawa sa plastik ang upuan. [#1852012](https://tatoeba.org/en/sentences/show/1852012)
+> 3. Mahahanap mo ang libro sa silid-aklatan. [#746806](https://tatoeba.org/en/sentences/show/746806)
+> 4. Bumibili sila ng gulay sa pamilihan. [#5214399](https://tatoeba.org/en/sentences/show/5214399)
+> 5. Ipinakita niya sa akin ang daan papunta sa tindahan. [#2298284](https://tatoeba.org/en/sentences/show/2298284)
 
 ## Say it in Tagalog
 
 Say it out loud first, then check.
 
-1. He pressed his face against the shop window.
-2. We arrived at the airport three hours before our flight.
-3. Where is the bedroom?
-4. I have just come back from school.
-5. She met her uncle at the shop.
+1. Do you eat in the classroom?
+2. I picked out a new hat at the store.
+3. He pressed his face against the shop window.
+4. The shop was closed when I went there.
+5. I have just come back from school.
 
 > [!success]- Answers
-> 1. Dinagan niya ang kanyang mukha sa bintana ng tindahan. [#1816087](https://tatoeba.org/en/sentences/show/1816087)
-> 2. Dumating kami sa paliparan tatlong oras bago ang paglipad. [#743704](https://tatoeba.org/en/sentences/show/743704)
-> 3. Saan ang silid-tulugan? [#2312448](https://tatoeba.org/en/sentences/show/2312448)
-> 4. Kababalik ko lamang galing sa paaralan. [#1681198](https://tatoeba.org/en/sentences/show/1681198)
-> 5. Nakita niya ang tiyuhin niya sa tindahan. [#751120](https://tatoeba.org/en/sentences/show/751120)
+> 1. Kumakain ka sa silid-aralan? [#2961320](https://tatoeba.org/en/sentences/show/2961320)
+> 2. Pumili ako ng bagong sombrero sa tindahan. [#1843883](https://tatoeba.org/en/sentences/show/1843883)
+> 3. Dinagan niya ang kanyang mukha sa bintana ng tindahan. [#1816087](https://tatoeba.org/en/sentences/show/1816087)
+> 4. Sarado ang tindahan nang pinuntahan ko. [LASER 584](https://github.com/facebookresearch/LASER/tree/main/data/tatoeba/v1)
+> 5. Kababalik ko lamang galing sa paaralan. [#1681198](https://tatoeba.org/en/sentences/show/1681198)
 
 ## Relations
 
 - grammar:: [[an-place-nouns]]
 - bank:: [[Bank - an-place-nouns]]
 - hub:: [[Drills]]
-- words:: [[aral]], [[bigay]], [[bili]], [[daan]], [[dahil]], [[dating]], [[galing]], [[kain]], [[libro]], [[malapit]], [[mula]], [[oras]], [[punta]], [[saan]], [[tindahan]], [[trabaho]], [[upuan]]
+- words:: [[aral]], [[bigay]], [[bili]], [[daan]], [[dating]], [[galing]], [[kain]], [[lakad]], [[libro]], [[malapit]], [[ngayon]], [[oras]], [[punta]], [[saan]], [[tindahan]], [[trabaho]], [[upuan]]
 
 *Sentences from Tatoeba (tatoeba.org), CC BY 2.0 FR. Auto-picked: a few may be near misses. ⚠️ Check with a speaker.*

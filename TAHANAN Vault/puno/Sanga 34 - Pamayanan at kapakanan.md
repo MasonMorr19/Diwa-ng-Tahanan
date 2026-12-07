@@ -30,13 +30,13 @@ ocm: "160 Demography, 620 Community, 730 Social problems, 740 Health and welfare
 
 ### 34.2 Tulong at sakuna · Welfare and disaster aid
 
-5 of 15 words · thin · 79 Tatoeba sentences touch it
+5 of 15 words · thin · 81 Tatoeba sentences touch it
 
 - dahon:: [[tulong]], [[kahirapan]], [[baha]], [[bagyo]], [[kanlungan]]
 
 ### 34.3 Pandarayuhan at OFW · Migration and work abroad
 
-4 of 15 words · thin · 110 Tatoeba sentences touch it
+4 of 15 words · thin · 114 Tatoeba sentences touch it
 
 - dahon:: [[balikbayan]], [[padala]], [[pasalubong]], [[sakada]]
 

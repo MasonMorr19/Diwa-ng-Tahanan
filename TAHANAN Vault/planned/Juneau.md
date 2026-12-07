@@ -46,4 +46,5 @@ the salmon season and the farm season (the same manongs moved between Alaska and
 - hub:: [[Planned loci]]
 - related:: [[Stockton]]
 - related:: [[Delano]]
+- map:: [[Pacific crossings]]
 - person:: [[Rose]]

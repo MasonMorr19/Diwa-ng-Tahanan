@@ -1,7 +1,7 @@
 ---
 type: "sentence-bank"
 grammar: "linker"
-total: 3548
+total: 3726
 shown: 20
 source: "Tatoeba (CC BY 2.0 FR)"
 tags:
@@ -12,7 +12,7 @@ verified: "no"
 # Bank - linker
 
 > [!example] 🟨 Sentence bank · [[linker]]
-> 3548 Tatoeba sentences matched the pattern for [[linker]]. The 20 below are the shortest ones that use the most vault words.
+> 3726 Tatoeba sentences matched the pattern for [[linker]]. The 20 below are the shortest ones that use the most vault words.
 > ⚠️ Auto-tagged and community-written: a few may be near misses or sound stiff. Check with a speaker before you trust one.
 
 ## Sentences

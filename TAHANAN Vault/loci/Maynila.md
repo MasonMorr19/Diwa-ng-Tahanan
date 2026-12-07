@@ -42,6 +42,7 @@ Where the river meets the bay, people gather: traders long ago, the [[Katipunan]
 - practice:: [[ex-37 At the river mouth]]
 - diplomacy:: [[Diplomasya]] · map [[Diplomacy web]]
 - map:: [[Paggawa at puhunan]]
+- chain:: [[Saint Malo to Maynila]]
 - person:: [[Rose]]
 
 ## Stations

@@ -24,20 +24,20 @@ ocm: "480 Travel and transportation, 490 Land transport, 500 Water and air trans
 
 ### 14.1 Sasakyan · Vehicles
 
-5 of 20 words · thin · 149 Tatoeba sentences touch it
+5 of 20 words · thin · 160 Tatoeba sentences touch it
 
 - dahon:: [[dyip]], [[tren]], [[barko]], [[bangka]], [[paraw]]
 
 ### 14.2 Pagbiyahe · Travelling
 
-8 of 20 words · thin · 69 Tatoeba sentences touch it
+8 of 20 words · thin · 72 Tatoeba sentences touch it
 
 - dahon:: [[biyahe]], [[sakay]], [[balikbayan]], [[pag-uwi]], [[uwi]], [[alis]], [[dating]], [[punta]]
 - bunga:: [[makati ang paa]]
 
 ### 14.3 Daan at tulay · Roads and routes
 
-4 of 12 words · thin · 66 Tatoeba sentences touch it
+4 of 12 words · thin · 68 Tatoeba sentences touch it
 
 - dahon:: [[daan]], [[tulay]], [[daungan]], [[pila]]
 

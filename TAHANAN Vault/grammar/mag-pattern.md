@@ -36,5 +36,5 @@ verified: "no"
 - builds:: [[actor-focus]]
 - aspect:: [[completed]], [[incompleted]], [[contemplated]]
 - uses:: [[reduplication]]
-- bank:: [[Bank - mag-pattern]] (1446 Tatoeba sentences)
+- bank:: [[Bank - mag-pattern]] (1485 Tatoeba sentences)
 - drill:: [[Drill - mag-pattern]]

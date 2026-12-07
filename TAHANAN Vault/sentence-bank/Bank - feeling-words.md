@@ -1,7 +1,7 @@
 ---
 type: "sentence-bank"
 grammar: "feeling-words"
-total: 99
+total: 107
 shown: 20
 source: "Tatoeba (CC BY 2.0 FR)"
 tags:
@@ -12,7 +12,7 @@ verified: "no"
 # Bank - feeling-words
 
 > [!example] 🟨 Sentence bank · [[feeling-words]]
-> 99 Tatoeba sentences matched the pattern for [[feeling-words]]. The 20 below are the shortest ones that use the most vault words.
+> 107 Tatoeba sentences matched the pattern for [[feeling-words]]. The 20 below are the shortest ones that use the most vault words.
 > ⚠️ Auto-tagged and community-written: a few may be near misses or sound stiff. Check with a speaker before you trust one.
 
 ## Sentences

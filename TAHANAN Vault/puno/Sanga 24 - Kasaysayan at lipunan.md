@@ -24,13 +24,13 @@ ocm: "170 History and culture change, 560 Social stratification"
 
 ### 24.1 Kasaysayan · History
 
-8 of 15 words · growing · 13 Tatoeba sentences touch it
+8 of 15 words · growing · 15 Tatoeba sentences touch it
 
 - dahon:: [[kasaysayan]], [[himagsikan]], [[rebolusyon]], [[kalayaan]], [[paglaya]], [[hari]], [[datu]], [[bayani]]
 
 ### 24.2 Uri at kilusan · Class and movements
 
-16 of 15 words · full · 124 Tatoeba sentences touch it
+16 of 15 words · full · 126 Tatoeba sentences touch it
 
 - dahon:: [[panginoong maylupa]], [[lipunan]], [[uri]], [[masa]], [[sambayanan]], [[kilusan]], [[pakikibaka]], [[burgesya]], [[proletaryado]], [[imperyalismo]], [[kapitalismo]], [[sosyalismo]], [[pagsasamantala]], [[reporma]], [[pag-unlad]], [[makabayan]]
 

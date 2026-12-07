@@ -2,7 +2,7 @@
 type: "drill"
 grammar: "completed"
 seed: 1
-pool: 2556
+pool: 2626
 source: "Tatoeba (CC BY 2.0 FR)"
 tags:
   - drill
@@ -12,88 +12,88 @@ verified: "no"
 # Drill - completed
 
 > [!question] 🟨 Drill · [[completed]]
-> 10 gaps, 5 builds and 5 say-it items, drawn from 2556 Tatoeba sentences. Answers fold out below each part.
+> 10 gaps, 5 builds and 5 say-it items, drawn from 2626 Tatoeba sentences. Answers fold out below each part.
 > More sentences: [[Bank - completed]] · all drills: [[Drills]]
 
 ## Fill the gap
 
-1. Dito ako ___. *(root: trabaho)*  
-   *I work here.*
-2. Ito'y isang bagay na nakikita natin pero hindi ___ araw-araw. *(root: linis)*  
-   *It's something we see but don't clean every day.*
-3. Siya ay ___ sa umaga at nagtatrabaho sa gabi. *(root: tulog)*  
-   *He sleeps during the day and works at night.*
-4. Mabagal siyang ___ upang hindi siya madulas. *(root: lakad)*  
-   *She walked slowly so she wouldn't slip.*
-5. Pagkatapos ng almusal, ___ kami. *(root: lakad)*  
-   *After breakfast, we went for a walk.*
-6. ___ si Mama. *(root: iyak)*  
-   *Mama cried.*
-7. ___ si Tom. *(root: lakad)*  
-   *Tom walked.*
-8. Isip kong dapat ___ na kami. "Ako rin." *(root: alis)*  
-   *I think we should leave already. "Me too."*
-9. ___ siya nang mabuti para maging dalub-agham. *(root: aral)*  
-   *He studied very hard to become a scientist.*
-10. ___ po ng tsa. *(root: inom)*  
-   *Please drink tea.*
+1. ___ siya nang hindi nagpapaalam. *(root: alis)*  
+   *She went out without saying good-bye.*
+2. Sino ang ___ sa iyo ng Pranses? *(root: turo)*  
+   *Who taught you French?*
+3. Bawat isa sa klase ay ___ sa burol. *(root: akyat)*  
+   *Everyone in the class climbed the hill.*
+4. Sinong ___ sa kaniya? *(root: tulong)*  
+   *Who helps her?*
+5. Kailangan kong ___ nang maaga para maabutan ang tren. *(root: alis)*  
+   *I am obliged to leave early to catch my train.*
+6. Biglang ___ si Tom. *(root: alis)*  
+   *Tom left quite suddenly.*
+7. Pagka ___ ka nitong gamot, mas gagaling ang paramdam mo. *(root: inom)*  
+   *If you take this medicine, you'll feel better.*
+8. Ang Pangulong Jackson ay ___ pagkatapos ng ilang minuto. *(root: alis)*  
+   *President Jackson left a few minutes later.*
+9. Kumain at ___. *(root: inom)*  
+   *Eat and drink.*
+10. ___ sila para magpiknik. *(root: alis)*  
+   *They set out on a picnic.*
 
 > [!success]- Answers
-> 1. **nagtatrabaho** · Dito ako nagtatrabaho. [#2669537](https://tatoeba.org/en/sentences/show/2669537)
-> 2. **nililinis** · Ito'y isang bagay na nakikita natin pero hindi nililinis araw-araw. [#2774131](https://tatoeba.org/en/sentences/show/2774131)
-> 3. **natutulog** · Siya ay natutulog sa umaga at nagtatrabaho sa gabi. [#3064888](https://tatoeba.org/en/sentences/show/3064888)
-> 4. **naglakad** · Mabagal siyang naglakad upang hindi siya madulas. [#4491533](https://tatoeba.org/en/sentences/show/4491533)
-> 5. **naglakad** · Pagkatapos ng almusal, naglakad kami. [#1600001](https://tatoeba.org/en/sentences/show/1600001)
-> 6. **Umiyak** · Umiyak si Mama. [#8635270](https://tatoeba.org/en/sentences/show/8635270)
-> 7. **Naglakad** · Naglakad si Tom. [#4560506](https://tatoeba.org/en/sentences/show/4560506)
-> 8. **umalis** · Isip kong dapat umalis na kami. "Ako rin." [#1654009](https://tatoeba.org/en/sentences/show/1654009)
-> 9. **Nag-aral** · Nag-aral siya nang mabuti para maging dalub-agham. [#1602200](https://tatoeba.org/en/sentences/show/1602200)
-> 10. **Uminom** · Uminom po ng tsa. [#4651077](https://tatoeba.org/en/sentences/show/4651077)
+> 1. **Umalis** · Umalis siya nang hindi nagpapaalam. [#2431177](https://tatoeba.org/en/sentences/show/2431177)
+> 2. **nagturo** · Sino ang nagturo sa iyo ng Pranses? [#8658609](https://tatoeba.org/en/sentences/show/8658609)
+> 3. **umakyat** · Bawat isa sa klase ay umakyat sa burol. [#1856404](https://tatoeba.org/en/sentences/show/1856404)
+> 4. **tumutulong** · Sinong tumutulong sa kaniya? [#8658452](https://tatoeba.org/en/sentences/show/8658452)
+> 5. **umalis** · Kailangan kong umalis nang maaga para maabutan ang tren. [#2280980](https://tatoeba.org/en/sentences/show/2280980)
+> 6. **umalis** · Biglang umalis si Tom. [#8689817](https://tatoeba.org/en/sentences/show/8689817)
+> 7. **uminom** · Pagka uminom ka nitong gamot, mas gagaling ang paramdam mo. [#1728903](https://tatoeba.org/en/sentences/show/1728903)
+> 8. **umalis** · Ang Pangulong Jackson ay umalis pagkatapos ng ilang minuto. [#2800138](https://tatoeba.org/en/sentences/show/2800138)
+> 9. **uminom** · Kumain at uminom. [#1660219](https://tatoeba.org/en/sentences/show/1660219)
+> 10. **Umalis** · Umalis sila para magpiknik. [#1820289](https://tatoeba.org/en/sentences/show/1820289)
 
 ## Build it
 
 Put the tiles in order.
 
-1. nakakainis / na / yung / amin / tumawag / sa / advertiser  
-   *The annoying advertiser called my house.*
-2. pinagsasabi / ano / mo / bang  
-   *What are you talking about!*
-3. pumunta / ka / saan  
-   *Where did you go?*
-4. naiisip / ang / minsan / ko / kinabukasan / hindi / ako / kapag / mapalagay  
-   *I sometimes get uneasy about the future.*
-5. payong / may / kumuha / nagkamaling / ng / ko / baka  
-   *Someone must have taken my umbrella by mistake.*
+1. ka / kong / kumanta / gusto  
+   *I want you to sing.*
+2. nagsulat / ang / ito / sino / ng / artikulong  
+   *Who wrote this article?*
+3. si / tumawa / tom  
+   *Tom laughed.*
+4. bumiyahe / kahit / hindi / sa / kailan / siya / tren  
+   *He never takes the train.*
+5. ng / tatanggap / isang / ikaw / sa / ay / pabuya / tumulong / dahil / ka  
+   *You'll get a reward for your cooperation.*
 
 > [!success]- Answers
-> 1. Tumawag yung nakakainis na advertiser sa amin. [#761014](https://tatoeba.org/en/sentences/show/761014)
-> 2. Ano bang pinagsasabi mo! [#8655740](https://tatoeba.org/en/sentences/show/8655740)
-> 3. Saan ka pumunta? [#8666045](https://tatoeba.org/en/sentences/show/8666045)
-> 4. Minsan hindi ako mapalagay kapag naiisip ko ang kinabukasan. [#746913](https://tatoeba.org/en/sentences/show/746913)
-> 5. Baka may nagkamaling kumuha ng payong ko. [#1720238](https://tatoeba.org/en/sentences/show/1720238)
+> 1. Gusto kong kumanta ka. [#1882706](https://tatoeba.org/en/sentences/show/1882706)
+> 2. Sino ang nagsulat ng artikulong ito? [#8658610](https://tatoeba.org/en/sentences/show/8658610)
+> 3. Tumawa si Tom. [#5214410](https://tatoeba.org/en/sentences/show/5214410)
+> 4. Kahit kailan hindi siya bumiyahe sa tren. [#2755150](https://tatoeba.org/en/sentences/show/2755150)
+> 5. Tatanggap ka ng isang pabuya dahil sa ikaw ay tumulong. [#2772615](https://tatoeba.org/en/sentences/show/2772615)
 
 ## Say it in Tagalog
 
 Say it out loud first, then check.
 
-1. How many bowls of rice did you eat?
-2. He did not go to America for nothing.
-3. Think before you act!
-4. Who was punished?
-5. Who rang the bell?
+1. Tom tried.
+2. Who put a frog in my bed?
+3. Who chose those colors?
+4. She was living alone in a hut.
+5. I can tell you that it didn't happen.
 
 > [!success]- Answers
-> 1. Ilang mangkok ng kanin ang kinain mo? [#2834036](https://tatoeba.org/en/sentences/show/2834036)
-> 2. Hindi siya pumunta ng Amerika para sa wala. [#8954450](https://tatoeba.org/en/sentences/show/8954450)
-> 3. Mag-isip bago gumawa ng kahit ano. [#761017](https://tatoeba.org/en/sentences/show/761017)
-> 4. Sino ang pinarusa? [#8658577](https://tatoeba.org/en/sentences/show/8658577)
-> 5. Sino ang nagpatunog ng kampana? [#8668986](https://tatoeba.org/en/sentences/show/8668986)
+> 1. Sinubukan ni Tom. [#4560549](https://tatoeba.org/en/sentences/show/4560549)
+> 2. Sino ang naglagay ng palaka sa aking kama? [#4444155](https://tatoeba.org/en/sentences/show/4444155)
+> 3. Sino ang pumili ng mga kulay na iyon? [#8652837](https://tatoeba.org/en/sentences/show/8652837)
+> 4. Tumira siyang mag-isa sa bahay kubo. [#1955585](https://tatoeba.org/en/sentences/show/1955585)
+> 5. Kaya kong sabihin sayo na hindi yun nangyari. [#4491704](https://tatoeba.org/en/sentences/show/4491704)
 
 ## Relations
 
 - grammar:: [[completed]]
 - bank:: [[Bank - completed]]
 - hub:: [[Drills]]
-- words:: [[alis]], [[ano]], [[aral]], [[bagay]], [[gabi]], [[inom]], [[isip]], [[iyak]], [[kain]], [[kanin]], [[kuha]], [[lakad]], [[linis]], [[minsan]], [[para]], [[pero]], [[punta]], [[saan]], [[sino]], [[tawag]], [[trabaho]], [[tulog]], [[umaga]]
+- words:: [[akyat]], [[alis]], [[bahay]], [[dahil]], [[galing]], [[gamot]], [[gusto]], [[inom]], [[isa]], [[kailan]], [[kain]], [[kanta]], [[kaya]], [[palaka]], [[para]], [[sino]], [[subok]], [[tawa]], [[tren]], [[tulong]], [[turo]]
 
 *Sentences from Tatoeba (tatoeba.org), CC BY 2.0 FR. Auto-picked: a few may be near misses. ⚠️ Check with a speaker.*

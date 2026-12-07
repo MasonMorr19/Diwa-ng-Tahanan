@@ -41,5 +41,5 @@ verified: "no"
 - used-in:: [[object-focus]], [[locative-focus]]
 - pairs-with:: [[ang-pronouns]], [[sa-pronouns]]
 - fused:: [[kita]]
-- bank:: [[Bank - ng-pronouns]] (2572 Tatoeba sentences)
+- bank:: [[Bank - ng-pronouns]] (2672 Tatoeba sentences)
 - drill:: [[Drill - ng-pronouns]]

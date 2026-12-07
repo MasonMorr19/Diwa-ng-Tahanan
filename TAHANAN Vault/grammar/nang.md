@@ -47,5 +47,5 @@ verified: "no"
 - practice:: [[ex-18 NG or NANG]]
 - feeling:: [[lito]]
 - sound-twin:: [[Sound twins]]
-- bank:: [[Bank - nang]] (359 Tatoeba sentences)
+- bank:: [[Bank - nang]] (375 Tatoeba sentences)
 - drill:: [[Drill - nang]]

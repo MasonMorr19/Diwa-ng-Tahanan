@@ -43,6 +43,6 @@ verified: "no"
 - sentences:: [[Walang tao sa dalampasigan]]
 - station:: [[Zambales]] I
 - sources:: [[Grammar sources]]
-- bank:: [[Bank - negation]] (1135 Tatoeba sentences)
+- bank:: [[Bank - negation]] (1183 Tatoeba sentences)
 - drill:: [[Drill - negation]]
 - person:: [[Rose]]

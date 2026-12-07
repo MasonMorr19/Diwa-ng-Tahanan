@@ -24,27 +24,27 @@ ocm: "570 Interpersonal relations, 580 Marriage"
 
 ### 04.1 Kaibigan at kapitbahay · Friends and neighbours
 
-6 of 15 words · thin · 35 Tatoeba sentences touch it
+6 of 15 words · thin · 36 Tatoeba sentences touch it
 
 - dahon:: [[kaibigan]], [[kapitbahay]], [[kasama]], [[panauhin]], [[bisita]], [[dalaw]]
 
 ### 04.2 Galang at po · Respect and courtesy
 
-8 of 20 words · thin · 160 Tatoeba sentences touch it
+8 of 20 words · thin · 165 Tatoeba sentences touch it
 
 - dahon:: [[ingat]], [[bahala]], [[galang]], [[salamat]], [[paumanhin]], [[mano]], [[kumusta]], [[pasensya]]
 - bunga:: [[tao po]]
 
 ### 04.3 Ligawan at kasal · Courtship and marriage
 
-2 of 20 words · bare · 66 Tatoeba sentences touch it
+2 of 20 words · bare · 68 Tatoeba sentences touch it
 
 - dahon:: [[harana]], [[singsing]]
 - bunga:: [[kabiyak ng dibdib]], [[matamis ang dila]], [[namamangka sa dalawang ilog]]
 
 ### 04.4 Utang na loob at pakikisama · Reciprocity and getting along
 
-12 of 15 words · full · 89 Tatoeba sentences touch it
+12 of 15 words · full · 92 Tatoeba sentences touch it
 
 - dahon:: [[utang]], [[tiwala]], [[bayanihan]], [[kapwa]], [[malasakit]], [[alaga]], [[tulong]], [[hiram]], [[pasalubong]], [[padala]], [[pangako]], [[tupad]]
 - bunga:: [[bukas ang palad]], [[itaga sa bato]], [[bukal sa loob]]

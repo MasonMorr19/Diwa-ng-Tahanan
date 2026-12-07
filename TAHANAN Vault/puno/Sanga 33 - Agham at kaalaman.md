@@ -24,13 +24,13 @@ ocm: "810 Sciences and humanities"
 
 ### 33.1 Agham · Science and nature study
 
-0 of 15 words · bare · 51 Tatoeba sentences touch it
+0 of 15 words · bare · 53 Tatoeba sentences touch it
 
 - dahon:: *(empty: a gap to fill)*
 
 ### 33.2 Kaalaman · Knowledge and ideas
 
-4 of 12 words · thin · 64 Tatoeba sentences touch it
+4 of 12 words · thin · 68 Tatoeba sentences touch it
 
 - dahon:: [[isip]], [[pananaw]], [[kamalayan]], [[totoo]]
 

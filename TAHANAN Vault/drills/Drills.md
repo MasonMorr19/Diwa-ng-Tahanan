@@ -8,7 +8,7 @@ verified: "no"
 # Drills
 
 > [!question] 🟨 Practice drills from the sentence bank
-> 74 drills, one per grammar note: fill the gap, build the sentence from tiles, say it in Tagalog. Made by `tools/make_drills.py` (seed 1); run it with another `--seed` for a fresh set, or `--quiz <grammar>` for a quick quiz in the terminal.
+> 75 drills, one per grammar note: fill the gap, build the sentence from tiles, say it in Tagalog. Made by `tools/make_drills.py` (seed 1); run it with another `--seed` for a fresh set, or `--quiz <grammar>` for a quick quiz in the terminal.
 > Back to [[Sentence Bank]] · [[Grammar Map]] · [[Rose]]
 
 | Drill | Grammar | Items |
@@ -31,10 +31,11 @@ verified: "no"
 | [[Drill - din]] | [[din]] | 20 |
 | [[Drill - exclamations]] | [[exclamations]] | 20 |
 | [[Drill - feeling-words]] | [[feeling-words]] | 20 |
-| [[Drill - gaano-ka]] | [[gaano-ka]] | 14 |
+| [[Drill - gaano-ka]] | [[gaano-ka]] | 15 |
 | [[Drill - gusto-ayaw]] | [[gusto-ayaw]] | 20 |
+| [[Drill - hanggang]] | [[hanggang]] | 8 |
 | [[Drill - huwag]] | [[huwag]] | 20 |
-| [[Drill - i-pattern]] | [[i-pattern]] | 16 |
+| [[Drill - i-pattern]] | [[i-pattern]] | 18 |
 | [[Drill - if-sentences]] | [[if-sentences]] | 20 |
 | [[Drill - in-pattern]] | [[in-pattern]] | 20 |
 | [[Drill - incompleted]] | [[incompleted]] | 20 |
@@ -55,7 +56,7 @@ verified: "no"
 | [[Drill - mga]] | [[mga]] | 20 |
 | [[Drill - na]] | [[na]] | 20 |
 | [[Drill - naman]] | [[naman]] | 20 |
-| [[Drill - nandito]] | [[nandito]] | 17 |
+| [[Drill - nandito]] | [[nandito]] | 20 |
 | [[Drill - nang]] | [[nang]] | 20 |
 | [[Drill - nasa]] | [[nasa]] | 20 |
 | [[Drill - nasaan-saan]] | [[nasaan-saan]] | 20 |
@@ -71,7 +72,7 @@ verified: "no"
 | [[Drill - paki-requests]] | [[paki-requests]] | 20 |
 | [[Drill - particle-placement]] | [[particle-placement]] | 20 |
 | [[Drill - perception-verbs]] | [[perception-verbs]] | 12 |
-| [[Drill - po-opo]] | [[po-opo]] | 13 |
+| [[Drill - po-opo]] | [[po-opo]] | 14 |
 | [[Drill - position-words]] | [[position-words]] | 20 |
 | [[Drill - possession]] | [[possession]] | 20 |
 | [[Drill - quantity-words]] | [[quantity-words]] | 20 |

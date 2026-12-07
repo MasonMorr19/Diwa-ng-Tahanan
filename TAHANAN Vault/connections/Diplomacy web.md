@@ -36,6 +36,13 @@ verified: "no"
 | [[Maynila]] | Tondo, an old trading port; Binondo's Chinese merchants next door ⚠️ general reference | [[Tondo]] | [[kalakal]] |
 | [[Pampanga]] | two languages as neighbours: the border is a bridge | [[Cousin words]] | [[kapitbahay]] |
 | [[Cebu]] | Humabon's welcome and Lapulapu's refusal, 1521 | [[Mactan 1521]], [[Moro diplomacy]] | [[kalayaan]] |
+| [[Morro Bay]] | the first meeting on what is now US soil, 1587 | [[Paglapag 1587]] | [[barko]] |
+| [[Stockton]] | a home community far from home | [[Little Manila]], [[Welga ng asparagus 1948]] | [[kapitbahay]] |
+| [[San Francisco]] | a city that stood in a chain for its elders | [[I-Hotel 1977]] | [[tahanan]] |
+| [[Delano]] | two peoples, two languages, one picket line | [[Welga ng Delano 1965]] | [[pagkakaisa]] |
+| [[Los Angeles]] | a city names a neighbourhood for its Filipino families | [[Historic Filipinotown]] | [[pamana]] |
+| [[Saint Malo]] | sailors who made a home in someone else's marsh | [[Saint Malo 1915]] | [[latian]] |
+| [[Hawaii]] | workers recruited across an ocean; a day of remembering made law in 2015 | [[Unang sakada 1906]] | [[sakada]] |
 
 ## From war to treaty
 
@@ -57,5 +64,5 @@ Diplomacy spreads outward; [[Rose]] pulls it back in. When a thread feels abstra
 ## Relations
 
 - hub:: [[Connections]], [[Diplomasya]], [[Kultura]]
-- maps:: [[Peace thread]]
+- maps:: [[Peace thread]], [[Pacific crossings]]
 - person:: [[Rose]]

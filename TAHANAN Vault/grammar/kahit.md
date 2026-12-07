@@ -37,5 +37,5 @@ Alone, *kahit* means *even (if)*: *Kahit umuulan, sasama ako* (Even if it's rain
 - part-of:: [[question-words]]
 - phrases:: [[Whatever and whoever]]
 - see-also:: [[anuman]], [[kung]], [[pero]]
-- bank:: [[Bank - kahit]] (76 Tatoeba sentences)
+- bank:: [[Bank - kahit]] (82 Tatoeba sentences)
 - drill:: [[Drill - kahit]]

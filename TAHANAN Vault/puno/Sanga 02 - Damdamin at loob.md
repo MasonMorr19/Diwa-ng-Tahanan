@@ -24,7 +24,7 @@ ocm: "150 Behaviour processes, 820 Ideas about nature and people"
 
 ### 02.1 Saya at lungkot · Joy and sorrow
 
-12 of 25 words · thin · 72 Tatoeba sentences touch it
+12 of 25 words · thin · 77 Tatoeba sentences touch it
 
 - dahon:: [[pag-asa]], [[panaginip]], [[galak]], [[masaya]], [[malungkot]], [[tuwa]], [[iyak]], [[tawa]], [[ngiti]], [[tawanan]], [[sayang]], [[inip]]
 - bunga:: [[mababaw ang luha]], [[gigil]]
@@ -38,7 +38,7 @@ ocm: "150 Behaviour processes, 820 Ideas about nature and people"
 
 ### 02.3 Pag-ibig at pananabik · Love and longing
 
-7 of 20 words · thin · 81 Tatoeba sentences touch it
+7 of 20 words · thin · 87 Tatoeba sentences touch it
 
 - dahon:: [[mahal]], [[yakap]], [[kilig]], [[miss]], [[sabik]], [[harana]], [[pangarap]]
 - bunga:: [[tampo]], [[lambing]]

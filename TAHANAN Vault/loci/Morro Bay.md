@@ -53,6 +53,8 @@ My viewpoint: I'm writing from books and web pages, not from people who lived it
 - grammar:: [[may-wala]], [[completed]], [[time-markers]], [[question-words]], [[contemplated]]
 - practice:: [[ex-42 First landing]]
 - story:: [[M04 Ang unang paglapag]]
+- bank:: [[Bank - Sea and fishing]]
+- map:: [[Pacific crossings]]
 - person:: [[Rose]]
 
 ## Stations

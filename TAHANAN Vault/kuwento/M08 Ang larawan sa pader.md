@@ -54,11 +54,26 @@ verified: "no"
 1. Saan ang larawan?
 2. Sino ang nakikita ni Rose?
 3. Ano ang sagot ni Rose sa bata?
+4. Anong kulay ang larawan?
 
 > [!success]- Answers
 > 1. Sa pader sa Temple Street.
 > 2. Ang mga manong, ang mga beterano at ang mga lola.
 > 3. Ito (itinuro niya ang larawan).
+> 4. Ginto, pula at asul.
+
+## Behind the story
+
+The mural *Gintong Kasaysayan, Gintong Pamana* (Golden History, Golden Heritage) by Eliseo Art Silva was unveiled in 1995 and faces Unidad Park; it shows heroes, farmworkers and families. The city named Historic Filipinotown in 2002. Facts: [[Historic Filipinotown]] and the [[Los Angeles]] locus note.
+
+## Talk about it
+
+- *Ano ang pamana na iiwan mo?*
+- What will you leave behind? A *pamana* is not only land or money: it can be a recipe, a song, a name on a wall. Ask an elder what they were given, and what they hope to give.
+
+## Next in the thread
+
+[[M04 Ang unang paglapag]] (back to the first ones remembered)
 
 ## Relations
 

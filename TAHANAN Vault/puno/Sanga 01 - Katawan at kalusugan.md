@@ -24,27 +24,27 @@ ocm: "140 Human biology, 750 Sickness"
 
 ### 01.1 Bahagi ng katawan · Body parts
 
-7 of 40 words · bare · 203 Tatoeba sentences touch it
+7 of 40 words · bare · 213 Tatoeba sentences touch it
 
 - dahon:: [[buhok]], [[dugo]], [[mukha]], [[palad]], [[puso]], [[tiyan]], [[ulo]]
 - bunga:: [[buto't balat]]
 
 ### 01.2 Pandama · The senses
 
-5 of 15 words · thin · 181 Tatoeba sentences touch it
+5 of 15 words · thin · 188 Tatoeba sentences touch it
 
 - dahon:: [[amoy]], [[tikim]], [[tingin]], [[tunog]], [[bango]]
 
 ### 01.3 Sakit at lunas · Illness and cure
 
-10 of 30 words · thin · 114 Tatoeba sentences touch it
+10 of 30 words · thin · 120 Tatoeba sentences touch it
 
 - dahon:: [[gamot]], [[galing]], [[lunas]], [[ospital]], [[sakit]], [[sipon]], [[antok]], [[pagod]], [[albularyo]], [[hilot]]
 - bunga:: [[agaw-buhay]], [[bungang-araw]]
 
 ### 01.4 Linis at ayos · Hygiene and grooming
 
-3 of 15 words · bare · 51 Tatoeba sentences touch it
+3 of 15 words · bare · 52 Tatoeba sentences touch it
 
 - dahon:: [[ligo]], [[hugas]], [[linis]]
 

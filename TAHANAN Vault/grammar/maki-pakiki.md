@@ -43,5 +43,5 @@ The eight levels of relating to others in Filipino psychology are all *pakiki-* 
 - words:: [[kapwa]], [[sama]], [[isa]], [[kain]]
 - practice:: [[ex-32 Kapwa and loob]]
 - sources:: [[Grammar sources]]
-- bank:: [[Bank - maki-pakiki]] (28 Tatoeba sentences)
+- bank:: [[Bank - maki-pakiki]] (5 Tatoeba sentences)
 - person:: [[Rose]]

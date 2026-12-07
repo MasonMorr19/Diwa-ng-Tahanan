@@ -24,14 +24,14 @@ ocm: "150 Behaviour processes, 200 Communication"
 
 ### 27.1 Pag-iisip · Thinking
 
-15 of 20 words · growing · 518 Tatoeba sentences touch it
+15 of 20 words · growing · 535 Tatoeba sentences touch it
 
 - dahon:: [[alam]], [[isip]], [[intindi]], [[unawa]], [[tanda]], [[limot]], [[akala]], [[pasya]], [[paniwala]], [[husga]], [[kilala]], [[gusto]], [[ayaw]], [[asa]], [[balak]]
 - bunga:: [[matalas ang ulo]]
 
 ### 27.2 Pananalita · Saying and asking
 
-4 of 20 words · bare · 285 Tatoeba sentences touch it
+4 of 20 words · bare · 298 Tatoeba sentences touch it
 
 - dahon:: [[usap]], [[tawag]], [[sigaw]], [[sulat]]
 - bunga:: [[makati ang dila]]

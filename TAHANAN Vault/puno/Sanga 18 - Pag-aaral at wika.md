@@ -24,20 +24,20 @@ ocm: "190 Language, 200 Communication, 870 Education"
 
 ### 18.1 Paaralan · School
 
-3 of 20 words · bare · 130 Tatoeba sentences touch it
+3 of 20 words · bare · 133 Tatoeba sentences touch it
 
 - dahon:: [[guro]], [[aral]], [[turo]]
 - bunga:: [[nagsusunog ng kilay]]
 
 ### 18.2 Wika at salita · Language and words
 
-7 of 20 words · thin · 154 Tatoeba sentences touch it
+7 of 20 words · thin · 161 Tatoeba sentences touch it
 
 - dahon:: [[Chinese loanwords]], [[Spanish loanwords]], [[Tagalog]], [[wika]], [[salita]], [[balarila]], [[salin]]
 
 ### 18.3 Pagbasa at pagsulat · Reading and writing
 
-5 of 15 words · thin · 178 Tatoeba sentences touch it
+5 of 15 words · thin · 190 Tatoeba sentences touch it
 
 - dahon:: [[basa]], [[sulat]], [[libro]], [[liham]], [[panulat]]
 

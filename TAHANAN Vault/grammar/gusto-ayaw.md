@@ -34,5 +34,5 @@ verified: "no"
 - words:: [[gusto]], [[ayaw]]
 - uses:: [[ng-pronouns]], [[ng]], [[linker]], [[kita]]
 - phrases:: [[Likes and wants]], [[Invitations]]
-- bank:: [[Bank - gusto-ayaw]] (439 Tatoeba sentences)
+- bank:: [[Bank - gusto-ayaw]] (467 Tatoeba sentences)
 - drill:: [[Drill - gusto-ayaw]]

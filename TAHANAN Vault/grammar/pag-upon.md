@@ -35,6 +35,6 @@ verified: "no"
 - sentences:: [[Magmamano ako kay Lola pagdating ko]]
 - station:: [[Bohol]] VII
 - sources:: [[Grammar sources]]
-- bank:: [[Bank - pag-upon]] (109 Tatoeba sentences)
+- bank:: [[Bank - pag-upon]] (110 Tatoeba sentences)
 - drill:: [[Drill - pag-upon]]
 - person:: [[Rose]]

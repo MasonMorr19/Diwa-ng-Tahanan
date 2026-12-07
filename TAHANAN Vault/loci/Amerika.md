@@ -17,7 +17,7 @@ verified: "no"
 | Locus | Stations | Theme | Place | History | Story | Practice |
 |---|---|---|---|---|---|---|
 | [[Morro Bay]] | 120–126 | Landing | [[Morro Rock]] | [[Paglapag 1587]] | [[M04 Ang unang paglapag]] | [[ex-42 First landing]] |
-| [[Stockton]] | 127–133 | Belonging | [[Little Manila]] | — | [[M05 Si Manong sa kainan]] | [[ex-43 Little Manila]] |
+| [[Stockton]] | 127–133 | Belonging | [[Little Manila]] | [[Welga ng asparagus 1948]] | [[M05 Si Manong sa kainan]] | [[ex-43 Little Manila]] |
 | [[San Francisco]] | 134–140 | Shelter | [[International Hotel]] | [[I-Hotel 1977]] | [[M06 Kapit-bisig]] | [[ex-44 The I-Hotel]] |
 | [[Delano]] | 141–147 | Solidarity | [[Agbayani Village]] | [[Welga ng Delano 1965]] | [[M07 Tubig sa welga]] | [[ex-45 Welga]] |
 | [[Los Angeles]] | 148–154 | Remembering | [[Historic Filipinotown]] | — | [[M08 Ang larawan sa pader]] | [[ex-46 Golden heritage]] |
@@ -29,7 +29,7 @@ verified: "no"
 | [[Saint Malo]] | 155–161 | Haven | [[Lake Borgne]] | [[Saint Malo 1915]] | [[M09 Ang nayon sa latian]] | [[ex-47 The marsh village]] |
 | [[Hawaii]] | 162–168 | Labour | [[Hanapepe]] | [[Unang sakada 1906]] | [[M10 Ang sulat ng sakada]] | [[ex-48 Sakada]] |
 
-Chains: [[Morro Bay to Saint Malo]] · [[Hawaii to Pasig]]. New words: [[latian]] · [[hipon]] · [[alat]] · [[sakada]] · [[pangarap]] · [[padala]] · [[diwang]].
+Chains: [[Morro Bay to Saint Malo]] · [[Hawaii to Pasig]] · [[Saint Malo to Maynila]] · [[Delano to Hawaii]]. New words: [[latian]] · [[hipon]] · [[alat]] · [[sakada]] · [[pangarap]] · [[padala]] · [[diwang]].
 
 ## The thread in one breath
 
@@ -41,7 +41,15 @@ Sailors from Luzon landed at [[Morro Bay]] in 1587. Three centuries later young 
 
 ## Chains
 
-[[Maynila to Morro Bay]] · [[Stockton to Delano]] · [[Los Angeles to Pasig]]
+[[Maynila to Morro Bay]] · [[Stockton to Delano]] · [[San Francisco to Los Angeles]] · [[Los Angeles to Pasig]]
+
+## The roads under the walk
+
+The seven US loci sit on a few roads the same people walked: the galleon road, the sakada road, the seasonal circuit between Alaska's canneries and California's farms, the organisers' road from Seattle to Stockton to Delano, and the memory road from the I-Hotel to Historic Filipinotown. Map: [[Pacific crossings]].
+
+## Sentences for these loci
+
+[[Bank - Work and labour]] · [[Bank - Sea and fishing]] · [[Bank - Travel and transport]] · [[Bank - Family]] · [[Bank - Weather and seasons]] · [[Bank - Remembering and home]] · [[Bank - Peace and fairness]]
 
 ## Also in California
 

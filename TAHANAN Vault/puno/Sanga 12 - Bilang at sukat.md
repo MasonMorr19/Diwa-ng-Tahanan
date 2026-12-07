@@ -24,13 +24,13 @@ ocm: "800 Numbers and measures"
 
 ### 12.1 Bilang · Counting
 
-10 of 25 words · thin · 270 Tatoeba sentences touch it
+10 of 25 words · thin · 282 Tatoeba sentences touch it
 
 - dahon:: [[isa]], [[dalawa]], [[tatlo]], [[apat]], [[lima]], [[anim]], [[pito]], [[walo]], [[siyam]], [[sampu]]
 
 ### 12.2 Sukat at dami · Size, amount and measures
 
-5 of 20 words · thin · 317 Tatoeba sentences touch it
+5 of 20 words · thin · 327 Tatoeba sentences touch it
 
 - dahon:: [[laki]], [[maliit]], [[buo]], [[halaga]], [[ilan]]
 

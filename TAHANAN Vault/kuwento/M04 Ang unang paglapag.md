@@ -54,11 +54,26 @@ verified: "no"
 1. Kailan dumating ang barko?
 2. Saan dumating ang barko?
 3. Ano ang sabi ni Rose?
+4. Saan galing ang mga lalaki?
 
 > [!success]- Answers
 > 1. Noong 1587.
 > 2. Sa tabi ng malaking bato (sa Morro Bay).
 > 3. Salamat; hindi namin kayo nakalimutan.
+> 4. Sa Luzon (sa Pilipinas).
+
+## Behind the story
+
+On 18 October 1587 the galleon *Nuestra Señora de Buena Esperanza* anchored in Morro Bay, and a landing party that included *Luzones Indios*, men from Luzon, went ashore. It is the first recorded landing of Filipinos in what is now the United States. Facts and sources: [[Paglapag 1587]]. The same galleon road later carried the sailors who founded [[Saint Malo]].
+
+## Talk about it
+
+- *Paano ka magpapasalamat sa mga taong hindi mo nakilala?*
+- How do you thank people you never met? Think of *utang na loob*, the debt of the inner self that is paid back with remembering, not money ([[Loob - the inner self]]).
+
+## Next in the thread
+
+[[M09 Ang nayon sa latian]] (the galleon road, two centuries on)
 
 ## Relations
 

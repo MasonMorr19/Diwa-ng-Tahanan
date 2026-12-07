@@ -54,11 +54,26 @@ verified: "no"
 1. Saan pumasok si Rose?
 2. Ano ang tanong ni Manong?
 3. Ano ang sabi ni Manong tungkol sa mga gusali?
+4. Ano ang pagkain sa kainan?
 
 > [!success]- Answers
 > 1. Sa maliit na kainan sa Stockton.
 > 2. Kumain ka na ba?
 > 3. Dati maraming gusali rito, pero nandito pa sila.
+> 4. Pansit, mainit at masarap.
+
+## Behind the story
+
+Little Manila grew around Lafayette and El Dorado Streets in Stockton, where Filipino farmworkers came between crops. Larry Itliong settled in Stockton after the Second World War and organised farmworkers there; in 1948 Filipino asparagus cutters around Stockton went on strike ([[Welga ng asparagus 1948]]). Most of the old blocks are gone; only a few buildings are left on Lafayette Street. Facts: [[Little Manila]].
+
+## Talk about it
+
+- *Bakit "Kumain ka na ba?" ang tanong ni Manong?*
+- *Kumain ka na ba?* is a greeting before it is a question: it says *I care whether you are fed*. Answering only "yes" or "no" misses it. See greeting questions in [[Mix-ups]] and [[Kain tayo - food and care]].
+
+## Next in the thread
+
+[[M07 Tubig sa welga]] (the same organisers, seventeen years later)
 
 ## Relations
 

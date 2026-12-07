@@ -24,37 +24,37 @@ ocm: "250 Food processing, 260 Food consumption, 270 Drink"
 
 ### 05.1 Ulam at kanin · Dishes and rice
 
-21 of 40 words · growing · 93 Tatoeba sentences touch it
+21 of 40 words · growing · 97 Tatoeba sentences touch it
 
 - dahon:: [[adobo]], [[balut]], [[daing]], [[isaw]], [[kare-kare]], [[lechon]], [[lugaw]], [[lumpia]], [[pansit]], [[pares]], [[sabaw]], [[sinigang]], [[ulam]], [[kanin]], [[tinapay]], [[itlog]], [[hipon]], [[alimango]], [[manok]], [[baboy]], [[isda]]
 
 ### 05.2 Prutas at gulay · Fruit and vegetables
 
-18 of 30 words · growing · 38 Tatoeba sentences touch it
+18 of 30 words · growing · 39 Tatoeba sentences touch it
 
 - dahon:: [[ampalaya]], [[buko]], [[dalandan]], [[kalabasa]], [[kamote]], [[malunggay]], [[mangga]], [[niyog]], [[prutas]], [[saging]], [[sitaw]], [[talong]], [[ubas]], [[ube]], [[gulay]], [[sibuyas]], [[bawang]], [[sili]]
 
 ### 05.3 Lasa · Flavours
 
-9 of 10 words · full · 32 Tatoeba sentences touch it
+9 of 10 words · full · 33 Tatoeba sentences touch it
 
 - dahon:: [[alat]], [[maalat]], [[maanghang]], [[maasim]], [[mapait]], [[masarap]], [[matabang]], [[matamis]], [[lasa]]
 
 ### 05.4 Pagluluto · Cooking
 
-11 of 20 words · growing · 34 Tatoeba sentences touch it
+11 of 20 words · growing · 37 Tatoeba sentences touch it
 
 - dahon:: [[luto]], [[prito]], [[ihaw]], [[saing]], [[hain]], [[kalan]], [[asin]], [[asukal]], [[suka]], [[toyo]], [[gata]]
 
 ### 05.5 Inumin · Drinks
 
-6 of 12 words · growing · 171 Tatoeba sentences touch it
+6 of 12 words · growing · 177 Tatoeba sentences touch it
 
 - dahon:: [[kape]], [[tsaa]], [[gatas]], [[tubig]], [[inom]], [[lasing]]
 
 ### 05.6 Kainan · Meals and eating out
 
-22 of 15 words · full · 150 Tatoeba sentences touch it
+22 of 15 words · full · 155 Tatoeba sentences touch it
 
 - dahon:: [[leche flan]], [[almusal]], [[tanghalian]], [[hapunan]], [[meryenda]], [[kainan]], [[kamayan]], [[salo-salo]], [[handaan]], [[kain]], [[busog]], [[gutom]], [[uhaw]], [[baon]], [[bibingka]], [[kakanin]], [[halaya]], [[halo-halo]], [[taho]], [[pinipig]], [[hapag]], [[pagkain]]
 - bunga:: [[umay]]

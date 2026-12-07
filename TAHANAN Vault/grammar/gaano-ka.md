@@ -36,6 +36,6 @@ verified: "no"
 - sentences:: [[Gaano mo ako kamahal]]
 - station:: [[Tacloban]] VI
 - sources:: [[Grammar sources]]
-- bank:: [[Bank - gaano-ka]] (37 Tatoeba sentences)
+- bank:: [[Bank - gaano-ka]] (38 Tatoeba sentences)
 - drill:: [[Drill - gaano-ka]]
 - person:: [[Rose]]

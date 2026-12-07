@@ -24,19 +24,19 @@ ocm: "130 Geography (climate)"
 
 ### 09.1 Panahon · Weather
 
-12 of 25 words · thin · 125 Tatoeba sentences touch it
+12 of 25 words · thin · 133 Tatoeba sentences touch it
 
 - dahon:: [[ulan]], [[hangin]], [[ulap]], [[init]], [[lamig]], [[ginaw]], [[maaraw]], [[maulan]], [[maulap]], [[mahangin]], [[mabagyo]], [[hamog]]
 
 ### 09.2 Langit at bituin · Sky, sun, moon and stars
 
-7 of 12 words · growing · 37 Tatoeba sentences touch it
+7 of 12 words · growing · 42 Tatoeba sentences touch it
 
 - dahon:: [[araw]], [[buwan]], [[langit]], [[bahaghari]], [[kislap]], [[liwanag]], [[dilim]]
 
 ### 09.3 Tag-ulan at tag-araw · Seasons and disasters
 
-2 of 15 words · bare · 24 Tatoeba sentences touch it
+2 of 15 words · bare · 25 Tatoeba sentences touch it
 
 - dahon:: [[bagyo]], [[baha]]
 

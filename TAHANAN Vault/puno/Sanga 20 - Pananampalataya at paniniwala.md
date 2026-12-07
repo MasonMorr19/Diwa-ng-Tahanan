@@ -24,7 +24,7 @@ ocm: "770 Religious beliefs, 780 Religious practices"
 
 ### 20.1 Simbahan at dasal · Church and prayer
 
-5 of 20 words · thin · 20 Tatoeba sentences touch it
+5 of 20 words · thin · 22 Tatoeba sentences touch it
 
 - dahon:: [[simbahan]], [[panalangin]], [[langit]], [[kaluluwa]], [[prusisyon]]
 

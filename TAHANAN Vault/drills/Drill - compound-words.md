@@ -2,7 +2,7 @@
 type: "drill"
 grammar: "compound-words"
 seed: 1
-pool: 554
+pool: 564
 source: "Tatoeba (CC BY 2.0 FR)"
 tags:
   - drill
@@ -12,88 +12,88 @@ verified: "no"
 # Drill - compound-words
 
 > [!question] 🟨 Drill · [[compound-words]]
-> 10 gaps, 5 builds and 5 say-it items, drawn from 554 Tatoeba sentences. Answers fold out below each part.
+> 10 gaps, 5 builds and 5 say-it items, drawn from 564 Tatoeba sentences. Answers fold out below each part.
 > More sentences: [[Bank - compound-words]] · all drills: [[Drills]]
 
 ## Fill the gap
 
-1. Magguni-guning may makina ng ___ ka. *(hour; time)*  
-   *Imagine that you have a time machine.*
-2. ___ mo bang matutong mag-piano? *(want, like (the wanter is in the ng set: *gusto ko*))*  
-   *Would you like to learn to play the piano?*
-3. Huwag tayong mag-away ___ lang gusto nating mag-away. *(because)*  
-   *Let's not argue for the sake of arguing.*
-4. ___ sila nag-aaway? *(why)*  
-   *Why are they fighting?*
-5. Gustong-gusto ng mga ___ na magsalita nang magsalita. *(person, people)*  
-   *People love to talk, talk, talk.*
-6. Nag-aalmusal sila ___. *(now; today)*  
-   *They are having breakfast now.*
-7. Magaling siyang mag-ski noong ___ pa siya. *(small, little)*  
+1. ___ siya ng Hawaiian. *(root: aral)*  
+   *She is studying Hawaiian.*
+2. Nagsimula siyang makipag-usap sa mga ___ niya. *(neighbor)*  
+   *He started talking with his neighbors.*
+3. Magaling siyang mag-ski noong ___ pa siya. *(small, little)*  
    *He was a very good skier when he was little.*
-8. Pabalik-balik ang ___. *(rain)*  
+4. ___ na pagod si Tom pag-uwi niya. *(tired)*  
+   *Tom was very tired by the time he got home.*
+5. Hindi masyadong ___ si Monica. *(root: aral)*  
+   *Monica doesn't study a lot.*
+6. ___ ang nag-iingay? *(who)*  
+   *Who's making all that noise?*
+7. Nag-aalmusal sila ___. *(now; today)*  
+   *They are having breakfast now.*
+8. ___ katagal ang istap-ober? *(how (much, far, big …))*  
+   *How long is the stopover?*
+9. Mag-isa ___ si Tom. *(root: hintay)*  
+   *Tom waited by himself.*
+10. Pabalik-balik ang ___. *(rain)*  
    *It has been raining off and on.*
-9. ___ niyang mag-aral ng musika't pagsasayaw. *(want, like (the wanter is in the ng set: *gusto ko*))*  
-   *She wants to study music and dance.*
-10. Pakisabi sa akin ___ kailan ninyo gustong mag-order. *(if)*  
-   *Tell me when you'd like to order.*
 
 > [!success]- Answers
-> 1. **oras** · Magguni-guning may makina ng oras ka. [#4651710](https://tatoeba.org/en/sentences/show/4651710)
-> 2. **Gusto** · Gusto mo bang matutong mag-piano? [#5995413](https://tatoeba.org/en/sentences/show/5995413)
-> 3. **dahil** · Huwag tayong mag-away dahil lang gusto nating mag-away. [#8768712](https://tatoeba.org/en/sentences/show/8768712)
-> 4. **Bakit** · Bakit sila nag-aaway? [#8649763](https://tatoeba.org/en/sentences/show/8649763)
-> 5. **tao** · Gustong-gusto ng mga tao na magsalita nang magsalita. [#2844372](https://tatoeba.org/en/sentences/show/2844372)
-> 6. **ngayon** · Nag-aalmusal sila ngayon. [#2290805](https://tatoeba.org/en/sentences/show/2290805)
-> 7. **maliit** · Magaling siyang mag-ski noong maliit pa siya. [#2298335](https://tatoeba.org/en/sentences/show/2298335)
-> 8. **ulan** · Pabalik-balik ang ulan. [#2280924](https://tatoeba.org/en/sentences/show/2280924)
-> 9. **Gusto** · Gusto niyang mag-aral ng musika't pagsasayaw. [#1838994](https://tatoeba.org/en/sentences/show/1838994)
-> 10. **kung** · Pakisabi sa akin kung kailan ninyo gustong mag-order. [#1783530](https://tatoeba.org/en/sentences/show/1783530)
+> 1. **Nag-aaral** · Nag-aaral siya ng Hawaiian. [#1463527](https://tatoeba.org/en/sentences/show/1463527)
+> 2. **kapitbahay** · Nagsimula siyang makipag-usap sa mga kapitbahay niya. [#1611673](https://tatoeba.org/en/sentences/show/1611673)
+> 3. **maliit** · Magaling siyang mag-ski noong maliit pa siya. [#2298335](https://tatoeba.org/en/sentences/show/2298335)
+> 4. **Pagod** · Pagod na pagod si Tom pag-uwi niya. [#8638197](https://tatoeba.org/en/sentences/show/8638197)
+> 5. **nag-aaral** · Hindi masyadong nag-aaral si Monica. [#4329453](https://tatoeba.org/en/sentences/show/4329453)
+> 6. **Sino** · Sino ang nag-iingay? [#8772960](https://tatoeba.org/en/sentences/show/8772960)
+> 7. **ngayon** · Nag-aalmusal sila ngayon. [#2290805](https://tatoeba.org/en/sentences/show/2290805)
+> 8. **Gaano** · Gaano katagal ang istap-ober? [#1609925](https://tatoeba.org/en/sentences/show/1609925)
+> 9. **naghintay** · Mag-isa naghintay si Tom. [#8658322](https://tatoeba.org/en/sentences/show/8658322)
+> 10. **ulan** · Pabalik-balik ang ulan. [#2280924](https://tatoeba.org/en/sentences/show/2280924)
 
 ## Build it
 
 Put the tiles in order.
 
-1. ka / ng / wala / pag-asa  
-   *You are hopeless.*
-2. ako / kanya / pagkain / ng / nag-alay / sa / para  
-   *I provided him with food.*
-3. di / sa / problema / kailanman / pagkaing-dagat / ng / siya / nagkaroon  
-   *He has never had a problem with seafood.*
-4. talagang / kami / di / ito'y / pero / bonggang-bongga / malimit / pakyut-kyut  
-   *We don't usually go for cute stuff, but this is just too adorably awesome.*
-5. sino / nag-iingay / ang  
-   *Who's making all that noise?*
+1. pranses / bakit / ka / ng / hindi / mag-aral  
+   *Why don't you study French?*
+2. hindi / tubig / huwag / pag-inom / sobra / basta / makákasama / ang / ng  
+   *Water, taken in moderation, cannot hurt anybody.*
+3. mo / wala / parang / pinag-uusapan / kaya / pamilya / kang / pamilya / ang / ko  
+   *It's like you don't have a family, so you are talking about my family.*
+4. gustong / kung / kailan / pakisabi / sa / ninyo / akin / mag-order  
+   *Tell me when you'd like to order.*
+5. mag-alay / ko / sarili / kong / sa / gusto  
+   *I would like to make an offering to myself.*
 
 > [!success]- Answers
-> 1. Wala ka ng pag-asa. [#1072172](https://tatoeba.org/en/sentences/show/1072172)
-> 2. Nag-alay ako ng pagkain para sa kanya. [#1619108](https://tatoeba.org/en/sentences/show/1619108)
-> 3. Di siya kailanman nagkaroon ng problema sa pagkaing-dagat. [#8768585](https://tatoeba.org/en/sentences/show/8768585)
-> 4. Di kami malimit pakyut-kyut, pero ito'y talagang bonggang-bongga. [#1807568](https://tatoeba.org/en/sentences/show/1807568)
-> 5. Sino ang nag-iingay? [#8772960](https://tatoeba.org/en/sentences/show/8772960)
+> 1. Bakit hindi ka mag-aral ng Pranses? [#8654000](https://tatoeba.org/en/sentences/show/8654000)
+> 2. Hindi makákasama ang pag-inom ng tubig, basta huwag sobra. [#2283030](https://tatoeba.org/en/sentences/show/2283030)
+> 3. Parang wala kang pamilya, kaya pinag-uusapan mo ang pamilya ko. [#2162082](https://tatoeba.org/en/sentences/show/2162082)
+> 4. Pakisabi sa akin kung kailan ninyo gustong mag-order. [#1783530](https://tatoeba.org/en/sentences/show/1783530)
+> 5. Gusto kong mag-alay sa sarili ko. [#1663671](https://tatoeba.org/en/sentences/show/1663671)
 
 ## Say it in Tagalog
 
 Say it out loud first, then check.
 
-1. I don't care how old you are.
-2. She is never online, even during her vacation.
-3. He is studying hard.
-4. A Japanese would never do such a thing.
-5. He came in spite of the heavy snow.
+1. I'm too old to go to Germany.
+2. She knows your mother very well.
+3. I provided him with food.
+4. He came in spite of the heavy snow.
+5. He emphasized the importance of peace.
 
 > [!success]- Answers
-> 1. Wala akong paki-alam kung gaano kayo katanda. [#5214330](https://tatoeba.org/en/sentences/show/5214330)
-> 2. Di siya nag-oonline kahit kailan, kahit sa bakasyon. [#746803](https://tatoeba.org/en/sentences/show/746803)
-> 3. Nag-aaral siya nang mabuti. [#4245376](https://tatoeba.org/en/sentences/show/4245376)
-> 4. Hinding-hindi gagawin ng isang Hapon ang ganyang bagay. [#2917657](https://tatoeba.org/en/sentences/show/2917657)
-> 5. Dumating siya kahit malakas ang pag-snow. [#743943](https://tatoeba.org/en/sentences/show/743943)
+> 1. Ako ay matandang-matanda na para magpunta sa Alemanya. [#2786003](https://tatoeba.org/en/sentences/show/2786003)
+> 2. Kilalang-kilala niya ang nanay mo. [#762462](https://tatoeba.org/en/sentences/show/762462)
+> 3. Nag-alay ako ng pagkain para sa kanya. [#1619108](https://tatoeba.org/en/sentences/show/1619108)
+> 4. Dumating siya kahit malakas ang pag-snow. [#743943](https://tatoeba.org/en/sentences/show/743943)
+> 5. Binigyang-diin niya ang kahalagahan ng kapayapaan. [#2283048](https://tatoeba.org/en/sentences/show/2283048)
 
 ## Relations
 
 - grammar:: [[compound-words]]
 - bank:: [[Bank - compound-words]]
 - hub:: [[Drills]]
-- words:: [[aral]], [[bagay]], [[bakit]], [[dahil]], [[dating]], [[gaano]], [[gusto]], [[hapon]], [[kailan]], [[kailanman]], [[kung]], [[malakas]], [[maliit]], [[ngayon]], [[oras]], [[pag-asa]], [[para]], [[pero]], [[sino]], [[tao]], [[ulan]]
+- words:: [[aral]], [[bakit]], [[dating]], [[gaano]], [[gusto]], [[hintay]], [[kailan]], [[kapayapaan]], [[kapitbahay]], [[kasama]], [[kaya]], [[kung]], [[malakas]], [[maliit]], [[nanay]], [[ngayon]], [[pag-uwi]], [[pagod]], [[para]], [[sino]], [[tubig]], [[ulan]]
 
 *Sentences from Tatoeba (tatoeba.org), CC BY 2.0 FR. Auto-picked: a few may be near misses. ⚠️ Check with a speaker.*
