@@ -111,6 +111,8 @@ verified: "no"
 | [[Bank - verb-chains]] | [[verb-chains]] | 267 |
 | [[Bank - word-order]] | [[word-order]] | 658 |
 
+**Theme bank:** [[Bank - At the table]] gathers 458 sentences about food, cooking and eating (matched by word, not grammar). Map: [[Hapag web]].
+
 No bank for [[focus]], [[aspect]], [[locative-focus]], [[ng-sound]], [[sound-changes]] and [[stress-and-glottal-stop]]: those are about sound or the big picture, and a pattern can't pick them out fairly. Use [[Bank - actor-focus]], [[Bank - object-focus]], [[Bank - an-pattern]] and the three aspect banks instead.
 
 ## Source and licence

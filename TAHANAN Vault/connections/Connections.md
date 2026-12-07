@@ -24,6 +24,7 @@ verified: "no"
 | [[Landscape words]] | words ↔ palace places | walk a locus as a word list |
 | [[Peace thread]] | conflict word → peace word | end every story on peace |
 | [[Two Coasts]] | Pinellas Park ↔ Ontario: Demens, oranges, Jollibee | walk your origin out to the world |
+| [[Hapag web]] | every food word as one table: meals, dishes, pantry, cooking verbs, taste | eat a whole meal in Tagalog |
 | [[Diplomacy web]] | every locus ↔ a diplomacy thread, war → treaty | find the envoy at each locus |
 | [[Kultura]] | kapwa, loob, peace pacts, rice, calendars | climb the pakikipagkapwa ladder |
 
@@ -33,6 +34,6 @@ Study with them: [[Study Guides]]. Older maps: [[Grammar Map]] · [[Word Index]]
 
 - hub:: [[00 Start Here]]
 - study:: [[Study Guides]]
-- maps:: [[Diplomacy web]], [[Kultura]]
+- maps:: [[Diplomacy web]], [[Kultura]], [[Hapag web]]
 - person:: [[Rose]]
 - study-guide:: [[S09 Connection games]]

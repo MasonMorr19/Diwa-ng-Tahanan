@@ -132,6 +132,8 @@ From the user's **@tagalogtayoph** screenshots (Dec 2026), one note per situatio
 | [[Long high tall]] | [[Baguio]] | [[ma-pattern]] |
 | [[Family words]] | [[Bulacan]] | [[po-opo]] |
 | [[Whatever and whoever]] | [[Zambales]] | [[kahit]] · [[question-words]] |
+| [[At the table]] | [[Bulacan]] | [[paki-requests]] · [[tara-tayo]] · [[an-pattern]] |
+| [[At the carinderia]] | [[Caloocan]] | [[po-opo]] · [[counting]] · [[paki-requests]] |
 
 ## Rose lines
 

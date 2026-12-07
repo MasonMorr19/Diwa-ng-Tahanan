@@ -38,6 +38,7 @@ verified: "no"
 | [[Palay at bigas]] | three words for rice, two ways to grow it | [[Cabagan]] |
 | [[Hudhud]] | the Ifugao chanted story | [[Baguio]] |
 | [[Bahay at silong]] | houses on posts and the space beneath | [[Bulacan]] |
+| [[Kain tayo - food and care]] | food as care: rice, meals, kamayan, carinderia | [[Bulacan]] |
 
 ## Where it leads
 
@@ -48,6 +49,7 @@ Culture is how people do diplomacy without calling it that. Next: [[Diplomasya]]
 - hub:: [[00 Start Here]], [[Connections]]
 - diplomacy:: [[Diplomasya]], [[Diplomacy web]]
 - grammar:: [[maki-pakiki]], [[makipag-]], [[ka-an-nouns]], [[pagkaka-nouns]]
-- practice:: [[ex-32 Kapwa and loob]], [[ex-33 Talking between nations]]
+- practice:: [[ex-32 Kapwa and loob]], [[ex-33 Talking between nations]], [[ex-34 Kain tayo]]
+- table:: [[Hapag web]], [[At the table]]
 - peace-thread:: [[Peace thread]]
 - person:: [[Rose]]

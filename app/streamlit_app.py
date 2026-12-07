@@ -552,7 +552,8 @@ def offline_map(loci):
 
 def page_nest():
     st.caption("PUGAD AT MAPA · THE NESTED HEARTH")
-    st.title("Zoom in until you reach her door")
+    st.title("From the wide world to the hearth")
+    st.caption("Places sit inside places, like nesting bowls: the world holds the islands, the islands hold the provinces, the provinces hold your loci.")
     loci = [L for L in D["loci"] if (L.get("geo") or {}).get("lat") is not None]
     if loci:
         offline_map(loci)
@@ -624,7 +625,7 @@ def page_regional():
             img = (HERE / "web" / w["image"]).resolve()
             if img.exists():
                 st.image(str(img), width=320)
-        st.caption(w["source"] + (f" · shot {w['shot']}" if w["shot"] else "") + (" · not yet verified" if w["verified"] == "no" else ""))
+        st.caption(w["source"] + (" · not yet verified" if w["verified"] == "no" else ""))
 
     if st.toggle("Quiz me"):
         if len(pool) < 2:
