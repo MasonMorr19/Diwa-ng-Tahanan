@@ -24,21 +24,22 @@ ocm: "100-120 Orientation and methods, 180 Total culture, 550 Individuation"
 
 ### 30.1 Kultura at kaugalian · Culture and custom
 
-7 of 20 words · thin · 6 Tatoeba sentences touch it
+12 of 20 words · growing · 6 Tatoeba sentences touch it
 
-- dahon:: [[katutubo]], [[pamana]], [[pamahiin]], [[mano]], [[kamayan]], [[bayanihan]], [[pasalubong]]
+- dahon:: [[katutubo]], [[pamana]], [[pamahiin]], [[mano]], [[kamayan]], [[bayanihan]], [[pasalubong]], [[kultura]], [[tradisyon]], [[ritwal]], [[antropolohiya]], [[agham-tao]]
 
 ### 30.2 Pagkakakilanlan · Identity and belonging
 
-7 of 15 words · thin · 6 Tatoeba sentences touch it
+11 of 15 words · growing · 6 Tatoeba sentences touch it
 
-- dahon:: [[pangalan]], [[tao]], [[bayan]], [[bansa]], [[pinagmulan]], [[balikbayan]], [[katutubo]]
+- dahon:: [[pangalan]], [[tao]], [[bayan]], [[bansa]], [[pinagmulan]], [[balikbayan]], [[katutubo]], [[tribu]], [[lahi]], [[ninuno]], [[dayuhan]]
 
 ### 30.3 Mga konseptong Pilipino · Filipino value concepts
 
 10 of 20 words · growing · 13 Tatoeba sentences touch it
 
 - dahon:: [[kapwa]], [[loob]], [[hiya]], [[utang]], [[malasakit]], [[dangal]], [[tiwala]], [[pakikibaka]], [[pananaw]], [[kanlungan]]
+- bunga:: [[bahala na]], [[utang na loob]], [[pakikisama]], [[lakas ng loob]], [[pakiramdam]], [[kagandahang-loob]]
 
 ## Tulay · bridge leaves
 
@@ -64,6 +65,8 @@ These words also hang on another branch. Each one is a path across the tree.
 - [[utang]] → [[Sanga 04 - Kapwa at pakikitungo]], [[Sanga 16 - Pera at kalakalan]]
 
 ## Bunga · fruit
+
+Phrase sets and culture notes that grow from this branch.
 
 - bunga:: [[Kultura]], [[Kapwa - shared self]], [[Loob - the inner self]], [[Culture sources]]
 

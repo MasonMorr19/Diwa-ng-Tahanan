@@ -36,15 +36,15 @@ ocm: "520 Recreation, 530 Arts, 540 Entertainment"
 
 ### 19.3 Pista at handaan · Fiestas and parties
 
-5 of 15 words · thin · 55 Tatoeba sentences touch it
+6 of 15 words · thin · 55 Tatoeba sentences touch it
 
-- dahon:: [[pista]], [[handaan]], [[parol]], [[diwang]], [[lechon]]
+- dahon:: [[pista]], [[handaan]], [[parol]], [[diwang]], [[lechon]], [[pagdiriwang]]
 
 ### 19.4 Kuwento at sining · Stories, film and art
 
-4 of 15 words · thin · 61 Tatoeba sentences touch it
+5 of 15 words · thin · 61 Tatoeba sentences touch it
 
-- dahon:: [[kwento]], [[kuwentuhan]], [[larawan]], [[balatkayo]]
+- dahon:: [[kwento]], [[kuwentuhan]], [[larawan]], [[balatkayo]], [[alamat]]
 
 ## Tulay · bridge leaves
 
@@ -58,6 +58,8 @@ These words also hang on another branch. Each one is a path across the tree.
 - [[lechon]] → [[Sanga 05 - Pagkain at inumin]]
 
 ## Bunga · fruit
+
+Phrase sets and culture notes that grow from this branch.
 
 - bunga:: [[Hudhud]]
 

@@ -24,9 +24,9 @@ ocm: "170 History and culture change, 560 Social stratification"
 
 ### 24.1 Kasaysayan · History
 
-6 of 15 words · thin · 15 Tatoeba sentences touch it
+8 of 15 words · growing · 15 Tatoeba sentences touch it
 
-- dahon:: [[kasaysayan]], [[himagsikan]], [[rebolusyon]], [[kalayaan]], [[paglaya]], [[hari]]
+- dahon:: [[kasaysayan]], [[himagsikan]], [[rebolusyon]], [[kalayaan]], [[paglaya]], [[hari]], [[datu]], [[bayani]]
 
 ### 24.2 Uri at kilusan · Class and movements
 
@@ -41,6 +41,8 @@ These words also hang on another branch. Each one is a path across the tree.
 - [[pakikibaka]] → [[Sanga 30 - Agham-tao]]
 
 ## Bunga · fruit
+
+Phrase sets and culture notes that grow from this branch.
 
 - bunga:: [[Kasaysayan]], [[Old barangay]]
 

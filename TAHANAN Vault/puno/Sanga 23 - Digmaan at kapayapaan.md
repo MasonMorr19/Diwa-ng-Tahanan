@@ -33,6 +33,7 @@ ocm: "700 Armed forces, 720 War, 660 Political behaviour"
 8 of 15 words · growing · 19 Tatoeba sentences touch it
 
 - dahon:: [[kapayapaan]], [[payapa]], [[patawad]], [[kasunduan]], [[pagkakaisa]], [[sugo]], [[hinahon]], [[kanlungan]]
+- bunga:: [[isulat sa tubig]]
 
 ## Tulay · bridge leaves
 
@@ -42,6 +43,8 @@ These words also hang on another branch. Each one is a path across the tree.
 - [[kanlungan]] → [[Sanga 30 - Agham-tao]], [[Sanga 34 - Pamayanan at kapakanan]]
 
 ## Bunga · fruit
+
+Phrase sets and culture notes that grow from this branch.
 
 - bunga:: [[Peace thread]], [[Dialectics]], [[Dap-ay]], [[Bodong]], [[Sandugo]]
 

@@ -27,6 +27,7 @@ ocm: "190 Language, 200 Communication, 870 Education"
 3 of 20 words · bare · 133 Tatoeba sentences touch it
 
 - dahon:: [[guro]], [[aral]], [[turo]]
+- bunga:: [[nagsusunog ng kilay]]
 
 ### 18.2 Wika at salita · Language and words
 
@@ -48,6 +49,8 @@ These words also hang on another branch. Each one is a path across the tree.
 - [[sulat]] → [[Sanga 27 - Isip at pananalita]]
 
 ## Bunga · fruit
+
+Phrase sets and culture notes that grow from this branch.
 
 - bunga:: [[Loanword roads]], [[Cousin words]], [[Mix-ups]]
 

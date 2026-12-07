@@ -19,7 +19,7 @@ sys.path.insert(0, str(HERE))
 from scheme import BRANCHES
 from rose_lines import ROSE
 from fruit import FRUIT
-from report import build, markdown, leaves_of
+from report import build, markdown, leaves_of, fruit_of
 
 VAULT = HERE.parent.parent / "TAHANAN Vault"
 PUNO = VAULT / "puno"
@@ -77,6 +77,9 @@ def branch_note(code, rows):
         L.append(f"{r['have']} of {target} words · {r['status']} · {r['sent']} Tatoeba sentences touch it")
         L.append("")
         L.append("- dahon:: " + (", ".join(f"[[{w}]]" for w in words) if words else "*(empty: a gap to fill)*"))
+        fr = fruit_of(tc)
+        if fr:
+            L.append("- bunga:: " + ", ".join(f"[[{n}]]" for n, k in fr))
         L.append("")
     bridges = sorted(w for w, bs in word_branches().items() if code in bs and len(bs) > 1)
     if bridges:
@@ -87,7 +90,7 @@ def branch_note(code, rows):
             L.append(f"- [[{w}]] → " + ", ".join(f"[[{bname(o)}]]" for o in others))
         L.append("")
     if code in FRUIT:
-        L += ["## Bunga · fruit", "", "- bunga:: " + ", ".join(f"[[{n}]]" for n in FRUIT[code]), ""]
+        L += ["## Bunga · fruit", "", "Phrase sets and culture notes that grow from this branch.", "", "- bunga:: " + ", ".join(f"[[{n}]]" for n in FRUIT[code]), ""]
     if code == "23":
         L += ["Every war word on this branch ends on a peace word: [[kapayapaan]].", ""]
     L += ["## Relations", "", "- tree:: [[Tagalog Tree]]", f"- report:: [[Gap report]]", ""]
@@ -107,7 +110,7 @@ def hub(rows):
          f"- **Sanga · branches:** {len(BRANCHES)} areas of life, each with its OCM codes.",
          "- **Sangay · twigs:** smaller areas inside a branch, numbered like 14.1.",
          "- **Dahon · leaves:** word notes. A leaf on two branches is a **bridge**.",
-         "- **Bunga · fruit:** sentences, phrase sets, proverbs, idioms and culture notes.", "",
+         "- **Bunga · fruit:** sentences, phrase sets, proverbs, [[Sawikain|idioms]], [[Pahayag|culture-bound expressions]] and culture notes.", "",
          "## Mga sanga · the branches", "",
          "| # | Sanga | Branch | Words / target | OCM |", "|---|---|---|---|---|"]
     for code, (tl, en, ocm, twigs) in BRANCHES.items():

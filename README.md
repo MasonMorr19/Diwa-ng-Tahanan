@@ -155,6 +155,8 @@ To move your practice progress, use **export progress** in the browser app. That
 | `balagtasan/` | 11 | `balagtasan`, `hub` | ten debates in verse: thesis (*Panig 1*), antithesis (*Panig 2*) and the lakandiwa's synthesis, each tied to a locus; the hub tells the 1924 history |
 | `salawikain/` | 14 | `salawikain`, `hub` | thirteen proverbs, one seal per locus, shown in the palace panel |
 | `puno/` | 36 | `hub`, `sanga`, `index` | the **Tagalog Tree**: 34 branches of life (OCM culture codes) with their twigs and word leaves, the Net link key and the gap report; made by `tools/tree/grow.py` |
+| `sawikain/` | 36 | `idiom`, `hub` | 35 idioms (*butas ang bulsa*, *balat-sibuyas*, *ningas-kugon* …): the word-for-word picture, what it means from the inside, who says it to whom, an example and two or more sources each |
+| `pahayag/` | 19 | `pahayag`, `hub` | 18 culture-bound expressions (*bahala na*, *utang na loob*, *pakikisama*, *tampo*, *lambing*, *gigil*, *tao po* …) where a dictionary gloss fails, plus a list of ones still waiting for a second source |
 | `connections/` | 18 | `map` | Pacific crossings, Paggawa at puhunan, Dialectics, Opposites, Root families, Sound twins, Peg words, Cousin words, Landscape words, Peace thread, Diplomacy web, Hapag web, Mix-ups, Loanword roads, Respect ladder, Time river, Feelings compass |
 | `kultura/` | 20 | `culture`, `hub` | kapwa, loob, the pakikipagkapwa ladder, dap-ay, bodong, sandugo, rice, calendars, hudhud, houses, food and care, the Filipino year, *pamahiin* (beliefs elders pass on) |
 | `diplomasya/` | 10 | `diplomacy` | public, people-to-people, economic and defence diplomacy, destination image, Moro diplomacy, envoys, peace with Japan |
@@ -335,7 +337,10 @@ Rose is the roots (each branch opens with a Rose sentence), grammar is the trunk
 
 `puno/Gap report.md` compares each twig with a target word count and counts the Tatoeba sentences that touch it, so you can see where vocabulary is thin. Change `tools/tree/leaves.py` (which word hangs where) or `tools/tree/scheme.py` (branches, twigs, targets), then run:
 
+Idioms, culture-bound expressions and anthropology words live as data in `tools/tree/idioms_data.py` and `tools/tree/anthro_data.py` (every entry lists its sources). `make_fruit.py` writes them into `sawikain/`, `pahayag/` and `words/`; it only overwrites notes it made itself (`made-by: tree`) and stops on a name clash.
+
 ```
+python3 tools/tree/make_fruit.py    # write idioms, expressions and anthropology words
 python3 tools/tree/grow.py          # rewrite puno/ and the sanga:: lines on word notes
 python3 tools/tree/grow.py --check  # exit 1 if the vault is out of date
 python3 tools/tree/report.py        # print the gap table

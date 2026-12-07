@@ -33,6 +33,7 @@ ocm: "640 State, 650 Government, 660 Political behaviour, 670 Law, 680 Offences"
 2 of 15 words · bare · 23 Tatoeba sentences touch it
 
 - dahon:: [[husga]], [[katarungan]]
+- bunga:: [[halang ang bituka]]
 
 ## Tulay · bridge leaves
 
@@ -42,6 +43,8 @@ These words also hang on another branch. Each one is a path across the tree.
 - [[husga]] → [[Sanga 27 - Isip at pananalita]]
 
 ## Bunga · fruit
+
+Phrase sets and culture notes that grow from this branch.
 
 - bunga:: [[Diplomasya]]
 

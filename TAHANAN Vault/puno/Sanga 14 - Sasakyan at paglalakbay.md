@@ -33,6 +33,7 @@ ocm: "480 Travel and transportation, 490 Land transport, 500 Water and air trans
 8 of 20 words · thin · 72 Tatoeba sentences touch it
 
 - dahon:: [[biyahe]], [[sakay]], [[balikbayan]], [[pag-uwi]], [[uwi]], [[alis]], [[dating]], [[punta]]
+- bunga:: [[makati ang paa]]
 
 ### 14.3 Daan at tulay · Roads and routes
 
@@ -53,6 +54,8 @@ These words also hang on another branch. Each one is a path across the tree.
 - [[sakay]] → [[Sanga 26 - Galaw]]
 
 ## Bunga · fruit
+
+Phrase sets and culture notes that grow from this branch.
 
 - bunga:: [[Asking the way]]
 

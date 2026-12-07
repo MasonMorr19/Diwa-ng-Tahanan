@@ -27,12 +27,14 @@ ocm: "150 Behaviour processes, 200 Communication"
 15 of 20 words · growing · 535 Tatoeba sentences touch it
 
 - dahon:: [[alam]], [[isip]], [[intindi]], [[unawa]], [[tanda]], [[limot]], [[akala]], [[pasya]], [[paniwala]], [[husga]], [[kilala]], [[gusto]], [[ayaw]], [[asa]], [[balak]]
+- bunga:: [[matalas ang ulo]]
 
 ### 27.2 Pananalita · Saying and asking
 
 4 of 20 words · bare · 298 Tatoeba sentences touch it
 
 - dahon:: [[usap]], [[tawag]], [[sigaw]], [[sulat]]
+- bunga:: [[makati ang dila]]
 
 ## Tulay · bridge leaves
 
@@ -45,6 +47,8 @@ These words also hang on another branch. Each one is a path across the tree.
 - [[sulat]] → [[Sanga 18 - Pag-aaral at wika]]
 
 ## Bunga · fruit
+
+Phrase sets and culture notes that grow from this branch.
 
 - bunga:: [[Likes and wants]], [[Yes and no]]
 

@@ -27,6 +27,7 @@ ocm: "800 Numbers and measures (calendar)"
 5 of 12 words · thin · 95 Tatoeba sentences touch it
 
 - dahon:: [[madaling araw]], [[umaga]], [[tanghali]], [[hapon]], [[gabi]]
+- bunga:: [[takipsilim]]
 
 ### 11.2 Araw, linggo, buwan · Days, weeks and months
 
@@ -39,6 +40,7 @@ ocm: "800 Numbers and measures (calendar)"
 10 of 20 words · growing · 345 Tatoeba sentences touch it
 
 - dahon:: [[balang araw]], [[simula]], [[kahapon]], [[ngayon]], [[bukas]], [[mamaya]], [[kanina]], [[dati]], [[kaagad]], [[susunod]]
+- bunga:: [[Filipino time]]
 
 ### 11.4 Gaano kadalas · How often
 
@@ -54,6 +56,8 @@ These words also hang on another branch. Each one is a path across the tree.
 - [[buwan]] → [[Sanga 09 - Panahon at langit]]
 
 ## Bunga · fruit
+
+Phrase sets and culture notes that grow from this branch.
 
 - bunga:: [[Days of the week]], [[Time words]], [[How often]], [[Just now and later]], [[Time river]], [[Mga petsa - the Filipino year]], [[Cordillera calendars]]
 

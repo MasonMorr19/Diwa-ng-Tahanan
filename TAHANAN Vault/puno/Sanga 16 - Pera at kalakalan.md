@@ -27,6 +27,7 @@ ocm: "430 Exchange, 440 Marketing, 450 Finance"
 4 of 15 words · thin · 100 Tatoeba sentences touch it
 
 - dahon:: [[magkano]], [[mahal]], [[halaga]], [[utang]]
+- bunga:: [[butas ang bulsa]]
 
 ### 16.2 Pamimili · Shopping and the market
 
@@ -39,6 +40,7 @@ ocm: "430 Exchange, 440 Marketing, 450 Finance"
 8 of 12 words · growing · 32 Tatoeba sentences touch it
 
 - dahon:: [[kapital]], [[puhunan]], [[tubo]], [[kayamanan]], [[mayaman]], [[kahirapan]], [[mahirap]], [[produksyon]]
+- bunga:: [[isang kahig, isang tuka]]
 
 ## Tulay · bridge leaves
 
@@ -54,6 +56,8 @@ These words also hang on another branch. Each one is a path across the tree.
 - [[utang]] → [[Sanga 04 - Kapwa at pakikitungo]], [[Sanga 30 - Agham-tao]]
 
 ## Bunga · fruit
+
+Phrase sets and culture notes that grow from this branch.
 
 - bunga:: [[Shopping lines]], [[Palengke at sari-sari - market and corner store]]
 

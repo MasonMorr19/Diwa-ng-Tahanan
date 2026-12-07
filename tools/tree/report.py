@@ -16,6 +16,8 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 from scheme import BRANCHES
 from leaves import LEAVES
+from anthro_data import WORDS as ANTHRO
+from idioms_data import IDIOMS, EXPRESSIONS
 
 VAULT = HERE.parent.parent / "TAHANAN Vault"
 MULTI = ["leche flan", "madaling araw", "balang araw", "panginoong maylupa"]
@@ -26,7 +28,13 @@ def leaves_of(code):
     for m in MULTI:
         if m in s:
             out.append(m); s = s.replace(m, "")
-    return out + [w.replace("_", " ") for w in s.split()]
+    out += [w.replace("_", " ") for w in s.split()]
+    return out + [w[0] for w in ANTHRO if w[3] == code and w[0] not in out]
+
+
+def fruit_of(code):
+    """Idioms and culture-bound expressions on a twig: [(name, kind)]."""
+    return [(e[0], "idiom") for e in IDIOMS if e[6] == code] + [(e[0], "pahayag") for e in EXPRESSIONS if e[6] == code]
 
 
 def pos_of(word):
@@ -59,25 +67,25 @@ def build():
             pat = re.compile(r"\b(" + "|".join(map(re.escape, kw.split())) + r")\b")
             sent = sum(1 for e in eng if pat.search(e))
             rows.append(dict(branch=code, btl=tl, ben=en, ocm=ocm, twig=tc, tl=ttl, en=ten,
-                             target=target, have=len(words), pos=pos, sent=sent,
+                             target=target, have=len(words), pos=pos, sent=sent, fruit=len(fruit_of(tc)),
                              status=status(len(words), target)))
     return rows
 
 
 def markdown(rows):
     out = ["# Tagalog Tree gap report", "",
-           "| Twig | Tagalog | English | Words | Target | Status | n / v / d | Tatoeba sentences |",
-           "|---|---|---|---:|---:|---|---|---:|"]
+           "| Twig | Tagalog | English | Words | Target | Status | n / v / d | Idioms and expressions | Tatoeba sentences |",
+           "|---|---|---|---:|---:|---|---|---:|---:|"]
     last = None
     for r in rows:
         if r["branch"] != last:
-            out.append(f"| **{r['branch']}** | **{r['btl']}** | **{r['ben']}** · OCM {r['ocm']} | | | | | |")
+            out.append(f"| **{r['branch']}** | **{r['btl']}** | **{r['ben']}** · OCM {r['ocm']} | | | | | | |")
             last = r["branch"]
         p = r["pos"]
         out.append(f"| {r['twig']} | {r['tl']} | {r['en']} | {r['have']} | {r['target']} | {r['status']} | "
-                   f"{p.get('noun',0)} / {p.get('verb',0)} / {p.get('descriptor',0)+p.get('adjective',0)} | {r['sent']} |")
+                   f"{p.get('noun',0)} / {p.get('verb',0)} / {p.get('descriptor',0)+p.get('adjective',0)} | {r['fruit']} | {r['sent']} |")
     have = sum(min(r["have"], r["target"]) for r in rows); tgt = sum(r["target"] for r in rows)
-    out += ["", f"Filled: {have} of {tgt} target slots ({100*have//tgt} %)."]
+    out += ["", f"Filled: {have} of {tgt} target slots ({100*have//tgt} %). Idioms and expressions: {sum(r['fruit'] for r in rows)}."]
     return "\n".join(out)
 
 
