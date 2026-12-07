@@ -21,6 +21,7 @@ syllables:: ba·yan
 
 ## Relations
 
+- history:: [[Kasaysayan]]
 - compound:: [[balikbayan]]
 - grammar:: [[compound-words]]
 - see-also:: [[Pasig]]

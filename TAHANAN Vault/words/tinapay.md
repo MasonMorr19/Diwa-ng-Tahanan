@@ -15,6 +15,11 @@ verified: "no"
 > [!noun] 🟫 Noun / place · bread
 > *tinapay* — bread.
 
+## Relations
+
+- history:: [[Kasaysayan]]
+- food:: [[Hapag web]]
+
 ## My palace
 
 placed-at::

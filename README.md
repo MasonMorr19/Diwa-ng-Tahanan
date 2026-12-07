@@ -142,6 +142,7 @@ To move your practice progress, use **export progress** in the browser app. That
 | `exercises/` | 34 | `exercise` | ex-01 … ex-34, sections A–F, answers in a folded `[!success]` callout |
 | `loci/` | 13 | `locus` | the 13 palace places, each with 7 station seals |
 | `study/` | 10 | `study-guide` | S01–S09 interactive guides + hub; canvas maps in `study/maps/`, a links PDF |
+| `kasaysayan/` | 7 | `history`, `hub` | Rizal, the Katipunan and its Kartilya, the Malolos Republic, Anakbayan, and Bread and Roses (*Tinapay at rosas*), each tied to a locus and ending on a peace word |
 | `connections/` | 15 | `map` | Opposites, Root families, Sound twins, Peg words, Cousin words, Landscape words, Peace thread, Diplomacy web, Hapag web, Mix-ups, Loanword roads, Respect ladder, Time river, Feelings compass |
 | `kultura/` | 14 | `culture`, `hub` | kapwa, loob, the pakikipagkapwa ladder, dap-ay, bodong, sandugo, rice, calendars, hudhud, houses, food and care |
 | `diplomasya/` | 10 | `diplomacy` | public, people-to-people, economic and defence diplomacy, destination image, Moro diplomacy, envoys, peace with Japan |
@@ -246,6 +247,7 @@ The **Major System** (`pegs/Major System.md`) maps sounds to digits in both Taga
 | **Culture** | `kultura/` | Kapwa and loob, peace pacts, rice, calendars, houses, *Kain tayo* (food and care), province life, the market and sari-sari store, courtship and feasts. Vlog references are listed by title in `Vlog sources`. |
 | **Diplomacy** | `diplomasya/`, `connections/Diplomacy web` | Every locus has a diplomacy thread, from war to treaty. |
 | **Stories** | `kuwento/`, `Kuwentuhan` | Companion notes for 39 stories, beginner to advanced: own summary, key words, grammar and questions. No book text. |
+| **History** | `kasaysayan/`, `Kasaysayan` | Rizal (Pasig was the capital of Rizal province until 1975), the Katipunan (Caloocan), the Malolos Republic (Bulacan), Anakbayan (*makibaka* and the *maki-* prefix) and Bread and Roses, the rose that Rose binds. Shows in Kultura. |
 | **Mix-ups** | `connections/Mix-ups`, phrase set `On and off, open and close`, words tagged `mixup` | Literal-translation traps and words English needs a sentence for (*kilig, sayang, pasalubong*). Shows in Parirala and Kultura. |
 | **Food** | `connections/Hapag web`, `At the table`, `At the carinderia`, ex-34 | Meals, dishes, pantry, cooking verbs, taste and table manners. |
 | **Regional** | `rehiyon/kapampangan/`, `Kapampangan`, `Limbúlan` | Kapampangan words with Tagalog cousins (`connections/Cousin words`). |

@@ -22,6 +22,7 @@ verified: "no"
 ## Relations
 
 - see-also:: [[Rose]], [[Cabagan]]
+- history:: [[Tinapay at rosas]]
 
 ## My palace
 

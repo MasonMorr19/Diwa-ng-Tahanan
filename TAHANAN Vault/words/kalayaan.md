@@ -25,6 +25,7 @@ Two vowels side by side are two beats with a small catch between them. Say every
 
 ## Relations
 
+- history:: [[Kasaysayan]]
 - phrases:: [[Survival phrases]]
 - see-also:: [[kapayapaan]], [[araw]]
 - peace-thread:: [[Peace thread]]

@@ -28,6 +28,7 @@ syllables:: da·ngal
 
 ## Relations
 
+- history:: [[Kasaysayan]]
 - see-also:: [[galang]], [[Loob - the inner self]]
 - source:: [[Vlog sources]]
 - person:: [[Rose]]
