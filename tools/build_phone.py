@@ -3,6 +3,7 @@
 
   python3 tools/build_phone.py            # next version: V_1 -> V_1.1 -> V_1.2 ...
   python3 tools/build_phone.py --same     # rebuild with the current version
+  python3 tools/build_phone.py --same --public --out /home/user/diwa-phone-public   # public copy
 
 Writes a folder (default /home/user/diwa-phone) that is published with the
 artifact tool's publish_files: index.html, tahanan-app.html, rooms.js,
@@ -35,6 +36,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--same", action="store_true", help="keep the current version")
     ap.add_argument("--out", default="/home/user/diwa-phone")
+    ap.add_argument("--public", action="store_true", help="public copy: no person notes except Rose")
     a = ap.parse_args()
     vf = PHONE / "VERSION"
     ver = vf.read_text().strip()
@@ -78,8 +80,40 @@ def main():
     for w in d.get("regional", []):
         w["image"] = ""
     d.setdefault("meta", {})["phone_version"] = ver
-    (out / "data" / "app_data.js").write_text(s[:i] + json.dumps(d, ensure_ascii=False, separators=(",", ":")) + s[j + 1:], encoding="utf-8")
-    print(f"{ver}: phone build in {out}")
+    data = s[:i] + json.dumps(d, ensure_ascii=False, separators=(",", ":")) + s[j + 1:]
+    if a.public:
+        data = make_public(out, data)
+    (out / "data" / "app_data.js").write_text(data, encoding="utf-8")
+    print(f"{ver}: {'public' if a.public else 'private'} phone build in {out}")
+
+
+# Public copy: Rose stays (she is the centre and is named in public posts); every other
+# person note goes, and the second person's name becomes a neutral placeholder.
+PUBLIC_NAME = ("Belle", "Bea")
+# a name as a whole word, also right after a JSON escape such as \n
+NAME_RE = r"(?:(?<=\\[nt])|(?<![A-Za-z])){}(?![A-Za-z])"
+
+
+def make_public(out, data):
+    s = data
+    i, j = s.index("{"), s.rindex("}")
+    d = json.loads(s[i:j + 1])
+    d["people"] = [p for p in d.get("people", []) if p.get("name") == "Rose"]
+    drop = {k for k, v in d.get("index", {}).items() if str(v.get("path", "")).startswith("people/") and k != "Rose"}
+    for k in drop:
+        d["index"].pop(k, None)
+    d.get("learn", {}).pop("Belle", None)
+    data = s[:i] + json.dumps(d, ensure_ascii=False, separators=(",", ":")) + s[j + 1:]
+    old, new = PUBLIC_NAME
+    data = re.sub(NAME_RE.format(old), new, data)
+    for name in ("index.html", "tahanan-app.html", "rooms.js"):
+        p = out / name
+        t = re.sub(NAME_RE.format(old), new, p.read_text(encoding="utf-8"))
+        p.write_text(t, encoding="utf-8")
+    for f in [out / "data" / "app_data.js", *(out / n for n in ("index.html", "tahanan-app.html", "rooms.js"))]:
+        body = data if f.name == "app_data.js" else f.read_text(encoding="utf-8")
+        assert old not in body, f"{old} still in {f.name}"
+    return data
 
 
 if __name__ == "__main__":
