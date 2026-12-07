@@ -73,7 +73,7 @@ Diwa-ng-Tahanan/
 ├── tools/
 │   ├── vault_health.py       counts notes, links, stations, steps to Rose, weak and broken links
 │   ├── fetch_sources.py      refreshes the PSGC list and barangay outlines, cut to the palace towns
-│   ├── build_phone.py        builds the phone copy (private artifact), bumps tools/phone/VERSION
+│   ├── build_phone.py        builds the phone copies (private, and public with --public), bumps tools/phone/VERSION
 │   └── monthsary/            makes the monthly Instagram carousel for Rose (tiles, caption, check list)
 ├── TAHANAN Vault/            the Obsidian vault (open this folder as a vault)
 ├── app/                      the study apps, built from the vault (details in app/README.md)
@@ -427,7 +427,7 @@ Each grammar rule hangs on a peg word from the Major System, so a station number
 
 The project's working rules are built into the rooms:
 
-- **Feynman, explain it simply.** *Turo · teach it back* in every grammar note: if you can explain it simply, you understand it; the fuzzy spot is your next question.
+- **Feynman, explain it simply.** *Turo · teach it back* in every grammar note: if you can explain it in plain everyday words, you understand it; the fuzzy spot is your next question.
 - **Look for the counterexample.** The same box asks for a sentence that seems to break the rule.
 - **Inside view first, then reflect.** Kultura's *Loob muna* box asks how a Filipino would explain the custom before you compare it with your own world.
 - **Say where it comes from.** Culture notes show their source line.
@@ -440,7 +440,10 @@ Answers are saved in the browser with your other progress (`teach` in `progress.
 - **Baybayin and the other Philippine scripts** draw 40% larger than the Latin text around them (`size-adjust` in `_fonts/tahanan-fonts.css`, also in the Obsidian snippet), and Tagalog words in tables, bold text, tiles and lists are one step larger than English.
 - **A− / A+** in the top bar of both the main app and the six modules makes all text smaller or bigger (five steps, starting one step above normal). The choice is remembered in that browser and shared by both pages.
 - **Fits any screen at any text size.** On a phone the menus become one row you swipe sideways, side-by-side panels stack, wide tables scroll inside their own box, and long words break instead of pushing the page wider. `app/tests/fit.js` checks every room and all six modules at 320, 375, 412 and 768 px wide, at the normal text size and at the largest A+ size, and fails if anything sticks out.
-- **On the phone** the app lives as a **private claude.ai artifact** that only you can open. `python3 tools/build_phone.py` builds it into `/home/user/diwa-phone` and bumps the version shown under the title (`tools/phone/VERSION`: V_1 → V_1.1 → V_1.2 …); the folder is then republished with the artifact tool. Every PR that changes the vault or app gets a new phone version. Drilling, the palace, the map, the six modules and Baybayin work there. Three things don't work in an artifact: microphone scoring, the *Export progress* download, and progress that reliably survives (the browser may clear it).
+- **On the phone** the app lives as two claude.ai artifacts, republished together after every PR with the same version (`tools/phone/VERSION`: V_2 → V_2.1 → V_2.2 …):
+  - **private** (only you): the full app, built with `python3 tools/build_phone.py` into `/home/user/diwa-phone`.
+  - **public** (anyone with the link): `python3 tools/build_phone.py --same --public --out /home/user/diwa-phone-public`. Rose stays; every other person note is left out, and the second person in the examples is renamed *Bea*. The build stops if the old name is still anywhere.
+  Drilling, the palace, the map, the six modules and Baybayin work there. Three things don't work in an artifact: microphone scoring, the *Export progress* download, and progress that reliably survives (the browser may clear it).
 - The vault itself is already on the phone as `Remote_Tahanan` in Obsidian, and the drill notes in `drills/` work there.
 
 ### Streamlit (`app/streamlit_app.py`)
