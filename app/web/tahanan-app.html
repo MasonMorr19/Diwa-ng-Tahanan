@@ -21,6 +21,7 @@ window.TD = window.TAHANAN_DATA || null;
 <script>(function(){var f='1.15';try{f=localStorage.getItem('diwa-text-size')||f}catch(e){}document.documentElement.style.setProperty('--fz',f)})();</script>
 <title>TAHANAN</title>
 <style>
+.chamber-guide{max-width:880px;margin:18px auto 0;padding:12px 18px;border:1px solid var(--panel-edge,#2a3752);border-radius:14px;background:rgba(23,32,56,.6);text-align:left}.chamber-guide summary{cursor:pointer;color:var(--brass-bright,#e6c374);font-weight:600}.chamber-guide ol{margin:10px 0 6px;padding-left:1.3em;line-height:1.6}.chamber-guide p{margin:6px 0;line-height:1.55}
 html{font-size:calc(100%*var(--fz,1.15))}
 .textsize{display:inline-flex;gap:4px}.textsize button{font:inherit;font-size:calc(13px*var(--fz,1));color:var(--capiz,#f1ead9);background:transparent;border:1px solid var(--panel-edge,#2a3752);border-radius:8px;padding:4px 9px;cursor:pointer}.textsize button:hover{border-color:var(--brass,#c6a15b)}
 
@@ -822,6 +823,7 @@ html{font-size:calc(100%*var(--fz,1.15))}
         <span class="privacy-vow">🔒 Privacy vow — codenames only, always</span>
       </div>
     </header>
+<!-- guide:genii --><details class="chamber-guide" data-guide="genii"><summary>How to use Genii Loci · 2 minutes</summary><p>Six guardians watch over the palace. Each one is a helper you invent, so the people in your life can stay private.</p><ol><li>Pick a guardian card (Tala, Dakila, Ilog, Lakan, Kova, Balik). Read its virtue and the Tagalog line under it out loud.</li><li>Give it a codename, a locus from the dropdown, and a ring of closeness: kaibigan, kapatid, tagapayo, kasama or kapwa.</li><li>Fill <b>Role</b> (what it does in the palace) and <b>Notes</b> (what keeps its story alive). One sentence each is enough.</li><li>Say the ring's saying, like <i>Mano po</i> for tagapayo, and open the <b>Ugali</b> panel to read the value the guardian keeps.</li></ol><p>Everything saves to this browser by itself. <b>Reset all to defaults</b> starts over.</p></details><!-- /guide -->
 
     <div class="toolbar">
       <h2>The Six Chambers</h2>
@@ -1061,6 +1063,7 @@ html{font-size:calc(100%*var(--fz,1.15))}
       <p>The Fifteen Species of Contraction include several warnings — obsessive recall, corrupted memory, contraction against nature. This walk is built against those. It is never nagging. It always returns to the hearth.</p>
     </details>
   </header>
+<!-- guide:walk --><details class="chamber-guide" data-guide="walk"><summary>How to use Contraction Walk · 2 minutes</summary><p>Seven slow steps from noticing a place to planning your return. It is a reflection walk, not a test.</p><ol><li>Start at step I (<i>Narito</i>, I am here). Read the Tagalog step name and the sentence starter, e.g. <i>Ito ang ___.</i></li><li>Name a locus for the step, then finish the starter in Tagalog in the reflection box. Short and real beats long and perfect.</li><li>Press <b>Next</b> through step VII (<i>Magbalak</i>, <i>Babalik ako sa ___</i>).</li><li>At the Fountain and Mirror, look back over all seven answers and write the pattern you see.</li></ol><p>Nothing is timed or graded. <b>Clear this walk</b> starts a fresh one.</p></details><!-- /guide -->
 
   <div class="stairs-wrap">
     <div class="stairs" id="stairs"></div>
@@ -1294,6 +1297,7 @@ html{font-size:calc(100%*var(--fz,1.15))}
       </ul>
     </details>
   </header>
+<!-- guide:chain --><details class="chamber-guide" data-guide="chain"><summary>How to use Chain · 2 minutes</summary><p>A web of threads between your places and between grammar rules. Each thread is a reason one thing calls up another.</p><ol><li>Choose a mode at the top: <b>Palace</b> (places), <b>Tagalog grammar</b> (how the rules lean on each other, e.g. <i>ang</i> to <i>ng</i>), or <b>English agreement</b>.</li><li>Click a node or a thread to read why the two are linked.</li><li>In Palace mode, add your own thread: pick <b>From</b>, <b>To</b>, a resonance word (pines, water, hearth) and a type, then <b>Add to the chain</b>.</li><li>Try to say the link out loud: <i>Ang ilog sa Pasig ay parang ...</i></li></ol><p>Threads you add save to this browser. <b>Remove this thread</b> deletes one.</p></details><!-- /guide -->
 
   <div class="mode-toggle" role="tablist" aria-label="Chain mode">
     <button type="button" class="mode-btn active" id="mode-palace-btn" role="tab" aria-selected="true">Palace</button>
@@ -1648,6 +1652,7 @@ html{font-size:calc(100%*var(--fz,1.15))}
     <h1 class="title">Palace Builder</h1>
     <p class="sub"><span id="pal-count-loci">Thirteen</span> loci, seven stations each. Every station starts with the seal from your vault (item, meaning, image, statue, action, peg and sentence). Change anything to make it yours, and the Contraction Walk becomes your review route.</p>
   </header>
+<!-- guide:palace --><details class="chamber-guide" data-guide="palace"><summary>How to use Palace Builder · 2 minutes</summary><p>All 13 loci and 91 stations, already filled with the seals from your vault. Make each station your own.</p><ol><li>Choose a locus, then open a station. The seal (statue, action, peg, sentence) is shown under it.</li><li>Picture the statue doing the action at that spot. Say the station sentence aloud twice.</li><li>Change the item, meaning, sound or image if a better one comes to you. What you type wins over the vault version.</li><li>Tick <b>Watered today</b> when you have walked a station, and use <b>Walk this locus</b> to hear all seven in order.</li></ol><p><b>Sync with the spreadsheet</b> copies your stations out or pastes them back in.</p></details><!-- /guide -->
 
   <div class="pal-layout">
     <nav class="pal-list" id="pal-list" aria-label="Loci"></nav>
@@ -2041,6 +2046,7 @@ html{font-size:calc(100%*var(--fz,1.15))}
     <h1 class="title">Wheels</h1>
     <p class="sub">Turn three wheels — root, focus, aspect — and read off the form. Then drill the forms and build sentences from them. Every place name in the sentences is one of your loci.</p>
   </header>
+<!-- guide:wheels --><details class="chamber-guide" data-guide="wheels"><summary>How to use Wheels · 2 minutes</summary><p>Three wheels (root, focus, aspect) that turn one verb root into its forms, then into sentences.</p><ol><li>On <b>Spin</b>, turn the root, focus and aspect wheels with ‹ and ›, or press <b>Spin the wheels</b> for a random set. Read the form aloud.</li><li>Go to <b>Form drill</b>: type the form the wheels ask for and press <b>Check</b>. Use <b>Hint</b> if stuck.</li><li>Go to <b>Sentence drill</b>: build the sentence (the places are your loci), then <b>Next sentence</b>.</li><li>Keep <b>Reference</b> open when a pattern feels slippery: it shows how each pattern makes its three aspects.</li></ol><p>Good first roots: <i>kain</i>, <i>sakay</i>, <i>luto</i>, <i>akyat</i>.</p></details><!-- /guide -->
 
   <div class="whl-modes" role="tablist" aria-label="Wheels mode">
     <button type="button" class="whl-mode active" data-pane="spin" role="tab" aria-selected="true">Spin</button>
@@ -2561,6 +2567,7 @@ html{font-size:calc(100%*var(--fz,1.15))}
     <h1 class="title">Grammar Pegs</h1>
     <p class="sub" id="pegs-sub">Thirty rules, thirty peg words.</p>
   </header>
+<!-- guide:pegs --><details class="chamber-guide" data-guide="pegs"><summary>How to use Grammar Pegs · 2 minutes</summary><p>Each grammar rule hangs on a peg word from the Major System, so a station number calls up a rule.</p><ol><li>Start on the <b>Tagalog grammar</b> deck (24 rules). Use the filter chips to pick markers, verbs, aspect or particles.</li><li>Read a card: the number, its peg word, and the rule. Picture the peg word doing the rule.</li><li>Turn on <b>Quiz mode</b>: see the number or peg, say the rule, then flip to check.</li><li>Switch to <b>English agreement</b> (30 rules) only when you want the English side.</li></ol><p>Cards you mark as known are saved to this browser.</p></details><!-- /guide -->
 
   <div class="controls deck-row">
     <button class="filter-btn deck-btn active" data-deck="tl" type="button">Tagalog grammar · 24</button>
@@ -2814,5 +2821,6 @@ html{font-size:calc(100%*var(--fz,1.15))}
 function set(v){document.documentElement.style.setProperty('--fz',String(v));try{localStorage.setItem('diwa-text-size',String(v))}catch(e){}}
 document.addEventListener('click',function(e){var b=e.target.closest('[data-fz]');if(!b)return;var i=S.indexOf(cur());if(i<0)i=1;i=Math.max(0,Math.min(S.length-1,i+(+b.dataset.fz)));set(S[i]);});})();
 </script>
+<script>/* open each chamber guide the first time it is seen */document.querySelectorAll('details.chamber-guide').forEach(function(d){var k='diwa-guide-seen-'+d.dataset.guide;try{if(!localStorage.getItem(k)){d.open=true;localStorage.setItem(k,'1')}}catch(e){}});</script>
 </body>
 </html>
