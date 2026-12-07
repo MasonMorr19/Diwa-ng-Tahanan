@@ -156,7 +156,7 @@ To move your practice progress, use **export progress** in the browser app. That
 | `side-wing/` | 9 | `bridge` | war and Chinita bridges, each ending on a peace word |
 | `places/` | 16 | `place` | real places behind the loci (Two Coasts map, Chocolate Hills, San Juanico Bridge …) |
 | `people/` | 8 | `person` | Rose, Belle and codenamed guardians (private) |
-| `rehiyon/` | 62 | `regional-word` | Kapampangan wing: 59 words, the Limbúlan seasons, *Rice in 12 languages* (private) |
+| `rehiyon/` | 139 | `regional-word` | Kapampangan wing: 59 words, the Limbúlan seasons, *Rice in 12 languages* (private); **Bisaya wing**: 76 Cebuano words with Tagalog cousins and the `Bisaya` hub |
 | `baybayin/`, `pegs/` | 3 | `script`, `peg-system` | Baybayin chart and practice; the Tagalog and English Major System |
 | `_data/tatoeba/` | | | `tags.tsv`: 9,030 English–Tagalog pairs with grammar tags and vault-word links |
 | `_fonts/` | | | Noto Sans Tagalog, Hanunoo, Buhid and Tagbanwa + `tahanan-fonts.css` |
@@ -276,7 +276,7 @@ The **Major System** (`pegs/Major System.md`) maps sounds to digits in both Taga
 | **Labour words** | `connections/Paggawa at puhunan`, 40 words tagged `labour` | Work, money, land, class, struggle and change, with root families (*gawa → paggawa → manggagawa*) and new mix-ups (*uri* kind/class, *tubo* profit/pipe/sugarcane, *masa* masses/dough, *kasama* companion/comrade/tenant). They join the word drill. |
 | **Mix-ups** | `connections/Mix-ups`, phrase set `On and off, open and close`, words tagged `mixup` | Literal-translation traps and words English needs a sentence for (*kilig, sayang, pasalubong*). Shows in Parirala and Kultura. |
 | **Food** | `connections/Hapag web`, `At the table`, `At the carinderia`, ex-34 | Meals, dishes, pantry, cooking verbs, taste and table manners. |
-| **Regional** | `rehiyon/kapampangan/`, `Kapampangan`, `Limbúlan` | Kapampangan words with Tagalog cousins (`connections/Cousin words`). |
+| **Regional** | `rehiyon/kapampangan/`, `Kapampangan`, `Limbúlan`, `rehiyon/bisaya/`, `Bisaya` | Kapampangan words with Tagalog cousins (`connections/Cousin words`). **Bisaya** (Cebuano): 76 everyday words in 11 themes (greetings, people, food, nature, numbers, questions, heart and peace...), first phrases, and `connections/Bisaya cousins` with three patterns to listen for: the kept *l* (*bulan*/*buwan*, *dalan*/*daan*, *uli*/*uwi*), false friends (*bukid* = mountain, *langgam* = bird) and words that are simply the same. *Kalinaw* is Bisaya for peace. Practice: `ex-40 Bisaya bridge`. Lives at the Cebu locus. |
 | **Scripts** | `baybayin/` | Baybayin chart and practice; the app converts any text. |
 
 ---
@@ -327,7 +327,7 @@ Everything is described in detail in **[`app/README.md`](app/README.md)**. In sh
 | **Balagtasan** | The debates side by side, *Panig 1* and *Panig 2*, with audio. Write your synthesis, then open the lakandiwa's and note what each of you kept. Saved in your progress. |
 | **Mga Peg** | Major System encoder, Tagalog and English side by side. |
 | **Baybayin** | Live transliteration + a reading quiz from your own words. |
-| **Rehiyon** | Kapampangan words with pictures, Tagalog bridges, seasons and a quiz. |
+| **Rehiyon** | Bisaya and Kapampangan words: pick the language, then a theme; each word shows its sound, meaning and Tagalog bridge, with a quiz. Kapampangan words also have pictures and seasons. |
 | **Kultura** | Culture, story and side-wing notes with their vocabulary. Each note says **where it comes from**, and a **Loob muna** box asks for the inside (Filipino) view first, then your own comparison. |
 | **Balarila / Salita** | Searchable grammar and word notes; wikilinks open in place. Every grammar note has a **Turo · teach it back** box: say it simply, your own example, where it gets fuzzy, and a sentence that breaks it. |
 | **Rose check** | Which notes lead back to Rose, and by which path. |

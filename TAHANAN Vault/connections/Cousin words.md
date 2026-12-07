@@ -14,6 +14,8 @@ verified: "no"
 > [!noun] 🟫 Connection map
 > Kapampangan is Bulacan's neighbour, and many of its words are cousins of Tagalog ones. Each of the 55 rows joins a Kapampangan note in the private [[Kapampangan]] wing to the Tagalog word note it echoes. Say both; listen for the sound that shifted.
 
+For Bisaya (Cebuano) cousins, see [[Bisaya cousins]].
+
 | Kapampangan | Tagalog | English |
 |---|---|---|
 | [[bagiu (Kap)]] | [[bagyo]] | storm, typhoon |

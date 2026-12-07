@@ -62,7 +62,7 @@ Many of the vloggers speak Bisaya (Cebuano) at home. A few words and their Tagal
 | maayong buntag | magandang umaga | good morning |
 | salamat | [[salamat]] | thank you |
 
-⚠️ Bisaya words checked only against general knowledge.
+⚠️ Bisaya words checked only against general knowledge. The full wing: [[Bisaya]] · [[Bisaya cousins]].
 
 ## A question
 
