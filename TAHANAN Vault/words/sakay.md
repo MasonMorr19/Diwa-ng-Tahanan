@@ -28,6 +28,7 @@ syllables:: sa·kay
 
 ## Relations
 
+- mixup:: [[Mix-ups]]
 - see-also:: [[um-pattern]], [[Buhay probinsya - province life]]
 - source:: [[Vlog sources]]
 - person:: [[Rose]]

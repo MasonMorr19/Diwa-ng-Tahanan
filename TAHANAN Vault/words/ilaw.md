@@ -17,6 +17,7 @@ verified: "no"
 
 ## Relations
 
+- mixup:: [[Mix-ups]]
 - seed-of:: [[Caloocan]]
 - peg-number:: **5** · map [[Peg words]]
 - landscape:: [[Landscape words]] (light and fire)
