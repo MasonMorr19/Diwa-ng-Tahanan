@@ -41,3 +41,10 @@ Thirteen loci, seven stations each. Linked loci share a resonance (see each note
 | [[San Francisco]] | Shelter (the I-Hotel) |
 | [[Delano]] | Solidarity (the 1965 strike) |
 | [[Los Angeles]] | Remembering (Historic Filipinotown) |
+
+## Fourth walk · [[Amerika]] (stations 155–168)
+
+| Locus | Theme |
+|---|---|
+| [[Saint Malo]] | Haven (the Manilamen of Louisiana) |
+| [[Hawaii]] | Labour (the sakadas, 1906–1946) |
