@@ -28,6 +28,7 @@ syllables:: ha·ngin
 ## Relations
 
 - sanga:: [[Sanga 09 - Panahon at langit]]
+- sanga:: [[Sanga 33 - Agham at kaalaman]]
 - phrases:: [[Weather]]
 - see-also:: [[bagyo]], [[payapa]]
 - family:: [[mahangin]] · map [[Root families]]
