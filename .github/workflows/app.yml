@@ -17,6 +17,9 @@ jobs:
       - name: Unit tests (syllables, Major System, Baybayin, vault build)
         run: python3 -m unittest discover -v app/tests
 
+      - name: Monthsary carousel tests (dates, privacy, vault links)
+        run: python3 -m unittest discover -v tools/monthsary
+
       - name: Build the app data from the vault
         run: python3 app/build_data.py
 
