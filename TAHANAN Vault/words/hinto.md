@@ -30,6 +30,7 @@ syllables:: hin·to
 
 ## Relations
 
+- sanga:: [[Sanga 26 - Galaw]]
 - phrases:: [[Words of strength]]
 - grammar:: [[um-pattern]], [[incompleted]]
 - see-also:: [[tahimik]]

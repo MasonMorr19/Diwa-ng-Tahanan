@@ -33,6 +33,8 @@ syllables:: la·bas
 
 ## Relations
 
+- sanga:: [[Sanga 13 - Lugar at direksyon]]
+- sanga:: [[Sanga 26 - Galaw]]
 - phrases:: [[Invitations]]
 - pattern:: [[um-pattern]]
 - person:: [[Rose]]

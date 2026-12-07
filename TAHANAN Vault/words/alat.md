@@ -30,6 +30,7 @@ syllables:: a·lat
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
 - locus:: [[Saint Malo]]
 - grammar:: [[ma-pattern]]
 - see-also:: [[asin]], [[dagat]]

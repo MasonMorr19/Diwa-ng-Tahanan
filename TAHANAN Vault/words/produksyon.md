@@ -30,6 +30,7 @@ Loanword. *Kagamitan sa produksyon* = means of production (tools, land, machines
 
 ## Relations
 
+- sanga:: [[Sanga 16 - Pera at kalakalan]]
 - map:: [[Paggawa at puhunan]]
 - family:: [[paggawa]], [[kalakal]]
 - library:: [[Aklatan]]

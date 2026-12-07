@@ -27,6 +27,8 @@ syllables:: mag·ka·no
 
 ## Relations
 
+- sanga:: [[Sanga 16 - Pera at kalakalan]]
+- sanga:: [[Sanga 29 - Mga salitang pandugtong]]
 - station:: [[Pinellas Park]] VI (the flea market)
 - grammar:: [[question-words]], [[po-opo]]
 - phrases:: [[Shopping lines]]

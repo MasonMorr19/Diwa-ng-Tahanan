@@ -27,6 +27,7 @@ syllables:: ma·da·ling a·raw
 
 ## Relations
 
+- sanga:: [[Sanga 11 - Oras at kalendaryo]]
 - phrases:: [[Time words]]
 - root:: [[araw]], [[madali]]
 - next:: [[umaga]]

@@ -29,6 +29,7 @@ syllables:: su·go
 
 ## Relations
 
+- sanga:: [[Sanga 23 - Digmaan at kapayapaan]]
 - diplomacy:: [[Diplomasya]], [[Felipe Agoncillo]], [[Heriverto Zarcal]]
 - grammar:: [[i-pattern]]
 - person:: [[Rose]]

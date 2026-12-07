@@ -30,6 +30,7 @@ A *bukal* is where water comes up out of the ground. *Mainit na bukal* = hot spr
 
 ## Relations
 
+- sanga:: [[Sanga 08 - Lupa at tubig]]
 - locus:: [[Laguna]]
 - landscape:: [[lawa]], [[ilog]] · map [[Landscape words]]
 - inner:: [[Loob - the inner self]]

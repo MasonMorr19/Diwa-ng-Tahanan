@@ -29,6 +29,7 @@ Kapampangan swaps two sounds: *malda · madlâ*.
 
 ## Relations
 
+- sanga:: [[Sanga 22 - Pamahalaan at batas]]
 - kapampangan:: [[malda (Kap)]] · map [[Cousin words]]
 - see-also:: [[awit]], [[bayan]]
 - person:: [[Rose]]

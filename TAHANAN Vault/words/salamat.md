@@ -27,6 +27,7 @@ syllables:: sa·la·mat
 
 ## Relations
 
+- sanga:: [[Sanga 04 - Kapwa at pakikitungo]]
 - loan-road:: [[Loanword roads]]
 - phrases:: [[Sorry and thanks]]
 - grammar:: [[po-opo]]

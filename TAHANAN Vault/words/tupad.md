@@ -30,6 +30,7 @@ syllables:: tu·pad
 
 ## Relations
 
+- sanga:: [[Sanga 04 - Kapwa at pakikitungo]]
 - phrases:: [[Hugot lines]]
 - pair:: [[pangako]]
 - grammar:: [[in-pattern]], [[contemplated]]

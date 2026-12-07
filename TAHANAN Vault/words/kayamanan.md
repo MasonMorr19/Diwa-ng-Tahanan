@@ -30,6 +30,7 @@ syllables:: ka·ya·ma·nan
 
 ## Relations
 
+- sanga:: [[Sanga 16 - Pera at kalakalan]]
 - map:: [[Paggawa at puhunan]]
 - family:: [[mayaman]], [[kahirapan]]
 - grammar:: [[ka-an-nouns]]

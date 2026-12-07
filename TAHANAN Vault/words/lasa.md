@@ -28,6 +28,7 @@ syllables:: la·sa
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
 - table:: [[Hapag web]], [[At the table]]
 - see-also:: [[tikim]], [[Flavours]], [[masarap]]
 - culture:: [[Kain tayo - food and care]]

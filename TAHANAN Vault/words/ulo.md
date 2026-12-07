@@ -27,6 +27,7 @@ syllables:: u·lo
 
 ## Relations
 
+- sanga:: [[Sanga 01 - Katawan at kalusugan]]
 - phrases:: [[Health]]
 - peg:: [[Major System]]
 - peg-number:: **5** · map [[Peg words]]

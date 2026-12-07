@@ -30,6 +30,8 @@ syllables:: to·to·o
 
 ## Relations
 
+- sanga:: [[Sanga 28 - Katangian]]
+- sanga:: [[Sanga 33 - Agham at kaalaman]]
 - phrases:: [[Hugot lines]]
 - see-also:: [[tunay]]
 - person:: [[Rose]]

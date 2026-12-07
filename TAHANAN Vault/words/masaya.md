@@ -21,6 +21,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 02 - Damdamin at loob]]
 - see-also:: [[kapayapaan]]
 - phrases:: [[Feelings]], [[Introductions]] (*Masaya akong makilala ka*)
 - contrasts:: [[malungkot]]

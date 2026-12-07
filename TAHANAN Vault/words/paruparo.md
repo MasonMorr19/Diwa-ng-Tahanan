@@ -25,6 +25,7 @@ syllables:: pa·ru·pa·ro
 
 ## Relations
 
+- sanga:: [[Sanga 10 - Hayop at halaman]]
 - kapampangan:: [[talubang (Kap)]] · map [[Cousin words]]
 - see-also:: [[rosas]], [[hardin]]
 - person:: [[Rose]]

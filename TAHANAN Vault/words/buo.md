@@ -30,6 +30,7 @@ syllables:: bu·o
 
 ## Relations
 
+- sanga:: [[Sanga 12 - Bilang at sukat]]
 - phrases:: [[Hugot lines]]
 - see-also:: [[puso]]
 - person:: [[Rose]]

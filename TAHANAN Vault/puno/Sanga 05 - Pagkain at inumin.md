@@ -1,0 +1,83 @@
+---
+type: "sanga"
+cat: "noun"
+tags:
+  - tree
+cssclasses:
+  - g-noun
+verified: "no"
+sanga: "05"
+ocm: "250 Food processing, 260 Food consumption, 270 Drink"
+---
+
+# Sanga 05 · Pagkain at inumin
+
+> [!noun] 🌳 Food and drink
+> OCM 250 Food processing, 260 Food consumption, 270 Drink. One branch of the [[Tagalog Tree]].
+
+## Ugat · the root
+
+- *Kumain kami ni Rose ng adobo.* · Rose and I ate adobo.
+- person:: [[Rose]]
+
+## Mga sangay · twigs
+
+### 05.1 Ulam at kanin · Dishes and rice
+
+21 of 40 words · growing · 93 Tatoeba sentences touch it
+
+- dahon:: [[adobo]], [[balut]], [[daing]], [[isaw]], [[kare-kare]], [[lechon]], [[lugaw]], [[lumpia]], [[pansit]], [[pares]], [[sabaw]], [[sinigang]], [[ulam]], [[kanin]], [[tinapay]], [[itlog]], [[hipon]], [[alimango]], [[manok]], [[baboy]], [[isda]]
+
+### 05.2 Prutas at gulay · Fruit and vegetables
+
+18 of 30 words · growing · 38 Tatoeba sentences touch it
+
+- dahon:: [[ampalaya]], [[buko]], [[dalandan]], [[kalabasa]], [[kamote]], [[malunggay]], [[mangga]], [[niyog]], [[prutas]], [[saging]], [[sitaw]], [[talong]], [[ubas]], [[ube]], [[gulay]], [[sibuyas]], [[bawang]], [[sili]]
+
+### 05.3 Lasa · Flavours
+
+9 of 10 words · full · 32 Tatoeba sentences touch it
+
+- dahon:: [[alat]], [[maalat]], [[maanghang]], [[maasim]], [[mapait]], [[masarap]], [[matabang]], [[matamis]], [[lasa]]
+
+### 05.4 Pagluluto · Cooking
+
+11 of 20 words · growing · 34 Tatoeba sentences touch it
+
+- dahon:: [[luto]], [[prito]], [[ihaw]], [[saing]], [[hain]], [[kalan]], [[asin]], [[asukal]], [[suka]], [[toyo]], [[gata]]
+
+### 05.5 Inumin · Drinks
+
+6 of 12 words · growing · 171 Tatoeba sentences touch it
+
+- dahon:: [[kape]], [[tsaa]], [[gatas]], [[tubig]], [[inom]], [[lasing]]
+
+### 05.6 Kainan · Meals and eating out
+
+22 of 15 words · full · 150 Tatoeba sentences touch it
+
+- dahon:: [[leche flan]], [[almusal]], [[tanghalian]], [[hapunan]], [[meryenda]], [[kainan]], [[kamayan]], [[salo-salo]], [[handaan]], [[kain]], [[busog]], [[gutom]], [[uhaw]], [[baon]], [[bibingka]], [[kakanin]], [[halaya]], [[halo-halo]], [[taho]], [[pinipig]], [[hapag]], [[pagkain]]
+
+## Tulay · bridge leaves
+
+These words also hang on another branch. Each one is a path across the tree.
+
+- [[alimango]] → [[Sanga 10 - Hayop at halaman]]
+- [[almusal]] → [[Sanga 31 - Araw-araw]]
+- [[baboy]] → [[Sanga 10 - Hayop at halaman]]
+- [[handaan]] → [[Sanga 19 - Sining at libangan]]
+- [[hipon]] → [[Sanga 10 - Hayop at halaman]]
+- [[isda]] → [[Sanga 10 - Hayop at halaman]], [[Sanga 17 - Bukid at dagat]]
+- [[kainan]] → [[Sanga 13 - Lugar at direksyon]]
+- [[kamayan]] → [[Sanga 30 - Agham-tao]]
+- [[lechon]] → [[Sanga 19 - Sining at libangan]]
+- [[manok]] → [[Sanga 10 - Hayop at halaman]]
+
+## Bunga · fruit
+
+- bunga:: [[At the table]], [[At the carinderia]], [[Flavours]], [[Kain tayo - food and care]], [[Hapag web]]
+
+## Relations
+
+- tree:: [[Tagalog Tree]]
+- report:: [[Gap report]]

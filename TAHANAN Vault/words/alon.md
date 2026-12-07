@@ -17,6 +17,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 08 - Lupa at tubig]]
 - seed-of:: [[Zambales]]
 - peg-number:: **52** · map [[Peg words]]
 - landscape:: [[Landscape words]] (water)

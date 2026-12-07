@@ -33,6 +33,7 @@ syllables:: sa·lu·bong
 
 ## Relations
 
+- sanga:: [[Sanga 26 - Galaw]]
 - grammar:: [[pag-nouns]], [[in-pattern]]
 - see-also:: [[dating]], [[yakap]], [[daungan]]
 - person:: [[Rose]]

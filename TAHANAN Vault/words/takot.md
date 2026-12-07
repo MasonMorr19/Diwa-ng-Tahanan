@@ -27,6 +27,7 @@ syllables:: ta·kot
 
 ## Relations
 
+- sanga:: [[Sanga 02 - Damdamin at loob]]
 - feelings:: [[Feelings compass]]
 - phrases:: [[Feelings]]
 - grammar:: [[feeling-words]]

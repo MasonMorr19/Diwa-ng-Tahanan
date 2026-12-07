@@ -28,6 +28,7 @@ syllables:: sa·baw
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
 - table:: [[Hapag web]], [[At the table]]
 - see-also:: [[sinigang]], [[lugaw]], [[init]]
 - culture:: [[Kain tayo - food and care]]

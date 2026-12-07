@@ -27,6 +27,7 @@ syllables:: ku·ya
 
 ## Relations
 
+- sanga:: [[Sanga 03 - Pamilya at kamag-anak]]
 - respect:: [[Respect ladder]]
 - loan-road:: [[Loanword roads]]
 - phrases:: [[Family words]]

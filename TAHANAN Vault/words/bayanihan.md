@@ -28,6 +28,9 @@ syllables:: ba·ya·ni·han
 
 ## Relations
 
+- sanga:: [[Sanga 04 - Kapwa at pakikitungo]]
+- sanga:: [[Sanga 30 - Agham-tao]]
+- sanga:: [[Sanga 34 - Pamayanan at kapakanan]]
 - see-also:: [[kapwa]], [[Kapwa - shared self]], [[handaan]]
 - source:: [[Vlog sources]]
 - person:: [[Rose]]

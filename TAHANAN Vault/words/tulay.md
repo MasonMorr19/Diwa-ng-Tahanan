@@ -17,6 +17,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 14 - Sasakyan at paglalakbay]]
 - seed-of:: [[Pasig]]
 - peg-number:: **15** · map [[Peg words]]
 - landscape:: [[Landscape words]] (water)

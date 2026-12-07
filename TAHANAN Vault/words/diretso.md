@@ -23,6 +23,7 @@ syllables:: di·ret·so
 
 ## Relations
 
+- sanga:: [[Sanga 13 - Lugar at direksyon]]
 - phrases:: [[Asking the way]]
 - loanword:: [[Spanish loanwords]]
 

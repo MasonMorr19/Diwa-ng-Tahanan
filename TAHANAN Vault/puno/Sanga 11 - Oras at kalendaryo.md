@@ -1,0 +1,63 @@
+---
+type: "sanga"
+cat: "noun"
+tags:
+  - tree
+cssclasses:
+  - g-noun
+verified: "no"
+sanga: "11"
+ocm: "800 Numbers and measures (calendar)"
+---
+
+# Sanga 11 · Oras at kalendaryo
+
+> [!noun] 🌳 Time and the calendar
+> OCM 800 Numbers and measures (calendar). One branch of the [[Tagalog Tree]].
+
+## Ugat · the root
+
+- *Sa Sabado, dadalaw ako kay Rose.* · On Saturday I will visit Rose.
+- person:: [[Rose]]
+
+## Mga sangay · twigs
+
+### 11.1 Bahagi ng araw · Parts of the day
+
+5 of 12 words · thin · 91 Tatoeba sentences touch it
+
+- dahon:: [[madaling araw]], [[umaga]], [[tanghali]], [[hapon]], [[gabi]]
+
+### 11.2 Araw, linggo, buwan · Days, weeks and months
+
+11 of 25 words · thin · 86 Tatoeba sentences touch it
+
+- dahon:: [[Lunes]], [[Martes]], [[Miyerkules]], [[Huwebes]], [[Biyernes]], [[Sabado]], [[Linggo]], [[Oktubre]], [[Nobyembre]], [[buwan]], [[oras]]
+
+### 11.3 Noon at mamaya · Before, now and later
+
+10 of 20 words · growing · 325 Tatoeba sentences touch it
+
+- dahon:: [[balang araw]], [[simula]], [[kahapon]], [[ngayon]], [[bukas]], [[mamaya]], [[kanina]], [[dati]], [[kaagad]], [[susunod]]
+
+### 11.4 Gaano kadalas · How often
+
+5 of 10 words · growing · 148 Tatoeba sentences touch it
+
+- dahon:: [[palagi]], [[madalas]], [[minsan]], [[bihira]], [[kailanman]]
+
+## Tulay · bridge leaves
+
+These words also hang on another branch. Each one is a path across the tree.
+
+- [[bukas]] → [[Sanga 26 - Galaw]]
+- [[buwan]] → [[Sanga 09 - Panahon at langit]]
+
+## Bunga · fruit
+
+- bunga:: [[Days of the week]], [[Time words]], [[How often]], [[Just now and later]], [[Time river]], [[Mga petsa - the Filipino year]], [[Cordillera calendars]]
+
+## Relations
+
+- tree:: [[Tagalog Tree]]
+- report:: [[Gap report]]

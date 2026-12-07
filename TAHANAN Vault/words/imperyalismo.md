@@ -30,6 +30,7 @@ Power of one country over others, especially through money and trade.
 
 ## Relations
 
+- sanga:: [[Sanga 24 - Kasaysayan at lipunan]]
 - map:: [[Paggawa at puhunan]]
 - family:: [[kalayaan]]
 - library:: [[Aklatan]]

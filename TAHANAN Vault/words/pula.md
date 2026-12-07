@@ -21,6 +21,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 28 - Katangian]]
 - see-also:: [[rosas]], [[linker]]
 - peg-number:: **95** · map [[Peg words]]
 

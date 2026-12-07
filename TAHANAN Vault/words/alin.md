@@ -27,6 +27,7 @@ syllables:: a·lin
 
 ## Relations
 
+- sanga:: [[Sanga 29 - Mga salitang pandugtong]]
 - station:: [[Cabagan]] VI
 - grammar:: [[alin-ano]], [[question-words]]
 - see-also:: [[ano]], [[sino]]

@@ -30,6 +30,7 @@ syllables:: san·da·ta
 
 ## Relations
 
+- sanga:: [[Sanga 23 - Digmaan at kapayapaan]]
 - history:: [[Kasaysayan]]
 - family:: [[Kasunduan ng 1974]], [[salita]], [[kapayapaan]]
 - person:: [[Rose]]

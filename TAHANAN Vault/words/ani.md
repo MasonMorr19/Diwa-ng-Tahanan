@@ -33,6 +33,7 @@ syllables:: a·ni
 
 ## Relations
 
+- sanga:: [[Sanga 17 - Bukid at dagat]]
 - station:: [[Cabagan]] V
 - grammar:: [[sequence-words]], [[mag-pattern]]
 - see-also:: [[palay]], [[bigas]], [[tanim]]

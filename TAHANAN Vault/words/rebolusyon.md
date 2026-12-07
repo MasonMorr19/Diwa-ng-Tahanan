@@ -30,6 +30,7 @@ Spanish loan; the native word is [[himagsikan]]. Compare [[reporma]].
 
 ## Relations
 
+- sanga:: [[Sanga 24 - Kasaysayan at lipunan]]
 - map:: [[Paggawa at puhunan]]
 - family:: [[himagsikan]], [[reporma]]
 - library:: [[Aklatan]]

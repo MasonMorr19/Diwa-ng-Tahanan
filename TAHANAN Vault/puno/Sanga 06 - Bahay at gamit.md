@@ -1,0 +1,68 @@
+---
+type: "sanga"
+cat: "noun"
+tags:
+  - tree
+cssclasses:
+  - g-noun
+verified: "no"
+sanga: "06"
+ocm: "340 Structures, 350 Equipment of buildings, 410 Tools"
+---
+
+# Sanga 06 · Bahay at gamit
+
+> [!noun] 🌳 Home and household things
+> OCM 340 Structures, 350 Equipment of buildings, 410 Tools. One branch of the [[Tagalog Tree]].
+
+## Ugat · the root
+
+- *Nasa kusina si Rose.* · Rose is in the kitchen.
+- person:: [[Rose]]
+
+## Mga sangay · twigs
+
+### 06.1 Bahagi ng bahay · Parts of the house
+
+10 of 20 words · growing · 191 Tatoeba sentences touch it
+
+- dahon:: [[bahay]], [[bintana]], [[pader]], [[pintuan]], [[hagdan]], [[sala]], [[silid]], [[kusina]], [[kubo]], [[tahanan]]
+
+### 06.2 Kasangkapan · Furniture
+
+2 of 15 words · bare · 51 Tatoeba sentences touch it
+
+- dahon:: [[mesa]], [[upuan]]
+
+### 06.3 Gamit sa bahay · Household objects
+
+10 of 30 words · thin · 75 Tatoeba sentences touch it
+
+- dahon:: [[baso]], [[kutsara]], [[tinidor]], [[pinggan]], [[plato]], [[susi]], [[ilaw]], [[tela]], [[baraha]], [[larawan]]
+
+### 06.4 Gawaing bahay · Housework
+
+4 of 15 words · thin · 48 Tatoeba sentences touch it
+
+- dahon:: [[linis]], [[hugas]], [[tiklop]], [[igib]]
+
+## Tulay · bridge leaves
+
+These words also hang on another branch. Each one is a path across the tree.
+
+- [[baraha]] → [[Sanga 19 - Sining at libangan]]
+- [[hugas]] → [[Sanga 01 - Katawan at kalusugan]]
+- [[ilaw]] → [[Sanga 32 - Gawaan at enerhiya]]
+- [[larawan]] → [[Sanga 19 - Sining at libangan]]
+- [[linis]] → [[Sanga 01 - Katawan at kalusugan]]
+- [[pader]] → [[Sanga 32 - Gawaan at enerhiya]]
+- [[tela]] → [[Sanga 07 - Damit at palamuti]]
+
+## Bunga · fruit
+
+- bunga:: [[Bahay at silong]], [[Where I am]]
+
+## Relations
+
+- tree:: [[Tagalog Tree]]
+- report:: [[Gap report]]

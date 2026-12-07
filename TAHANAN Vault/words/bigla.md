@@ -27,6 +27,7 @@ syllables:: big·la
 
 ## Relations
 
+- sanga:: [[Sanga 28 - Katangian]]
 - phrases:: [[Manner words]]
 - see-also:: [[gulat]], [[kaagad]]
 

@@ -23,6 +23,7 @@ syllables:: Hu·we·bes
 
 ## Relations
 
+- sanga:: [[Sanga 11 - Oras at kalendaryo]]
 - phrases:: [[Days of the week]]
 - loanword:: [[Spanish loanwords]]
 - next:: [[Biyernes]]

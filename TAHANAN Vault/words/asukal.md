@@ -28,6 +28,7 @@ syllables:: a·su·kal
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
 - table:: [[Hapag web]], [[At the table]]
 - see-also:: [[matamis]], [[asin]], [[kape]]
 - culture:: [[Kain tayo - food and care]]

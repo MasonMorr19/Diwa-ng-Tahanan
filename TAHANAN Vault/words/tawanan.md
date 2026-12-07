@@ -17,6 +17,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 02 - Damdamin at loob]]
 - seed-of:: [[Boracay]], [[Bohol]]
 - root-family:: [[tawa]] · map [[Root families]]
 

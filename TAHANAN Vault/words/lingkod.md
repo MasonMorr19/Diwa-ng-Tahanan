@@ -35,6 +35,7 @@ syllables:: ling·kod
 
 ## Relations
 
+- sanga:: [[Sanga 15 - Trabaho at hanapbuhay]]
 - kapampangan:: [[suyu (Kap)]] · map [[Cousin words]]
 - see-also:: [[malasakit]], [[ospital]], [[tulong]]
 - person:: [[Rose]]

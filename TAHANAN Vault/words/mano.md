@@ -27,6 +27,8 @@ syllables:: ma·no
 
 ## Relations
 
+- sanga:: [[Sanga 04 - Kapwa at pakikitungo]]
+- sanga:: [[Sanga 30 - Agham-tao]]
 - respect:: [[Respect ladder]]
 - station:: [[Bohol]] VII
 - grammar:: [[pag-upon]], [[respect-pronouns]], [[po-opo]]

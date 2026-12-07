@@ -27,6 +27,7 @@ syllables:: ma·tang·kad
 
 ## Relations
 
+- sanga:: [[Sanga 28 - Katangian]]
 - phrases:: [[Long high tall]]
 - contrasts:: [[mahaba]], [[mataas]]
 - person:: [[Rose]]

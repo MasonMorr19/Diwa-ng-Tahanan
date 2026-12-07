@@ -21,6 +21,7 @@ Diplomacy makes the most connections, but Rose binds everything.
 6. [The memory palace](#the-memory-palace)
 7. [Learning material](#learning-material)
 8. [Connection maps](#connection-maps)
+   - [The Tagalog Tree](#the-tagalog-tree)
 9. [The app](#the-app)
 10. [Monthsary posts](#monthsary-posts)
 11. [Hermes agent skills](#hermes-agent-skills)
@@ -153,6 +154,7 @@ To move your practice progress, use **export progress** in the browser app. That
 | `kaisipan/` | 10 | `concept`, `hub` | ideas in the Feynman shape: dialectics, historical materialism, class, labour power and surplus value, the commodity, praxis, consciousness and ideology, banking education, *kapwa* and class. Each note: say it simply, a Filipino example, where it breaks, where it comes from, words, your turn, peace word |
 | `balagtasan/` | 11 | `balagtasan`, `hub` | ten debates in verse: thesis (*Panig 1*), antithesis (*Panig 2*) and the lakandiwa's synthesis, each tied to a locus; the hub tells the 1924 history |
 | `salawikain/` | 14 | `salawikain`, `hub` | thirteen proverbs, one seal per locus, shown in the palace panel |
+| `puno/` | 36 | `hub`, `sanga`, `index` | the **Tagalog Tree**: 34 branches of life (OCM culture codes) with their twigs and word leaves, the Net link key and the gap report; made by `tools/tree/grow.py` |
 | `connections/` | 17 | `map` | Paggawa at puhunan, Dialectics, Opposites, Root families, Sound twins, Peg words, Cousin words, Landscape words, Peace thread, Diplomacy web, Hapag web, Mix-ups, Loanword roads, Respect ladder, Time river, Feelings compass |
 | `kultura/` | 20 | `culture`, `hub` | kapwa, loob, the pakikipagkapwa ladder, dap-ay, bodong, sandugo, rice, calendars, hudhud, houses, food and care, the Filipino year, *pamahiin* (beliefs elders pass on) |
 | `diplomasya/` | 10 | `diplomacy` | public, people-to-people, economic and defence diplomacy, destination image, Moro diplomacy, envoys, peace with Japan |
@@ -319,6 +321,24 @@ The **Major System** (`pegs/Major System.md`) maps sounds to digits in both Taga
 | Time river | *kahapon → kanina → ngayon → mamaya → bukas*, with verb aspect |
 | Feelings compass | *loob* feelings: toward others, inside, rising, falling |
 | Two Coasts (`places/`) | Pinellas Park ↔ Ontario |
+
+
+### The Tagalog Tree
+
+`puno/Tagalog Tree.md` files every word by the part of life it belongs to, the way the old Bashkir palace did with two tools:
+
+- **OCM codes** (the Outline of Cultural Materials from the Human Relations Area Files) say *which part of life*. The tree has **34 branches** (*sanga*), such as 05 Food and drink or 14 Transport and travel, each tagged with the OCM codes it borrows from, and **97 twigs** (*sangay*), such as 14.1 Vehicles.
+- **BashkortNet** said *how words touch*. The tree's **Net** uses relation lines: `sanga::`, `kasingkahulugan::` (synonym), `kasalungat::` (opposite), `uri-ng::` (kind of), `bahagi-ng::` (part of), `gawa-sa::` (made from), `nasa::` (found at), `ugat::` (same root), `hiram-sa::` (loanword), `kultura::` and `alamat::`. They are plain Obsidian links, so they show in the graph.
+
+Rose is the roots (each branch opens with a Rose sentence), grammar is the trunk, words are leaves, and sentences, idioms and proverbs are fruit. A word on two branches is a **bridge leaf**.
+
+`puno/Gap report.md` compares each twig with a target word count and counts the Tatoeba sentences that touch it, so you can see where vocabulary is thin. Change `tools/tree/leaves.py` (which word hangs where) or `tools/tree/scheme.py` (branches, twigs, targets), then run:
+
+```
+python3 tools/tree/grow.py          # rewrite puno/ and the sanga:: lines on word notes
+python3 tools/tree/grow.py --check  # exit 1 if the vault is out of date
+python3 tools/tree/report.py        # print the gap table
+```
 
 ---
 

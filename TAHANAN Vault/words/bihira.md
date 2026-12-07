@@ -25,6 +25,7 @@ syllables:: bi·hi·ra
 
 ## Relations
 
+- sanga:: [[Sanga 11 - Oras at kalendaryo]]
 - phrases:: [[How often]]
 - prev:: [[minsan]]
 - next:: [[kailanman]]

@@ -25,6 +25,7 @@ syllables:: ti·yan
 
 ## Relations
 
+- sanga:: [[Sanga 01 - Katawan at kalusugan]]
 - phrases:: [[Health]]
 - peg-number:: **12** · map [[Peg words]]
 

@@ -27,6 +27,8 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 01 - Katawan at kalusugan]]
+- sanga:: [[Sanga 31 - Araw-araw]]
 - pattern:: [[ma-pattern]]
 - focus:: [[actor-focus]]
 - aspect:: [[aspect]]

@@ -30,6 +30,8 @@ syllables:: ma·tan·da
 
 ## Relations
 
+- sanga:: [[Sanga 03 - Pamilya at kamag-anak]]
+- sanga:: [[Sanga 21 - Siklo ng buhay]]
 - grammar:: [[plural-adjectives]], [[po-opo]]
 - see-also:: [[lolo]], [[lola]], [[mano]]
 - locus:: [[Delano]]

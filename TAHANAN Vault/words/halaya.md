@@ -31,6 +31,7 @@ syllables:: ha·la·ya
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
 - phrases:: [[Sweets and kilig lines]]
 - see-also:: [[ube]], [[halo-halo]]
 - person:: [[Rose]]

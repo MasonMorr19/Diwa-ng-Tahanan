@@ -21,6 +21,7 @@ syllables:: ha·ri
 
 ## Relations
 
+- sanga:: [[Sanga 24 - Kasaysayan at lipunan]]
 - compound:: [[bahaghari]]
 - grammar:: [[compound-words]]
 - peg-number:: **84** · map [[Peg words]]

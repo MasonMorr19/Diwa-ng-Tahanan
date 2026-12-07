@@ -27,6 +27,7 @@ syllables:: ni·yog
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
 - station:: [[Palawan]] I
 - grammar:: [[position-words]], [[nasa]]
 - see-also:: [[buko]], [[dalampasigan]]

@@ -30,6 +30,7 @@ The native word for province; *probinsiya* (from Spanish) means the same and is 
 
 ## Relations
 
+- sanga:: [[Sanga 13 - Lugar at direksyon]]
 - family:: [[lungsod]], [[bayan]] · map [[Places within places]]
 - locus:: [[Bulacan]], [[Pampanga]], [[Zambales]]
 - hub:: [[Mga Pook]]

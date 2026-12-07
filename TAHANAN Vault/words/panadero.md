@@ -27,6 +27,7 @@ syllables:: pa·na·de·ro
 
 ## Relations
 
+- sanga:: [[Sanga 15 - Trabaho at hanapbuhay]]
 - station:: [[Pinellas Park]] I (your dad at the door)
 - see-also:: [[tinapay]], [[tatay]], [[Spanish loanwords]]
 - peg:: 1 · [[tuwa]]

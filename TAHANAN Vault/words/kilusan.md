@@ -30,6 +30,7 @@ From *kilos* (motion, action) + *-an*. *Kilusang manggagawa* = workers' movement
 
 ## Relations
 
+- sanga:: [[Sanga 24 - Kasaysayan at lipunan]]
 - map:: [[Paggawa at puhunan]]
 - family:: [[manggagawa]]
 - grammar:: [[an-pattern]]

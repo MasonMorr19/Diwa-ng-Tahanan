@@ -28,6 +28,9 @@ syllables:: ha·ra·na
 
 ## Relations
 
+- sanga:: [[Sanga 02 - Damdamin at loob]]
+- sanga:: [[Sanga 04 - Kapwa at pakikitungo]]
+- sanga:: [[Sanga 19 - Sining at libangan]]
 - see-also:: [[Pamamanhikan at harana - courtship and feasts]], [[Love language]]
 - source:: [[Vlog sources]]
 - person:: [[Rose]]

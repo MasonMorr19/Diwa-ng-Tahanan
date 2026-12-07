@@ -25,6 +25,7 @@ syllables:: ka·li·wa
 
 ## Relations
 
+- sanga:: [[Sanga 13 - Lugar at direksyon]]
 - phrases:: [[Asking the way]]
 - contrasts:: [[kanan]]
 - person:: [[Rose]]

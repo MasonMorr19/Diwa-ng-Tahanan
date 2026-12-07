@@ -32,6 +32,7 @@ syllables:: bung·kal
 
 ## Relations
 
+- sanga:: [[Sanga 17 - Bukid at dagat]]
 - kapampangan:: [[gambul (Kap)]] · map [[Cousin words]]
 - see-also:: [[lupa]], [[tanim]], [[hardin]]
 - person:: [[Rose]]

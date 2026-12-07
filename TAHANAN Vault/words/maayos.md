@@ -29,6 +29,7 @@ Two vowels side by side are two beats with a small catch between them. Say every
 
 ## Relations
 
+- sanga:: [[Sanga 28 - Katangian]]
 - phrases:: [[Manner words]]
 - sound:: [[stress-and-glottal-stop]]
 - person:: [[Rose]]

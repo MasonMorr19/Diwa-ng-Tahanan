@@ -27,6 +27,7 @@ syllables:: a·ka·la
 
 ## Relations
 
+- sanga:: [[Sanga 27 - Isip at pananalita]]
 - station:: [[Zambales]] III
 - grammar:: [[opinion-words]]
 - see-also:: [[alam]], [[alaala]]

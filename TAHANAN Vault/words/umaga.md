@@ -17,6 +17,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 11 - Oras at kalendaryo]]
 - phrases:: [[Greetings]], [[Time words]]
 - next:: [[tanghali]]
 - prev:: [[madaling araw]]

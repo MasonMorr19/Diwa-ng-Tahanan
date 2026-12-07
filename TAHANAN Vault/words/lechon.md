@@ -28,6 +28,8 @@ syllables:: le·chon
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
+- sanga:: [[Sanga 19 - Sining at libangan]]
 - see-also:: [[baboy]], [[handaan]], [[Pamamanhikan at harana - courtship and feasts]]
 - source:: [[Vlog sources]]
 - person:: [[Rose]]

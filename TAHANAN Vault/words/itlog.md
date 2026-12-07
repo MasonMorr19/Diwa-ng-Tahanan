@@ -28,6 +28,7 @@ syllables:: it·log
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
 - table:: [[Hapag web]], [[At the table]]
 - see-also:: [[almusal]], [[prito]], [[manok]]
 - culture:: [[Kain tayo - food and care]]

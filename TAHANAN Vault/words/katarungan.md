@@ -26,6 +26,7 @@ syllables:: ka·ta·ru·ngan
 
 ## Relations
 
+- sanga:: [[Sanga 22 - Pamahalaan at batas]]
 - history:: [[Kasaysayan]]
 - person:: [[Rose]]
 

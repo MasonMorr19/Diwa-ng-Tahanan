@@ -27,6 +27,7 @@ syllables:: ba·ngo
 
 ## Relations
 
+- sanga:: [[Sanga 01 - Katawan at kalusugan]]
 - station:: [[Cabagan]] IV
 - grammar:: [[exclamations]], [[ma-pattern]]
 - see-also:: [[amoy]], [[bulaklak]], [[rosas]]

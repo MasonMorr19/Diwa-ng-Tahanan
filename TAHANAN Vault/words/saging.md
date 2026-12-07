@@ -28,6 +28,7 @@ syllables:: sa·ging
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
 - table:: [[Hapag web]], [[At the table]]
 - see-also:: [[prutas]], [[meryenda]], [[kamayan]]
 - culture:: [[Kain tayo - food and care]]

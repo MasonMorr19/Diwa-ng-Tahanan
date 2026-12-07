@@ -30,6 +30,7 @@ The *sa* form of *sino* (who): *Kanino?* = To whom? / Whose? *Kay Rose.* = To Ro
 
 ## Relations
 
+- sanga:: [[Sanga 29 - Mga salitang pandugtong]]
 - family:: [[sino]]
 - grammar:: [[question-words]], [[si-ni-kay]]
 - locus:: [[Delano]]

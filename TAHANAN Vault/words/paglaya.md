@@ -30,6 +30,7 @@ syllables:: pag·la·ya
 
 ## Relations
 
+- sanga:: [[Sanga 24 - Kasaysayan at lipunan]]
 - map:: [[Paggawa at puhunan]]
 - family:: [[kalayaan]]
 - grammar:: [[pag-nouns]]

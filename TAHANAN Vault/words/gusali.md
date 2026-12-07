@@ -30,6 +30,7 @@ Any big built structure: a hall, a hotel, an office.
 
 ## Relations
 
+- sanga:: [[Sanga 13 - Lugar at direksyon]]
 - locus:: [[Stockton]]
 - see-also:: [[bahay]]
 - person:: [[Rose]]

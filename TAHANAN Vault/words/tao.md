@@ -27,6 +27,7 @@ syllables:: ta·o (two beats)
 
 ## Relations
 
+- sanga:: [[Sanga 30 - Agham-tao]]
 - station:: [[Baguio]] I
 - grammar:: [[quantity-words]], [[linker]]
 - see-also:: [[madla]], [[katutubo]]

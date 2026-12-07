@@ -27,6 +27,7 @@ Two vowels side by side are two beats with a small catch between them. Say every
 
 ## Relations
 
+- sanga:: [[Sanga 29 - Mga salitang pandugtong]]
 - grammar:: [[question-words]], [[kahit]]
 - see-also:: [[kailanman]]
 - person:: [[Rose]]

@@ -17,6 +17,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 09 - Panahon at langit]]
 - seed-of:: [[Baguio]]
 - weather:: [[Weather]] (*malamig*)
 - see-also:: [[ginaw]]

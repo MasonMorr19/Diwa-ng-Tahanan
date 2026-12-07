@@ -23,6 +23,7 @@ syllables:: si·yam
 
 ## Relations
 
+- sanga:: [[Sanga 12 - Bilang at sukat]]
 - phrases:: [[Numbers 1 to 10]]
 - peg:: [[Major System]]
 - prev:: [[walo]]

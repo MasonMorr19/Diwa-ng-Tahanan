@@ -17,6 +17,8 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 06 - Bahay at gamit]]
+- sanga:: [[Sanga 19 - Sining at libangan]]
 - see-also:: [[laro]], [[Invitations]]
 
 ## My palace

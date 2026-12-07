@@ -30,6 +30,8 @@ syllables:: ka·i·nan
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
+- sanga:: [[Sanga 13 - Lugar at direksyon]]
 - root:: [[kain]]
 - grammar:: [[an-place-nouns]]
 - locus:: [[Stockton]]

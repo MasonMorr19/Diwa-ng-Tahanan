@@ -17,6 +17,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
 - kapampangan:: [[nasi (Kap)]] · map [[Cousin words]]
 
 ## My palace

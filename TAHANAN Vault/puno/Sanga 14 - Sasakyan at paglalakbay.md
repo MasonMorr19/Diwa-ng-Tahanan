@@ -1,0 +1,62 @@
+---
+type: "sanga"
+cat: "noun"
+tags:
+  - tree
+cssclasses:
+  - g-noun
+verified: "no"
+sanga: "14"
+ocm: "480 Travel and transportation, 490 Land transport, 500 Water and air transport"
+---
+
+# Sanga 14 · Sasakyan at paglalakbay
+
+> [!noun] 🌳 Transport and travel
+> OCM 480 Travel and transportation, 490 Land transport, 500 Water and air transport. One branch of the [[Tagalog Tree]].
+
+## Ugat · the root
+
+- *Sumakay kami ni Rose ng dyip.* · Rose and I rode a jeepney.
+- person:: [[Rose]]
+
+## Mga sangay · twigs
+
+### 14.1 Sasakyan · Vehicles
+
+5 of 20 words · thin · 149 Tatoeba sentences touch it
+
+- dahon:: [[dyip]], [[tren]], [[barko]], [[bangka]], [[paraw]]
+
+### 14.2 Pagbiyahe · Travelling
+
+8 of 20 words · thin · 69 Tatoeba sentences touch it
+
+- dahon:: [[biyahe]], [[sakay]], [[balikbayan]], [[pag-uwi]], [[uwi]], [[alis]], [[dating]], [[punta]]
+
+### 14.3 Daan at tulay · Roads and routes
+
+4 of 12 words · thin · 66 Tatoeba sentences touch it
+
+- dahon:: [[daan]], [[tulay]], [[daungan]], [[pila]]
+
+## Tulay · bridge leaves
+
+These words also hang on another branch. Each one is a path across the tree.
+
+- [[alis]] → [[Sanga 26 - Galaw]]
+- [[balikbayan]] → [[Sanga 30 - Agham-tao]], [[Sanga 34 - Pamayanan at kapakanan]]
+- [[bangka]] → [[Sanga 17 - Bukid at dagat]]
+- [[dating]] → [[Sanga 26 - Galaw]]
+- [[paraw]] → [[Sanga 17 - Bukid at dagat]]
+- [[punta]] → [[Sanga 26 - Galaw]]
+- [[sakay]] → [[Sanga 26 - Galaw]]
+
+## Bunga · fruit
+
+- bunga:: [[Asking the way]]
+
+## Relations
+
+- tree:: [[Tagalog Tree]]
+- report:: [[Gap report]]

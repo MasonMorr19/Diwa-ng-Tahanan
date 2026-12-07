@@ -21,6 +21,7 @@ syllables:: ma·bag·yo
 
 ## Relations
 
+- sanga:: [[Sanga 09 - Panahon at langit]]
 - phrases:: [[Weather]]
 - root:: [[bagyo]]
 - pattern:: [[ma-pattern]]

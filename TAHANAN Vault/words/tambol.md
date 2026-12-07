@@ -30,6 +30,7 @@ From Spanish *tambor*. *Tunog ng tambol* = the sound of the drum.
 
 ## Relations
 
+- sanga:: [[Sanga 19 - Sining at libangan]]
 - locus:: [[Cebu]]
 - family:: [[tunog]]
 - loan:: Spanish · map [[Spanish loanwords]]

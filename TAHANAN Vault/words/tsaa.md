@@ -21,6 +21,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
 - see-also:: [[Chinese loanwords]], [[Baguio]]
 - peg-number:: **10** · map [[Peg words]]
 

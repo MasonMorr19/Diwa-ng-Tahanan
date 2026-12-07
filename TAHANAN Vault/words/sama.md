@@ -31,6 +31,7 @@ syllables:: sa·ma
 
 ## Relations
 
+- sanga:: [[Sanga 26 - Galaw]]
 - phrases:: [[Invitations]]
 - pattern:: [[um-pattern]]
 - see-also:: [[kasama]]

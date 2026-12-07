@@ -29,6 +29,7 @@ Spanish gave Kapampangan and Tagalog the same second word, *ataúl*.
 
 ## Relations
 
+- sanga:: [[Sanga 21 - Siklo ng buhay]]
 - kapampangan:: [[ataul (Kap)]] · map [[Cousin words]]
 - see-also:: [[rosas]], [[yumao]]
 - person:: [[Rose]]

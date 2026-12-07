@@ -30,6 +30,7 @@ syllables:: pi·tas
 
 ## Relations
 
+- sanga:: [[Sanga 17 - Bukid at dagat]]
 - locus:: [[Delano]]
 - grammar:: [[mang-verbs]]
 - see-also:: [[ani]], [[ubas]]

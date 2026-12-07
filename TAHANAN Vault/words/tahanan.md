@@ -17,6 +17,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 06 - Bahay at gamit]]
 - peace-thread:: [[Peace thread]]
 
 ## My palace

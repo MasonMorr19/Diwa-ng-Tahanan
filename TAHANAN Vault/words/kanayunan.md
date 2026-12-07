@@ -30,6 +30,7 @@ syllables:: ka·na·yu·nan
 
 ## Relations
 
+- sanga:: [[Sanga 13 - Lugar at direksyon]]
 - family:: [[nayon]]
 - pattern:: [[ka-an-nouns]]
 - opposite:: [[lungsod]] · map [[Opposites]]

@@ -17,6 +17,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 06 - Bahay at gamit]]
 - compound:: [[kapitbahay]]
 - phrases:: [[Where I am]] (*Nasa bahay ako*), [[Invitations]] (*Punta ka sa bahay*)
 - family:: [[kapitbahay]] · map [[Root families]]

@@ -17,6 +17,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 19 - Sining at libangan]]
 - see-also:: [[laro]], [[Invitations]], [[matangkad]]
 
 ## My palace

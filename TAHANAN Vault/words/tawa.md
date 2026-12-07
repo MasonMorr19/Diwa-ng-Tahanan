@@ -24,6 +24,7 @@ core: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 02 - Damdamin at loob]]
 - pattern:: [[um-pattern]]
 - focus:: [[actor-focus]]
 - aspect:: [[aspect]]

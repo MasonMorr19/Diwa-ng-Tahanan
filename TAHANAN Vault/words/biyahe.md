@@ -23,6 +23,7 @@ syllables:: bi·ya·he
 
 ## Relations
 
+- sanga:: [[Sanga 14 - Sasakyan at paglalakbay]]
 - phrases:: [[Long high tall]]
 - loanword:: [[Spanish loanwords]]
 - peg-number:: **98** · map [[Peg words]]

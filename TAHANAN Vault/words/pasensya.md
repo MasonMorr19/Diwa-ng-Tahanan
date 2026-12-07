@@ -27,6 +27,8 @@ syllables:: pa·sen·sya
 
 ## Relations
 
+- sanga:: [[Sanga 02 - Damdamin at loob]]
+- sanga:: [[Sanga 04 - Kapwa at pakikitungo]]
 - phrases:: [[Sorry and thanks]]
 - loanword:: [[Spanish loanwords]]
 - contrasts:: [[paumanhin]]

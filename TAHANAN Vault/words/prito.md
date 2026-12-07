@@ -34,6 +34,7 @@ syllables:: pri·to
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
 - pattern:: [[mag-pattern]]
 - aspect:: [[aspect]]
 - table:: [[Hapag web]], [[At the table]]

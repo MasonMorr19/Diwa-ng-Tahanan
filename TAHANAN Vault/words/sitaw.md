@@ -28,6 +28,7 @@ syllables:: si·taw
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
 - see-also:: [[gulay]], [[kalabasa]]
 - source:: [[Vlog sources]]
 - person:: [[Rose]]

@@ -31,6 +31,7 @@ Three words, one spelling, told apart by stress ⚠️: *tubò* profit (from *tu
 
 ## Relations
 
+- sanga:: [[Sanga 16 - Pera at kalakalan]]
 - map:: [[Paggawa at puhunan]] · [[Mix-ups]]
 - grammar:: [[stress-and-glottal-stop]]
 - library:: [[Aklatan]]

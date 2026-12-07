@@ -37,6 +37,8 @@ syllables:: ta·tag
 
 ## Relations
 
+- sanga:: [[Sanga 26 - Galaw]]
+- sanga:: [[Sanga 32 - Gawaan at enerhiya]]
 - history:: [[Katipunan]], [[Union Obrera Democratica]]
 - pattern:: [[mag-pattern]], [[i-pattern]]
 - sentence:: [[Sino ang nagtatag ng Katipunan]]

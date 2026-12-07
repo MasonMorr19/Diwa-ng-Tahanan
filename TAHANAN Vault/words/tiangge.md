@@ -27,6 +27,7 @@ syllables:: ti·ang·ge
 
 ## Relations
 
+- sanga:: [[Sanga 16 - Pera at kalakalan]]
 - station:: [[Pinellas Park]] VI
 - see-also:: [[magkano]], [[ingay]]
 - person:: [[Rose]]

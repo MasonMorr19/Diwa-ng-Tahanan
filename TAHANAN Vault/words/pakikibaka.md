@@ -30,6 +30,8 @@ syllables:: pa·ki·ki·ba·ka
 
 ## Relations
 
+- sanga:: [[Sanga 24 - Kasaysayan at lipunan]]
+- sanga:: [[Sanga 30 - Agham-tao]]
 - map:: [[Paggawa at puhunan]]
 - family:: [[sahod]]
 - grammar:: [[maki-pakiki]]

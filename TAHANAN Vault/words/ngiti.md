@@ -35,6 +35,7 @@ Ends in a glottal stop: *ngitî*.
 
 ## Relations
 
+- sanga:: [[Sanga 02 - Damdamin at loob]]
 - kapampangan:: [[timan (Kap)]] · map [[Cousin words]]
 - see-also:: [[tawa]], [[masaya]], [[tuwa]]
 - person:: [[Rose]]

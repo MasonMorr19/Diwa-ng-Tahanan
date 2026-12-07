@@ -28,6 +28,8 @@ syllables:: al·mu·sal
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
+- sanga:: [[Sanga 31 - Araw-araw]]
 - table:: [[Hapag web]], [[At the table]]
 - see-also:: [[tanghalian]], [[meryenda]], [[hapunan]], [[lugaw]], [[itlog]]
 - culture:: [[Kain tayo - food and care]]

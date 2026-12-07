@@ -23,6 +23,7 @@ syllables:: ga·lak
 
 ## Relations
 
+- sanga:: [[Sanga 02 - Damdamin at loob]]
 - phrases:: [[Feelings]]
 - grammar:: [[feeling-words]]
 - see-also:: [[tuwa]], [[kilala]]

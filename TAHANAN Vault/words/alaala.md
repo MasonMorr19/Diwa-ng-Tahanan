@@ -17,6 +17,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 21 - Siklo ng buhay]]
 - sound:: [[stress-and-glottal-stop]] (*a·la·a·la*)
 - sound-twin:: [[Sound twins]]
 - peg-number:: **55** · map [[Peg words]]

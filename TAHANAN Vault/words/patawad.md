@@ -34,6 +34,7 @@ syllables:: pa·ta·wad
 
 ## Relations
 
+- sanga:: [[Sanga 23 - Digmaan at kapayapaan]]
 - pattern:: [[mag-pattern]], [[in-pattern]]
 - sound:: [[sound-changes]] (d → r in *patawarin*)
 - diplomacy:: [[Peace with Japan]]

@@ -29,6 +29,8 @@ Sound shift: Tagalog *o* answers Kapampangan *u* (*gintô · gintû*).
 
 ## Relations
 
+- sanga:: [[Sanga 08 - Lupa at tubig]]
+- sanga:: [[Sanga 28 - Katangian]]
 - kapampangan:: [[gintu (Kap)]] · map [[Cousin words]]
 - kapampangan:: [[talang-talang (Kap)]] · map [[Cousin words]]
 - see-also:: [[araw]], [[buhok]], [[isda]]

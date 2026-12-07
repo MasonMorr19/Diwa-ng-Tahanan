@@ -30,6 +30,7 @@ A general word for a place or locality: *pook-pasyalan* = a place to visit. In t
 
 ## Relations
 
+- sanga:: [[Sanga 13 - Lugar at direksyon]]
 - family:: *lugar* ⚠️ (Spanish *lugar*, also used)
 - hub:: [[Mga Pook]]
 - grammar:: [[place-nesting]]

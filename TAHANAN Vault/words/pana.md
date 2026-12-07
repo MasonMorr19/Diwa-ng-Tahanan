@@ -29,6 +29,7 @@ syllables:: pa·na
 
 ## Relations
 
+- sanga:: [[Sanga 23 - Digmaan at kapayapaan]]
 - kapampangan:: [[mamana (Kap)]] · map [[Cousin words]]
 - see-also:: [[bahaghari]], [[turo]]
 - person:: [[Rose]]

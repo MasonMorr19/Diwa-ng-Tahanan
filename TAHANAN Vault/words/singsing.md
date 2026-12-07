@@ -27,6 +27,8 @@ syllables:: sing·sing
 
 ## Relations
 
+- sanga:: [[Sanga 04 - Kapwa at pakikitungo]]
+- sanga:: [[Sanga 07 - Damit at palamuti]]
 - station:: [[Palawan]] VII
 - grammar:: [[nasaan-saan]], [[hanggang]]
 - see-also:: [[hanap]], [[iwan]]

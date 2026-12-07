@@ -30,6 +30,7 @@ syllables:: pa·nga·ko
 
 ## Relations
 
+- sanga:: [[Sanga 04 - Kapwa at pakikitungo]]
 - phrases:: [[Hugot lines]]
 - pair:: [[tupad]]
 - person:: [[Rose]]

@@ -30,6 +30,8 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 04 - Kapwa at pakikitungo]]
+- sanga:: [[Sanga 34 - Pamayanan at kapakanan]]
 - pattern:: [[um-pattern]], [[an-pattern]]
 - focus:: [[actor-focus]], [[locative-focus]]
 - aspect:: [[aspect]]

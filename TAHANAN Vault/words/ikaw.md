@@ -29,6 +29,7 @@ Use *ikaw* at the start of a sentence or on its own; after the first word it shr
 
 ## Relations
 
+- sanga:: [[Sanga 29 - Mga salitang pandugtong]]
 - grammar:: [[ang-pronouns]], [[kita]]
 - balagtasan:: [[Balagtasan]]
 - person:: [[Rose]]

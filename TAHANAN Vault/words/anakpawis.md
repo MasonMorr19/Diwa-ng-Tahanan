@@ -30,6 +30,7 @@ syllables:: a·nak·pa·wis
 
 ## Relations
 
+- sanga:: [[Sanga 15 - Trabaho at hanapbuhay]]
 - map:: [[Paggawa at puhunan]]
 - family:: [[manggagawa]], [[magsasaka]]
 - grammar:: [[compound-words]]

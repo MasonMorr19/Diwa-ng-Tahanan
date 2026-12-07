@@ -27,6 +27,7 @@ syllables:: da·ing
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
 - station:: [[Zambales]] IV
 - grammar:: [[plural-adjectives]]
 - see-also:: [[isda]], [[maalat]]

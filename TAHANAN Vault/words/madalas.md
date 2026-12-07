@@ -25,6 +25,7 @@ syllables:: ma·da·las
 
 ## Relations
 
+- sanga:: [[Sanga 11 - Oras at kalendaryo]]
 - phrases:: [[How often]]
 - prev:: [[palagi]]
 - next:: [[minsan]]

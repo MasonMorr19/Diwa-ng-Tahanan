@@ -30,6 +30,7 @@ syllables:: pag·ka·ka·i·sa
 
 ## Relations
 
+- sanga:: [[Sanga 23 - Digmaan at kapayapaan]]
 - map:: [[Paggawa at puhunan]]
 - family:: [[isa]], [[kapwa]]
 - grammar:: [[pagkaka-nouns]]

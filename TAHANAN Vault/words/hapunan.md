@@ -28,6 +28,7 @@ syllables:: ha·pu·nan
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
 - table:: [[Hapag web]], [[At the table]]
 - see-also:: [[almusal]], [[tanghalian]], [[gabi]]
 - culture:: [[Kain tayo - food and care]]

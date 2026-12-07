@@ -30,6 +30,7 @@ syllables:: a·sa
 
 ## Relations
 
+- sanga:: [[Sanga 27 - Isip at pananalita]]
 - phrases:: [[Words of strength]], [[Hugot lines]]
 - family:: [[pag-asa]]
 - false-friend:: [[asa (Bis)]]

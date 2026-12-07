@@ -30,6 +30,7 @@ From Spanish *farol* (lantern). Five-pointed star lanterns hang at Christmas; Sa
 
 ## Relations
 
+- sanga:: [[Sanga 19 - Sining at libangan]]
 - locus:: [[Pampanga]]
 - light:: [[ilaw]], [[kislap]]
 - loan:: Spanish · map [[Spanish loanwords]]

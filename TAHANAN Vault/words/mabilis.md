@@ -25,6 +25,7 @@ syllables:: ma·bi·lis
 
 ## Relations
 
+- sanga:: [[Sanga 28 - Katangian]]
 - phrases:: [[Manner words]]
 - contrasts:: [[dahan-dahan]]
 - grammar:: [[nang]]

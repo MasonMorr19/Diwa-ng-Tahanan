@@ -23,6 +23,8 @@ syllables:: bag·yo
 
 ## Relations
 
+- sanga:: [[Sanga 09 - Panahon at langit]]
+- sanga:: [[Sanga 34 - Pamayanan at kapakanan]]
 - phrases:: [[Weather]]
 - see-also:: [[ulan]], [[hangin]]
 - regional:: [[bagiu (Kap)]]

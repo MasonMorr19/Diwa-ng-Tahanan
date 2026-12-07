@@ -30,6 +30,8 @@ From *tanaw* (view from afar): *pang-* + *tanaw*, with the *t* dropped (see [[so
 
 ## Relations
 
+- sanga:: [[Sanga 30 - Agham-tao]]
+- sanga:: [[Sanga 33 - Agham at kaalaman]]
 - map:: [[Paggawa at puhunan]]
 - family:: [[kamalayan]], [[tingin]]
 - grammar:: [[sound-changes]]

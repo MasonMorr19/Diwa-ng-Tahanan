@@ -30,6 +30,7 @@ syllables:: ka·la·kal
 
 ## Relations
 
+- sanga:: [[Sanga 16 - Pera at kalakalan]]
 - map:: [[Paggawa at puhunan]]
 - family:: [[palengke]]
 - grammar:: [[mang-verbs]]

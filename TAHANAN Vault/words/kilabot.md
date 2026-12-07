@@ -25,6 +25,7 @@ syllables:: ki·la·bot
 
 ## Relations
 
+- sanga:: [[Sanga 02 - Damdamin at loob]]
 - kapampangan:: [[kilabut (Kap)]] · map [[Cousin words]]
 - see-also:: [[takot]], [[multo]], [[kwento]]
 - person:: [[Rose]]

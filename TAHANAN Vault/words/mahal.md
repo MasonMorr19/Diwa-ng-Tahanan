@@ -21,6 +21,8 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 02 - Damdamin at loob]]
+- sanga:: [[Sanga 16 - Pera at kalakalan]]
 - see-also:: [[Rose]]
 - phrases:: [[Love language]]
 - grammar:: [[kita]]

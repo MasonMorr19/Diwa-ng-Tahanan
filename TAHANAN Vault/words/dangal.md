@@ -28,6 +28,8 @@ syllables:: da·ngal
 
 ## Relations
 
+- sanga:: [[Sanga 02 - Damdamin at loob]]
+- sanga:: [[Sanga 30 - Agham-tao]]
 - history:: [[Kasaysayan]]
 - see-also:: [[galang]], [[Loob - the inner self]]
 - source:: [[Vlog sources]]

@@ -28,6 +28,7 @@ syllables:: kut·sa·ra
 
 ## Relations
 
+- sanga:: [[Sanga 06 - Bahay at gamit]]
 - loan-road:: [[Loanword roads]]
 - table:: [[Hapag web]], [[At the table]]
 - see-also:: [[tinidor]], [[plato]], [[Spanish loanwords]]

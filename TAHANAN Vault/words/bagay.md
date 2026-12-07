@@ -27,6 +27,7 @@ syllables:: ba·gay
 
 ## Relations
 
+- sanga:: [[Sanga 28 - Katangian]]
 - phrases:: [[Love language]]
 - person:: [[Rose]]
 - peg-number:: **97** · map [[Peg words]]

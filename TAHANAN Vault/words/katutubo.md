@@ -29,6 +29,7 @@ Root *tubò* = growth: what grew from this land.
 
 ## Relations
 
+- sanga:: [[Sanga 30 - Agham-tao]]
 - kapampangan:: [[katutubu (Kap)]] · map [[Cousin words]]
 - see-also:: [[awit]], [[Baybayin]], [[Tagalog]]
 - person:: [[Rose]]

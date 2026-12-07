@@ -17,6 +17,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 21 - Siklo ng buhay]]
 - seed-of:: [[Pinellas Park]]
 - aspect:: [[completed]]
 

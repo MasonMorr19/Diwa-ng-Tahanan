@@ -25,6 +25,7 @@ Two vowels side by side are two beats with a small catch between them. Say every
 
 ## Relations
 
+- sanga:: [[Sanga 24 - Kasaysayan at lipunan]]
 - history:: [[Kasaysayan]]
 - phrases:: [[Survival phrases]]
 - see-also:: [[kapayapaan]], [[araw]]

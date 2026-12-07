@@ -28,6 +28,8 @@ syllables:: bu·kid
 
 ## Relations
 
+- sanga:: [[Sanga 08 - Lupa at tubig]]
+- sanga:: [[Sanga 17 - Bukid at dagat]]
 - see-also:: [[palay]], [[tanim]], [[Buhay probinsya - province life]]
 - source:: [[Vlog sources]]
 - person:: [[Rose]]

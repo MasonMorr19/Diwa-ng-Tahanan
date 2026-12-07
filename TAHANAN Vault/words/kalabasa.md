@@ -25,6 +25,7 @@ syllables:: ka·la·ba·sa
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
 - kapampangan:: [[kulubasa (Kap)]] · map [[Cousin words]]
 - see-also:: [[luto]], [[masarap]]
 - person:: [[Rose]]

@@ -28,6 +28,7 @@ syllables:: ba·on
 
 ## Relations
 
+- sanga:: [[Sanga 05 - Pagkain at inumin]]
 - table:: [[Hapag web]], [[At the table]]
 - see-also:: [[ulam]], [[Love language]]
 - culture:: [[Kain tayo - food and care]]

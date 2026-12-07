@@ -29,6 +29,7 @@ Kapampangan *tarayi* also means formal dress, Tagalog *trahe* (from Spanish *tra
 
 ## Relations
 
+- sanga:: [[Sanga 19 - Sining at libangan]]
 - kapampangan:: [[tarayi (Kap)]] · map [[Cousin words]]
 - see-also:: [[puso]]
 - person:: [[Rose]]

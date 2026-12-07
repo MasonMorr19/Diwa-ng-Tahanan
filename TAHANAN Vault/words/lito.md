@@ -27,6 +27,7 @@ syllables:: li·to
 
 ## Relations
 
+- sanga:: [[Sanga 02 - Damdamin at loob]]
 - phrases:: [[Feelings]]
 - grammar:: [[ng]], [[nang]]
 - see-also:: [[isip]]

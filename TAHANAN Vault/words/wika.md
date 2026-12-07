@@ -26,6 +26,7 @@ syllables:: wi·ka
 
 ## Relations
 
+- sanga:: [[Sanga 18 - Pag-aaral at wika]]
 - history:: [[Kasaysayan]]
 - person:: [[Rose]]
 

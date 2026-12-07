@@ -28,6 +28,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 26 - Galaw]]
 - pattern:: [[mag-pattern]], [[in-pattern]]
 - focus:: [[actor-focus]], [[object-focus]]
 - aspect:: [[aspect]]

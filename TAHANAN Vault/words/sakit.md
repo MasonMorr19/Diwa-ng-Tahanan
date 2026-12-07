@@ -27,6 +27,7 @@ syllables:: sa·kit
 
 ## Relations
 
+- sanga:: [[Sanga 01 - Katawan at kalusugan]]
 - phrases:: [[Health]]
 - see-also:: [[gamot]], [[ospital]]
 - locus:: [[Marilao]]

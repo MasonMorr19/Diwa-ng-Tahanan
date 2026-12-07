@@ -30,6 +30,8 @@ syllables:: ka·hi·ra·pan
 
 ## Relations
 
+- sanga:: [[Sanga 16 - Pera at kalakalan]]
+- sanga:: [[Sanga 34 - Pamayanan at kapakanan]]
 - map:: [[Paggawa at puhunan]]
 - family:: [[mahirap]], [[kayamanan]]
 - grammar:: [[ka-an-nouns]]

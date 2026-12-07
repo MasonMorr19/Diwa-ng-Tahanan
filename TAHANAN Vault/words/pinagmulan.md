@@ -17,6 +17,7 @@ verified: "no"
 
 ## Relations
 
+- sanga:: [[Sanga 30 - Agham-tao]]
 - seed-of:: [[Pinellas Park]]
 - opposite:: [[simula]] · map [[Opposites]]
 - root-family:: [[mula]] · map [[Root families]]

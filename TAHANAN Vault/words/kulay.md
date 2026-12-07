@@ -30,6 +30,7 @@ syllables:: ku·lay
 
 ## Relations
 
+- sanga:: [[Sanga 28 - Katangian]]
 - family:: [[kahel]]
 - sentence:: [[Kulay kahel ang langit sa Manila Bay]]
 - person:: [[Rose]]

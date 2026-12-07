@@ -23,6 +23,7 @@ syllables:: a·nu·man
 
 ## Relations
 
+- sanga:: [[Sanga 29 - Mga salitang pandugtong]]
 - phrases:: [[Sorry and thanks]]
 - root:: [[ano]]
 - grammar:: [[kahit]]

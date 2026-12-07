@@ -27,6 +27,9 @@ syllables:: kan·lu·ngan
 
 ## Relations
 
+- sanga:: [[Sanga 23 - Digmaan at kapayapaan]]
+- sanga:: [[Sanga 30 - Agham-tao]]
+- sanga:: [[Sanga 34 - Pamayanan at kapakanan]]
 - from-bridge:: [[war - lumikas]]
 - place:: [[Baguio Cathedral]]
 - see-also:: [[tahanan]], [[kapayapaan]], [[simbahan]]

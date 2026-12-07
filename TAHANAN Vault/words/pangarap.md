@@ -30,6 +30,7 @@ A dream for the future, not a sleeping dream (that is *panaginip*). *Nangangarap
 
 ## Relations
 
+- sanga:: [[Sanga 02 - Damdamin at loob]]
 - locus:: [[Hawaii]]
 - grammar:: [[mang-verbs]]
 - see-also:: [[sana]], [[bahay]]

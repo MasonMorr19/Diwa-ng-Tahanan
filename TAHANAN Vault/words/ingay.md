@@ -27,6 +27,7 @@ syllables:: i·ngay
 
 ## Relations
 
+- sanga:: [[Sanga 28 - Katangian]]
 - station:: [[Pinellas Park]] VI (peg 6)
 - opposite:: [[tahimik]]
 - pegs:: [[Major System]], [[Peg words]]

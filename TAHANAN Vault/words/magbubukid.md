@@ -30,6 +30,7 @@ syllables:: mag·bu·bu·kid
 
 ## Relations
 
+- sanga:: [[Sanga 15 - Trabaho at hanapbuhay]]
 - map:: [[Paggawa at puhunan]]
 - family:: [[bukid]], [[magsasaka]]
 - grammar:: [[occupation-words]]

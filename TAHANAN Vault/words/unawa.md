@@ -34,6 +34,7 @@ syllables:: u·na·wa
 
 ## Relations
 
+- sanga:: [[Sanga 27 - Isip at pananalita]]
 - pattern:: [[um-pattern]], [[in-pattern]]
 - grammar:: [[pagkaka-nouns]], [[kahit]]
 - diplomacy:: [[Public diplomacy]]

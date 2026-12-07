@@ -27,6 +27,8 @@ syllables:: hi·ya
 
 ## Relations
 
+- sanga:: [[Sanga 02 - Damdamin at loob]]
+- sanga:: [[Sanga 30 - Agham-tao]]
 - feelings:: [[Feelings compass]]
 - mixup:: [[Mix-ups]]
 - phrases:: [[Feelings]]

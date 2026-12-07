@@ -26,6 +26,7 @@ syllables:: ka·ba·ta·an
 
 ## Relations
 
+- sanga:: [[Sanga 21 - Siklo ng buhay]]
 - history:: [[Kasaysayan]]
 - person:: [[Rose]]
 
