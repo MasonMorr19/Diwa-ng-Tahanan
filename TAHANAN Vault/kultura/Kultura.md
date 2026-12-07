@@ -42,6 +42,7 @@ verified: "no"
 | [[Buhay probinsya - province life]] | fire, farm, paths, floods and neighbours | [[Cabagan]] |
 | [[Palengke at sari-sari - market and corner store]] | buying a little at a time; street food | [[Caloocan]] |
 | [[Pamamanhikan at harana - courtship and feasts]] | families meet, serenades, lechon, mano po | [[Bohol]] |
+| [[Mga petsa - the Filipino year]] | holidays, feasts, ber months, first Fridays | [[Maynila]] |
 
 ## Where it leads
 
