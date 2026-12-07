@@ -59,6 +59,10 @@ GEO = {
     "Bohol": (9.650, 123.850, "Bohol", "Visayas"),
     "Tacloban": (11.244, 125.004, "Leyte", "Visayas"),
     "Siargao": (9.848, 126.046, "Surigao del Norte", "Mindanao"),
+    "Laguna": (14.211, 121.165, "Laguna", "Luzon"),
+    "Maynila": (14.617, 120.967, "Metro Manila", "Luzon"),
+    "Pampanga": (15.034, 120.684, "Pampanga", "Luzon"),
+    "Cebu": (10.316, 123.885, "Cebu", "Visayas"),
     "Pinellas Park": (27.842, -82.699, "Florida", "USA"),
 }
 HUB_TYPES = {"guide", "index", "map"}  # maps link to everything, so they prove nothing

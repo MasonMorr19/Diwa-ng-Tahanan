@@ -3,7 +3,7 @@ type: "history"
 cat: "noun"
 title_tl: "Ang Kartilya"
 year: "1896"
-locus: "Caloocan"
+locus: "Maynila"
 tags:
   - history
 cssclasses:
@@ -47,7 +47,8 @@ Equality and kindness are the soil of peace. → [[kapayapaan]]
 ## Relations
 
 - hub:: [[Kasaysayan]]
-- locus:: [[Caloocan]]
+- locus:: [[Maynila]]
+- also:: [[Caloocan]]
 - person:: [[Rose]]
 - related:: [[Katipunan]], [[Kapwa - shared self]], [[Loob - the inner self]]
 - grammar:: [[comparison]]

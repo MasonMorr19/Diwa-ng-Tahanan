@@ -32,6 +32,8 @@ route::
 - history:: [[Jose Rizal]]
 - water:: [[Zambales]]
 - hearth:: [[Bulacan]]
+- source:: [[Laguna]] (the river comes from Laguna de Bay) · chain [[Laguna to Pasig]]
+- second-walk-home:: [[Cebu]] (station 119 ends here) · chain [[Cebu to Pasig]]
 - study-guide:: [[S03 The river walk]]
 - diplomacy:: [[Diplomasya]] · map [[Diplomacy web]]
 

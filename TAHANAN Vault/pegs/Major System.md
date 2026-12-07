@@ -57,9 +57,28 @@ Rose is **40** in both systems: the one number that never changes.
 
 ## How to use it in the palace
 
-- Each of the 91 stairs (13 loci × 7) can carry a number. The station’s seal is the Tagalog peg picture for that number, acting out the word stored there.
+- Each of the 119 stairs (17 loci × 7) can carry a number. The station’s seal is the Tagalog peg picture for that number, acting out the word stored there.
 - To store a list in order (the 30 agreement rules, the eight core verbs), hang item *n* on peg *n*.
 - Drill: say a number, see both pegs, then build the Baybayin letters for the Tagalog peg.
+
+## Past 99: the crowned pegs
+
+The second walk ([[Laguna]], [[Maynila]], [[Pampanga]], [[Cebu]]) runs from station 92 to 119. Stations 92–99 use ordinary two-digit pegs (*pana, puma, puri, bola, bunga, baka, bahay, bibe*). From 100 on, the picture is the peg you already know for the last two digits, **wearing a *korona* (crown)**: the crown means "one hundred".
+
+| Station | Peg | Station | Peg |
+|---|---|---|---|
+| 100 | *sisiw* (chick, 00 = s·s) + crown | 110 | *tasa* + crown |
+| 101 | *tuwa* + crown | 111 | *tatay* + crown |
+| 102 | *ina* + crown | 112 | *tanaw* + crown |
+| 103 | *ama* + crown | 113 | *tama* + crown |
+| 104 | *araw* + crown | 114 | *Tara!* + crown |
+| 105 | *ilaw* + crown | 115 | *tulay* + crown |
+| 106 | *ingay* + crown | 116 | *tinga* + crown |
+| 107 | *uwak* + crown | 117 | *tuka* + crown |
+| 108 | *uhaw* + crown | 118 | *tahi* + crown |
+| 109 | *apoy* + crown | 119 | *tubo* + crown |
+
+So the first walk's pictures come back, crowned, on the second walk: station 4's sun (*araw*) rises again at 104 over the Katipunan's table.
 
 ## Practice
 

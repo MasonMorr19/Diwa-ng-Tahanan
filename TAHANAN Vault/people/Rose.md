@@ -61,10 +61,14 @@ And the pronoun that replaces her: **siya / niya / kanya** ([[ang-pronouns]], [[
 | [[Palawan]] | (yours) | Rose finding what was lost | [[ex-06 Object focus]] |
 | [[Siargao]] | (yours) | Rose arriving at a place | [[ex-07 Locative focus]] |
 | [[Tacloban]] | Return | the *yakap* when Rose comes home | [[ex-08 Focus switch]] |
+| [[Laguna]] | Source | Rose tracing the river home with her finger on a map | [[ex-36 At the source]] |
+| [[Maynila]] | Gathering | Rose on the Manila Bay seawall at sunset | [[ex-37 At the river mouth]] |
+| [[Pampanga]] | Kindred | Rose holding a star lantern she made | [[ex-38 Cousins next door]] |
+| [[Cebu]] | Crossing | Rose saying *Daghang salamat* to a stranger who helped | [[ex-39 Across the sea]] |
 
 ## Chains back to Rose
 
-[[Pasig to Bulacan]] · [[Bulacan to Marilao]] · [[Tacloban to Pasig]] · [[Caloocan to Pasig]] · [[Pasig to Zambales]] · [[Baguio to Pinellas Park]] · [[Boracay to Bohol]]
+[[Pasig to Bulacan]] · [[Laguna to Pasig]] · [[Cebu to Pasig]] · [[Bulacan to Marilao]] · [[Tacloban to Pasig]] · [[Caloocan to Pasig]] · [[Pasig to Zambales]] · [[Baguio to Pinellas Park]] · [[Boracay to Bohol]]
 
 ## Peace, not war
 

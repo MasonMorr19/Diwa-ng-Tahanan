@@ -32,6 +32,7 @@ route::
 - practice:: [[ex-27 Respect in Bohol]]
 - culture:: [[Sandugo]] · map [[Diplomacy web]]
 - culture-life:: [[Pamamanhikan at harana - courtship and feasts]]
+- neighbour:: [[Cebu]] (across the strait) · chain [[Cebu to Bohol]]
 - person:: [[Rose]]
 
 ## Stations

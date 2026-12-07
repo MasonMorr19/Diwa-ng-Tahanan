@@ -4,7 +4,7 @@
 
 **Diwa ng Tahanan** is a Tagalog learning system built around peace. It has two halves:
 
-- **TAHANAN Vault** is an Obsidian Zettelkasten (a second brain). It holds grammar, words, phrases, sentences, exercises, stories, culture, diplomacy and a 91-station memory palace. Everything is cross-linked, and every note leads back to **Rose**.
+- **TAHANAN Vault** is an Obsidian Zettelkasten (a second brain). It holds grammar, words, phrases, sentences, exercises, stories, culture, diplomacy and a 119-station memory palace (two walks). Everything is cross-linked, and every note leads back to **Rose**.
 - **app/** reads the vault and turns it into practice: a browser app with sixteen rooms, the six classic modules, and a private Streamlit version. All of it runs offline.
 
 Diplomacy makes the most connections, but Rose binds everything.
@@ -37,7 +37,7 @@ Diplomacy makes the most connections, but Rose binds everything.
 | | |
 |---|---|
 | Notes in the vault | **1,080** Markdown notes, about **15,700** links between them |
-| Memory palace | **13** loci × **7** stairs = **91** stations, all filled |
+| Memory palace | **17** loci × **7** stairs = **119** stations, all filled (first walk 1–91, second walk 92–119) |
 | Grammar | **92** grammar notes, each with a colour, examples and a sentence bank |
 | Words | **392** word notes, plus **59** Kapampangan words in the Rehiyon wing |
 | Sentences | **228** colour-coded sentence notes and **9,030** tagged Tatoeba sentences in **87** banks |
@@ -203,7 +203,7 @@ The Philippine script fonts are inlined in the CSS snippet as base64, so Baybayi
 
 ## The memory palace
 
-Thirteen loci are walked in palace order. Each locus has seven stairs, and each stair is a station:
+Seventeen loci are walked in palace order, in two walks. Each locus has seven stairs, and each stair is a station:
 
 **I To Be · II To Live · III To Think · IV To Imagine · V To Reason · VI To Understand · VII To Intend**
 
@@ -222,6 +222,12 @@ Thirteen loci are walked in palace order. Each locus has seven stairs, and each 
 | 71–77 | Palawan | Found again |
 | 78–84 | Siargao | Arrival |
 | 85–91 | Tacloban | Return (91 loops back to station 1) |
+| 92–98 | Laguna (Calamba) | Source: the lake the Pasig River flows out of; Rizal's birthplace |
+| 99–105 | Maynila (Tondo) | Gathering: the river mouth, the Katipunan, the first unions |
+| 106–112 | Pampanga | Kindred: the Kapampangan cousins next door |
+| 113–119 | Cebu | Crossing: the Bisaya heart; 119 comes home to Pasig |
+
+**The second walk** follows the water: lake → river mouth → the cousin language → across the sea → home to Rose in Pasig. From station 100 the peg pictures are the first walk's pegs **wearing a crown** (*korona* = one hundred): 104 is the sun of station 4, crowned. See `pegs/Major System.md`.
 
 Each station is a `### I · To Be` heading with `item::`, `meaning::`, `sounds::`, `imago::` and `reviewed::` lines. Each one also carries a **seal**:
 
@@ -253,7 +259,7 @@ The **Major System** (`pegs/Major System.md`) maps sounds to digits in both Taga
 | **Stories** | `kuwento/`, `Kuwentuhan` | Companion notes for 39 stories, beginner to advanced: own summary, key words, grammar and questions. No book text. Plus M01 *Miss na kita*, M02 *Tubig para sa lahat* and M03 *Ngayon*: beginner stories built from vault words (*ngayon, tubig, ikaw, miss*), each showing what share of its words you already know. |
 | **Balagtasan** | `balagtasan/`, `connections/Dialectics` | Debates in verse: *Ilog o Dagat, Umaga o Gabi, Salita o Gawa, Sarili o Kapwa, Tinapay o Rosas, Galit o Patawad, Kahapon o Bukas*, and from the labour wing *Sahod o Dangal, Lupa o Puhunan, Reporma o Rebolusyon* (synthesis: peace with justice). Write your own synthesis before the lakandiwa speaks. The hub explains thesis → antithesis → synthesis (Hegel, Marx) honestly. |
 | **Proverbs** | `salawikain/` | One *salawikain* per locus as its seal, e.g. Marilao: *Ang sakit ng kalingkingan, damdam ng buong katawan*. |
-| **History** | `kasaysayan/`, `Kasaysayan` | Rizal (Pasig was the capital of Rizal province until 1975), the Katipunan (Caloocan), the Malolos Republic (Bulacan), Anakbayan (*makibaka* and the *maki-* prefix) and Bread and Roses, the rose that Rose binds. **Bayan Ko** (1929 words, public domain; the music is not included) is a line-by-line reading lesson. Two more reading lessons in old spelling (*ng̃, mg̃a*): **Dalawang Magbubukid** (1913, two farmers argue about land) and **Dilim at Kaliwanagan** (*Banaag at Sikat* ch. XXX, 1906, two friends argue about wealth and how history moves). **The labour arc** runs from the 1902 printers' union and the first *Mayo Uno* (1903) through Lope K. Santos (born in Pasig, father of Filipino grammar), the 1930 party in Tondo, the Hukbalahap, three land reform laws, the 1968 split and the 1974 settlement to the peace talks since 1986. Where sides disagree, both readings are given and party texts are only described. Shows in Kultura and on the Mapa timeline. |
+| **History** | `kasaysayan/`, `Kasaysayan` | Rizal (born in Calamba, Laguna), the Katipunan (founded in Tondo, Maynila; monument in Caloocan), the Malolos Republic (Bulacan), Anakbayan (*makibaka* and the *maki-* prefix) and Bread and Roses, the rose that Rose binds. **Bayan Ko** (1929 words, public domain; the music is not included) is a line-by-line reading lesson. Two more reading lessons in old spelling (*ng̃, mg̃a*): **Dalawang Magbubukid** (1913, two farmers argue about land) and **Dilim at Kaliwanagan** (*Banaag at Sikat* ch. XXX, 1906, two friends argue about wealth and how history moves). **The labour arc** runs from the 1902 printers' union and the first *Mayo Uno* (1903) through Lope K. Santos (born in Pasig, father of Filipino grammar), the 1930 party in Tondo, the Hukbalahap (Pampanga), three land reform laws, the 1968 split and the 1974 settlement to the peace talks since 1986. The second walk adds the **Laguna Copperplate Inscription** (900 CE, the oldest Philippine writing: a debt forgiven before witnesses) and **Mactan 1521**. Where sides disagree, both readings are given and party texts are only described. Shows in Kultura and on the Mapa timeline. |
 | **Library** | `aklatan/`, `Aklatan` | 19 sources in three rights tiers: *quote* (public domain), *summary* (own words only) and *describe* (party documents, attributed, never reprinted, always beside the rival party's account). |
 | **Ideas** | `kaisipan/`, `Kaisipan` | Nine concept notes from the library, each explained simply, with a Filipino example and an honest *where it breaks* section (critics included). Study guide S10 *Praxis* walks the reflect → act → reflect loop. Shows in Kultura. |
 | **Labour words** | `connections/Paggawa at puhunan`, 40 words tagged `labour` | Work, money, land, class, struggle and change, with root families (*gawa → paggawa → manggagawa*) and new mix-ups (*uri* kind/class, *tubo* profit/pipe/sugarcane, *masa* masses/dough, *kasama* companion/comrade/tenant). They join the word drill. |
@@ -298,7 +304,7 @@ Everything is described in detail in **[`app/README.md`](app/README.md)**. In sh
 
 | Room | What it does |
 |---|---|
-| **Tahanan** | Rose at the centre with the 13 loci. Walk any locus's seven stations, see each seal, or auto-walk the whole palace. Each locus shows its **salawikain** (proverb seal). The counters show sentences, exercises, stations filled and **lanterns lit**: a station's lantern lights once you have practised its seal sentence, and it never goes out. |
+| **Tahanan** | Rose at the centre with the 17 loci. Walk any locus's seven stations, see each seal, or auto-walk the whole palace. Each locus shows its **salawikain** (proverb seal). The counters show sentences, exercises, stations filled and **lanterns lit**: a station's lantern lights once you have practised its seal sentence, and it never goes out. |
 | **Pagsasanay** | Sentence drill with five Leitner boxes. Three modes: Tagalog → English, English → Tagalog, and build the sentence. Filter by rule, locus, Rose or peace. **Weak links first** puts the cards whose notes sit furthest from Rose at the front. |
 | **Hurno** | Verb forge: every root as a focus × aspect grid with Baybayin; *Quiz me* hides forms. |
 | **Tinig** | Listen and speak: a recorded neural voice or the browser voice, microphone scoring, shadowing and syllable-by-syllable playback. |
@@ -323,7 +329,7 @@ Everything is described in detail in **[`app/README.md`](app/README.md)**. In sh
 | **Genii Loci** | Codenamed guardians, each with a Filipino virtue and saying, rings of closeness (*kaibigan … kapwa*) with a phrase for each ring, and a panel of values (*bayanihan, pakikisama, paggalang …*). |
 | **Contraction Walk** | Seven reflective steps, *To Be … To Intend*, each with its Tagalog name, a Tagalog sentence starter and an *At the table* prompt, ending at a mirror. |
 | **Chain** | Links between loci from the vault's `chains/` notes (every locus is linked), plus a Tagalog grammar mode and the English agreement mode. |
-| **Palace Builder** | All 13 loci; each station starts from the vault's seal (item, meaning, image, statue, action, peg, sentence) and can be made your own. |
+| **Palace Builder** | All 17 loci; each station starts from the vault's seal (item, meaning, image, statue, action, peg, sentence) and can be made your own. |
 | **Wheels** | Spin verb × focus × aspect × pronoun into sentences, including food verbs (*tikim, ihaw, prito, hain …*) and province verbs (*sakay, tanim, ani, tinda, igib …*). |
 | **Grammar Pegs** | Two decks: 24 Tagalog rules on the palace's Tagalog peg words (*tuwa, ina, ama …*), and 30 English agreement rules (Tie, Noah, Ham …). |
 
@@ -370,7 +376,7 @@ A web of threads between your places and between grammar rules. Each thread is a
 
 #### Palace Builder
 
-All 13 loci and 91 stations, already filled with the seals from your vault. Make each station your own.
+All 17 loci and 119 stations, already filled with the seals from your vault. Make each station your own.
 
 1. Choose a locus, then open a station. The seal (statue, action, peg, sentence) is shown under it.
 2. Picture the statue doing the action at that spot. Say the station sentence aloud twice.

@@ -3,7 +3,7 @@ type: "history"
 cat: "noun"
 title_tl: "Hukbo ng Bayan Laban sa Hapon"
 year: "1942–1954"
-locus: "Bulacan"
+locus: "Pampanga"
 tags:
   - history
   - labour
@@ -48,7 +48,8 @@ Wikipedia, *Hukbalahap*; the PKP-1930 chronology. Two readings: the party tells 
 ## Relations
 
 - hub:: [[Kasaysayan]]
-- locus:: [[Bulacan]]
+- locus:: [[Pampanga]]
+- also:: [[Bulacan]]
 - person:: [[Rose]]
 - library:: [[PKP-1930 documents 1946-2018]], [[Dalawang Magbubukid]]
 - diplomacy:: [[Peace with Japan]]
