@@ -255,11 +255,12 @@ R.voice = {
     let i = 0;
     const fv = filVoices();
     view.innerHTML = `<p class="eyebrow">Pakinig at Salita · listen and speak</p><h1>Hear it, say it, shadow it</h1>
-    <p class="sub">Listen to the sentence, then say it back. In Chrome or Edge the microphone checks how close you were. Shadowing plays the sentence and starts listening as soon as it ends, so you echo it straight away.</p>
+    <p class="sub">Listen to the sentence, then say it back. In Chrome or Edge the microphone checks how close you were. With <b>coach.bat</b> open, Whisper listens on this computer instead (🎧, private: nothing leaves your PC) and also shows the words it was unsure of. Shadowing plays the sentence and starts listening as soon as it ends, so you echo it straight away.</p>
     <div class="panel" style="margin-bottom:14px"><div class="row">
       <select id="vLocus"><option value="">All loci</option>${loci.map((l) => `<option ${l === locus ? 'selected' : ''}>${esc(l)}</option>`).join('')}</select>
       <select id="vLevel" aria-label="Sentence length"><option value="">Short first, then longer</option>${[['1', 'Level 1 · up to 4 words'], ['2', 'Level 2 · 5 to 8 words'], ['3', 'Level 3 · longer']].map(([v, t]) => `<option value="${v}" ${v === level ? 'selected' : ''}>${t}</option>`).join('')}</select>
       <select id="vVoice">${(fv.length ? fv : voices).map((v) => `<option ${pickVoice() && pickVoice().name === v.name ? 'selected' : ''} value="${esc(v.name)}">${esc(v.name)} (${esc(v.lang)})</option>`).join('') || '<option>Default voice</option>'}</select>
+      <select id="vEar" aria-label="Who listens" style="display:none"><option value="local">🎧 This computer (private)</option><option value="browser">Browser listener</option></select>
       <label class="chk">speed <input type="range" id="vRate" min="0.5" max="1.2" step="0.05" value="${rate()}"></label>
       <span style="margin-left:auto;max-width:520px">${voiceStatus(esc)}</span>
     </div></div>
@@ -272,8 +273,35 @@ R.voice = {
         <button class="btn" data-pair="ala">ala</button><button class="btn" data-pair="aala">aala</button><button class="btn" data-pair="maalaala">maalaala</button><button class="btn" data-pair="umuulan">umuulan</button><button class="btn" data-pair="pag-ibig">pag-ibig</button></div>
       <div id="sChips" style="font-size:1.6rem;margin-top:12px;line-height:2.2"></div></div>`;
     const show = () => { const s = pool[i]; if (!s) { $('#vTl').textContent = 'No sentences here yet.'; return; } $('#vCount').textContent = `${i + 1} / ${pool.length}${s.locus ? ' · ' + s.locus : ''}`; $('#vTl').textContent = s.tl; $('#vEn').textContent = s.en; $('#vRes').innerHTML = ''; };
+    /* Pronunciation coach: Whisper on this computer (app/coach.bat), nothing leaves the PC */
+    const COACH = 'http://127.0.0.1:8766';
+    let coachOn = false, heardWords = null, stopRec = null;
+    fetch(COACH + '/ping').then((r) => r.json()).then((p) => { if (!p.ok) return; coachOn = true; const e = $('#vEar'); if (!e) return; e.style.display = ""; e.value = localStorage.getItem('diwa-ear') || 'local'; }).catch(() => {});
+    const useCoach = () => coachOn && ($('#vEar') || {}).value !== 'browser';
+    const listenLocal = (target) => new Promise((res) => {
+      if (!navigator.mediaDevices || !window.MediaRecorder) { $('#vRes').innerHTML = '<span class="bad small">This browser cannot record. Try Chrome, Edge or Firefox.</span>'; res(null); return; }
+      navigator.mediaDevices.getUserMedia({ audio: true }).then((stream) => {
+        const rec = new MediaRecorder(stream), parts = [];
+        rec.ondataavailable = (e) => { if (e.data.size) parts.push(e.data); };
+        rec.onstop = () => {
+          stream.getTracks().forEach((t) => t.stop()); stopRec = null; $('#vSay').textContent = '🎙 Say it';
+          $('#vRes').innerHTML = '<span class="muted">Whisper is listening back… (a few seconds)</span>';
+          fetch(COACH + '/hear', { method: 'POST', body: new Blob(parts, { type: rec.mimeType || 'audio/webm' }) }).then((r) => r.json()).then((j) => {
+            if (j.error) { $('#vRes').innerHTML = `<span class="bad small">Coach: ${esc(j.error)}</span>`; res(null); return; }
+            heardWords = j.words || []; res([j.heard || '']);
+          }).catch(() => { $('#vRes').innerHTML = '<span class="bad small">The coach window closed. Double-click coach.bat again.</span>'; res(null); });
+        };
+        rec.start();
+        const ms = 1800 + 600 * words(target).length, t = setTimeout(() => rec.state === 'recording' && rec.stop(), ms);
+        stopRec = () => { clearTimeout(t); if (rec.state === 'recording') rec.stop(); };
+        $('#vSay').textContent = '■ Done';
+        $('#vRes').innerHTML = `<span class="muted">Nakikinig… say it now (stops by itself after ${Math.round(ms / 1000)} s, or press ■ Done)</span>`;
+      }).catch((e) => { $('#vRes').innerHTML = `<span class="bad small">Microphone: ${esc(e.name || e)}. Allow the microphone for this page and try again.</span>`; res(null); });
+    });
     const listen = () => new Promise((res) => {
-      if (!Rec) { $('#vRes').innerHTML = '<span class="muted small">This browser has no speech recognition. Open the page in Chrome or Edge to use the microphone.</span>'; res(null); return; }
+      heardWords = null;
+      if (useCoach()) { listenLocal(pool[i].tl).then(res); return; }
+      if (!Rec) { $('#vRes').innerHTML = '<span class="muted small">This browser has no speech recognition. Open the page in Chrome or Edge, or double-click <b>coach.bat</b> so this computer can listen.</span>'; res(null); return; }
       const r = new Rec(); r.lang = 'fil-PH'; r.interimResults = false; r.maxAlternatives = 3;
       $('#vRes').innerHTML = '<span class="muted">Nakikinig… (listening)</span>';
       r.onresult = (e) => { const alts = Array.from(e.results[0]).map((a) => a.transcript); res(alts); };
@@ -289,11 +317,18 @@ R.voice = {
       ctx.logToday('reviews'); if (pct >= 80) ctx.logToday('correct'); ctx.saveP();
       $('#vRes').innerHTML = `<div><b class="${pct >= 80 ? 'ok' : pct >= 55 ? '' : 'bad'}">${pct}%</b> ${pct >= 90 ? 'Ang galing!' : pct >= 80 ? 'Magaling!' : pct >= 55 ? 'Malapit na (almost)' : 'Subukan ulit (try again)'}</div>
         <div class="word-pairs">${pairs.map(([t, h]) => `<span class="wp ${t && t === h ? 'ok' : 'bad'}"><b>${esc(t || '+')}</b><small>${t === h ? '✓' : h ? esc(h) : '—'}</small></span>`).join('')}</div>
-        <div class="muted small">Top: the sentence. Under each word: what the microphone heard (— = missed, + = an extra word). Whole line heard: “${esc(best[0])}”</div>`;
+        <div class="muted small">Top: the sentence. Under each word: what the ${heardWords ? 'coach on this computer' : 'microphone'} heard (— = missed, + = an extra word). Whole line heard: “${esc(best[0])}”</div>${unclear()}`;
+    };
+    /* Words Whisper was unsure of: often the sounds to practise (or Whisper's own weak spot) */
+    const unclear = () => {
+      if (!heardWords) return '';
+      const low = heardWords.filter((w) => w.p < 0.5);
+      return low.length ? `<div class="small" style="margin-top:6px">🎧 Whisper was unsure of: ${low.map((w) => `<b>${esc(w.w)}</b> <span class="muted">(${Math.round(w.p * 100)}%)</span>`).join(', ')}. Listen again to those, then say them slowly. Whisper is a machine guess, not a native speaker.</div>` : '<div class="small muted" style="margin-top:6px">🎧 Whisper was sure of every word it heard.</div>';
     };
     $('#vPlay').onclick = () => window.DIWA_SPEAK(pool[i] && pool[i].tl);
     $('#vSlow').onclick = () => window.DIWA_SPEAK(pool[i] && pool[i].tl, null, 0.65);
-    $('#vSay').onclick = score;
+    $('#vSay').onclick = () => (stopRec ? stopRec() : score());
+    $('#vEar').onchange = () => localStorage.setItem('diwa-ear', $('#vEar').value);
     const chips = (t) => { $('#sChips').innerHTML = String(t).split(/\s+/).filter(Boolean).map((w, wi) => `<span style="margin-right:18px;white-space:nowrap">${syllables(w).map((sy, si) => `<span class="pill" data-ch="${wi}-${si}" style="font-size:1.3rem;padding:4px 10px">${esc(sy)}</span>`).join('<span class="muted">·</span>')}</span>`).join(''); };
     const light = (wi, si) => { view.querySelectorAll('[data-ch]').forEach((c) => { const on = c.dataset.ch === wi + '-' + si; c.style.background = on ? 'var(--brass)' : ''; c.style.color = on ? 'var(--night)' : ''; }); };
     const bySyl = (t) => { chips(t); window.DIWA_SAY_SYLLABLES(t, light); };
