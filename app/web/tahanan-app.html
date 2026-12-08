@@ -2926,6 +2926,8 @@ p, li, td, th, h1, h2, h3, h4, .genii-card, .mode-btn { overflow-wrap: anywhere;
       <label class="gul-pick"><span>Centre word</span>
         <input id="gul-word" list="gul-words" placeholder="e.g. kapayapaan" autocomplete="off" /></label>
       <datalist id="gul-words"></datalist>
+      <label class="gul-pick"><span>or a branch of the Tree</span><select id="gul-sanga"><option value="">…</option></select></label>
+      <label class="gul-pick"><span>or a locus</span><select id="gul-locus"><option value="">…</option></select></label>
       <button type="button" class="gul-chip" id="gul-go">Put in the centre</button>
     </div>
     <div class="gul-grid">
@@ -2989,8 +2991,8 @@ p, li, td, th, h1, h2, h3, h4, .genii-card, .mode-btn { overflow-wrap: anywhere;
   const ROSE = new Map(G.rose.wheel.map((r) => [r.syl, r]));
 
   // Which Baybayin letter a word starts with (ng before n; e with i, o with u).
-  function letterOf(name) {
-    if (name !== name.toLowerCase()) return null; // notes such as 'Chinese loanwords' are not words
+  function letterOf(name, loose) {
+    if (!loose && name !== name.toLowerCase()) return null; // notes such as 'Chinese loanwords' are not words
     const s = name.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
     if (s.startsWith('ng')) return 'nga';
     for (const l of L) if (l.syl !== 'nga' && l.onsets.some((o) => s.startsWith(o))) return l.syl;
@@ -3012,7 +3014,32 @@ p, li, td, th, h1, h2, h3, h4, .genii-card, .mode-btn { overflow-wrap: anywhere;
     for (const t of b.twigs || []) { for (const w of t.words || []) { TWIG.set(w, t.words); all.push(w); } }
     for (const w of all) BRANCH.set(w, all);
   }
+  const BR = new Map(((D.tree || {}).branches || []).map((b) => [b.code, b]));
+  const LOC = new Map((D.loci || []).map((l) => [l.name, l]));
+  const valid = (c) => c === 'Rose' || WORDS.has(c) || (c.startsWith('sanga:') && BR.has(c.slice(6))) || (c.startsWith('locus:') && LOC.has(c.slice(6)));
+  const label = (c) => c.startsWith('sanga:') ? BR.get(c.slice(6)).tl : c.startsWith('locus:') ? c.slice(6) : c;
+  function fillSanga(code) {
+    const slots = {};
+    for (const t of BR.get(code).twigs || []) for (const w of (t.words || []).slice().sort()) {
+      const s = letterOf(w); if (s && WORDS.has(w)) (slots[s] = slots[s] || []).push({ word: w, why: 'twig ' + t.code + ' · ' + t.tl });
+    }
+    return slots;
+  }
+  function fillLocus(name) {
+    const slots = {}, L0 = LOC.get(name);
+    for (const st0 of L0.stations || []) {
+      const s = st0.item && letterOf(st0.item.trim(), true);
+      if (s) (slots[s] = slots[s] || []).push({ word: st0.item, en: (st0.meaning || '').split('·')[0].trim(), tl: st0.sentence || '', image: st0.imago || '', why: 'station ' + st0.roman + ' · ' + (st0.stair || '') });
+    }
+    for (const w of [...WORDS.values()].sort((a, b) => a.name.localeCompare(b.name))) {
+      if (!((w.relations || {}).locus || []).includes(name) && !((w.relations || {}).station || []).some((x) => x.includes(name))) continue;
+      const s = letterOf(w.name); if (s) (slots[s] = slots[s] || []).push({ word: w.name, why: 'a word placed here' });
+    }
+    return slots;
+  }
   function fill(centre) {
+    if (centre.startsWith('sanga:')) return fillSanga(centre.slice(6));
+    if (centre.startsWith('locus:')) return fillLocus(centre.slice(6));
     const seen = new Set([centre]); const slots = {};
     const tiers = [[...(LINKS.get(centre) || [])].sort(), (TWIG.get(centre) || []).slice().sort(), (BRANCH.get(centre) || []).slice().sort()];
     const why = ['linked to it', 'same twig', 'same branch'];
@@ -3024,7 +3051,7 @@ p, li, td, th, h1, h2, h3, h4, .genii-card, .mode-btn { overflow-wrap: anywhere;
     return slots;
   }
 
-  let centre = st.centre && (st.centre === 'Rose' || WORDS.has(st.centre)) ? st.centre : 'Rose';
+  let centre = st.centre && valid(st.centre) ? st.centre : 'Rose';
   let at = 0, slots = {}, pick = {};
 
   // datalist of every word
@@ -3034,7 +3061,7 @@ p, li, td, th, h1, h2, h3, h4, .genii-card, .mode-btn { overflow-wrap: anywhere;
     if (centre === 'Rose') { const r = ROSE.get(syl); return r ? { word: r.word, tl: r.tl, en: r.en, image: r.image, why: 'Rose wheel' } : null; }
     const c = slots[syl]; if (!c || !c.length) return null;
     const e = c[(pick[syl] || 0) % c.length]; const w = WORDS.get(e.word) || {};
-    return { word: e.word, en: w.en || '', why: e.why, more: c.length };
+    return { word: e.word, en: e.en || w.en || '', tl: e.tl || '', image: e.image || '', why: e.why, more: c.length };
   }
 
   function drawWheel() {
@@ -3054,9 +3081,9 @@ p, li, td, th, h1, h2, h3, h4, .genii-card, .mode-btn { overflow-wrap: anywhere;
         + `</g>`;
     });
     g += `</g><polygon class="gul-pointer" points="-9,-196 9,-196 0,-180"/>`;
-    const name = centre === 'Rose' ? 'Rose' : centre;
+    const name = label(centre);
     const fs = name.length > 11 ? 17 : name.length > 7 ? 22 : 30;
-    const sub = centre === 'Rose' ? '40 · ang gitna' : ((WORDS.get(centre) || {}).major_tl ? (WORDS.get(centre).major_tl + ' · ang gitna') : 'ang gitna');
+    const sub = centre === 'Rose' ? '40 · ang gitna' : centre.startsWith('sanga:') ? 'sanga ' + centre.slice(6) : centre.startsWith('locus:') ? 'locus · ang gitna' : ((WORDS.get(centre) || {}).major_tl ? (WORDS.get(centre).major_tl + ' · ang gitna') : 'ang gitna');
     g += `<text class="gul-centre" y="4" style="font-size:${fs}px">${esc(name)}</text><text class="gul-centre-sub" y="30">${esc(sub)}</text>`;
     svg.innerHTML = g;
     svg.querySelectorAll('.gul-slot').forEach((el) => {
@@ -3078,12 +3105,12 @@ p, li, td, th, h1, h2, h3, h4, .genii-card, .mode-btn { overflow-wrap: anywhere;
       h += `<p class="gul-why">${esc(e.why)}${e.more > 1 ? ` · ${e.more} words fit here <button type="button" class="gul-chip gul-small" id="gul-another">Another word</button>` : ''}</p>`;
       if (centre === 'Rose') h += `<p class="gul-why">⚠️ My own sentence, not yet checked by a native speaker.</p>`;
     } else {
-      h += `<p class="gul-empty">No word on the Tree starts with <b>${esc(l.syl)}</b> and links to <b>${esc(centre)}</b> yet. This letter is yours: make a picture below.</p>`;
+      h += `<p class="gul-empty">No word on the Tree starts with <b>${esc(l.syl)}</b> and links to <b>${esc(label(centre))}</b> yet. This letter is yours: make a picture below.</p>`;
     }
     h += `<div class="gul-own"><p class="gul-h4">Make it yours</p>`
       + `<label>Your picture<textarea id="gul-own-img" rows="2" placeholder="What do you see at this letter?">${esc(own.img || '')}</textarea></label>`
       + `<label>Your sentence<input id="gul-own-tl" placeholder="Tagalog sentence" value="${esc(own.tl || '')}" /></label></div>`;
-    if (at === N - 1) h += `<p class="gul-end">The last letter. Come back to the centre: <span class="tl">${esc(centre === 'Rose' ? 'Rose' : centre)}</span>. <i>Kapayapaan.</i></p>`;
+    if (at === N - 1) h += `<p class="gul-end">The last letter. Come back to the centre: <span class="tl">${esc(label(centre))}</span>. <i>Kapayapaan.</i></p>`;
     panel.innerHTML = h;
     const keep = () => { const v = { img: document.getElementById('gul-own-img').value.trim(), tl: document.getElementById('gul-own-tl').value.trim() };
       if (v.img || v.tl) st.own[k] = v; else delete st.own[k]; save(); drawList(); };
@@ -3104,13 +3131,18 @@ p, li, td, th, h1, h2, h3, h4, .genii-card, .mode-btn { overflow-wrap: anywhere;
     const filled = L.filter((l) => entry(l.syl)).length;
     document.getElementById('gul-note').textContent = centre === 'Rose'
       ? 'The Rose wheel lives in the vault as gulong/Gulong ni Rose. Your own pictures stay in this browser.'
-      : `${filled} of ${N} letters have a word linked to ${centre}. Fill the rest with your own pictures.`;
+      : `${filled} of ${N} letters have a word ${centre.startsWith('sanga:') ? 'on the branch' : centre.startsWith('locus:') ? 'from this locus' : 'linked to'} ${label(centre)}. Fill the rest with your own pictures.`;
   }
 
   function render() { drawWheel(); drawPanel(); drawList(); }
   function setCentre(c) { centre = c; at = 0; pick = {}; slots = c === 'Rose' ? {} : fill(c); st.centre = c; save(); render(); }
 
   document.getElementById('gul-rose').addEventListener('click', () => setCentre('Rose'));
+  const sSel = document.getElementById('gul-sanga'), lSel = document.getElementById('gul-locus');
+  sSel.innerHTML += [...BR.values()].map((b) => `<option value="${esc(b.code)}">${esc(b.code)} ${esc(b.tl)}</option>`).join('');
+  lSel.innerHTML += [...LOC.keys()].map((n) => `<option>${esc(n)}</option>`).join('');
+  sSel.addEventListener('change', () => { if (sSel.value) setCentre('sanga:' + sSel.value); });
+  lSel.addEventListener('change', () => { if (lSel.value) setCentre('locus:' + lSel.value); });
   const go = () => { const v = document.getElementById('gul-word').value.trim();
     if (v.toLowerCase() === 'rose') return setCentre('Rose');
     if (WORDS.has(v)) setCentre(v); else document.getElementById('gul-note').textContent = `"${v}" is not a word note in the vault yet.`; };
@@ -3118,6 +3150,13 @@ p, li, td, th, h1, h2, h3, h4, .genii-card, .mode-btn { overflow-wrap: anywhere;
   document.getElementById('gul-word').addEventListener('keydown', (e) => { if (e.key === 'Enter') go(); });
   document.getElementById('gul-prev').addEventListener('click', () => { at = (at - 1 + N) % N; render(); });
   document.getElementById('gul-next').addEventListener('click', () => { at = (at + 1) % N; render(); });
+  // a link from the main app: tahanan-app.html#gulong?c=<word | sanga:NN | locus:Name>
+  const hm = /^#gulong(?:\?c=(.*))?$/.exec(location.hash);
+  if (hm) {
+    const c = hm[1] ? decodeURIComponent(hm[1]) : '';
+    if (c && valid(c)) centre = c;
+    const tab = document.querySelector('[data-target="mod-gulong"]'); if (tab) window.addEventListener('load', () => tab.click());
+  }
   setCentre(centre);
 
   // ---------- Pihit: two wheels (letter × Net relation) ----------
