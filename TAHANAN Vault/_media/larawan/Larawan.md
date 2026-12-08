@@ -301,3 +301,33 @@ Look at the picture, say the word, then open the fold. Made by tools/larawan/gen
 > [!question]- 51: what word lives here?
 > **salo-salo** · shared meal · Nagkuwentuhan at nagtawanan kami sa salo-salo = We swapped stories and laughed together at the feast
 > 51 · Boracay · To Live · salo-salo
+
+![[st-052-boracay-to-think.jpg|300]]
+
+> [!question]- 52: what word lives here?
+> **limot** · forget · Hindi kita makakalimutan = I'll never forget you
+> 52 · Boracay · To Think · limot
+
+![[st-053-boracay-to-imagine.jpg|300]]
+
+> [!question]- 53: what word lives here?
+> **masaya** · happy · Masayang-masaya ang limang magkakaibigan = The five friends are so very happy
+> 53 · Boracay · To Imagine · masaya
+
+![[st-054-boracay-to-reason.jpg|300]]
+
+> [!question]- 54: what word lives here?
+> **at** · and · Naglaro kami ng volleyball at lumangoy pagkatapos = We played volleyball and went swimming afterward
+> 54 · Boracay · To Reason · at
+
+![[st-055-boracay-to-understand.jpg|300]]
+
+> [!question]- 55: what word lives here?
+> **sino** · who · Sino-sino ang dumating? = Who (all) came?
+> 55 · Boracay · To Understand · sino
+
+![[st-056-boracay-to-intend.jpg|300]]
+
+> [!question]- 56: what word lives here?
+> **langoy** · swim · Lalangoy tayo bukas ng madaling-araw = We'll go swimming tomorrow at dawn
+> 56 · Boracay · To Intend · langoy
