@@ -56,7 +56,7 @@ class Larawan(unittest.TestCase):
 
         with tempfile.TemporaryDirectory() as d:
             ids = ",".join(i["id"] for i in self.data["items"][:3])
-            args = ["--out", f"{d}/L", "--media", f"{d}/m", "--only", ids]
+            args = ["--out", f"{d}/L", "--media", f"{d}/m", "--only", ids, "--chunk", "2", "--rest", "0"]
             idx = gen.run(args, make=paint)
             self.assertEqual(len(idx), 3)
             self.assertEqual(len(list(Path(d, "m").glob("*.jpg"))), 3)

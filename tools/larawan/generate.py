@@ -5,6 +5,10 @@
     py tools/larawan/generate.py                    all pictures not made yet (run overnight)
     py tools/larawan/generate.py --only station     only station pictures (or chain, opposite, or picture ids)
     py tools/larawan/generate.py --page-only        just rebuild the gallery page
+    py tools/larawan/generate.py --limit 5          just the next 5 (one chunk)
+
+Pictures are made in chunks of 5 (--chunk): after each chunk the gallery is updated and the
+laptop rests --rest seconds. Closing the window between chunks loses nothing.
 
 Prompts come from "TAHANAN Vault/_data/larawan/prompts.json" (written by make_prompts.py
 from the station images, chains and opposites; Rose appears only as a red rose, never a face).
@@ -205,6 +209,8 @@ def run(argv=None, make=None):
     ap.add_argument("--size", type=int, default=512)
     ap.add_argument("--only", default="")
     ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--chunk", type=int, default=5, help="pictures per chunk; the laptop rests between chunks")
+    ap.add_argument("--rest", type=int, default=20, help="seconds to rest between chunks")
     ap.add_argument("--redo", action="store_true", help="make pictures again even if they exist")
     ap.add_argument("--page-only", action="store_true")
     a = ap.parse_args(argv)
@@ -234,6 +240,13 @@ def run(argv=None, make=None):
         secs = paint_one(i, style, make, out, media, index, a.model, a.steps, a.size)
         made += 1
         print(f"[{n}/{len(todo)}] {i['id']}  {secs}s")
+        if a.chunk and n % a.chunk == 0 and n < len(todo):
+            # a chunk is done and saved: safe to close the window now; the next run carries on from here
+            write_page(out, items, index)
+            if media:
+                write_note(media, items, index)
+            print(f"-- chunk of {a.chunk} done ({n}/{len(todo)}). Resting {a.rest} s; close the window to stop safely.")
+            time.sleep(a.rest)
     write_page(out, items, index)
     if media:
         write_note(media, items, index)
