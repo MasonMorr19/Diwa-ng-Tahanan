@@ -14,7 +14,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from gulong_data import LETTERS, ROSE_WHEEL, ROSE_PEG, ROSE_LETTERS, SOURCES, RELATIONS, LADDER, LADDER_SOURCES
+from gulong_data import LETTERS, ROSE_WHEEL, ROSE_PEG, ROSE_LETTERS, SOURCES, RELATIONS, LADDER, LADDER_SOURCES, GATES, SCENES, SCENE_SOURCES
 
 VAULT = HERE.parent.parent / "TAHANAN Vault"
 DIR = VAULT / "gulong"
@@ -84,7 +84,9 @@ def hub():
           "3. **Hagdan** (the ladder): Virgilio Enriquez's eight levels of relating to others, from *pakikitungo* "
           "(civility) to *pakikiisa* (being one with), with Rose on the top rung. Bruno's wheels climb a ladder to "
           "oneness; this is a Filipino ladder that does the same. See [[Hagdan ng Kapwa]].",
-          "4. **Tatlong Pintuan** (three gates): is it true, is it kind, is it needed? *(coming)*",
+          "4. **Tatlong Pintuan** (three gates): a habit wheel. Before you speak, a sentence passes three gates: "
+          "*Totoo ba? Mabuti ba ang hangarin? Kailangan ba?* (Is it true? Is it meant well? Is it needed?). "
+          "See [[Tatlong Pintuan]].",
           "",
           "## How to turn it (two minutes)",
           "",
@@ -104,6 +106,7 @@ def hub():
           "",
           "- wheel:: [[Gulong ni Rose]]",
           "- ladder:: [[Hagdan ng Kapwa]]",
+          "- gates:: [[Tatlong Pintuan]]",
           "- letters:: [[Baybayin]]",
           "- pegs:: [[Major System]]",
           "- tree:: [[Tagalog Tree]]",
@@ -203,6 +206,59 @@ def ladder_note():
     return "\n".join(L)
 
 
+def gates_note():
+    L = [front("Tatlong Pintuan"),
+         "> [!noun] 🚪 The three gates of speech",
+         "> Before a sentence leaves your mouth it passes three gates. If it stops at any gate, you stay quiet, and "
+         "feel good about it. If it passes all three, you speak.",
+         "",
+         "## One example first",
+         "",
+         "You heard that a neighbour owes money: *May utang daw ang kapitbahay natin.* The little word "
+         "[[daw]] says you only heard it. Gate one, *Totoo ba?*, asks if you know it is true. You don't, so you "
+         "stay quiet.",
+         "",
+         "## The gates",
+         "",
+         "| Gate | Tagalog | English | Passes | Stops |",
+         "|---|---|---|---|---|"]
+    for i, (tl, en, yes, no) in enumerate(GATES, 1):
+        L.append(f"| {i} | *{tl}* | {en} | {yes} | {no} |")
+    L += ["",
+          "The signs come from the speech wheel in Martin Faulks' talk on Bruno's memory wheels (feather for truth, "
+          "stone for falsehood; heart for good intent, lightning for malice; open hand for needed, cross for not). "
+          "The Tagalog wording of the gates is mine ⚠️.",
+          "",
+          "## Practice scenes",
+          "",
+          "| Where | You want to say | True? | Meant well? | Needed? | Then | Better |",
+          "|---|---|---|---|---|---|---|"]
+    yn = lambda b: "oo" if b else "hindi"
+    for where, tl, en, (t, k, n), why, better, src in SCENES:
+        then = "**Magsalita** (speak)" if (t and k and n) else "**Manahimik** (stay quiet)"
+        cite_s = f" ({cite(*SCENE_SOURCES[src])})" if src else ""
+        L.append(f"| {where} | *{tl}* ({en}) | {yn(t)} | {yn(k)} | {yn(n)} | {then} | {('*' + better + '*') if better and not better.startswith('(') else better}{cite_s} |")
+    L += ["",
+          "## How to rehearse",
+          "",
+          "1. Sit still and feel the wish to speak: *Gusto kong magsalita.*",
+          "2. Walk the sentence through the gates, one at a time. Answer each one honestly: *oo* or *hindi*.",
+          "3. If a gate stops it, stay quiet and feel good about the quiet. Then say the better line, if there is one.",
+          "4. If it passes all three, say it aloud.",
+          "5. Ten or twenty turns a day make it a habit, the talk says. This is how *kapayapaan* starts: in the mouth.",
+          "",
+          "⚠️ Scenes, verdicts and better lines are my own unless a source is named; not speaker-checked.",
+          "",
+          "## Relations",
+          "",
+          "- hub:: [[Gulong ng Loob]]",
+          "- words:: [[daw]], [[utang]], [[luto]], [[asin]], [[subok]], [[lamay]], [[ingat]], [[ulan]]",
+          "- theme:: [[kapayapaan]], [[loob]]",
+          "- person:: [[Rose]]",
+          ""]
+    return "\n".join(L)
+
+
 def data():
     return {
         "made_by": "tools/gulong/make_gulong.py",
@@ -211,6 +267,9 @@ def data():
         "ladder": [{"tl": t, "gloss": g, "plain": p, "group": gr, "say": sy, "en": e, "who": w}
                    for t, g, p, gr, sy, e, w in LADDER],
         "ladder_sources": [t for t, _ in LADDER_SOURCES],
+        "gates": [{"tl": t, "en": e, "yes": y, "no": n} for t, e, y, n in GATES],
+        "scenes": [{"where": w, "tl": t, "en": e, "pass": list(p), "why": why, "better": b,
+                    "source": SCENE_SOURCES[src][0] if src else ""} for w, t, e, p, why, b, src in SCENES],
         "rose": {"peg": ROSE_PEG, "letters": list(ROSE_LETTERS),
                  "wheel": [{"syl": s, "word": ROSE_WHEEL[s][0], "tl": ROSE_WHEEL[s][1], "en": ROSE_WHEEL[s][2],
                             "image": ROSE_WHEEL[s][3]} for _, s, _, _ in LETTERS]},
@@ -225,6 +284,7 @@ def main():
     assert len({s for _, s, _, _ in LETTERS}) == len(LETTERS) == len(ROSE_WHEEL)
     out = {DIR / "Gulong ng Loob.md": hub(), DIR / "Gulong ni Rose.md": rose_note(have),
            DIR / "Hagdan ng Kapwa.md": ladder_note(),
+           DIR / "Tatlong Pintuan.md": gates_note(),
            JSON: json.dumps(data(), ensure_ascii=False, indent=1) + "\n"}
     changed = []
     for p, text in out.items():

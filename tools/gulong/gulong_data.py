@@ -130,3 +130,40 @@ LADDER_SOURCES = [
     ("Tuttle Publishing, culture notes for *Learning Tagalog* (Barrios & Camagong), lesson 19",
      "https://www.tuttlepublishing.com/content/docs/9780804842624/Mga%20Talang%20Pangkultura%20(Culture%20Notes)/Lesson%2019_Culture%20Notes.pdf"),
 ]
+
+# Tatlong Pintuan (three gates): the speech-habit wheel from Faulks' talk (is it true, is it meant well,
+# is it needed?). The Tagalog wording of the gates is mine (⚠️). Signs as in the talk: feather/stone,
+# heart/lightning, open hand/cross.
+GATES = [
+    ("Totoo ba?", "Is it true?", "🪶", "🪨"),
+    ("Mabuti ba ang hangarin?", "Is it meant well?", "❤️", "⚡"),
+    ("Kailangan ba?", "Is it needed?", "✋", "✖"),
+]
+# Scenes: setting, Tagalog line, English, (true, kind, needed), why it stops (or "" if it passes), a better line, source key
+SCENES = [
+    ("Rose is smiling at something you said.", "Ang ganda ng ngiti mo, Rose.", "Your smile is beautiful, Rose.",
+     (True, True, True), "", "", ""),
+    ("You heard something about a neighbour from someone else.", "May utang daw ang kapitbahay natin.",
+     "They say our neighbour owes money.", (False, False, False),
+     "*Daw* marks hearsay: you only heard it, so you don't know it is true. The first gate stops it.",
+     "", ""),
+    ("A friend cooked for you and it needs salt.", "Ang pangit ng luto mo.", "Your cooking is bad.",
+     (True, False, True), "It may be true, but said like this it only hurts. The second gate stops it.",
+     "Salamat sa luto mo! Kulang lang ng kaunting asin.", ""),
+    ("A friend is about to walk into a meeting with their shirt inside out.", "Baligtad ang damit mo.",
+     "Your shirt is inside out.", (True, True, True), "", "", ""),
+    ("Someone tried again and failed again.", "Sinabi ko na sa iyo!", "I told you so!",
+     (True, False, False), "True, and nobody needs to hear it now. The second gate stops it.",
+     "Ayos lang. Subukan natin ulit.", ""),
+    ("At a lamay, a friend is grieving.", "Move on ka na. Okay na 'yan.", "Move on. It's fine now.",
+     (False, False, False), "It is not true that they are fine, and it pushes the grief away. A Filipino counsellor "
+     "lists it as a line to avoid at a wake.", "Sige, magkuwento ka lang.", "gma"),
+    ("Rose is leaving and it is raining hard.", "Ingat ka sa daan, umuulan.", "Take care on the road, it's raining.",
+     (True, True, True), "", "", ""),
+    ("You want to say it again, for the fifth time today.", "Mahal kita, Rose.", "I love you, Rose.",
+     (True, True, True), "Some words pass every gate every time.", "", ""),
+]
+SCENE_SOURCES = {
+    "gma": ("GMA News, *Ano ang mga dapat gawin at salitang dapat iwasan pag nakikiramay…* (counsellor Ongson)",
+            "https://www.gmanetwork.com/news/balitambayan/talakayan/925610/ano-ang-mga-dapat-gawin-at-salitang-dapat-iwasan-pag-nakikiramay-sa-taong-nawalan-ng-mahal-sa-buh/story/"),
+}

@@ -68,7 +68,7 @@ Rose is **40** in both Major Systems (r = 4, s = 0), so ᜍ *ra* and ᜐ *sa* ar
    | *nasa* | found at | *Ang … ay nasa ___.* |
 
 3. **Hagdan** (the ladder): Virgilio Enriquez's eight levels of relating to others, from *pakikitungo* (civility) to *pakikiisa* (being one with), with Rose on the top rung. Bruno's wheels climb a ladder to oneness; this is a Filipino ladder that does the same. See [[Hagdan ng Kapwa]].
-4. **Tatlong Pintuan** (three gates): is it true, is it kind, is it needed? *(coming)*
+4. **Tatlong Pintuan** (three gates): a habit wheel. Before you speak, a sentence passes three gates: *Totoo ba? Mabuti ba ang hangarin? Kailangan ba?* (Is it true? Is it meant well? Is it needed?). See [[Tatlong Pintuan]].
 
 ## How to turn it (two minutes)
 
@@ -88,6 +88,7 @@ Rose is **40** in both Major Systems (r = 4, s = 0), so ᜍ *ra* and ᜐ *sa* ar
 
 - wheel:: [[Gulong ni Rose]]
 - ladder:: [[Hagdan ng Kapwa]]
+- gates:: [[Tatlong Pintuan]]
 - letters:: [[Baybayin]]
 - pegs:: [[Major System]]
 - tree:: [[Tagalog Tree]]
