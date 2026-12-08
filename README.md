@@ -345,8 +345,11 @@ The **Net** lines themselves come from `tools/tree/net_data.py`: opposites and s
 
 Idioms, culture-bound expressions and anthropology words live as data in `tools/tree/idioms_data.py` and `tools/tree/anthro_data.py` (every entry lists its sources). `make_fruit.py` writes them into `sawikain/`, `pahayag/` and `words/`; it only overwrites notes it made itself (`made-by: tree`) and stops on a name clash.
 
+**Bugtong (riddles)** live in `tools/tree/riddles_data.py`. A riddle becomes a note in `bugtong/` only when two independent sources give the same picture and answer; each note has the riddle, its answer in a fold, a Baybayin line, the old form, sources and a Rose line. Riddles found in one source stay in the table on `bugtong/Mga Bugtong.md`, printed exactly as the source has them. The main old source is Frederick Starr, *A Little Book of Filipino Riddles* (1909, public domain, Project Gutenberg #14358), with riddles in Tagalog, Pampangan and Bisayan (his Bisayan looks like Hiligaynon). In the Puno room riddles hang as ❓ fruit showing the riddle, not the answer.
+
 ```
 python3 tools/tree/make_fruit.py    # write idioms, expressions and anthropology words
+python3 tools/tree/make_riddles.py  # write bugtong/ (riddles with two sources) and the Mga Bugtong hub
 python3 tools/tree/make_leaves.py   # write nouns that have Tatoeba evidence
 python3 tools/tree/make_verbs.py    # write verbs whose built forms appear in Tatoeba
 python3 tools/tree/grow.py          # rewrite puno/, _data/puno/tree.json (the app's Puno room) and the sanga:: lines

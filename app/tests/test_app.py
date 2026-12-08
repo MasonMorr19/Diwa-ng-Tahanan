@@ -101,6 +101,9 @@ class VaultBuild(unittest.TestCase):
         months = sorted(m for x in t["seasons"] for m in x["months"])
         self.assertEqual(months, list(range(1, 13)), "every month has exactly one season")
         self.assertGreaterEqual(len(t["year"]), 15)
+        riddles = [f for b in t["branches"] for tw in b["twigs"] for f in tw["fruit"] if f["kind"] == "bugtong"]
+        self.assertGreaterEqual(len(riddles), 10)
+        self.assertTrue(all(f.get("tl") for f in riddles), "every bugtong fruit carries its riddle line")
 
     def test_public_phone_copy_drops_our_own_day(self):
         sys.path.insert(0, str(APP.parent / "tools"))

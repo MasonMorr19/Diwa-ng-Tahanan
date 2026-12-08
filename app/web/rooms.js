@@ -1041,7 +1041,7 @@ function punoSVG(T, loci, sel, net, showVines, sky) {
     });
     for (let q = 0; q < Math.min(fruit, 5); q++) {
       const a = dir + (q - 2) * 0.22;
-      out.push(`<circle data-b="${b.code}" cx="${f(p.x + 22 * Math.cos(a))}" cy="${f(p.y - 22 * Math.sin(a) + 10)}" r="4.2" fill="#b65c42"><title>${fruit} idiom${fruit === 1 ? '' : 's'} and expressions</title></circle>`);
+      out.push(`<circle data-b="${b.code}" cx="${f(p.x + 22 * Math.cos(a))}" cy="${f(p.y - 22 * Math.sin(a) + 10)}" r="4.2" fill="#b65c42"><title>${fruit} idiom${fruit === 1 ? '' : 's'}, expressions and riddles</title></circle>`);
     }
     if (full) out.push(`<g data-b="${b.code}" transform="translate(${f(p.x)} ${f(p.y + 26)})"><line x1="0" y1="-12" x2="0" y2="-4" stroke="#c6a15b"/><path d="M0 -6 L3 2 L11 2 L5 7 L7 15 L0 10 L-7 15 L-5 7 L-11 2 L-3 2 Z" fill="#e6c374"/><title>Parol: every twig on this bough is full</title></g>`);
     for (let q = 0; q < Math.min(Math.ceil(seeds / 6), 3); q++) out.push(`<ellipse cx="${f(500 + (p.x - 500) * 0.8 - 6 + q * 7)}" cy="${f(806 + (q % 2) * 3)}" rx="2.2" ry="1.4" fill="#a9a798" opacity=".7" pointer-events="none"/>`);
@@ -1168,16 +1168,16 @@ R.puno = {
         <p class="small muted">${t.have} of ${t.target} words · ${esc(t.status)}</p>
         <div class="puno-bar"><span style="width:${Math.min(100, Math.round(100 * t.have / t.target))}%"></span></div>
         <div style="margin-top:6px">${t.words.map(chip).join('')}</div>
-        ${t.fruit.length ? `<div style="margin-top:4px">${t.fruit.map((x) => `<span class="pill fruit" data-note="${esc(x.note)}" title="${x.kind === 'idiom' ? 'idiom' : 'expression'}">${esc(x.name)}</span>`).join('')}</div>` : ''}
+        ${t.fruit.length ? `<div style="margin-top:4px">${t.fruit.map((x) => `<span class="pill fruit" data-note="${esc(x.note)}" title="${x.kind === 'idiom' ? 'idiom' : x.kind === 'bugtong' ? 'riddle (bugtong): guess first' : 'expression'}">${x.kind === 'bugtong' ? '❓ ' + esc(x.tl || 'bugtong') : esc(x.name)}</span>`).join('')}</div>` : ''}
         ${t.seeds.length ? `<p class="puno-seeds">Seeds waiting for a second source: ${t.seeds.map((s) => esc(s[0])).join(', ')}</p>` : ''}</div>`).join('')}
       ${netBox}
       <p class="small" style="margin-top:12px"><a data-note="${esc(b.note)}">Read the branch note</a> · <a href="#/puno">Whole tree</a></p>`
       : `<p class="eyebrow">Puno ng Tagalog</p><h2>Tap a branch</h2>
       <p class="sub">Each of the 34 branches is a part of life. Everyday things grow low and wide; ideas, faith, history and peace grow near the top. Grammar is the trunk, and the roots go down to Rose's places in the palace.</p>
-      <p class="small">Leaves are words already in the vault. Small brown dots are bare stalks: room for words still to come. Orange fruit are idioms and expressions. A parol hangs on a branch when every twig is full. Grey seeds on the ground are words waiting for a second source.</p>
+      <p class="small">Leaves are words already in the vault. Small brown dots are bare stalks: room for words still to come. Orange fruit are idioms, expressions and riddles (❓ tap one, guess, then open it for the answer). A parol hangs on a branch when every twig is full. Grey seeds on the ground are words waiting for a second source.</p>
       <p class="small">Coloured vines are the Balete: the Net that ties words across branches (opposites dashed). Tap a branch to light its vines and list every link.</p>`;
     view.innerHTML = `<p class="eyebrow">Puno · the Tagalog Tree</p><h1>Every word on one tree</h1>
-    <p class="sub">${words} words on 97 twigs, ${pct}% of the tree's estimated size, and ${fruitN} idioms and expressions as fruit.</p>
+    <p class="sub">${words} words on 97 twigs, ${pct}% of the tree's estimated size, and ${fruitN} idioms, expressions and riddles as fruit.</p>
     <div class="puno-wrap"><div class="panel puno-pic"><div class="puno-zoom"><button class="btn" data-z="1" title="Zoom in">+</button><button class="btn" data-z="-1" title="Zoom out">−</button><button class="btn" data-z="0" title="Whole tree">⟲</button><button class="btn${showVines ? ' on' : ''}" id="punoVines" title="Show or hide the Balete vines">Balete</button><a class="btn" href="#/puno/poster" title="The whole tree as a poster to print or save">Poster</a></div>
       ${skyBar}
       ${punoSVG(T, loci, sel, net, showVines, sky)}
