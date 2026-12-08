@@ -35,12 +35,11 @@ and to your father the same: "Tatay!"
 
 A morning greeting from 1907: a kiss on the mother's cheek and on the father's hand. Compare today's [[mano]].
 
-## As printed in 1907
-
-*Pagkagising mo na ay agad n~g hagkan*  
-*ang pisn~gi n~g ina't ang sa amang kamay,*  
-*kasabay n~g bating malugod na "¡Inay!"*  
-*sa ama'y gayon din, ang bati ay "¡Tatay!"*  
+> [!old]- Old spelling · as printed in 1907
+> *Pagkagising mo na ay agad n~g hagkan*  
+> *ang pisn~gi n~g ina't ang sa amang kamay,*  
+> *kasabay n~g bating malugod na "¡Inay!"*  
+> *sa ama'y gayon din, ang bati ay "¡Tatay!"*  
 
 ⚠️ The modern spelling and the English are mine. Not speaker-checked. I read *agad n~g hagkan* as *agad nang hagkan* (kiss at once).
 

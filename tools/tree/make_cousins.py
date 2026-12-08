@@ -36,13 +36,17 @@ def note(name, title, twig, intro, rows, names):
          f'tags:\n  - tree\n  - pinsan\n  - bisaya\ncssclasses:\n  - g-noun\nverified: "no"\n{MARK}---\n',
          f"# {name}", "",
          f"> [!noun] 🍊 Pinsan · cousin words · {title}", f"> {intro}", "",
-         "| English | Bisaya today | Badlit | 1905 spelling | Tagalog | Note |", "|---|---|---|---|---|---|"]
+         "| English | Bisaya today | Badlit | Tagalog | Note |", "|---|---|---|---|---|"]
     for en, old, ceb, tl, nt in rows:
-        L.append(f"| {en} | **{ceb}** | {bay(plain(ceb))} | *{old}* | [[{tl}]] | {nt} |")
-    L += ["", "## How to read the old spelling", "",
-          "The 1905 book spells Bisaya the Spanish way: *c* for k (*camot* = kamót), *u* before a vowel for w (*lauas* = láwas), "
-          "*o* where today's spelling has u (*olo* = ulo). Accent marks in *Bisaya today* show the stressed syllable, as Wiktionary gives it. "
+        L.append(f"| {en} | **{ceb}** | {bay(plain(ceb))} | [[{tl}]] | {nt} |")
+    L += ["", "Accent marks in *Bisaya today* show the stressed syllable, as Wiktionary gives it. "
           "*Badlit* is the Visayan name for the same old script as Baybayin; it is written here with the modern final-consonant mark.", "",
+          "> [!old]- Old spelling · as printed in 1905",
+          "> The 1905 book spells Bisaya the Spanish way: *c* for k (*camot* = kamót), *u* before a vowel for w (*lauas* = láwas), "
+          "*o* where today's spelling has u (*olo* = ulo).", ">",
+          "> | English | 1905 spelling | Bisaya today |", "> |---|---|---|"]
+    L += [f"> | {en} | *{old}* | {ceb} |" for en, old, ceb, tl, nt in rows]
+    L += ["",
           "## Say it", "",
           "- *Rose, unsa ni sa Tagalog?* · Rose, what is this in Tagalog? (Bisaya: *unsa* = what; see [[unsa (Bis)]])", "",
           "⚠️ The tables pair each word by meaning; how the words feel in daily speech is not speaker-checked.", "",

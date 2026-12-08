@@ -32,10 +32,8 @@ made-by: "tree"
 
 It sits on your head, so it is always taller than you. *Alipin* is the old word for a bonded servant; see [[Old barangay]].
 
-## The old form
-
-*Bumili ako nang alipin mataas pa sa akin.*  
-as printed in Starr no. 95 (Tagalog).
+> [!old]- Old spelling · as printed in Starr no. 95 (Tagalog)
+> *Bumili ako nang alipin mataas pa sa akin.*
 
 ## Say it
 

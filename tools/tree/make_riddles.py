@@ -47,9 +47,9 @@ def riddle_note(r, names):
          "## Baybayin", "", bay(tl), "",
          "## Why it works", "", note, ""]
     if old:
-        L += ["## The old form", "", f"*{old}*  ", f"as printed in {old_src}.", ""]
+        L += ["> [!old]- Old spelling · as printed in " + old_src, f"> *{old}*", ""]
     if mine:
-        L += ["⚠️ The spelling above is my own modern spelling of the old form. Not speaker-checked.", ""]
+        L += ["⚠️ The riddle above is my own modern spelling of the old form. Not speaker-checked.", ""]
     L += ["## Say it", "",
           "Riddles start with *Bugtong-bugtong!* and the listener answers *Ano ito?* (What is it?). "
           "The English line is my own plain translation.", "",
@@ -74,15 +74,16 @@ def hub(names):
     for r in sorted(RIDDLES, key=lambda r: r[0]):
         L.append(f"| [[{r[0]}\\|{r[1]}]] | {r[3]} | {twig_label(r[5])} |")
     L += ["", "Cover the answer column and guess first. Each note hides its answer in a fold and has the riddle in Baybayin, "
-          "the old form where there is one, and its sources.", "",
+          "the old form in a fold where there is one, and its sources.", "",
           "## Waiting for a second source", "",
           f"From [{SRC['starr'][0]}]({SRC['starr'][1]}), printed exactly as Starr has them, old spelling and all "
           "(*c* and *qu* for k, *u* for w, *nang* for ng). His English is kept, sometimes shortened. "
           "Starr calls the last group *Bisayan*, but words like *sang*, *nga*, *ua-ay* and *cag* look like Hiligaynon (Ilonggo), "
           "not the Cebuano of the [[Bisaya]] wing. Bawdy riddles and ones that need church history to make sense are left out.", "",
-          "| No. | Language | Riddle (1909 spelling) | English | Answer | Twig |", "|---|---|---|---|---|---|"]
+          f"> [!old]- Old spelling · {len(WAITING)} riddles as printed in 1909",
+          "> | No. | Language | Riddle (1909 spelling) | English | Answer | Twig |", "> |---|---|---|---|---|---|"]
     for no, lang, txt, en, ans, twig in WAITING:
-        L.append(f"| {no} | {lang} | *{txt}* | {en} | {ans} | {twig} |")
+        L.append(f"> | {no} | {lang} | *{txt}* | {en} | {ans} | {twig} |")
     L += ["", "## Relations", "", "- tree:: [[Tagalog Tree]]", "- culture:: [[Kultura]]",
           "- cousins:: [[Bisaya]], [[Kapampangan]]", "- script:: [[Baybayin]]", "- person:: [[Rose]]", ""]
     return "\n".join(L)

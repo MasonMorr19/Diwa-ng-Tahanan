@@ -35,12 +35,11 @@ and put on your house clothes straight away.
 
 A whole morning routine in four lines of verbs: *maghilamos* (wash the face), *magmumog* (rinse the mouth), *maglinis* (clean), *maghusay* (tidy). Good for the *mag-* pattern.
 
-## As printed in 1907
-
-*Pagbaban~gon mo na'y agad maghilamos,*  
-*magpunas n~g kamay at saka magmumog,*  
-*maglinis n~g n~gipin, maghusay n~g buhok,*  
-*damit na pangbahay pagdaka'y isuot.*  
+> [!old]- Old spelling · as printed in 1907
+> *Pagbaban~gon mo na'y agad maghilamos,*  
+> *magpunas n~g kamay at saka magmumog,*  
+> *maglinis n~g n~gipin, maghusay n~g buhok,*  
+> *damit na pangbahay pagdaka'y isuot.*  
 
 ⚠️ The modern spelling and the English are mine. Not speaker-checked.
 

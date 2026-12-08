@@ -35,12 +35,11 @@ to pay no heed to the one you talk with.
 
 Listening first is part of *pakikiramdam*: feeling out the other person before you speak.
 
-## As printed in 1907
-
-*Sa lahat n~g m~ga pakikipanayam*  
-*ang nagsásalita'y mabuting pakingan,*  
-*sapagka at lubhang kapan~git-pan~gitan*  
-*ang di pumapasing sa kasalitaan.*  
+> [!old]- Old spelling · as printed in 1907
+> *Sa lahat n~g m~ga pakikipanayam*  
+> *ang nagsásalita'y mabuting pakingan,*  
+> *sapagka at lubhang kapan~git-pan~gitan*  
+> *ang di pumapasing sa kasalitaan.*  
 
 ⚠️ The modern spelling and the English are mine. Not speaker-checked. I read *pumapasing* as *pumapansin* (pays attention).
 

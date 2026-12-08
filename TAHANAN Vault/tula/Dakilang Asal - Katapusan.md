@@ -35,12 +35,11 @@ than the rich who were never taught.
 
 The book's closing lines: character (*asal*, *ugali*) counts for more than age or money.
 
-## As printed in 1907
-
-*MABUTI ANG BATANG MAY DAKILANG ASAL*  
-*KAY SA MATATANDANG WALANG NAMUMUAN~GAN*  
-*DAKILA ANG DUKHANG MAY UGALING MAHAL*  
-*KAY SA WALANG TUTONG M~GA MAYAYAMAN.*  
+> [!old]- Old spelling · as printed in 1907
+> *MABUTI ANG BATANG MAY DAKILANG ASAL*  
+> *KAY SA MATATANDANG WALANG NAMUMUAN~GAN*  
+> *DAKILA ANG DUKHANG MAY UGALING MAHAL*  
+> *KAY SA WALANG TUTONG M~GA MAYAYAMAN.*  
 
 ⚠️ The modern spelling and the English are mine. Not speaker-checked. *namumuwangan* is my guess at the modern spelling of *namumuan~gan*; I read the line as 'have gained no understanding'.
 

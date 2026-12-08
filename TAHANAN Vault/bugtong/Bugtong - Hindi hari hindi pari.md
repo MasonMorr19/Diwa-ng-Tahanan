@@ -32,10 +32,8 @@ made-by: "tree"
 
 Kings and priests wear fine robes; the clothesline wears everyone's washing.
 
-## The old form
-
-*Hindi hare, hinde pare, nag dadamet nang sari-sari.*  
-as printed in Starr no. 367 (Tagalog).
+> [!old]- Old spelling · as printed in Starr no. 367 (Tagalog)
+> *Hindi hare, hinde pare, nag dadamet nang sari-sari.*
 
 ## Say it
 

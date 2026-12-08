@@ -32,10 +32,8 @@ made-by: "tree"
 
 Starr's English: "Two black stones which reach far." The stones are the pupils; they reach as far as you can see.
 
-## The old form
-
-*Dalawang batong maitim malayo ang dinarating.*  
-as printed in Starr no. 43 (Tagalog).
+> [!old]- Old spelling · as printed in Starr no. 43 (Tagalog)
+> *Dalawang batong maitim malayo ang dinarating.*
 
 ## Say it
 

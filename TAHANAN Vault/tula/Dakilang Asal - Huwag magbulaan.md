@@ -35,12 +35,11 @@ better then not to speak at all.
 
 Truth, but with care for *kapwa*: if the truth would wound, silence can be kinder. A small lesson in *pakikiramdam*.
 
-## As printed in 1907
-
-*Huag magbulaan sa alin mang bagay,*  
-*palatuntunan mo'y ang katotohanan;*  
-*n~gunit sa taya mo'y kung may tatamaan,*  
-*mabuti pa n~ganing huag ka n~g magsaysay.*  
+> [!old]- Old spelling · as printed in 1907
+> *Huag magbulaan sa alin mang bagay,*  
+> *palatuntunan mo'y ang katotohanan;*  
+> *n~gunit sa taya mo'y kung may tatamaan,*  
+> *mabuti pa n~ganing huag ka n~g magsaysay.*  
 
 ⚠️ The modern spelling and the English are mine. Not speaker-checked. *nganing* is kept as printed; I am not sure of its modern form.
 

@@ -31,10 +31,9 @@ do not hurry: knock gently.
 
 Visiting manners: knock softly and wait. Many visitors also call *Tao po!* (someone's here) at the gate.
 
-## As printed in 1907
-
-*Sa alin mang pintô bago ka pumasok*  
-*ay huag magmadali't marahang tumugtog;*  
+> [!old]- Old spelling · as printed in 1907
+> *Sa alin mang pintô bago ka pumasok*  
+> *ay huag magmadali't marahang tumugtog;*  
 
 ⚠️ The modern spelling and the English are mine. Not speaker-checked.
 

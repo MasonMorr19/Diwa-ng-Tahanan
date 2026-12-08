@@ -32,12 +32,10 @@ made-by: "tree"
 
 The banana's flower and bunch come out from the top of the plant. An *aswang* is a creature of folk belief; see [[Mga pamahiin - beliefs elders pass on]].
 
-## The old form
+> [!old]- Old spelling · as printed in Starr no. 258 (Tagalog)
+> *Nanganak ang asuang sa tuktok nagdaan.*
 
-*Nanganak ang asuang sa tuktok nagdaan.*  
-as printed in Starr no. 258 (Tagalog).
-
-⚠️ The spelling above is my own modern spelling of the old form. Not speaker-checked.
+⚠️ The riddle above is my own modern spelling of the old form. Not speaker-checked.
 
 ## Say it
 
