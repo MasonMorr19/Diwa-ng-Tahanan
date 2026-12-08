@@ -13,7 +13,7 @@ Differences from the PC app, all on purpose:
 - data is loaded from data/app_data.js (no ../)
 - Leaflet comes from cdnjs (the artifact page may load it from there)
 - the Philippine script fonts come from Google Fonts (tools/phone/tahanan-fonts.css)
-- no Kapampangan pictures (someone else's art) and no Larawan pictures (they stay on the PC)
+- no Kapampangan pictures (someone else's art) and the Larawan pictures that exist in the vault are copied to larawan/ (about 72 KB each)
 - the Blessica recordings are packed into audio/a-NN.mp3 bundles that the phone fetches only
   when a 🔈 needs one; the public copy carries only clips for text that is in the public data
 - the version (tools/phone/VERSION) is shown under the title of both pages
@@ -87,13 +87,7 @@ def main():
         data = make_public(out, data)
     i, j = data.index("{"), data.rindex("}")
     d = json.loads(data[i:j + 1])
-    for L in d.get("loci", []):
-        for st in L.get("stations", []):
-            st.pop("pic", None)
-    if isinstance(d.get("larawan"), dict):
-        for e in d["larawan"].get("items", []):
-            e["pic"] = ""
-        d["larawan"]["made"] = 0
+    ship_pictures(out, d)
     d["audio"] = pack_audio(out, d)
     if a.public:  # the kapwa rule for sound: no recording of a private name or line in the public copy
         keys = " ".join(d["audio"].get("packs", {}).get("map", {}))
@@ -160,6 +154,36 @@ def pack_audio(out, d):
     assert all(m[k][0] < len(shards) for k in m)
     return {"base": "", "voice": voice, "voices": [voice], "files": {},
             "packs": {"base": "audio", "shards": shards, "map": m}}
+
+
+def ship_pictures(out, d):
+    """Copy every Larawan picture made so far into larawan/ and point the data at it. The pictures
+    follow the kapwa rule already (Rose only seen from behind, no real faces), so both copies get them."""
+    media = ROOT / "TAHANAN Vault" / "_media" / "larawan"
+    ok = set()
+
+    def move(pic):
+        if not pic:
+            return ""
+        f = media / Path(pic).name
+        if not f.is_file():
+            return ""
+        (out / "larawan").mkdir(exist_ok=True)
+        if f.name not in ok:
+            shutil.copy(f, out / "larawan" / f.name)
+            ok.add(f.name)
+        return "larawan/" + f.name
+    for L in d.get("loci", []):
+        for st in L.get("stations", []):
+            if "pic" in st:
+                st["pic"] = move(st["pic"])
+                if not st["pic"]:
+                    st.pop("pic")
+    if isinstance(d.get("larawan"), dict):
+        for e in d["larawan"].get("items", []):
+            e["pic"] = move(e.get("pic"))
+        d["larawan"]["made"] = sum(1 for e in d["larawan"].get("items", []) if e["pic"])
+    return len(ok)
 
 
 def scrub_private(t):
