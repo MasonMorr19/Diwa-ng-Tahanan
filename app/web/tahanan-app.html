@@ -815,7 +815,7 @@ p, li, td, th, h1, h2, h3, h4, .genii-card, .mode-btn { overflow-wrap: anywhere;
 #mod-gulong .gul-chip.gul-main { background: var(--brass); color: var(--night); border-color: var(--brass); font-weight: 600; }
 #mod-gulong .gul-chip.gul-small { padding: 3px 10px; font-size: calc(12px*var(--fz,1)); }
 #mod-gulong .gul-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 18px; align-items: start; }
-@media (max-width: 760px) { #mod-gulong .gul-grid { grid-template-columns: 1fr; } }
+@media (max-width: 760px) { #mod-gulong .gul-grid { grid-template-columns: minmax(0, 1fr); } }
 #mod-gulong .gul-wheel-card, #mod-gulong .gul-panel { background: var(--panel); border: 1px solid var(--panel-edge); border-radius: 14px; padding: 14px; }
 #mod-gulong #gul-svg { width: 100%; max-width: 440px; display: block; margin: 0 auto; }
 #mod-gulong .gul-rim { fill: #101830; stroke: var(--panel-edge); stroke-width: 2; }
@@ -834,8 +834,9 @@ p, li, td, th, h1, h2, h3, h4, .genii-card, .mode-btn { overflow-wrap: anywhere;
 #mod-gulong .gul-pointer { fill: var(--brass-bright); }
 #mod-gulong .gul-centre { font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 600; fill: var(--capiz); text-anchor: middle; }
 #mod-gulong .gul-centre-sub { font-family: 'IBM Plex Mono', monospace; font-size: 11px; fill: var(--brass); text-anchor: middle; }
-#mod-gulong .gul-turn { display: flex; justify-content: center; gap: 10px; margin-top: 10px; }
+#mod-gulong .gul-turn { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px; margin-top: 10px; }
 #mod-gulong .gul-letter { display: flex; align-items: center; gap: 14px; }
+#mod-gulong .gul-letter { flex-wrap: wrap; } #mod-gulong .gul-big { flex: none; } #mod-gulong .gul-letter > span:not(.gul-big) { flex: 1 1 8em; min-width: 0; overflow-wrap: anywhere; }
 #mod-gulong .gul-big { font-family: 'Tahanan PH Scripts', 'Noto Sans Tagalog', 'Segoe UI Historic', serif; font-size: calc(48px*var(--fz,1)); line-height: 1; color: var(--brass-bright); }
 #mod-gulong .gul-count { margin-left: auto; font-family: 'IBM Plex Mono', monospace; font-size: calc(11px*var(--fz,1)); color: var(--capiz-dim); }
 #mod-gulong .gul-dim { color: var(--capiz-dim); }
@@ -855,6 +856,21 @@ p, li, td, th, h1, h2, h3, h4, .genii-card, .mode-btn { overflow-wrap: anywhere;
 #mod-gulong .gul-list .tl { font-weight: 600; }
 #mod-gulong .gul-lg { font-family: 'Tahanan PH Scripts', 'Noto Sans Tagalog', 'Segoe UI Historic', serif; font-size: 1.3em; color: var(--brass-bright); }
 #mod-gulong .gul-note { color: var(--capiz-dim); font-size: calc(12.5px*var(--fz,1)); margin-top: 14px; }
+#mod-gulong .gul-intro { max-width: 760px; margin: 0 auto 16px; text-align: center; color: var(--capiz-dim); line-height: 1.6; }
+#mod-gulong .gul-mid { fill: #0f1730; stroke: var(--panel-edge); stroke-width: 1.5; }
+#mod-gulong .gul-rel text { font-family: 'IBM Plex Mono', monospace; font-size: 11px; fill: var(--capiz-dim); text-anchor: middle; cursor: pointer; }
+#mod-gulong .gul-rel.on text { fill: var(--brass-bright); font-weight: 600; }
+#mod-gulong .gul-q { font-size: 1.35em; font-style: italic; margin: 14px 0 4px; color: var(--capiz); }
+#mod-gulong .gul-answer { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
+#mod-gulong .gul-answer input { flex: 1 1 10em; width: auto; }
+#mod-gulong .gul-fb.ok { color: #8fc7a0; } #mod-gulong .gul-fb.no { color: var(--brass-bright); }
+#mod-gulong .gul-table-box { overflow-x: auto; max-width: 100%; }
+#mod-gulong .gul-table { border-collapse: collapse; font-size: calc(13px*var(--fz,1)); }
+#mod-gulong .gul-table th, #mod-gulong .gul-table td { padding: 4px 8px; border-bottom: 1px solid var(--panel-edge); text-align: center; white-space: nowrap; }
+#mod-gulong .gul-table thead th { font-family: 'IBM Plex Mono', monospace; font-size: calc(11px*var(--fz,1)); color: var(--brass); font-weight: 500; }
+#mod-gulong .gul-table tbody th { text-align: left; font-weight: 600; }
+#mod-gulong .gul-cell { font: inherit; color: var(--capiz); background: var(--panel); border: 1px solid var(--panel-edge); border-radius: 6px; padding: 2px 9px; cursor: pointer; }
+#mod-gulong .gul-cell.on { background: var(--brass); color: var(--night); }
 </style>
 <link rel="stylesheet" href="fonts/tahanan-fonts.css">
 </head>
@@ -2878,10 +2894,11 @@ p, li, td, th, h1, h2, h3, h4, .genii-card, .mode-btn { overflow-wrap: anywhere;
     <h1 class="title">Gulong ng Loob</h1>
     <p class="sub">The wheel of the inner self. One thing sits in the centre; the Baybayin letters turn around it. In each letter keep one picture about the centre, and walk the ring in order.</p>
   </header>
-<!-- guide:gulong --><details class="chamber-guide" data-guide="gulong"><summary>How to use Gulong ng Loob · 2 minutes</summary><p>A memory wheel is a memory palace bent into a circle: the centre is the subject, the letters are the places.</p><ol><li>Start with <b>🌹 Rose</b> in the centre. The ring stops on ᜀ <i>a</i>.</li><li>Read the word, say the sentence aloud, and see the picture. Then press <b>Turn ›</b> to move one letter on. Don't skip: the order is the point.</li><li>Where a picture doesn't feel true, write your own under <b>Make it yours</b>. It is saved in this browser.</li><li>Put any word from the vault in the centre (type it and press <b>Put in the centre</b>). The app fills the letters with words linked to it on the Tagalog Tree; empty letters are yours to fill.</li></ol><p>Rose is 40 in the Major System (r = 4, s = 0), so ᜍ <i>ra</i> and ᜐ <i>sa</i> are her letters on the ring, marked with a rose dot.</p></details><!-- /guide -->
+<!-- guide:gulong --><details class="chamber-guide" data-guide="gulong"><summary>How to use Gulong ng Loob · 2 minutes</summary><p>A memory wheel is a memory palace bent into a circle: the centre is the subject, the letters are the places.</p><ol><li>Start with <b>🌹 Rose</b> in the centre. The ring stops on ᜀ <i>a</i>.</li><li>Read the word, say the sentence aloud, and see the picture. Then press <b>Turn ›</b> to move one letter on. Don't skip: the order is the point.</li><li>Where a picture doesn't feel true, write your own under <b>Make it yours</b>. It is saved in this browser.</li><li>Put any word from the vault in the centre (type it and press <b>Put in the centre</b>). The app fills the letters with words linked to it on the Tagalog Tree; empty letters are yours to fill.</li><li>Open <b>Pihit · two wheels</b>: turn the letters and the relations until they meet, answer the question (<i>Ano ang kasalungat ng mahal?</i>), or press <b>Spin both</b>.</li></ol><p>Rose is 40 in the Major System (r = 4, s = 0), so ᜍ <i>ra</i> and ᜐ <i>sa</i> are her letters on the ring, marked with a rose dot.</p></details><!-- /guide -->
 
   <div class="gul-modes" role="tablist" aria-label="Ways to turn the wheel">
     <button type="button" class="gul-mode active" data-gpane="ikot" role="tab" aria-selected="true">Ikot · one wheel</button>
+    <button type="button" class="gul-mode" data-gpane="pihit" role="tab" aria-selected="false">Pihit · two wheels</button>
   </div>
 
   <section class="gul-pane active" id="gul-pane-ikot">
@@ -2901,6 +2918,20 @@ p, li, td, th, h1, h2, h3, h4, .genii-card, .mode-btn { overflow-wrap: anywhere;
     <h3 class="gul-h">The whole ring</h3>
     <ol class="gul-list" id="gul-list"></ol>
     <p class="gul-note" id="gul-note"></p>
+  </section>
+  <section class="gul-pane" id="gul-pane-pihit">
+    <p class="gul-intro">Two wheels: Baybayin letters outside, Net relations inside. Turn them until a letter meets a relation, and the wheel asks a question about a word that starts with that letter. Two things you know give you a third, like the old paper volvelles.</p>
+    <div class="gul-grid">
+      <div class="gul-wheel-card"><svg id="pih-svg" viewBox="-200 -200 400 400" role="img" aria-label="Two memory wheels"></svg>
+        <div class="gul-turn"><span class="gul-dim">Letters</span><button type="button" class="gul-chip" id="pih-o-prev" aria-label="Outer wheel back">‹</button><button type="button" class="gul-chip" id="pih-o-next" aria-label="Outer wheel on">›</button></div>
+        <div class="gul-turn"><span class="gul-dim">Relations</span><button type="button" class="gul-chip" id="pih-i-prev" aria-label="Inner wheel back">‹</button><button type="button" class="gul-chip" id="pih-i-next" aria-label="Inner wheel on">›</button></div>
+        <div class="gul-turn"><button type="button" class="gul-chip gul-main" id="pih-spin">Spin both</button></div>
+      </div>
+      <div class="gul-panel" id="pih-panel" aria-live="polite"></div>
+    </div>
+    <h3 class="gul-h">Where the wheels meet</h3>
+    <p class="gul-note">How many words sit at each letter and relation. Click a number to turn the wheels there. Empty meetings are Llull's open questions: fill them with your own pairs as you learn words.</p>
+    <div class="gul-table-box"><table class="gul-table" id="pih-table"></table></div>
   </section>
 </div>
 </section>
@@ -3050,6 +3081,96 @@ p, li, td, th, h1, h2, h3, h4, .genii-card, .mode-btn { overflow-wrap: anywhere;
   document.getElementById('gul-prev').addEventListener('click', () => { at = (at - 1 + N) % N; render(); });
   document.getElementById('gul-next').addEventListener('click', () => { at = (at + 1) % N; render(); });
   setCentre(centre);
+
+  // ---------- Pihit: two wheels (letter × Net relation) ----------
+  const R = G.relations || [], NR = R.length;
+  const PAIRS = {}; // syl|key -> [{w, ans:[...]}]
+  for (const w of WORDS.values()) {
+    const s = letterOf(w.name); if (!s) continue;
+    for (const r of R) {
+      const ans = [...new Set(r.keys.flatMap((k) => (w.relations || {})[k] || []))].filter((t) => WORDS.has(t) && t === t.toLowerCase());
+      if (ans.length) (PAIRS[s + '|' + r.key] = PAIRS[s + '|' + r.key] || []).push({ w: w.name, ans });
+    }
+  }
+  Object.values(PAIRS).forEach((a) => a.sort((x, y) => x.w.localeCompare(y.w)));
+  let po = 0, pi = 0, pk = 0, shown = false, said = '';
+  const cards = () => PAIRS[L[po].syl + '|' + R[pi].key] || [];
+  const norm = (x) => x.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z-]/g, '');
+  function pihWheel() {
+    const svg = document.getElementById('pih-svg'), so = 360 / N, si = 360 / NR;
+    let g = `<circle r="186" class="gul-rim"/><circle r="108" class="gul-mid"/><circle r="36" class="gul-hub"/>`;
+    g += `<g class="gul-ring" style="transform:rotate(${-po * so}deg)">`;
+    L.forEach((l, i) => {
+      const a = (i * so - 90) * Math.PI / 180, x = (157 * Math.cos(a)).toFixed(1), y = (157 * Math.sin(a)).toFixed(1);
+      g += `<g class="gul-slot${i === po ? ' on' : ''}${Object.keys(PAIRS).some((k) => k.startsWith(l.syl + '|')) ? '' : ' empty'}" data-o="${i}" tabindex="0" role="button" aria-label="${esc(l.syl)}"><circle cx="${x}" cy="${y}" r="25"/>`
+        + `<text class="gul-glyph" x="${x}" y="${(+y + 8).toFixed(1)}" transform="rotate(${po * so} ${x} ${y})">${l.glyph}</text></g>`;
+    });
+    g += `</g><g class="gul-ring" style="transform:rotate(${-pi * si}deg)">`;
+    R.forEach((r, i) => {
+      const a = (i * si - 90) * Math.PI / 180, x = (74 * Math.cos(a)).toFixed(1), y = (74 * Math.sin(a)).toFixed(1);
+      const short = r.label.replace('kasingkahulugan', 'kahulugan').replace('kasalungat', 'salungat');
+      g += `<g class="gul-rel${i === pi ? ' on' : ''}" data-r="${i}" tabindex="0" role="button" aria-label="${esc(r.label)}"><text x="${x}" y="${(+y + 4).toFixed(1)}" transform="rotate(${pi * si} ${x} ${y})">${esc(short)}</text></g>`;
+    });
+    g += `</g><polygon class="gul-pointer" points="-9,-196 9,-196 0,-180"/><polygon class="gul-pointer" points="-6,-108 6,-108 0,-97"/>`;
+    g += `<text class="gul-centre" y="4" style="font-size:15px">Rose</text><text class="gul-centre-sub" y="20">40</text>`;
+    svg.innerHTML = g;
+    svg.querySelectorAll('[data-o]').forEach((el) => el.addEventListener('click', () => { po = +el.dataset.o; pk = 0; pihRender(); }));
+    svg.querySelectorAll('[data-r]').forEach((el) => el.addEventListener('click', () => { pi = +el.dataset.r; pk = 0; pihRender(); }));
+  }
+  function pihPanel() {
+    const l = L[po], r = R[pi], c = cards(), p = document.getElementById('pih-panel');
+    let h = `<div class="gul-letter"><span class="gul-big">${l.glyph}</span><span><b class="tl">${esc(l.syl)}</b> × <b class="tl">${esc(r.label)}</b><br><span class="gul-dim">${esc(r.en)} · ${c.length} word${c.length === 1 ? '' : 's'} here</span></span></div>`;
+    if (!c.length) {
+      h += `<p class="gul-empty">No word that starts with <b>${esc(l.syl)}</b> has a <i>${esc(r.label)}</i> link yet. An open question: think of one, then turn on.</p>`;
+    } else {
+      const card = c[pk % c.length], wd = WORDS.get(card.w) || {};
+      h += `<p class="gul-q tl">${esc(r.q.replace('{w}', card.w))}</p><p class="gul-dim">${esc(card.w)} · ${esc(wd.en || '')}</p>`
+        + `<div class="gul-answer"><input id="pih-in" placeholder="your answer" autocomplete="off" value="${esc(said)}" /><button type="button" class="gul-chip gul-main" id="pih-check">Check</button><button type="button" class="gul-chip" id="pih-show">Show</button></div>`;
+      if (shown) h += `<p class="gul-say">${card.ans.map((a) => `<span class="tl">${esc(a)}</span> <span class="gul-dim">${esc((WORDS.get(a) || {}).en || '')}</span>`).join('<br>')}</p>`;
+      h += `<p class="gul-why">${pk % c.length + 1} of ${c.length}${c.length > 1 ? ' <button type="button" class="gul-chip gul-small" id="pih-more">Next word</button>' : ''}</p>`;
+    }
+    p.innerHTML = h;
+    const inp = document.getElementById('pih-in');
+    const check = () => { said = inp.value; const card = c[pk % c.length]; const ok = card.ans.some((a) => norm(a) === norm(inp.value));
+      shown = true; pihPanel(); const fb = document.createElement('p'); fb.className = 'gul-fb ' + (ok ? 'ok' : 'no');
+      fb.textContent = ok ? 'Tama! Two things you knew gave you the third.' : (inp.value.trim() ? 'Not this time. Say the answer aloud once.' : 'Here it is. Say it aloud once.');
+      document.getElementById('pih-panel').appendChild(fb); };
+    if (inp) { inp.addEventListener('keydown', (e) => { if (e.key === 'Enter') check(); }); document.getElementById('pih-check').addEventListener('click', check);
+      document.getElementById('pih-show').addEventListener('click', () => { said = inp.value; shown = true; pihPanel(); }); }
+    const more = document.getElementById('pih-more');
+    if (more) more.addEventListener('click', () => { pk++; shown = false; said = ''; pihPanel(); });
+  }
+  function pihTable() {
+    const t = document.getElementById('pih-table');
+    let h = '<thead><tr><th scope="col">Letter</th>' + R.map((r) => `<th scope="col">${esc(r.label)}</th>`).join('') + '</tr></thead><tbody>';
+    L.forEach((l, i) => {
+      h += `<tr><th scope="row"><span class="gul-lg">${l.glyph}</span> ${esc(l.syl)}</th>` + R.map((r, j) => {
+        const n = (PAIRS[l.syl + '|' + r.key] || []).length;
+        return `<td>${n ? `<button type="button" class="gul-cell${i === po && j === pi ? ' on' : ''}" data-o="${i}" data-r="${j}">${n}</button>` : '<span class="gul-dim">·</span>'}</td>`;
+      }).join('') + '</tr>';
+    });
+    t.innerHTML = h + '</tbody>';
+    t.querySelectorAll('button').forEach((b) => b.addEventListener('click', () => { po = +b.dataset.o; pi = +b.dataset.r; pk = 0; pihRender(); }));
+  }
+  function pihRender() { shown = false; said = ''; pihWheel(); pihPanel(); pihTable(); }
+  document.getElementById('pih-o-prev').addEventListener('click', () => { po = (po - 1 + N) % N; pk = 0; pihRender(); });
+  document.getElementById('pih-o-next').addEventListener('click', () => { po = (po + 1) % N; pk = 0; pihRender(); });
+  document.getElementById('pih-i-prev').addEventListener('click', () => { pi = (pi - 1 + NR) % NR; pk = 0; pihRender(); });
+  document.getElementById('pih-i-next').addEventListener('click', () => { pi = (pi + 1) % NR; pk = 0; pihRender(); });
+  document.getElementById('pih-spin').addEventListener('click', () => {
+    const keys = Object.keys(PAIRS); const k = keys[Math.floor(Math.random() * keys.length)].split('|');
+    po = L.findIndex((l) => l.syl === k[0]); pi = R.findIndex((r) => r.key === k[1]); pk = Math.floor(Math.random() * PAIRS[k.join('|')].length); pihRender();
+  });
+  // start on ᜋ ma × kasalungat: mahal → mura
+  po = Math.max(0, L.findIndex((l) => l.syl === 'ma')); pi = 0;
+  const mh = (PAIRS['ma|kasalungat'] || []).findIndex((c) => c.w === 'mahal'); pk = mh < 0 ? 0 : mh;
+  pihRender();
+
+  // mode tabs
+  document.querySelectorAll('#mod-gulong .gul-mode').forEach((b) => b.addEventListener('click', () => {
+    document.querySelectorAll('#mod-gulong .gul-mode').forEach((x) => { x.classList.toggle('active', x === b); x.setAttribute('aria-selected', x === b ? 'true' : 'false'); });
+    document.querySelectorAll('#mod-gulong .gul-pane').forEach((p) => p.classList.toggle('active', p.id === 'gul-pane-' + b.dataset.gpane));
+  }));
 })();
 </script>
 </main>
@@ -3075,7 +3196,7 @@ p, li, td, th, h1, h2, h3, h4, .genii-card, .mode-btn { overflow-wrap: anywhere;
 </script>
 
 <script>
-/* text size (shared with the six modules): A- / A+ */
+/* text size (shared with the seven modules): A- / A+ */
 (function(){var S=[1,1.15,1.3,1.5,1.75];function cur(){var v=parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--fz'))||1.15;return v}
 function set(v){document.documentElement.style.setProperty('--fz',String(v));try{localStorage.setItem('diwa-text-size',String(v))}catch(e){}}
 document.addEventListener('click',function(e){var b=e.target.closest('[data-fz]');if(!b)return;var i=S.indexOf(cur());if(i<0)i=1;i=Math.max(0,Math.min(S.length-1,i+(+b.dataset.fz)));set(S[i]);});})();
