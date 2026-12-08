@@ -428,10 +428,10 @@ R.map = {
     const base = BASES[baseKey], online = baseKey !== 'none';
     view.innerHTML = `<p class="eyebrow">Mapa · the palace on the map</p><h1>Where each locus really is</h1>
     <p class="sub">Every locus on a real map, offline. Pick a place to fly there, or walk the history timeline underneath.</p>
-    <details class="panel how-to" style="margin-bottom:12px"><summary>How to use the map</summary><p class="small">The islands are drawn from a map that lives inside the app, so this works with no internet and behind any VPN. Drag to move, scroll or pinch to zoom, hover a province for its name, click a place to open it. Gold lines run home to Pasig. Small gold dots are the <i>pook</i>: barangays and villages inside each locus. Zoom in close and the real barangay outlines of each locus town appear: hover one for its name, and the pook glow gold. A ★ marks a capital or former capital; hollow dashed rings are <i>planned loci</i>, places with sources whose stations come later.</p></details>
+    <details class="panel how-to" style="margin-bottom:12px"><summary>How to use the map</summary><p class="small">The islands are drawn from a map that lives inside the app, so this works with no internet and behind any VPN. Drag to move, scroll or pinch to zoom, hover a province for its name, click a place to open it. Gold lines run home to Pasig. Small gold dots are the <i>pook</i>: barangays and villages inside each locus. Zoom in close and the real barangay outlines of each locus town appear: hover one for its name, and the pook glow gold. A ★ marks a country's capital today (Maynila and Washington DC); a ☆ marks a former capital or a state capital (Juneau, Alaska's). hollow dashed rings are <i>planned loci</i>, places with sources whose stations come later.</p></details>
     <div class="panel" style="margin-bottom:12px"><div class="row">
       <label class="chk">Fly to <select id="mFly" aria-label="Fly to a locus"><option value="">choose a place…</option><optgroup label="Pilipinas">${ph.map((l) => `<option>${esc(l.name)}</option>`).join('')}</optgroup>${away.length ? `<optgroup label="Away from the islands">${away.map((l) => `<option>${esc(l.name)}</option>`).join('')}</optgroup>` : ''}</select></label>
-      ${[...new Set(away.map((l) => l.geo.region))].filter((r) => away.filter((l) => l.geo.region === r).length > 1).map((r) => `<button class="btn primary" data-fly-region="${esc(r)}">Fly to ${esc(r)}</button>`).join('')}<button class="btn" data-fly-us="1">The whole United States</button><button class="btn" data-fly="">Back to the islands</button>
+      ${[...new Set(away.map((l) => l.geo.region))].filter((r) => away.filter((l) => l.geo.region === r).length > 1).map((r) => `<button class="btn primary" data-fly-region="${esc(r)}">Fly to ${esc(r)}</button>`).join('')}<button class="btn" data-fly-us="1">The whole United States</button><button class="btn" data-fly-caps="1" title="Fly from Maynila to Washington DC">★ Dalawang kabisera · the two capitals</button><button class="btn" data-fly="">Back to the islands</button>
       <label class="chk">Background <select id="mBase">${Object.entries(BASES).map(([k, b]) => `<option value="${k}" ${k === baseKey ? 'selected' : ''}>${esc(b.label)}</option>`).join('')}</select></label></div></div>
     <div class="grid g2"><div class="panel" id="mapBox" style="height:clamp(420px,78vh,760px);align-self:start;position:sticky;top:8px;padding:0;overflow:hidden;background:#0b1424"></div><div class="panel locus-panel" id="lp">${ctx.locusPanel(D.rose.home)}</div></div>
     ${timelineHTML(ctx, events)}`;
@@ -507,15 +507,15 @@ R.map = {
         const m = L.circleMarker([l.geo.lat, l.geo.lon], { radius: isHome ? 10 : 7, color: '#0b1424', weight: 2, fillColor: isHome ? '#d98a9a' : '#5cc0a8', fillOpacity: 1, pane: 'markerPane' }).addTo(map);
         const dir = { Caloocan: 'left', Bulacan: 'top', Marilao: 'left', 'San Francisco': 'left' }[l.name] || 'right';
         const off = { left: [-8, 0], top: [0, -8], right: [8, 0] }[dir];
-        m.bindTooltip(`${l.capital ? '★ ' : ''}<b>${esc(l.name)}</b>${l.baybayin ? ` <span class="bay">${esc(l.baybayin)}</span>` : ''}`, { permanent: true, direction: dir, offset: off, className: 'diwa-tip' + (dir !== 'right' ? ' near-home' : '') });
-        m.on('mouseover', () => { if (l.theme) m.getTooltip().setContent(`${l.capital ? '★ ' : ''}<b>${esc(l.name)}</b> · ${esc(l.theme)}${l.capital ? ' · ' + esc(l.capital) : ''}${l.baybayin ? ` <span class="bay">${esc(l.baybayin)}</span>` : ''}`); });
-        m.on('mouseout', () => { m.getTooltip().setContent(`${l.capital ? '★ ' : ''}<b>${esc(l.name)}</b>${l.baybayin ? ` <span class="bay">${esc(l.baybayin)}</span>` : ''}`); });
+        m.bindTooltip(`${capStar(l.capital_now, l.capital)}<b>${esc(l.name)}</b>${l.baybayin ? ` <span class="bay">${esc(l.baybayin)}</span>` : ''}`, { permanent: true, direction: dir, offset: off, className: 'diwa-tip' + (dir !== 'right' ? ' near-home' : '') });
+        m.on('mouseover', () => { if (l.theme) m.getTooltip().setContent(`${capStar(l.capital_now, l.capital)}<b>${esc(l.name)}</b> · ${esc(l.theme)}${l.capital ? ' · ' + esc(l.capital) : ''}${l.baybayin ? ` <span class="bay">${esc(l.baybayin)}</span>` : ''}`); });
+        m.on('mouseout', () => { m.getTooltip().setContent(`${capStar(l.capital_now, l.capital)}<b>${esc(l.name)}</b>${l.baybayin ? ` <span class="bay">${esc(l.baybayin)}</span>` : ''}`); });
         m.on('click', () => { showLocus(l.name); map.flyTo([l.geo.lat, l.geo.lon], Math.max(map.getZoom(), 9), { duration: 0.8 }); });
       });
       // Planned loci: hollow dashed rings; click opens the note with its sources
       planned.forEach((n) => {
         const m = L.circleMarker([+n.meta.lat, +n.meta.lon], { radius: 7, color: '#e6c98a', weight: 2, dashArray: '3 3', fill: true, fillColor: '#0b1424', fillOpacity: 0.6, pane: 'markerPane' }).addTo(map);
-        const star = n.meta.capital ? '★ ' : '';
+        const star = capStar(n.meta['capital-now'], n.meta.capital);
         m.bindTooltip(`${star}<b>${esc(n.name)}</b> · planned${n.meta.capital ? ' · ' + esc(n.meta.capital) : ''}`, { direction: 'top', offset: [0, -6], className: 'diwa-tip' });
         m.on('click', () => { if (ctx.openNote) ctx.openNote(n.name); });
       });
@@ -555,6 +555,19 @@ R.map = {
       view.querySelectorAll('[data-fly]').forEach((btn) => { btn.onclick = () => {
         const l = pts.find((x) => x.name === btn.dataset.fly);
         if (l) { map.flyTo([l.geo.lat, l.geo.lon], 8, { duration: 1.2 }); showLocus(l.name); } else map.flyToBounds(islands, { duration: 1.2 });
+      }; });
+      // The two capitals today: fly to Maynila, then across to Washington DC, and say what ties them
+      view.querySelectorAll('[data-fly-caps]').forEach((btn) => { btn.onclick = () => {
+        const caps = pts.filter((x) => x.capital_now).map((x) => ({ name: x.name, lat: x.geo.lat, lon: x.geo.lon, cap: x.capital, now: x.capital_now }))
+          .concat(planned.filter((n) => n.meta['capital-now']).map((n) => ({ name: n.name, lat: +n.meta.lat, lon: +n.meta.lon, cap: n.meta.capital, now: n.meta['capital-now'], planned: true })));
+        if (!caps.length) return;
+        const ph0 = caps.find((c) => c.now === 'Philippines') || caps[0], us0 = caps.find((c) => c !== ph0);
+        map.flyTo([ph0.lat, ph0.lon], 7, { duration: 1.2 });
+        if (us0) setTimeout(() => { if (box.isConnected) map.flyTo([us0.lat, us0.lon], 6, { duration: 2 }); }, 2600);
+        const lp = document.getElementById('lp');
+        if (lp) lp.innerHTML = `<p class="eyebrow">★ Dalawang kabisera · the two capitals</p><h2>${esc(ph0.name)} and ${esc(us0 ? us0.name : '')}</h2>
+          ${caps.map((c) => `<div class="callout"><div class="callout-title">★ ${esc(c.name)} · ${esc(c.now)}</div><p class="small">${esc(c.cap)}</p><p class="small"><a data-note="${esc(c.name)}">Open the ${c.planned ? 'planned locus' : 'locus'} note</a></p></div>`).join('')}
+          <p class="small">Kabisera means capital. For almost three years (1942–1945) the Philippine government in exile worked from Washington; the Washington DC note gives the dates and sources.</p>`;
       }; });
       // The whole United States: every away locus and every planned pin outside the Philippines
       view.querySelectorAll('[data-fly-us]').forEach((btn) => { btn.onclick = () => {
@@ -1316,6 +1329,9 @@ function punoPoster(ctx, T) {
   if (pr) pr.onclick = (e) => { e.preventDefault(); try { window.print(); } catch (err) { /* printing may be blocked in some viewers */ } };
   const svg = document.getElementById('punoSvg'); if (svg) svg.style.cursor = 'default';
 }
+// ★ a country's capital today (Manila, Washington DC); ☆ a former capital or a state capital
+function capStar(now, any) { return now ? '★ ' : any ? '☆ ' : ''; }
+
 R.puno = {
   label: 'Puno', tl: 'the Tagalog Tree', primary: true,
   render(ctx, arg) {
