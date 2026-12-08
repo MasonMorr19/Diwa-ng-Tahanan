@@ -13,7 +13,9 @@ Differences from the PC app, all on purpose:
 - data is loaded from data/app_data.js (no ../)
 - Leaflet comes from cdnjs (the artifact page may load it from there)
 - the Philippine script fonts come from Google Fonts (tools/phone/tahanan-fonts.css)
-- no Kapampangan pictures (someone else's art) and no recorded audio
+- no Kapampangan pictures (someone else's art) and no Larawan pictures (they stay on the PC)
+- the Blessica recordings are packed into audio/a-NN.mp3 bundles that the phone fetches only
+  when a 🔈 needs one; the public copy carries only clips for text that is in the public data
 - the version (tools/phone/VERSION) is shown under the title of both pages
 """
 import argparse, json, re, shutil, subprocess, sys
@@ -83,6 +85,21 @@ def main():
     data = s[:i] + json.dumps(d, ensure_ascii=False, separators=(",", ":")) + s[j + 1:]
     if a.public:
         data = make_public(out, data)
+    i, j = data.index("{"), data.rindex("}")
+    d = json.loads(data[i:j + 1])
+    for L in d.get("loci", []):
+        for st in L.get("stations", []):
+            st.pop("pic", None)
+    if isinstance(d.get("larawan"), dict):
+        for e in d["larawan"].get("items", []):
+            e["pic"] = ""
+        d["larawan"]["made"] = 0
+    d["audio"] = pack_audio(out, d)
+    if a.public:  # the kapwa rule for sound: no recording of a private name or line in the public copy
+        keys = " ".join(d["audio"].get("packs", {}).get("map", {}))
+        for bad in (PUBLIC_NAME[0], *PRIVATE_WORDS):
+            assert bad.lower().strip('"') not in keys, f"{bad!r} is in a public recording"
+    data = data[:i] + json.dumps(d, ensure_ascii=False, separators=(",", ":")) + data[j + 1:]
     (out / "data" / "app_data.js").write_text(data, encoding="utf-8")
     print(f"{ver}: {'public' if a.public else 'private'} phone build in {out}")
 
@@ -101,6 +118,48 @@ PRIVATE_RES = [
     r"\| Agosto \| 1 \| \*\*Araw natin\*\* \|[^\n]*\n",  # md table row
     r"<li>monthsary::.*?</li>\n?", r"- monthsary::[^\n]*\n",  # relation line
 ]
+
+
+PACK_BYTES = 1_500_000   # about 1.5 MB a bundle: one bundle is fetched the first time a 🔈 needs it
+
+
+def pack_audio(out, d):
+    """Pack the recordings this copy can say into a few dozen bundles (one file per clip would be
+    thousands of files). Only clips for text in THIS copy's data go in, so the public copy never
+    carries a recording of a private line. Returns data.audio for the phone."""
+    folder = ROOT / "TAHANAN Vault" / "_audio"
+    empty = {"base": "", "voice": "", "voices": [], "files": {}}
+    idx_path = folder / "index.json"
+    if not idx_path.is_file():
+        return empty
+    idx = json.loads(idx_path.read_text(encoding="utf-8"))
+    voice = idx.get("default") or next((k for k in idx if k != "default"), "")
+    files = idx.get(voice, {})
+    sys.path.insert(0, str(ROOT / "app"))
+    sys.path.insert(0, str(ROOT / "app" / "tools"))
+    import make_audio
+    want = sorted({k for _, _, k in make_audio.texts(d)} & set(files))
+    want = [k for k in want if (folder / files[k]).is_file()]
+    (out / "audio").mkdir(exist_ok=True)
+    shards, cur, size, m = [], bytearray(), 0, {}
+
+    def flush():
+        nonlocal cur
+        if cur:
+            name = f"a-{len(shards):02d}.mp3"
+            (out / "audio" / name).write_bytes(bytes(cur))
+            shards.append(name)
+            cur = bytearray()
+    for k in want:
+        b = (folder / files[k]).read_bytes()
+        if len(cur) + len(b) > PACK_BYTES:
+            flush()
+        m[k] = [len(shards), len(cur), len(b)]
+        cur += b
+    flush()
+    assert all(m[k][0] < len(shards) for k in m)
+    return {"base": "", "voice": voice, "voices": [voice], "files": {},
+            "packs": {"base": "audio", "shards": shards, "map": m}}
 
 
 def scrub_private(t):
