@@ -1537,6 +1537,7 @@ function larawanCSS() {
   document.head.appendChild(st);
 }
 async function larawanPing() {
+  if (!(location.protocol === 'file:' || /^(127\.0\.0\.1|localhost)$/.test(location.hostname))) return null;   // the phone copy has no painter
   try { const r = await fetch(LARAWAN + '/ping', { cache: 'no-store' }); return r.ok ? await r.json() : null; } catch (e) { return null; }
 }
 R.larawan = {
@@ -1563,7 +1564,7 @@ R.larawan = {
     const madeHere = (xs) => xs.filter((i) => i.pic).length;
     view.innerHTML = `<h1>🖼️ Larawan</h1>
       <p class="sub">Memory pictures for every station, chain and pair of opposites. Look at the picture first, say the word, then tap to check.
-        <b>${L.made}</b> of ${L.items.length} made on this computer.</p>
+        <b>${L.made}</b> of ${L.items.length} made so far.</p>
       <p class="small" id="lwStatus">Looking for the painter on this computer…</p>
       <form class="lw-own" id="lwOwn" hidden><input id="lwOwnT" placeholder="Make your own picture: describe a scene for a word…"><button class="btn primary">🖼️ Paint</button>
         <select id="lwWhere" class="btn" title="Where to paint"><option value="laptop">💻 this laptop</option><option value="online">☁️ Hugging Face (free daily minutes)</option></select></form>
@@ -1598,6 +1599,7 @@ R.larawan = {
     });
     larawanPing().then((p) => {
       const s = view.querySelector('#lwStatus'); if (!s) return;
+      if (!p && (window.TAHANAN_DATA.meta || {}).phone_version) { s.innerHTML = 'New pictures are painted on the PC and arrive here with the next phone version.'; return; }
       if (!p) { s.innerHTML = 'To make pictures from here, double-click <b>tools/larawan/larawan_live.bat</b> on your PC (it paints on this computer, about a minute each, nothing is uploaded), then open this room again.'; return; }
       document.body.classList.add('lw-on');
       s.innerHTML = `🟢 The painter is running on this computer (${esc(p.model)}). Tap <b>🖼️ Make this picture</b> on any empty card, or paint your own scene.`;
