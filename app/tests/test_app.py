@@ -60,6 +60,20 @@ class Inline(unittest.TestCase):
         self.assertIn("<code>code</code>", h)
 
 
+class ExerciseChecks(unittest.TestCase):
+    def test_reads_blanks_and_key(self):
+        part = "Choose one.\n\n1. Nagluto ___ Rose ___ adobo.\n2. Tumulong si Rose. → T___ ni Rose ang kapitbahay.\n3. malaki → ___ parol"
+        key = "**A**\n1. si, ng\n2. **Tinulungan** ni Rose ang kapitbahay.\n3. malalaking parol\n\n**B**\n1. x"
+        c = build_data.exercise_checks("A · Fill", part, key)
+        self.assertEqual([x["answers"] for x in c], [[["si"], ["ng"]], [["Tinulungan", "inulungan"]], [["malalaking parol", "malalaking"]]])
+
+    def test_one_line_keys_and_meanings(self):
+        self.assertEqual(build_data.numbered_items("1. na 2. pa 3. lang"), {1: "na", 2: "pa", 3: "lang"})
+        ans, _ = build_data.blank_answers("hanapbuhay, livelihood", 1)
+        self.assertIn("hanapbuhay", ans[0])
+        self.assertEqual(build_data.blank_answers("si, ng", 3)[0], None)  # wrong count: not marked, never guessed
+
+
 class Tables(unittest.TestCase):
     def test_pipe_inside_a_link_does_not_split_the_cell(self):
         row = "| [[maayong buntag (Bis)|maayong buntag]] | *magandang umaga* | good morning |"
