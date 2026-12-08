@@ -24,15 +24,15 @@ ocm: "240 Agriculture, 220 Food quest (fishing)"
 
 ### 17.1 Pagsasaka · Farming
 
-11 of 25 words · thin · 21 Tatoeba sentences touch it
+14 of 25 words · growing · 21 Tatoeba sentences touch it
 
-- dahon:: [[ani]], [[bungkal]], [[tanim]], [[pitas]], [[palay]], [[bigas]], [[bukid]], [[kalabaw]], [[magsasaka]], [[mais]], [[gulay]]
+- dahon:: [[ani]], [[bungkal]], [[tanim]], [[pitas]], [[palay]], [[bigas]], [[bukid]], [[kalabaw]], [[magsasaka]], [[mais]], [[gulay]], [[patatas]], [[mani]], [[trigo]]
 
 ### 17.2 Pangingisda · Fishing
 
-5 of 15 words · thin · 41 Tatoeba sentences touch it
+9 of 15 words · growing · 41 Tatoeba sentences touch it
 
-- dahon:: [[isda]], [[bangka]], [[paraw]], [[mangingisda]], [[pangingisda]]
+- dahon:: [[isda]], [[bangka]], [[paraw]], [[mangingisda]], [[pangingisda]], [[pusit]], [[talaba]], [[bangus]], [[tuna]]
 
 ## Tulay · bridge leaves
 

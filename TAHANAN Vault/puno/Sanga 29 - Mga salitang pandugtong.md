@@ -30,15 +30,15 @@ ocm: "(linguistic)"
 
 ### 29.2 Panghalip · Pronouns
 
-2 of 25 words · bare · 5220 Tatoeba sentences touch it
+28 of 25 words · full · 5220 Tatoeba sentences touch it
 
-- dahon:: [[anuman]], [[ikaw]]
+- dahon:: [[anuman]], [[ikaw]], [[ako]], [[ko]], [[akin]], [[ka]], [[mo]], [[iyo]], [[siya]], [[niya]], [[kanya]], [[kami]], [[namin]], [[amin]], [[natin]], [[atin]], [[kayo]], [[ninyo]], [[inyo]], [[sila]], [[nila]], [[kanila]], [[ito]], [[iyan]], [[iyon]], [[dito]], [[diyan]], [[doon]]
 
 ### 29.3 Pang-ugnay at partikula · Linkers and particles
 
-11 of 30 words · thin · 642 Tatoeba sentences touch it
+29 of 30 words · full · 642 Tatoeba sentences touch it
 
-- dahon:: [[at]], [[o]], [[pero]], [[kasi]], [[dahil]], [[kaya]], [[kung]], [[habang]], [[para]], [[tapos]], [[mula]]
+- dahon:: [[at]], [[o]], [[pero]], [[kasi]], [[dahil]], [[kaya]], [[kung]], [[habang]], [[para]], [[tapos]], [[mula]], [[ngunit]], [[kapag]], [[pagkatapos]], [[upang]], [[sapagkat]], [[saka]], [[pati]], [[kundi]], [[lamang]], [[rin]], [[daw]], [[raw]], [[yata]], [[siguro]], [[talaga]], [[muna]], [[agad]], [[nga]]
 - bunga:: [[basta]]
 
 ## Tulay · bridge leaves

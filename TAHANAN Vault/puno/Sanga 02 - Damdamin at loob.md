@@ -24,23 +24,23 @@ ocm: "150 Behaviour processes, 820 Ideas about nature and people"
 
 ### 02.1 Saya at lungkot · Joy and sorrow
 
-12 of 25 words · thin · 77 Tatoeba sentences touch it
+17 of 25 words · growing · 77 Tatoeba sentences touch it
 
-- dahon:: [[pag-asa]], [[panaginip]], [[galak]], [[masaya]], [[malungkot]], [[tuwa]], [[iyak]], [[tawa]], [[ngiti]], [[tawanan]], [[sayang]], [[inip]]
+- dahon:: [[pag-asa]], [[panaginip]], [[galak]], [[masaya]], [[malungkot]], [[tuwa]], [[iyak]], [[tawa]], [[ngiti]], [[tawanan]], [[sayang]], [[inip]], [[kalungkutan]], [[kaligayahan]], [[saya]], [[luha]], [[kasiyahan]]
 - bunga:: [[mababaw ang luha]], [[gigil]]
 
 ### 02.2 Takot, galit, hiya · Fear, anger, shame
 
-9 of 20 words · thin · 54 Tatoeba sentences touch it
+11 of 20 words · growing · 54 Tatoeba sentences touch it
 
-- dahon:: [[galit]], [[hiya]], [[takot]], [[kilabot]], [[gulat]], [[inis]], [[selos]], [[alala]], [[lito]]
+- dahon:: [[galit]], [[hiya]], [[takot]], [[kilabot]], [[gulat]], [[inis]], [[selos]], [[alala]], [[lito]], [[kahihiyan]], [[inggit]]
 - bunga:: [[daga sa dibdib]], [[balat-sibuyas]], [[balat-kalabaw]], [[kumukulo ang dugo]], [[makapal ang mukha]], [[mainit ang ulo]]
 
 ### 02.3 Pag-ibig at pananabik · Love and longing
 
-9 of 20 words · thin · 87 Tatoeba sentences touch it
+10 of 20 words · growing · 87 Tatoeba sentences touch it
 
-- dahon:: [[mahal]], [[yakap]], [[kilig]], [[miss]], [[sabik]], [[harana]], [[pangarap]], [[halik]], [[selos]]
+- dahon:: [[mahal]], [[yakap]], [[kilig]], [[miss]], [[sabik]], [[harana]], [[pangarap]], [[halik]], [[selos]], [[pagmamahal]]
 - bunga:: [[tampo]], [[lambing]]
 
 ### 02.4 Loob at pagkatao · Inner self and character

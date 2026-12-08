@@ -30,7 +30,10 @@ HEAVY = re.compile(r"\b(sex\w*|kill\w*|cancer|suicide|murder\w*|naked|drunk|guns
 
 # Single sentences skipped by id: a person described by skin colour, an animal run over,
 # and an odd first example where a plainer one exists.
-EXCLUDE = {"8635154", "2281230", "2782240"}
+EXCLUDE = {"8635154", "2281230", "2782240",
+           # round three: insults (ka, relihiyon), smoking, an odd piano scene, "they smell bad"
+           "1616220", "2055657", "3667721", "1358353", "2141969", "2882293",
+           "2921298", "8635093", "8635096", "8635111"}
 
 
 def bname(code):
@@ -120,8 +123,10 @@ def plan():
 def note(tl, m, hits, extra=()):
     en = "; ".join(m["en"])
     syl = "·".join(syllables(tl))
-    cat = m.get("pos", "noun")
-    icon, label = ("⬛", "Descriptor") if cat == "descriptor" else ("🟫", "Noun")
+    cat, icon, label = {"descriptor": ("descriptor", "⬛", "Descriptor"),
+                        "pronoun": ("pronoun", "🟩", "Pronoun"),
+                        "linker": ("linker", "🟧", "Linker / connector"),
+                        "particle": ("linker", "🟧", "Particle")}.get(m.get("pos"), ("noun", "🟫", "Noun"))
     L = ["---", 'type: "word"', f'cat: "{cat}"', f'tl: "{tl}"', f'en: "{en}"', "tags:", f"  - g/{cat}", "  - tree-leaf",
          "cssclasses:", f"  - g-{cat}", 'verified: "no"', MARK.rstrip(), "---", "",
          f"# {tl}", "", f"> [!{cat}] {icon} {label} · {en}", f"> *{tl}* · {en}.", "",

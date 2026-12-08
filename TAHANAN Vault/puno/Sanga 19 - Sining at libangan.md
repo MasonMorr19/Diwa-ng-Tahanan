@@ -24,15 +24,15 @@ ocm: "520 Recreation, 530 Arts, 540 Entertainment"
 
 ### 19.1 Musika at sayaw · Music and dance
 
-7 of 15 words · thin · 64 Tatoeba sentences touch it
+11 of 15 words · growing · 64 Tatoeba sentences touch it
 
-- dahon:: [[awit]], [[kanta]], [[sayaw]], [[tambol]], [[sipol]], [[harana]], [[tugtog]]
+- dahon:: [[awit]], [[kanta]], [[sayaw]], [[tambol]], [[sipol]], [[harana]], [[tugtog]], [[gitara]], [[piyano]], [[banda]], [[musika]]
 
 ### 19.2 Laro at palakasan · Games and sport
 
-7 of 15 words · thin · 76 Tatoeba sentences touch it
+11 of 15 words · growing · 76 Tatoeba sentences touch it
 
-- dahon:: [[laro]], [[basketbol]], [[langoy]], [[baraha]], [[bola]], [[panalo]], [[sayaw]]
+- dahon:: [[laro]], [[basketbol]], [[langoy]], [[baraha]], [[bola]], [[panalo]], [[sayaw]], [[ahedres]], [[tenis]], [[beysbol]], [[talo]]
 
 ### 19.3 Pista at handaan · Fiestas and parties
 
