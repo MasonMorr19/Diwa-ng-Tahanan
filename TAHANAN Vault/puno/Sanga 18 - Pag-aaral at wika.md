@@ -34,6 +34,7 @@ ocm: "190 Language, 200 Communication, 870 Education"
 13 of 20 words · growing · 161 Tatoeba sentences touch it
 
 - dahon:: [[Chinese loanwords]], [[Spanish loanwords]], [[Tagalog]], [[wika]], [[salita]], [[balarila]], [[salin]], [[Ingles]], [[pangungusap]], [[kahulugan]], [[titik]], [[tunog]], [[boses]]
+- bunga:: [[Usapan - Fillers]]
 
 ### 18.3 Pagbasa at pagsulat · Reading and writing
 

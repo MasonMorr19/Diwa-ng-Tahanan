@@ -34,7 +34,7 @@ ocm: "150 Behaviour processes, 200 Communication"
 15 of 20 words · growing · 298 Tatoeba sentences touch it
 
 - dahon:: [[usap]], [[tawag]], [[sigaw]], [[sulat]], [[sagot]], [[tanong]], [[salita]], [[sabi]], [[kuwento]], [[bulong]], [[biro]], [[reklamo]], [[bati]], [[paalam]], [[sinungaling]]
-- bunga:: [[makati ang dila]], [[Dakilang Asal - Mabuting pakinggan]]
+- bunga:: [[makati ang dila]], [[Dakilang Asal - Mabuting pakinggan]], [[Usapan - Quick reactions]]
 
 ## Tulay · bridge leaves
 
