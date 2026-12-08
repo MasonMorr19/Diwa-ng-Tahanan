@@ -18,6 +18,7 @@ from scheme import BRANCHES
 from leaves import LEAVES
 from anthro_data import WORDS as ANTHRO
 from idioms_data import IDIOMS, EXPRESSIONS
+from riddles_data import RIDDLES
 from nouns_data import ALL as NOUNS
 from verbs_data import VERBS
 
@@ -44,8 +45,9 @@ def leaves_of(code):
 
 
 def fruit_of(code):
-    """Idioms and culture-bound expressions on a twig: [(name, kind)]."""
-    return [(e[0], "idiom") for e in IDIOMS if e[6] == code] + [(e[0], "pahayag") for e in EXPRESSIONS if e[6] == code]
+    """Idioms, culture-bound expressions and riddles on a twig: [(name, kind)]."""
+    return ([(e[0], "idiom") for e in IDIOMS if e[6] == code] + [(e[0], "pahayag") for e in EXPRESSIONS if e[6] == code]
+            + [(r[0], "bugtong") for r in RIDDLES if r[5] == code])
 
 
 def pos_of(word):

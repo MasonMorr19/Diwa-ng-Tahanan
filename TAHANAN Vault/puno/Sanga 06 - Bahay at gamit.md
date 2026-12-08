@@ -45,6 +45,7 @@ ocm: "340 Structures, 350 Equipment of buildings, 410 Tools"
 9 of 15 words · growing · 50 Tatoeba sentences touch it
 
 - dahon:: [[linis]], [[hugas]], [[tiklop]], [[igib]], [[walis]], [[labada]], [[basura]], [[alikabok]], [[sampayan]]
+- bunga:: [[Bugtong - Hindi hari hindi pari]]
 
 ## Tulay · bridge leaves
 

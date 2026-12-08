@@ -33,6 +33,7 @@ ocm: "250 Food processing, 260 Food consumption, 270 Drink"
 18 of 30 words · growing · 39 Tatoeba sentences touch it
 
 - dahon:: [[ampalaya]], [[buko]], [[dalandan]], [[kalabasa]], [[kamote]], [[malunggay]], [[mangga]], [[niyog]], [[prutas]], [[saging]], [[sitaw]], [[talong]], [[ubas]], [[ube]], [[gulay]], [[sibuyas]], [[bawang]], [[sili]]
+- bunga:: [[Bugtong - Baboy ko sa pulo]], [[Bugtong - Langit sa itaas]], [[Bugtong - Ang anak ay nakaupo na]], [[Bugtong - Nakayuko ang reyna]], [[Bugtong - Nanganak ang aswang]], [[Bugtong - Bahay ni Santa Ana]]
 
 ### 05.3 Lasa · Flavours
 

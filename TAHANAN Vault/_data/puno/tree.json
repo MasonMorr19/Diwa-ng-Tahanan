@@ -57,6 +57,12 @@
        "name": "buto't balat",
        "note": "buto't balat",
        "kind": "idiom"
+      },
+      {
+       "name": "Bugtong - Dalawang batong itim",
+       "note": "Bugtong - Dalawang batong itim",
+       "kind": "bugtong",
+       "tl": "Dalawang batong itim, malayo ang narating."
       }
      ],
      "seeds": [
@@ -839,7 +845,44 @@
       "bawang",
       "sili"
      ],
-     "fruit": [],
+     "fruit": [
+      {
+       "name": "Bugtong - Baboy ko sa pulo",
+       "note": "Bugtong - Baboy ko sa pulo",
+       "kind": "bugtong",
+       "tl": "Baboy ko sa pulo, ang balahibo'y pako."
+      },
+      {
+       "name": "Bugtong - Langit sa itaas",
+       "note": "Bugtong - Langit sa itaas",
+       "kind": "bugtong",
+       "tl": "Langit sa itaas, langit sa ibaba, tubig sa gitna."
+      },
+      {
+       "name": "Bugtong - Ang anak ay nakaupo na",
+       "note": "Bugtong - Ang anak ay nakaupo na",
+       "kind": "bugtong",
+       "tl": "Ang anak ay nakaupo na, ang ina'y gumagapang pa."
+      },
+      {
+       "name": "Bugtong - Nakayuko ang reyna",
+       "note": "Bugtong - Nakayuko ang reyna",
+       "kind": "bugtong",
+       "tl": "Nakayuko ang reyna, hindi nalaglag ang korona."
+      },
+      {
+       "name": "Bugtong - Nanganak ang aswang",
+       "note": "Bugtong - Nanganak ang aswang",
+       "kind": "bugtong",
+       "tl": "Nanganak ang aswang, sa tuktok nagdaan."
+      },
+      {
+       "name": "Bugtong - Bahay ni Santa Ana",
+       "note": "Bugtong - Bahay ni Santa Ana",
+       "kind": "bugtong",
+       "tl": "Bahay ni Santa Ana, punong-puno ng bala."
+      }
+     ],
      "seeds": []
     },
     {
@@ -1090,7 +1133,14 @@
       "alikabok",
       "sampayan"
      ],
-     "fruit": [],
+     "fruit": [
+      {
+       "name": "Bugtong - Hindi hari hindi pari",
+       "note": "Bugtong - Hindi hari hindi pari",
+       "kind": "bugtong",
+       "tl": "Hindi hari, hindi pari, ang suot ay sari-sari."
+      }
+     ],
      "seeds": [
       [
        "plantsa",
@@ -1141,7 +1191,20 @@
       "kurbata",
       "bag"
      ],
-     "fruit": [],
+     "fruit": [
+      {
+       "name": "Bugtong - Bumili ako ng alipin",
+       "note": "Bugtong - Bumili ako ng alipin",
+       "kind": "bugtong",
+       "tl": "Bumili ako ng alipin, mas mataas pa sa akin."
+      },
+      {
+       "name": "Bugtong - Maging bumbong",
+       "note": "Bugtong - Maging bumbong",
+       "kind": "bugtong",
+       "tl": "Maging bumbong kung nakatago, saka maging bubungan."
+      }
+     ],
      "seeds": [
       [
        "polo",

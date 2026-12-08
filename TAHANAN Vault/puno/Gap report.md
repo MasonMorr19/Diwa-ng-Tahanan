@@ -13,7 +13,7 @@ verified: "no"
 | Twig | Tagalog | English | Words | Target | Status | n / v / d | Idioms and expressions | Tatoeba sentences |
 |---|---|---|---:|---:|---|---|---:|---:|
 | **01** | **[[Sanga 01 - Katawan at kalusugan\|Katawan at kalusugan]]** | **Body and health** · OCM 140 Human biology, 750 Sickness | | | | | | |
-| 01.1 | Bahagi ng katawan | Body parts | 29 | 40 | growing | 29 / 0 / 0 | 1 | 213 |
+| 01.1 | Bahagi ng katawan | Body parts | 29 | 40 | growing | 29 / 0 / 0 | 2 | 213 |
 | 01.2 | Pandama | The senses | 8 | 15 | growing | 5 / 2 / 1 | 0 | 188 |
 | 01.3 | Sakit at lunas | Illness and cure | 16 | 30 | growing | 14 / 1 / 1 | 2 | 120 |
 | 01.4 | Linis at ayos | Hygiene and grooming | 10 | 15 | growing | 6 / 4 / 0 | 0 | 52 |
@@ -34,7 +34,7 @@ verified: "no"
 | 04.4 | Utang na loob at pakikisama | Reciprocity and getting along | 12 | 15 | full | 9 / 3 / 0 | 3 | 92 |
 | **05** | **[[Sanga 05 - Pagkain at inumin\|Pagkain at inumin]]** | **Food and drink** · OCM 250 Food processing, 260 Food consumption, 270 Drink | | | | | | |
 | 05.1 | Ulam at kanin | Dishes and rice | 21 | 40 | growing | 21 / 0 / 0 | 0 | 97 |
-| 05.2 | Prutas at gulay | Fruit and vegetables | 18 | 30 | growing | 18 / 0 / 0 | 0 | 39 |
+| 05.2 | Prutas at gulay | Fruit and vegetables | 18 | 30 | growing | 18 / 0 / 0 | 6 | 39 |
 | 05.3 | Lasa | Flavours | 9 | 10 | full | 2 / 0 / 7 | 0 | 33 |
 | 05.4 | Pagluluto | Cooking | 11 | 20 | growing | 6 / 5 / 0 | 0 | 37 |
 | 05.5 | Inumin | Drinks | 6 | 12 | growing | 4 / 1 / 1 | 0 | 177 |
@@ -43,9 +43,9 @@ verified: "no"
 | 06.1 | Bahagi ng bahay | Parts of the house | 10 | 20 | growing | 10 / 0 / 0 | 0 | 203 |
 | 06.2 | Kasangkapan | Furniture | 9 | 15 | growing | 9 / 0 / 0 | 0 | 51 |
 | 06.3 | Gamit sa bahay | Household objects | 18 | 30 | growing | 18 / 0 / 0 | 0 | 78 |
-| 06.4 | Gawaing bahay | Housework | 9 | 15 | growing | 5 / 4 / 0 | 0 | 50 |
+| 06.4 | Gawaing bahay | Housework | 9 | 15 | growing | 5 / 4 / 0 | 1 | 50 |
 | **07** | **[[Sanga 07 - Damit at palamuti\|Damit at palamuti]]** | **Clothing and adornment** · OCM 290 Clothing, 300 Adornment | | | | | | |
-| 07.1 | Kasuotan | Clothes | 17 | 25 | growing | 17 / 0 / 0 | 0 | 60 |
+| 07.1 | Kasuotan | Clothes | 17 | 25 | growing | 17 / 0 / 0 | 2 | 60 |
 | 07.2 | Palamuti | Jewellery and adornment | 7 | 10 | growing | 7 / 0 / 0 | 0 | 58 |
 | **08** | **[[Sanga 08 - Lupa at tubig\|Lupa at tubig]]** | **Land, water and landscape** · OCM 130 Geography | | | | | | |
 | 08.1 | Anyong lupa | Landforms | 12 | 20 | growing | 12 / 0 / 0 | 0 | 37 |
@@ -144,7 +144,7 @@ verified: "no"
 | 34.2 | Tulong at sakuna | Welfare and disaster aid | 8 | 15 | growing | 6 / 1 / 1 | 0 | 81 |
 | 34.3 | Pandarayuhan at OFW | Migration and work abroad | 5 | 15 | thin | 5 / 0 / 0 | 0 | 114 |
 
-Filled: 1238 of 1818 target slots (68 %). Idioms and expressions: 53.
+Filled: 1238 of 1818 target slots (68 %). Idioms and expressions: 63.
 
 Status: bare under 25 %, thin under 50 %, growing under 80 %, full from 80 %.
 
