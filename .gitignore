@@ -10,3 +10,6 @@ TAHANAN Vault/.obsidian/workspace*.json
 TAHANAN Vault/.trash/
 _cache/
 /monthsary/
+
+# Ear contest clips (app/tools/voice_test.py): stay on the PC
+app/voice_test/
