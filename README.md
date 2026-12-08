@@ -552,7 +552,7 @@ It has the same rooms (no microphone scoring) and saves progress to `app/progres
 
 ### Audio
 
-`make_audio` uses Microsoft's free Filipino neural voices (Blessica, or Angelo with `--voice angelo`) through `edge-tts`. It saves clips to `TAHANAN Vault/_audio/` with an `index.json`.
+`make_audio` uses Microsoft's free Filipino neural voices (Blessica, or Angelo with `--voice angelo`) through `edge-tts`. It saves clips to `TAHANAN Vault/_audio/` with an `index.json`. **Blessica everywhere:** it records every text the app can say behind a 🔈 button, in every room (riddles, idioms, verse, the wheel, the tree, place rooms, the palace walk), not only Tinig, and each sentence of a long text on its own. When a long text has no single clip, the app plays it sentence by sentence from the recorded pieces. Only text with no recording at all falls back to the browser voice, and then it picks the browser's own Blessica when there is one (Microsoft Edge has her). Re-run `make_audio.bat` after adding notes: it records only what is new.
 
 The app plays those clips first and falls back to the browser voice. Syllables are kept apart, so *a·a·la* never blurs into *ala*.
 

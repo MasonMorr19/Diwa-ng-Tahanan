@@ -16,8 +16,9 @@ function filVoices() {
   return f.sort((x, y) => (/natural|neural|online/i.test(y.name) ? 1 : 0) - (/natural|neural|online/i.test(x.name) ? 1 : 0));
 }
 function pickVoice() {
-  const saved = localStorage.getItem(VOICE_KEY);
-  return voices.find((v) => v.name === saved) || filVoices()[0] || null;
+  /* Blessica everywhere: the saved choice, else the browser's own Blessica (Edge has her), else any Filipino voice */
+  const saved = localStorage.getItem(VOICE_KEY), fv = filVoices();
+  return voices.find((v) => v.name === saved) || fv.find((v) => /blessica/i.test(v.name)) || fv[0] || null;
 }
 function rate() { return Number(localStorage.getItem('diwa-rate') || 0.9); }
 const AUDIO = () => (window.TAHANAN_DATA && window.TAHANAN_DATA.audio) || { files: {} };
@@ -40,13 +41,29 @@ function synth(text, r, onend) {
   speechSynthesis.speak(u);
   return true;
 }
+/* Same split as make_audio.sweep(): sentences, and parts around a dash or a middle dot */
+const pieces = (t) => String(t).replace(/🌹/g, '').split(/(?<=[.!?…])\s+|\s+[—·]\s+/).map((x) => x.trim()).filter(Boolean);
+let speakToken = 0;
 window.DIWA_SPEAK = function (text, onend, r) {
   if (!text) return false;
   stopAll();
-  const src = clipFor(audioKey(text)), sp = r || rate();
-  if (src) { playClip(src, sp, onend).then((ok) => { if (!ok) synth(text, sp, onend); }); return true; }
-  return synth(text, sp, onend);
+  const my = ++speakToken, sp = r || rate(), whole = clipFor(audioKey(String(text).replace(/🌹/g, '')));
+  if (whole) { playClip(whole, sp, onend).then((ok) => { if (!ok) synth(text, sp, onend); }); return true; }
+  /* No single recording: play it piece by piece, the recorded voice for every piece that has one */
+  const ps = pieces(text);
+  if (ps.length < 2 || !ps.some((x) => clipFor(audioKey(x)))) return synth(text, sp, onend);
+  let k = 0;
+  const next = () => {
+    if (my !== speakToken) return;
+    if (k >= ps.length) { if (onend) onend(); return; }
+    const t = ps[k++], src = clipFor(audioKey(t));
+    if (src) playClip(src, sp, next).then((ok) => { if (!ok) synth(t, sp, next); });
+    else synth(t, sp, next);
+  };
+  next();
+  return true;
 };
+window.DIWA_STOP = () => { speakToken++; stopAll(); };
 window.DIWA_HAS_CLIP = (text) => !!clipFor(audioKey(text));
 
 /* Syllables: the same rules as tahanan_codes.syllables(). 'aala' -> a · a · la, a hyphen is a glottal stop. */
@@ -1066,7 +1083,7 @@ R.balagtasan = {
     const playBtn = document.getElementById('bPlay');
     playBtn.onclick = () => {
       const run = ++token;
-      if (playBtn.dataset.on) { delete playBtn.dataset.on; playBtn.textContent = '▶ Play the debate'; window.speechSynthesis && speechSynthesis.cancel(); view.querySelectorAll('.verse p.lit').forEach((x) => x.classList.remove('lit')); return; }
+      if (playBtn.dataset.on) { delete playBtn.dataset.on; playBtn.textContent = '▶ Play the debate'; window.DIWA_STOP(); view.querySelectorAll('.verse p.lit').forEach((x) => x.classList.remove('lit')); return; }
       playBtn.dataset.on = '1'; playBtn.textContent = '■ Stop';
       const seq = [].concat(p1.lines.map((l, i) => [1, i, l.tl]), p2.lines.map((l, i) => [2, i, l.tl]), (((P.teach || {})[key] || {}).mine || mine.mine) ? lk.lines.map((l, i) => [3, i, l.tl]) : []);
       if (seq.some((x) => x[0] === 3)) document.getElementById('bLk').open = true;
