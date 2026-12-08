@@ -106,6 +106,7 @@ a.stat-link{text-decoration:none;color:inherit}a.stat-link:hover{border-color:va
 input.blank{width:7.5em;max-width:40vw;padding:2px 6px;margin:0 2px;font:inherit;font-size:1em}
 input.blank.ok{border-color:var(--verdigris);background:rgba(92,140,130,.15)}input.blank.bad{border-color:var(--ember)}
 .blanks li{margin:8px 0;line-height:2}.blanks .mark.ok{color:var(--verdigris)}.blanks .mark.bad{color:var(--brass-bright)}
+.rule-why{margin-top:10px;color:var(--capiz-dim);font-family:var(--sans)}.rule-why b{color:var(--capiz)}
 .links-box{margin-top:16px;border-top:1px solid var(--panel-edge);padding-top:12px}
 .today-row{margin-top:10px;justify-content:space-between;border-top:1px solid var(--panel-edge);padding-top:10px}
 .weeks{margin-top:14px}.weeks-svg{width:100%;max-width:520px;display:block;margin:6px 0}
@@ -507,6 +508,7 @@ function dueCards(list) {
   return (list || D.sentences).filter((s) => { const c2 = cardState(s); return !c2.due || c2.due <= t; });
 }
 /* Links between rooms: which sentences use a word (by its links or any of its forms) */
+const GRAMMAR_BY = {}; (D.grammar || []).forEach((g) => { GRAMMAR_BY[g.name] = g; });
 const WORDS_BY = {}; (D.words || []).forEach((w) => { WORDS_BY[w.name] = w; });
 function wordForms(w) {
   if (!w._forms) { w._forms = new Set([(w.tl || w.name).toLowerCase()]); Object.values(w.forms || {}).forEach((a) => a.forEach((x) => String(x).toLowerCase().split(/[\s/,]+/).forEach((y) => y && w._forms.add(y)))); }
@@ -552,7 +554,10 @@ function drillCards() {
     peace: peaceRe.test(ph.tl), note: ps.name, src: 'phrases' }))).filter((c, i, a) => a.findIndex((x) => x.key === c.key) === i);
   const words = (D.words || []).filter((w) => w.en).map((w) => ({
     key: 'w:' + w.name, tl: w.tl, en: w.en, rules: w.cat ? [w.cat] : [], locus: '', rose: false, peace: peaceRe.test(w.tl), note: w.name, src: 'words' }));
-  const sentences = D.sentences.map((x) => Object.assign({ src: 'sentences' }, x));
+  // one-word lines (Maaraw., Bukas.) are words, not sentences: they join the Words deck unless already there
+  const many = D.sentences.filter((x) => wordCount(x) > 1), wordTl = new Set(words.map((w) => (w.tl || '').toLowerCase()));
+  const sentences = many.map((x) => Object.assign({ src: 'sentences' }, x));
+  D.sentences.filter((x) => wordCount(x) <= 1 && x.en && !wordTl.has(x.tl.toLowerCase().replace(/[.?!]/g, ''))).forEach((x) => words.push(Object.assign({}, x, { src: 'words' })));
   CARDS = { sentences, phrases, words, all: sentences.concat(phrases, words) };
   return CARDS;
 }
@@ -651,7 +656,9 @@ function showCard() {
   el.innerHTML = `${counter}<div class="prompt${m === 'tl' ? ' tlh' : ''}">${esc(front)} ${m === 'tl' ? spk(s.tl) : ''}</div><div class="answer" id="ans"></div>
     <div class="row" id="acts" style="justify-content:center;margin-top:12px"><button class="btn primary" id="show">Show (space)</button></div>${tags}`;
   const reveal = () => {
-    $('#ans').innerHTML = esc(back) + (m === 'en' ? ' ' + spk(s.tl) : '') + (s.note && NOTES[s.note] ? ` <a class="small" data-note="${esc(s.note)}">${s.src === 'words' ? 'open the word' : s.src === 'phrases' ? 'open the set' : 'word by word'}</a>` : '');
+    const gr = [drill.f.rule].concat(s.rules || []).map((r) => GRAMMAR_BY[r]).find((g) => g && g.summary);
+    $('#ans').innerHTML = esc(back) + (m === 'en' ? ' ' + spk(s.tl) : '') + (s.note && NOTES[s.note] ? ` <a class="small" data-note="${esc(s.note)}">${s.src === 'words' ? 'open the word' : s.src === 'phrases' ? 'open the set' : 'word by word'}</a>` : '')
+      + (gr ? `<div class="rule-why small"><b>${esc(gr.name)}</b> · ${esc(gr.summary)} <a href="#/grammar/${encodeURIComponent(gr.name)}">the rule →</a></div>` : '');
     $('#acts').innerHTML = `<button class="btn again" id="g0">Again (1)</button><button class="btn good" id="g1">Good (2)</button><button class="btn" id="g2">Easy (3)</button>`;
     $('#g0').onclick = () => grade(0); $('#g1').onclick = () => grade(1); $('#g2').onclick = () => grade(2);
     drill.shown = true;
