@@ -72,8 +72,9 @@ const ROUTES = ['', 'drill', 'forge', 'voice', 'study', 'exercises', 'nest', 'ma
   if (!/This week you met [1-9]\d* new Tagalog word/.test(wk)) errors.push('#/drill: weekly tracker did not count this week\'s words');
   // Tinig: short lines first, and heard words line up under the sentence
   await page.goto(INDEX + '#/voice'); await page.waitForTimeout(300);
-  const vtl = (await page.textContent('#vTl')).trim().split(/\s+/).length;
-  if (vtl > 4) errors.push(`#/voice: first line should be short (level 1), got ${vtl} words`);
+  const vtl = (await page.textContent('#vTl')).trim();
+  const vlv = await page.evaluate((t) => { const s = window.TAHANAN_DATA.sentences.find((x) => x.tl === t); return s ? (s.level || (t.split(/\s+/).length <= 4 ? 1 : 2)) : 0; }, vtl);
+  if (vlv !== 1) errors.push(`#/voice: first line should be level 1, got level ${vlv}: ${vtl}`);
   const al = await page.evaluate(() => JSON.stringify(window.DIWA_ALIGN(['kumain', 'na', 'ako'], ['kumain', 'ako', 'po'])));
   if (al !== '[["kumain","kumain"],["na",""],["ako","ako"],["","po"]]') errors.push('#/voice: word alignment wrong: ' + al);
   // Exercises open the first one not done; Aral's Next task finds the first unticked task; Pugad shows lanterns; Mapa has a fly-to list
