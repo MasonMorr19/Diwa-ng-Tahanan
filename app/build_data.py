@@ -213,6 +213,29 @@ def sections(body: str, level: int = 2):
     return out
 
 
+def split_row(s: str):
+    """Split a table row on | but not on the | inside a [[link|alias]] or an escaped \\|."""
+    cells, cur, depth, i = [], "", 0, 0
+    s = s.strip()
+    if s.startswith("|"):
+        s = s[1:]
+    if s.endswith("|") and not s.endswith("\\|"):
+        s = s[:-1]
+    while i < len(s):
+        if s.startswith("[[", i):
+            depth += 1; cur += "[["; i += 2; continue
+        if s.startswith("]]", i) and depth:
+            depth -= 1; cur += "]]"; i += 2; continue
+        ch = s[i]
+        if ch == "\\" and s.startswith("|", i + 1):
+            cur += "|"; i += 2; continue
+        if ch == "|" and not depth:
+            cells.append(cur.strip()); cur = ""; i += 1; continue
+        cur += ch; i += 1
+    cells.append(cur.strip())
+    return cells
+
+
 def md_tables(text: str):
     """Yield tables as lists of row cell lists (header row first)."""
     rows = []
@@ -221,7 +244,7 @@ def md_tables(text: str):
         if s.startswith(">"):
             s = s.lstrip(">").strip()
         if s.startswith("|") and s.endswith("|"):
-            cells = [c.strip() for c in s.strip("|").split("|")]
+            cells = split_row(s)
             if all(re.fullmatch(r":?-{2,}:?", c) for c in cells if c):
                 continue
             rows.append(cells)
@@ -454,6 +477,10 @@ def rose_images(rose_note):
     return imgs
 
 
+OTHER_LANGS = {"bisaya", "cebuano", "kapampangan", "ilocano", "ilokano", "hiligaynon", "waray",
+               "bikol", "pangasinan", "chinese", "hokkien", "mandarin", "spanish", "bashkir", "tatar"}
+
+
 def sentence_flags(tl: str, en: str):
     low = tl.lower()
     return {
@@ -492,6 +519,7 @@ def build_sentences(notes, locus_names):
             "level": n.meta.get("level", ""),
             **sentence_flags(tl, en),
         })
+    later = []
     # Practice tables: any note whose "## Group · [[rule]]" sections hold # | Tagalog | English tables
     for n in notes.values():
         if n.type == "sentence":
@@ -505,6 +533,9 @@ def build_sentences(notes, locus_names):
                 hdr = [strip_md(c).lower() for c in table[0]]
                 if "tagalog" not in hdr or "english" not in hdr:
                     continue
+                # Tables that compare with another language (Bisaya, Kapampangan...) go last, so a
+                # proper sentence note or phrase bank line wins when the same Tagalog appears twice
+                dest = later if any(h in OTHER_LANGS for h in hdr) else out
                 ti, ei = hdr.index("tagalog"), hdr.index("english")
                 for row in table[1:]:
                     if len(row) <= max(ti, ei):
@@ -514,14 +545,14 @@ def build_sentences(notes, locus_names):
                     if not tl:
                         continue
                     locus = next((l for l in locus_names if re.search(r"\b" + re.escape(l) + r"\b", tl)), "")
-                    out.append({
+                    dest.append({
                         "tl": tl, "en": en, "rules": group_rules, "group": group, "locus": locus,
                         "words": [], "source": n.rel, "note": n.name, "verified": False,
                         "unsure": "⚠" in raw_tl or "⚠" in row[ei], "level": "",
                         **sentence_flags(tl, en),
                     })
     seen, uniq = set(), []
-    for s in out:
+    for s in out + later:
         key = s["tl"].lower().rstrip(".?!")
         if key in seen:
             continue
