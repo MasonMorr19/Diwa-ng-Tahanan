@@ -59,6 +59,17 @@ const ROUTES = ['', 'drill', 'forge', 'voice', 'study', 'exercises', 'nest', 'ma
   if (kept < 100) errors.push(`#/words: clicking a word jumped to the top (scrollY ${kept})`);
   await page.evaluate(() => { location.hash = '#/exercises'; }); await page.waitForTimeout(300);
   if (await page.evaluate(() => scrollY) !== 0) errors.push('#/exercises: a new room did not start at the top');
+  // daily cap: a fresh learner gets 10 new cards, then a gentle stop; the weekly tracker counts what was met
+  await page.evaluate(() => localStorage.removeItem('diwa-progress-v1'));
+  await page.goto(INDEX + '#/drill'); await page.reload(); await page.waitForTimeout(500);
+  const first = await page.textContent('#card .eyebrow');
+  if (!/^1 \/ 10 /.test(first)) errors.push(`#/drill: a new day should offer 10 new cards, got "${first}"`);
+  for (let i = 0; i < 10; i++) { await page.keyboard.press('Space'); await page.keyboard.press('2'); }
+  await page.waitForTimeout(200);
+  if (!/Tapos na/.test(await page.textContent('#card'))) errors.push('#/drill: the cap did not stop after 10 new cards');
+  if (!/10 of 10 new cards/.test(await page.textContent('#todayLine'))) errors.push('#/drill: today line did not count 10 new cards');
+  const wk = await page.textContent('#weeks');
+  if (!/This week you met [1-9]\d* new Tagalog word/.test(wk)) errors.push('#/drill: weekly tracker did not count this week\'s words');
   // English body is 2pt smaller than Tagalog's base; Tagalog word headings keep their size
   const fz = await page.evaluate(() => { const r = parseFloat(getComputedStyle(document.documentElement).fontSize); return { root: r, body: parseFloat(getComputedStyle(document.body).fontSize) }; });
   if (Math.abs(fz.root - fz.body - 8 / 3) > 0.05) errors.push(`English body is not 2pt smaller (root ${fz.root}px, body ${fz.body}px)`);
