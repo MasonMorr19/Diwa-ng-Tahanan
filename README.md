@@ -156,7 +156,7 @@ To move your practice progress, use **export progress** in the browser app. That
 | `balagtasan/` | 11 | `balagtasan`, `hub` | ten debates in verse: thesis (*Panig 1*), antithesis (*Panig 2*) and the lakandiwa's synthesis, each tied to a locus; the hub tells the 1924 history |
 | `salawikain/` | 14 | `salawikain`, `hub` | thirteen proverbs, one seal per locus, shown in the palace panel |
 | `puno/` | 36 | `hub`, `sanga`, `index` | the **Tagalog Tree**: 34 branches of life (OCM culture codes) with their twigs and word leaves, the Net link key and the gap report; made by `tools/tree/grow.py` |
-| `gulong/` | 2 | `gulong` | the **memory wheel** (seventh module): the hub *Gulong ng Loob* and the Rose wheel *Gulong ni Rose*, one word, sentence and picture per Baybayin letter; made by `tools/gulong/make_gulong.py` |
+| `gulong/` | 3 | `gulong` | the **memory wheel** (seventh module): the hub *Gulong ng Loob*, the Rose wheel *Gulong ni Rose* (one word, sentence and picture per Baybayin letter) and the ladder *Hagdan ng Kapwa*; made by `tools/gulong/make_gulong.py` |
 | `sawikain/` | 36 | `idiom`, `hub` | 35 idioms (*butas ang bulsa*, *balat-sibuyas*, *ningas-kugon* …): the word-for-word picture, what it means from the inside, who says it to whom, an example and two or more sources each |
 | `pahayag/` | 19 | `pahayag`, `hub` | 18 culture-bound expressions (*bahala na*, *utang na loob*, *pakikisama*, *tampo*, *lambing*, *gigil*, *tao po* …) where a dictionary gloss fails, plus a list of ones still waiting for a second source |
 | `connections/` | 18 | `map` | Pacific crossings, Paggawa at puhunan, Dialectics, Opposites, Root families, Sound twins, Peg words, Cousin words, Landscape words, Peace thread, Diplomacy web, Hapag web, Mix-ups, Loanword roads, Respect ladder, Time river, Feelings compass |
@@ -413,7 +413,7 @@ Everything is described in detail in **[`app/README.md`](app/README.md)**. In sh
 | **Palace Builder** | All 24 loci; each station starts from the vault's seal (item, meaning, image, statue, action, peg, sentence) and can be made your own. |
 | **Wheels** | Spin verb × focus × aspect × pronoun into sentences, including food verbs (*tikim, ihaw, prito, hain …*) and province verbs (*sakay, tanim, ani, tinda, igib …*). |
 | **Grammar Pegs** | Two decks: 24 Tagalog rules on the palace's Tagalog peg words (*tuwa, ina, ama …*), and 30 English agreement rules (Tie, Noah, Ham …). |
-| **Gulong ng Loob** | The seventh module, after Giordano Bruno's memory wheels: a centre (Rose, peg 40, or any vault word) with the 18 Baybayin letters turning around it, each holding one word, sentence and picture. **Ikot** (one wheel) and **Pihit** (two wheels: letter × Net relation asks a question) are built; Hagdan (the kapwa ladder) and Tatlong Pintuan (three speech gates) come next. |
+| **Gulong ng Loob** | The seventh module, after Giordano Bruno's memory wheels: a centre (Rose, peg 40, or any vault word) with the 18 Baybayin letters turning around it, each holding one word, sentence and picture. **Ikot** (one wheel), **Pihit** (two wheels: letter × Net relation asks a question) and **Hagdan** (Enriquez's eight levels of kapwa, Rose on the top rung) are built; Tatlong Pintuan (three speech gates) comes next. |
 
 This file is **generated**: edit `tahanan-app.original.html`, then run `python app/tools/patch_classic.py`.
 
@@ -502,6 +502,8 @@ Example: Rose sits in the centre (peg 40). Turn the ring to ᜆ *ta* (digit 1): 
 
 5. Open **Pihit · two wheels**. The outer ring is the letters, the inner ring the six Net relations (*kasalungat, kasingkahulugan, uri ng, bahagi ng, gawa sa, nasa*). Turn each with its ‹ › (or press **Spin both**). Where they meet, the wheel asks about a word that starts with that letter, e.g. ᜋ *ma* × *kasalungat*: *Ano ang kasalungat ng mahal?* → *mura*. Type the answer and press **Check**, or **Show**. Two things you know give you a third, as on the old paper volvelles and in Ramon Llull's art of combination.
 6. **Where the wheels meet** counts the words at every letter and relation; click a number to go there. The dots are open questions: pairs the Net does not have yet.
+
+7. Open **Hagdan · the ladder**. Virgilio Enriquez's eight levels of interaction run from *pakikitungo* (civility: *Magandang umaga po*) to *pakikiisa* (being one with: *Kasama mo ako, anuman ang mangyari, Rose*). Press **Climb ↑** one rung at a time; each rung has Enriquez's gloss, plain words, a phrase and who you meet there. Under **Who stands here for you?** write a codename (never a real name) and what you would say. The eight levels are confirmed in two sources (Enriquez's *Kapwa* paper and the Tuttle *Learning Tagalog* culture notes, lesson 19); the vault note is `gulong/Hagdan ng Kapwa.md`.
 
 *The Rose wheel lives in the vault (`gulong/Gulong ni Rose.md`), written by `python3 tools/gulong/make_gulong.py` from `tools/gulong/gulong_data.py`. Its sentences are my own and not yet speaker-checked (⚠️).*
 

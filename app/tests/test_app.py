@@ -146,6 +146,10 @@ class VaultBuild(unittest.TestCase):
             self.assertIn("Rose", r["tl"])
         digits = {l["syl"]: l["digit"] for l in g["letters"]}
         self.assertEqual(digits["ra"] + digits["sa"], "40", "Rose's two letters spell her peg")
+        lad = [r["tl"] for r in g["ladder"]]
+        self.assertEqual(len(lad), 8)
+        self.assertEqual((lad[0], lad[-1]), ("pakikitungo", "pakikiisa"), "civility at the bottom, oneness at the top")
+        self.assertIn("Rose", g["ladder"][-1]["say"])
         keys = [r["key"] for r in g["relations"]]
         self.assertEqual(keys[0], "kasalungat")
         for r in g["relations"]:

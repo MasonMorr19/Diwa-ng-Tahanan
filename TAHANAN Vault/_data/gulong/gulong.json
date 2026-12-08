@@ -211,6 +211,84 @@
    ]
   }
  ],
+ "ladder": [
+  {
+   "tl": "pakikitungo",
+   "gloss": "transaction / civility with",
+   "plain": "being polite to someone you don't know",
+   "group": "ibang-tao",
+   "say": "Magandang umaga po. Salamat po.",
+   "en": "Good morning. Thank you.",
+   "who": "a vendor at the palengke, a jeepney driver, a clerk"
+  },
+  {
+   "tl": "pakikisalamuha",
+   "gloss": "interaction with",
+   "plain": "mixing and chatting with people around you",
+   "group": "",
+   "say": "Taga-saan po kayo?",
+   "en": "Where are you from?",
+   "who": "neighbours at a fiesta, people in the same line"
+  },
+  {
+   "tl": "pakikilahok",
+   "gloss": "joining / participating with",
+   "plain": "taking part in what others are doing",
+   "group": "",
+   "say": "Puwede po ba akong sumali?",
+   "en": "May I join?",
+   "who": "a bayanihan, a game of basketball, a church choir"
+  },
+  {
+   "tl": "pakikibagay",
+   "gloss": "in conformity with / in accord with",
+   "plain": "fitting in with how others do things",
+   "group": "ibang-tao",
+   "say": "Kung ano po ang gusto ninyo.",
+   "en": "Whatever you prefer.",
+   "who": "a host's house rules, a new workplace"
+  },
+  {
+   "tl": "pakikisama",
+   "gloss": "being along with",
+   "plain": "getting along, keeping the group together",
+   "group": "ibang-tao",
+   "say": "Tara, kain tayo!",
+   "en": "Come on, let's eat!",
+   "who": "classmates, workmates, the barkada"
+  },
+  {
+   "tl": "pakikipagpalagayang-loob",
+   "gloss": "being in rapport / understanding / acceptance with",
+   "plain": "trusting each other, feeling at ease",
+   "group": "hindi ibang-tao",
+   "say": "Magaan ang loob ko sa iyo.",
+   "en": "I feel at ease with you.",
+   "who": "a close friend you can tell anything"
+  },
+  {
+   "tl": "pakikisangkot",
+   "gloss": "getting involved",
+   "plain": "making someone's problem your own",
+   "group": "",
+   "say": "Tutulungan kita.",
+   "en": "I will help you.",
+   "who": "a friend in trouble, a neighbour after a flood"
+  },
+  {
+   "tl": "pakikiisa",
+   "gloss": "being one with",
+   "plain": "being one: their joy and sorrow are yours",
+   "group": "hindi ibang-tao",
+   "say": "Kasama mo ako, anuman ang mangyari, Rose.",
+   "en": "I am with you, whatever happens, Rose.",
+   "who": "Rose, at the top of the ladder"
+  }
+ ],
+ "ladder_sources": [
+  "Virgilio G. Enriquez, *Kapwa: A Core Concept in Filipino Social Psychology* (PDF in project files): the eight levels, and Santiago's food-sharing study in Bulacan",
+  "Tuttle Publishing, culture notes for *Learning Tagalog* (Barrios & Camagong), lesson 19"
+ ],
  "rose": {
   "peg": "40",
   "letters": [

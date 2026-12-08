@@ -10,7 +10,7 @@ const INDEX = 'file://' + path.join(WEB, 'index.html');
 const SIX = 'file://' + path.join(WEB, 'tahanan-app.html');
 const ROUTES = ['', 'drill', 'forge', 'voice', 'study', 'exercises', 'nest', 'map', 'pegs', 'baybayin',
   'phrases', 'rehiyon', 'kultura', 'grammar', 'words', 'rose', 'search?q=kain', 'balagtasan', 'puno', 'puno/03', 'puno/poster'];
-const MODULES = ['mod-palace', 'mod-genii', 'mod-walk', 'mod-chain', 'mod-wheels', 'mod-pegs', 'mod-gulong', 'mod-gulong:pihit'];
+const MODULES = ['mod-palace', 'mod-genii', 'mod-walk', 'mod-chain', 'mod-wheels', 'mod-pegs', 'mod-gulong', 'mod-gulong:pihit', 'mod-gulong:hagdan'];
 const WIDTHS = [320, 375, 412, 768];
 const SIZES = ['1.15', '1.75'];
 

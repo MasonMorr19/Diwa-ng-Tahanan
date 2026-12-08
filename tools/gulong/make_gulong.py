@@ -14,7 +14,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from gulong_data import LETTERS, ROSE_WHEEL, ROSE_PEG, ROSE_LETTERS, SOURCES, RELATIONS
+from gulong_data import LETTERS, ROSE_WHEEL, ROSE_PEG, ROSE_LETTERS, SOURCES, RELATIONS, LADDER, LADDER_SOURCES
 
 VAULT = HERE.parent.parent / "TAHANAN Vault"
 DIR = VAULT / "gulong"
@@ -81,7 +81,9 @@ def hub():
           "   |---|---|---|",
           *[f"   | *{lab}* | {en} | *{q.format(w='…')}* |" for _, lab, en, q, _k in RELATIONS],
           "",
-          "3. **Hagdan** (the ladder): eight levels of kapwa, from civility to oneness. *(coming)*",
+          "3. **Hagdan** (the ladder): Virgilio Enriquez's eight levels of relating to others, from *pakikitungo* "
+          "(civility) to *pakikiisa* (being one with), with Rose on the top rung. Bruno's wheels climb a ladder to "
+          "oneness; this is a Filipino ladder that does the same. See [[Hagdan ng Kapwa]].",
           "4. **Tatlong Pintuan** (three gates): is it true, is it kind, is it needed? *(coming)*",
           "",
           "## How to turn it (two minutes)",
@@ -101,6 +103,7 @@ def hub():
           "## Relations",
           "",
           "- wheel:: [[Gulong ni Rose]]",
+          "- ladder:: [[Hagdan ng Kapwa]]",
           "- letters:: [[Baybayin]]",
           "- pegs:: [[Major System]]",
           "- tree:: [[Tagalog Tree]]",
@@ -144,11 +147,70 @@ def rose_note(have):
     return "\n".join(L)
 
 
+def ladder_note():
+    L = [front("Hagdan ng Kapwa"),
+         "> [!noun] 🪜 The ladder of kapwa",
+         "> Eight ways of being with another person, from the politeness you give a stranger to being one with "
+         "someone. Climb it one rung at a time. Rose stands on the top rung.",
+         "",
+         "## In plain words",
+         "",
+         "*Kapwa* is the self you share with others (see [[Kapwa - shared self]]). Virgilio Enriquez listed eight "
+         "levels of interaction, and they are not only ideas: people really act differently at each one. In Giordano "
+         "Bruno's memory wheels you climb a ladder toward oneness; here the ladder is a Filipino one, and its top "
+         "rung, *pakikiisa*, means being one with.",
+         "",
+         "## One example first",
+         "",
+         "At the palengke you say *Magandang umaga po* to the vendor: that is **pakikitungo**, the first rung. With "
+         "Rose you say *Kasama mo ako, anuman ang mangyari* (I am with you, whatever happens): that is "
+         "**pakikiisa**, the last.",
+         "",
+         "## The eight rungs (lowest first)",
+         "",
+         "| Rung | Level | Enriquez's gloss | In plain words | Outsider or one of us | Say it | Who |",
+         "|---|---|---|---|---|---|---|"]
+    for i, (tl, gloss, plain, grp, say, en, who) in enumerate(LADDER, 1):
+        g = {"ibang-tao": "ibang-tao (outsider)", "hindi ibang-tao": "hindi ibang-tao (one of us)"}.get(grp, "–")
+        L.append(f"| {i} | **{tl}** | {gloss} | {plain} | {g} | *{say}* ({en}) | {who} |")
+    L += ["",
+          "**Outsider or one of us:** Carmen Santiago's study of food-sharing among middle-class families in "
+          "Bulacan sorts five of the levels into *ibang-tao* (outsider) and *hindi ibang-tao* (one of us). The "
+          "other three she does not place, so they are left blank here.",
+          "",
+          "⚠️ The plain words, the phrases and the *Who* column are my own; the phrases are not speaker-checked.",
+          "",
+          "## How to climb it",
+          "",
+          "1. Start at the bottom. Say the phrase aloud and picture someone you meet at that level.",
+          "2. Give that person a codename, never a real name (people here stay private).",
+          "3. Climb one rung. Ask: who is here for me? What would I say?",
+          "4. At the top, say Rose's line slowly. End on *kapayapaan*.",
+          "",
+          "## Sources",
+          ""]
+    L += [f"- {cite(t, u)}" for t, u in LADDER_SOURCES]
+    L += ["- My viewpoint: I am reading these as a learner from outside; a Filipino reader may place the rungs "
+          "differently. Enriquez warns against reducing Filipino values to *pakikisama* alone.",
+          "",
+          "## Relations",
+          "",
+          "- hub:: [[Gulong ng Loob]]",
+          "- concept:: [[Kapwa - shared self]], [[kapwa]], [[loob]]",
+          "- theme:: [[kapayapaan]]",
+          "- person:: [[Rose]]",
+          ""]
+    return "\n".join(L)
+
+
 def data():
     return {
         "made_by": "tools/gulong/make_gulong.py",
         "letters": [{"glyph": g, "syl": s, "onsets": list(ons), "digit": d} for g, s, ons, d in LETTERS],
         "relations": [{"key": k, "label": lab, "en": en, "q": q, "keys": list(ks)} for k, lab, en, q, ks in RELATIONS],
+        "ladder": [{"tl": t, "gloss": g, "plain": p, "group": gr, "say": sy, "en": e, "who": w}
+                   for t, g, p, gr, sy, e, w in LADDER],
+        "ladder_sources": [t for t, _ in LADDER_SOURCES],
         "rose": {"peg": ROSE_PEG, "letters": list(ROSE_LETTERS),
                  "wheel": [{"syl": s, "word": ROSE_WHEEL[s][0], "tl": ROSE_WHEEL[s][1], "en": ROSE_WHEEL[s][2],
                             "image": ROSE_WHEEL[s][3]} for _, s, _, _ in LETTERS]},
@@ -162,6 +224,7 @@ def main():
     have = words()
     assert len({s for _, s, _, _ in LETTERS}) == len(LETTERS) == len(ROSE_WHEEL)
     out = {DIR / "Gulong ng Loob.md": hub(), DIR / "Gulong ni Rose.md": rose_note(have),
+           DIR / "Hagdan ng Kapwa.md": ladder_note(),
            JSON: json.dumps(data(), ensure_ascii=False, indent=1) + "\n"}
     changed = []
     for p, text in out.items():
