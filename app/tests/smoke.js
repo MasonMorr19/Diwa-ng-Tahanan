@@ -70,6 +70,14 @@ const ROUTES = ['', 'drill', 'forge', 'voice', 'study', 'exercises', 'nest', 'ma
   if (!/10 of 10 new cards/.test(await page.textContent('#todayLine'))) errors.push('#/drill: today line did not count 10 new cards');
   const wk = await page.textContent('#weeks');
   if (!/This week you met [1-9]\d* new Tagalog word/.test(wk)) errors.push('#/drill: weekly tracker did not count this week\'s words');
+  // rooms point to each other: a word lists its sentences, a rule its drill and exercises, a verb its drill
+  await page.goto(INDEX + '#/words/kain'); await page.waitForTimeout(300);
+  if (!/Used in \d+ sentences/.test(await page.textContent('.links-box'))) errors.push('#/words/kain: no "used in N sentences"');
+  if (!(await page.locator('.links-box a[href^="#/forge/kain"]').count())) errors.push('#/words/kain: no link to Hurno');
+  await page.goto(INDEX + '#/grammar/actor-focus'); await page.waitForTimeout(300);
+  if (!(await page.locator('.links-box a[href^="#/exercises/"]').count())) errors.push('#/grammar/actor-focus: no exercise link');
+  await page.goto(INDEX + '#/drill?word=kain&all=1'); await page.waitForTimeout(300);
+  if (!/with kain/.test(await page.textContent('#view'))) errors.push('#/drill?word=kain: word filter not shown');
   // English body is 2pt smaller than Tagalog's base; Tagalog word headings keep their size
   const fz = await page.evaluate(() => { const r = parseFloat(getComputedStyle(document.documentElement).fontSize); return { root: r, body: parseFloat(getComputedStyle(document.body).fontSize) }; });
   if (Math.abs(fz.root - fz.body - 8 / 3) > 0.05) errors.push(`English body is not 2pt smaller (root ${fz.root}px, body ${fz.body}px)`);
