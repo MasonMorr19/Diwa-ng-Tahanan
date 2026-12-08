@@ -63,6 +63,12 @@
        "note": "Bugtong - Dalawang batong itim",
        "kind": "bugtong",
        "tl": "Dalawang batong itim, malayo ang narating."
+      },
+      {
+       "name": "Pinsan - Ang lawas",
+       "note": "Pinsan - Ang lawas",
+       "kind": "pinsan",
+       "tl": "Ang lawas · the body in Bisaya and Tagalog"
       }
      ],
      "seeds": [
