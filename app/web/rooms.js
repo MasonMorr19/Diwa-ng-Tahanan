@@ -320,14 +320,15 @@ R.nest = {
       const most = Math.max(...groups.map(([, list]) => list.length));
       svg = `<div class="nest-row">` + groups.map(([name, list]) => {
         const mine = ringOf(list), d = Math.round(130 + 110 * Math.sqrt(list.length / most));
+        const [lit, all] = list.reduce((a, l) => { const [x, y] = ctx.lanternsOf(l); return [a[0] + x, a[1] + y]; }, [0, 0]);
         return `<a class="nest-ring locus-dot${mine ? ' mine' : ''}" data-p="${esc(path.concat([name]).join('|'))}" href="#/nest?p=${encodeURIComponent(path.concat([name]).join('|'))}" style="--d:${d}px">`
-          + `<span class="nest-name">${esc(name)}</span><span class="nest-sub">${list.length} ${list.length === 1 ? 'locus' : 'loci'}${mine ? ' · Rose’s home' : ''}</span></a>`;
+          + `<span class="nest-name">${esc(name)}</span><span class="nest-sub">${list.length} ${list.length === 1 ? 'locus' : 'loci'}${mine ? ' · Rose’s home' : ''}</span>${all ? `<span class="nest-sub" title="${lit} of ${all} lanterns lit">🏮 ${lit}/${all} lit</span><span class="nest-bar" aria-hidden="true"><i style="width:${Math.round(100 * lit / all)}%"></i></span>` : ''}</a>`;
       }).join('') + `</div>`;
     }
     view.innerHTML = `<p class="eyebrow">Pugad · the nested hearth</p><h1>From the wide world to the hearth</h1>
     <p class="sub">Places sit inside places, like nesting bowls: the world holds the islands, the islands hold the provinces, the provinces hold your loci, and each locus holds its <i>pook</i>: real barangays and villages, each with three rooms. Click a circle to go in. ${home ? `Rose’s home, ${esc(home.name)}, sits in ${esc(home.geo.region)}, ${esc(home.geo.island)}.` : ''}</p>
     <div class="row" style="margin-bottom:12px">${crumbs.map(([n, p], k) => `<a class="btn ${k === crumbs.length - 1 ? 'primary' : ''}" href="#/nest${p ? '?p=' + encodeURIComponent(p) : ''}">${esc(n)}</a>`).join('<span class="muted">›</span>')}</div>
-    ${groups ? `<div class="panel">${svg}</div>` : `<div class="grid g2"><div class="panel"><div class="list">${items.map((l) => `<button data-l="${esc(l.name)}">${esc(l.name)}<small>${esc(l.theme || 'theme open')} · ${l.stations.length} stairs${(D.pook || []).some((p) => p.locus === l.name) ? ' · ' + (D.pook || []).filter((p) => p.locus === l.name).length + ' pook' : ''}</small></button>`).join('')}</div></div><div class="panel locus-panel" id="lp">${ctx.locusPanel(items[0] && items[0].name)}</div></div>`}`;
+    ${groups ? `<div class="panel">${svg}</div>` : `<div class="grid g2"><div class="panel"><div class="list">${items.map((l) => `<button data-l="${esc(l.name)}">${esc(l.name)}<small>${esc(l.theme || 'theme open')} · ${l.stations.length} stairs · ${ctx.lanternsOf(l)[0]} lit${(D.pook || []).some((p) => p.locus === l.name) ? ' · ' + (D.pook || []).filter((p) => p.locus === l.name).length + ' pook' : ''}</small></button>`).join('')}</div></div><div class="panel locus-panel" id="lp">${ctx.locusPanel(items[0] && items[0].name)}</div></div>`}`;
     view.querySelectorAll('[data-p]').forEach((g) => { g.onclick = () => { location.hash = '#/nest?p=' + encodeURIComponent(g.dataset.p); }; });
     view.querySelectorAll('[data-l]').forEach((b) => { b.onclick = () => { document.getElementById('lp').innerHTML = ctx.locusPanel(b.dataset.l); }; });
   },
@@ -372,7 +373,7 @@ function timelineHTML(ctx, ev) {
   return `<div class="panel" style="margin-top:12px"><p class="eyebrow">Kasaysayan · timeline</p>
     <div class="row"><b id="tlYear" style="font-size:calc(22px*var(--fz,1));min-width:4ch">${y}</b>
       <input type="range" id="tlRange" min="${lo}" max="${hi}" value="${y}" style="flex:1;min-width:180px" aria-label="Show history up to this year">
-      <span class="muted small">${lo} to ${hi}</span></div>
+      <span class="muted small">${lo} to ${hi}</span><button class="btn" id="tlWalk">▶ Walk the timeline</button></div>
     <p class="small muted">Slide through the years. Click an event to see its place on the map.</p>
     <div id="tlList" class="timeline">${ev.map((e, i) => `<button class="tl-ev" data-i="${i}" ${e.year > y ? 'hidden' : ''}><b>${esc(e.label)}</b> ${esc(e.title)}<small>${esc(e.locus || 'no locus')} · ${esc(e.group)}</small></button>`).join('')}</div></div>`;
 }
@@ -386,6 +387,22 @@ function bindTimeline(ctx, ev, go) {
     if (last) last.classList.add('on');
   };
   r.oninput = show; show();
+  // Walk the timeline: step through every event from the first, flying to each place, until the end or Stop
+  let timer = null;
+  const w = document.getElementById('tlWalk');
+  const stop = () => { clearInterval(timer); timer = null; w.textContent = '▶ Walk the timeline'; };
+  w.onclick = () => {
+    if (timer) { stop(); return; }
+    let i = 0; w.textContent = '■ Stop';
+    const step = () => {
+      if (!document.body.contains(w) || i >= ev.length) { stop(); return; }
+      const e = ev[i++]; r.value = e.year; show();
+      const b = document.querySelector(`#tlList .tl-ev[data-i="${i - 1}"]`);
+      document.querySelectorAll('#tlList .tl-ev.on').forEach((x) => x.classList.remove('on')); if (b) { b.classList.add('on'); b.scrollIntoView({ block: 'nearest' }); }
+      go(e);
+    };
+    step(); timer = setInterval(step, 2600);
+  };
   document.querySelectorAll('#tlList .tl-ev').forEach((b) => { b.onclick = () => { const e = ev[+b.dataset.i]; go(e); if (!e.locus) ctx.openNote && ctx.openNote(e.name); }; b.ondblclick = () => ctx.openNote && ctx.openNote(ev[+b.dataset.i].name); });
 }
 R.map = {
@@ -410,9 +427,11 @@ R.map = {
     if (!BASES[baseKey]) baseKey = 'none';
     const base = BASES[baseKey], online = baseKey !== 'none';
     view.innerHTML = `<p class="eyebrow">Mapa · the palace on the map</p><h1>Where each locus really is</h1>
-    <p class="sub">The islands are drawn from a map that lives inside the app, so this works with no internet and behind any VPN. Drag to move, scroll or pinch to zoom, hover a province for its name, click a place to open it. Gold lines run home to Pasig. Small gold dots are the <i>pook</i>: barangays and villages inside each locus. Zoom in close and the real barangay outlines of each locus town appear: hover one for its name, and the pook glow gold. A ★ marks a capital or former capital; hollow dashed rings are <i>planned loci</i>, places with sources whose stations come later.</p>
+    <p class="sub">Every locus on a real map, offline. Pick a place to fly there, or walk the history timeline underneath.</p>
+    <details class="panel how-to" style="margin-bottom:12px"><summary>How to use the map</summary><p class="small">The islands are drawn from a map that lives inside the app, so this works with no internet and behind any VPN. Drag to move, scroll or pinch to zoom, hover a province for its name, click a place to open it. Gold lines run home to Pasig. Small gold dots are the <i>pook</i>: barangays and villages inside each locus. Zoom in close and the real barangay outlines of each locus town appear: hover one for its name, and the pook glow gold. A ★ marks a capital or former capital; hollow dashed rings are <i>planned loci</i>, places with sources whose stations come later.</p></details>
     <div class="panel" style="margin-bottom:12px"><div class="row">
-      ${[...new Set(away.map((l) => l.geo.region))].filter((r) => away.filter((l) => l.geo.region === r).length > 1).map((r) => `<button class="btn primary" data-fly-region="${esc(r)}">Fly to ${esc(r)}</button>`).join('')}${away.map((l) => `<button class="btn" data-fly="${esc(l.name)}">Fly to ${esc(l.name)}</button>`).join('')}<button class="btn" data-fly-us="1">The whole United States</button><button class="btn" data-fly="">Back to the islands</button>
+      <label class="chk">Fly to <select id="mFly" aria-label="Fly to a locus"><option value="">choose a place…</option><optgroup label="Pilipinas">${ph.map((l) => `<option>${esc(l.name)}</option>`).join('')}</optgroup>${away.length ? `<optgroup label="Away from the islands">${away.map((l) => `<option>${esc(l.name)}</option>`).join('')}</optgroup>` : ''}</select></label>
+      ${[...new Set(away.map((l) => l.geo.region))].filter((r) => away.filter((l) => l.geo.region === r).length > 1).map((r) => `<button class="btn primary" data-fly-region="${esc(r)}">Fly to ${esc(r)}</button>`).join('')}<button class="btn" data-fly-us="1">The whole United States</button><button class="btn" data-fly="">Back to the islands</button>
       <label class="chk">Background <select id="mBase">${Object.entries(BASES).map(([k, b]) => `<option value="${k}" ${k === baseKey ? 'selected' : ''}>${esc(b.label)}</option>`).join('')}</select></label></div></div>
     <div class="grid g2"><div class="panel" id="mapBox" style="height:clamp(420px,78vh,760px);align-self:start;position:sticky;top:8px;padding:0;overflow:hidden;background:#0b1424"></div><div class="panel locus-panel" id="lp">${ctx.locusPanel(D.rose.home)}</div></div>
     ${timelineHTML(ctx, events)}`;
@@ -422,6 +441,10 @@ R.map = {
       if (pk) { const d = document.getElementById('pook-' + pk.replace(/[^A-Za-z0-9]/g, '-')); if (d) { d.open = true; d.scrollIntoView({ block: 'nearest' }); } }
     };
     let mapRef = null;
+    document.getElementById('mFly').onchange = (e) => {
+      const l = pts.find((x) => x.name === e.target.value); if (!l) return;
+      showLocus(l.name); if (mapRef) mapRef.flyTo([l.geo.lat, l.geo.lon], 8, { duration: 1.2 });
+    };
     bindTimeline(ctx, events, (ev) => {
       const l = pts.find((x) => x.name === ev.locus);
       if (!l) return;
@@ -718,6 +741,11 @@ R.study = {
     const g = guides.find((x) => x.name === arg) || guides[0];
     const st = P.study[g.name] = P.study[g.name] || { done: {} };
     const pct = (x) => { const s = P.study[x.name]; if (!s || !x.tasks.length) return 0; return Math.round((x.tasks.filter((t) => s.done[t.id]).length / x.tasks.length) * 100); };
+    // end of the guide: its exercises, a drill for each rule it links that has sentences, and the next guide
+    const linked = new Set(g.links || []);
+    const gEx = (D.exercises || []).filter((e) => linked.has(e.name));
+    const gRules = (D.grammar || []).filter((r) => linked.has(r.name) && D.sentences.some((x) => (x.rules || []).includes(r.name)));
+    const gi = guides.indexOf(g), nextG = guides.slice(gi + 1).concat(guides.slice(0, gi)).find((x) => pct(x) < 100) || null;
     const bySection = []; g.tasks.forEach((t) => { const last = bySection[bySection.length - 1]; if (last && last[0] === t.section) last[1].push(t); else bySection.push([t.section, [t]]); });
     view.innerHTML = `<p class="eyebrow">Aral · study guides</p><h1>${esc(g.name)}</h1>
       <p class="sub">${esc(g.goal || '')}${g.minutes ? ` <span class="pill">${esc(g.minutes)} min</span>` : ''}${g.center ? ` <button class="pill" data-note="${esc(g.center)}">${esc(g.center)}</button>` : ''}</p>
@@ -727,18 +755,29 @@ R.study = {
           ${g.canvas ? `<div class="panel" style="padding:10px;margin-bottom:14px"><div class="row" style="justify-content:space-between"><p class="eyebrow" style="margin:4px 6px">The map · drag to move, scroll to zoom, click a card to open the note</p><button class="btn" id="cvReset">Reset view</button></div>${canvasSVG(g.canvas, esc)}</div>` : ''}
           <div class="panel" style="margin-bottom:14px"><div class="row" style="justify-content:space-between"><h3 style="margin:0">Tick as you go</h3><span id="stPct" class="pill">${pct(g)}%</span></div>
             ${bySection.map(([sec, ts]) => `<p class="eyebrow" style="margin-top:14px">${esc(sec)}</p>${ts.map((t) => `<label class="chk note-body" style="display:flex;gap:10px;align-items:flex-start;margin:6px 0"><input type="checkbox" data-t="${esc(t.id)}" ${st.done[t.id] ? 'checked' : ''} style="margin-top:4px"><span>${t.html}</span></label>`).join('')}`).join('')}
-            <div class="row" style="margin-top:10px"><button class="btn" id="stClear">Start this guide again</button></div></div>
+            <div class="row" style="margin-top:10px"><button class="btn primary" id="stNext">${pct(g) === 100 ? (nextG ? 'Next guide ›' : 'All done ✓') : 'Next task ›'}</button><button class="btn" id="stClear">Start this guide again</button></div></div>
           ${g.questions.length ? `<div class="panel" style="margin-bottom:14px"><h3>Check yourself</h3>${g.questions.map((qq) => `<details class="callout c-question note-body"><summary>${qq.q}</summary><p>${qq.a}</p></details>`).join('')}</div>` : ''}
           ${g.beats.length ? `<div class="panel" style="margin-bottom:14px"><h3>Say it in beats</h3>${g.beats.map((b) => `<p class="note-body"><b>${esc(b.tl)}</b> ${spk(b.tl)} <button class="speak" data-syl="${esc(b.tl)}" title="Say it by syllable">·a·</button><br><span class="muted">${esc(b.beats)}</span></p>`).join('')}</div>` : ''}
+          ${(gEx.length || gRules.length || nextG) ? `<div class="panel" style="margin-bottom:14px"><h3>Practise it</h3><div class="row">
+            ${gEx.map((e) => `<a class="btn" href="#/exercises/${encodeURIComponent(e.name)}">${esc(e.name.replace(/^ex-/, 'Exercise '))}</a>`).join('')}
+            ${gRules.map((r) => `<a class="btn" href="#/drill?rule=${encodeURIComponent(r.name)}">Drill ${esc(r.name)}</a>`).join('')}
+            ${nextG ? `<a class="btn primary" href="#/study/${encodeURIComponent(nextG.name)}">Next guide: ${esc(nextG.name)} ›</a>` : ''}</div></div>` : ''}
           <details class="panel"><summary>The whole note</summary><div class="note-body">${g.html}</div></details>
         </div></div>`;
     view.querySelectorAll('[data-g]').forEach((b) => { b.onclick = () => { location.hash = '#/study/' + encodeURIComponent(b.dataset.g); }; });
     view.querySelectorAll('[data-t]').forEach((cb) => { cb.onchange = () => {
       if (cb.checked) st.done[cb.dataset.t] = ctx.today(); else delete st.done[cb.dataset.t];
       const was = st.finished; st.finished = pct(g) === 100 ? (st.finished || ctx.today()) : null;
-      ctx.saveP(); $('#stPct').textContent = pct(g) + '%'; const sm = view.querySelector('[data-g].on small'); if (sm) sm.textContent = (g.minutes ? g.minutes + ' min · ' : '') + pct(g) + '% done';
+      ctx.saveP(); $('#stPct').textContent = pct(g) + '%'; $('#stNext').textContent = pct(g) === 100 ? (nextG ? 'Next guide ›' : 'All done ✓') : 'Next task ›'; cb.closest('label').classList.remove('task-now'); const sm = view.querySelector('[data-g].on small'); if (sm) sm.textContent = (g.minutes ? g.minutes + ' min · ' : '') + pct(g) + '% done';
       if (!was && st.finished) { ctx.logToday('exercises'); ctx.saveP(); ctx.toast('Tapos na! Guide finished.'); }
     }; });
+    // Next task: scroll to the first task not ticked yet and give it a glow
+    $('#stNext').onclick = () => {
+      const cb = Array.from(view.querySelectorAll('[data-t]')).find((c) => !c.checked);
+      if (!cb) { if (nextG) location.hash = '#/study/' + encodeURIComponent(nextG.name); return; }
+      const row = cb.closest('label'); view.querySelectorAll('.task-now').forEach((x) => x.classList.remove('task-now'));
+      row.classList.add('task-now'); row.scrollIntoView({ block: 'center', behavior: 'smooth' }); cb.focus({ preventScroll: true });
+    };
     $('#stClear').onclick = () => { P.study[g.name] = { done: {} }; ctx.saveP(); window.dispatchEvent(new HashChangeEvent('hashchange')); };
     const svg = view.querySelector('svg.canvas-map'); panZoom(svg);
     if ($('#cvReset')) $('#cvReset').onclick = () => { svg.setAttribute('viewBox', svg.dataset.vb); window.dispatchEvent(new HashChangeEvent('hashchange')); };
