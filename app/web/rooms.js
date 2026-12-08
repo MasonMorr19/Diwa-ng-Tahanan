@@ -1472,7 +1472,8 @@ R.larawan = {
       <p class="sub">Memory pictures for every station, chain and pair of opposites. Look at the picture first, say the word, then tap to check.
         <b>${L.made}</b> of ${L.items.length} made on this computer.</p>
       <p class="small" id="lwStatus">Looking for the painter on this computer…</p>
-      <form class="lw-own" id="lwOwn" hidden><input id="lwOwnT" placeholder="Make your own picture: describe a scene for a word…"><button class="btn primary">🖼️ Paint</button></form>
+      <form class="lw-own" id="lwOwn" hidden><input id="lwOwnT" placeholder="Make your own picture: describe a scene for a word…"><button class="btn primary">🖼️ Paint</button>
+        <select id="lwWhere" class="btn" title="Where to paint"><option value="laptop">💻 this laptop</option><option value="online">☁️ Hugging Face (free daily minutes)</option></select></form>
       <div id="lwMine"></div>
       <div class="row" style="flex-wrap:wrap;gap:6px"><a class="pill${sel === '' ? ' on' : ''}" href="#/larawan">All stations</a>
         ${loci.map((n) => `<a class="pill${sel === n ? ' on' : ''}" href="#/larawan/${encodeURIComponent(n)}">${esc(n)}</a>`).join('')}
@@ -1485,6 +1486,7 @@ R.larawan = {
       catch (e) { const a = document.createElement('a'); a.href = src; a.download = name; a.target = '_blank'; a.click(); }
     };
     const show = (cardEl, file) => { const pic = cardEl.querySelector('.lw-pic'); pic.innerHTML = `<img src="${LARAWAN}/${encodeURIComponent(file)}?t=${Date.now()}" alt="">`; };
+    const wh = () => '&where=' + ((view.querySelector('#lwWhere') || {}).value || 'laptop');
     const paint = async (url, btn, done) => {
       const t0 = Date.now(), label = btn.textContent; btn.disabled = true;
       const tick = setInterval(() => { btn.textContent = '🎨 Painting… ' + Math.round((Date.now() - t0) / 1000) + ' s'; }, 1000);
@@ -1496,8 +1498,8 @@ R.larawan = {
       const i = byId[c.dataset.id], mk = c.querySelector('.lw-make'), ag = c.querySelector('.lw-again'), sv = c.querySelector('.lw-save');
       let src = i.pic;
       const got = (j) => { show(c, j.file); src = `${LARAWAN}/${encodeURIComponent(j.file)}`; if (mk) mk.remove(); ag.dataset.ok = '1'; ag.hidden = !document.body.classList.contains('lw-on'); sv.hidden = false; };
-      if (mk) mk.onclick = () => paint('/make?id=' + encodeURIComponent(i.id), mk, got);
-      ag.onclick = () => paint('/make?again=1&id=' + encodeURIComponent(i.id), ag, got);
+      if (mk) mk.onclick = () => paint('/make?id=' + encodeURIComponent(i.id) + wh(), mk, got);
+      ag.onclick = () => paint('/make?again=1&id=' + encodeURIComponent(i.id) + wh(), ag, got);
       if (i.pic) ag.dataset.ok = '1';
       sv.onclick = () => save(src, i.file);
     });
@@ -1509,6 +1511,10 @@ R.larawan = {
       view.querySelectorAll('.lw-make').forEach((b) => { b.hidden = false; });
       view.querySelectorAll('.lw-again').forEach((b) => { b.hidden = !b.dataset.ok; });
       const f = view.querySelector('#lwOwn'); f.hidden = false;
+      const W = view.querySelector('#lwWhere');
+      W.value = localStorage.getItem('diwa-larawan-where') || 'laptop';
+      if (!p.online) { W.options[1].disabled = true; W.options[1].text = '☁️ Hugging Face (needs your token: hf auth login)'; W.value = 'laptop'; }
+      W.onchange = () => localStorage.setItem('diwa-larawan-where', W.value);
       f.onsubmit = (e) => {
         e.preventDefault(); const t = view.querySelector('#lwOwnT').value.trim(); if (!t) return;
         const box = document.createElement('div'); box.className = 'lw-grid';
@@ -1516,7 +1522,7 @@ R.larawan = {
         box.querySelector('.lw-blank').textContent = t; box.querySelector('.lw-word').textContent = t;
         view.querySelector('#lwMine').prepend(box);
         const [b, sv] = box.querySelectorAll('button');
-        paint('/own?text=' + encodeURIComponent(t), b, (j) => { show(box.querySelector('.lw-card'), j.file); b.remove(); sv.hidden = false; sv.onclick = () => save(`${LARAWAN}/${encodeURIComponent(j.file)}`, j.file); });
+        paint('/own?text=' + encodeURIComponent(t) + wh(), b, (j) => { show(box.querySelector('.lw-card'), j.file); b.remove(); sv.hidden = false; sv.onclick = () => save(`${LARAWAN}/${encodeURIComponent(j.file)}`, j.file); });
       };
     });
   },

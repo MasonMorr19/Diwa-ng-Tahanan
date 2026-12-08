@@ -43,6 +43,10 @@ PROMPTS = VAULT / "_data" / "larawan" / "prompts.json"
 OUT = ROOT / "Larawan"
 MEDIA = VAULT / "_media" / "larawan"
 MODEL = "stabilityai/sd-turbo"
+# Online painter: the official FLUX.1-schnell Space (Apache-2.0 model) on Hugging Face ZeroGPU,
+# called with YOUR free Hugging Face token (about 5 GPU minutes a day on a free account).
+ONLINE_SPACE = "black-forest-labs/FLUX.1-schnell"
+ONLINE = "online:" + ONLINE_SPACE
 NEEDS = ["torch", "diffusers", "transformers", "accelerate", "PIL"]
 PIP = {"PIL": "pillow"}
 
@@ -96,6 +100,45 @@ def load_pipe(model):
     return make
 
 
+class QuotaError(RuntimeError):
+    pass
+
+
+def load_online(space=ONLINE_SPACE, client=None):
+    """Paint on a Hugging Face Space instead of this laptop. Returns make() like load_pipe."""
+    if client is None:
+        ensure(["gradio_client", "huggingface_hub", "PIL"])
+        from gradio_client import Client
+        from huggingface_hub import get_token
+        tok = get_token()
+        if not tok:
+            raise RuntimeError("No Hugging Face token on this computer yet. Run:  hf auth login  (see the README)")
+        try:
+            client = Client(space, hf_token=tok, verbose=False)
+        except TypeError:                       # newer gradio_client calls it token=
+            client = Client(space, token=tok, verbose=False)
+
+    def make(prompt, negative, seed, steps, size):
+        from PIL import Image
+        try:
+            res = client.predict(prompt, seed, False, size, size, max(steps, 4), api_name="/infer")
+        except Exception as e:
+            if "quota" in str(e).lower():
+                raise QuotaError("Today's free Hugging Face GPU minutes are used up. Try tomorrow, or paint on the laptop.") from e
+            raise
+        path = res[0] if isinstance(res, (list, tuple)) else res
+        if isinstance(path, dict):
+            path = path.get("path") or path.get("url")
+        return Image.open(path)
+    return make
+
+
+def made_already(i, index, out):
+    """Made once: the file exists and was painted from this prompt and seed (by any painter)."""
+    e = index.get(i["id"])
+    return bool(e) and (out / i["file"]).exists() and e.get("key") == key(i, e.get("model"), e.get("steps"), e.get("size"))
+
+
 def pick(items, only, limit):
     if only:
         want = set(only.split(","))
@@ -141,29 +184,34 @@ figcaption{{padding:10px 12px}}figcaption button{{font-size:17px;padding:6px 10p
 .blank .hint{{color:#665;font-size:15px}}.mk{{font-size:18px;padding:10px}}body:not(.live) .mk{{display:none}}
 body:not(.live) .todo,body:not(.live) .again{{display:none}}.pic{{position:relative}}
 .again{{position:absolute;right:8px;bottom:8px;font-size:15px;padding:4px 8px;opacity:.85}}#own{{display:none;margin-top:8px}}body.live #own{{display:flex;gap:6px}}
-#own input{{flex:1;font-size:17px;padding:6px}}#own button{{font-size:17px;padding:6px 12px}}</style>
+#own input{{flex:1;font-size:17px;padding:6px}}#own button,#own select{{font-size:17px;padding:6px 12px}}</style>
 <header><h1>🖼️ Larawan</h1><p>Look at the picture first. Say the word out loud, then tap to check.</p>
 <p>{made} of {len(items)} pictures made · made once on this computer, never uploaded.</p>
 <p class="livehint">Open <b>larawan_live.bat</b> to make any missing picture on the spot (about a minute each).</p>
-<form id="own"><input id="ownt" placeholder="Make your own picture: describe a scene for a word…"><button>🖼️ Paint</button></form>
+<form id="own"><input id="ownt" placeholder="Make your own picture: describe a scene for a word…"><button>🖼️ Paint</button>
+<select id="where" title="Where to paint"><option value="laptop">💻 this laptop</option><option value="online">☁️ Hugging Face (free daily minutes)</option></select></form>
 <nav><button data-k="">All</button><button data-k="station">Stations</button><button data-k="chain">Chains</button><button data-k="opposite">Opposites</button><button data-k="own">Mine</button><button id="mix">Shuffle</button></nav></header>
 <main>{''.join(cards)}</main>
 <script>
 document.querySelectorAll('.rev').forEach(b=>b.onclick=()=>{{b.hidden=true;b.nextElementSibling.hidden=false}});
 const live=location.protocol.startsWith('http');
 if(live){{document.body.classList.add('live');document.querySelector('.livehint').hidden=true}}
+const W=document.getElementById('where');W.value=localStorage.getItem('diwa-larawan-where')||'laptop';
+W.onchange=()=>localStorage.setItem('diwa-larawan-where',W.value);
+if(live)fetch('/ping').then(r=>r.json()).then(p=>{{if(!p.online){{W.options[1].disabled=true;W.options[1].text='☁️ Hugging Face (needs your token: hf auth login)';if(W.value==='online')W.value='laptop'}}}});
+const wh=()=>'&where='+W.value;
 async function paint(url,box,btn){{btn.disabled=true;const t0=Date.now();
   const tick=setInterval(()=>btn.textContent='🎨 Painting… '+Math.round((Date.now()-t0)/1000)+' s',1000);
   try{{const r=await fetch(url,{{method:'POST'}});const j=await r.json();
     if(!r.ok)throw new Error(j.error||r.status);
     box.outerHTML='<img src="'+j.file+'?t='+Date.now()+'" alt="">'}}
   catch(e){{btn.textContent='⚠️ '+e.message;btn.disabled=false}}finally{{clearInterval(tick)}}}}
-document.querySelectorAll('.mk').forEach(b=>b.onclick=()=>paint('/make?id='+encodeURIComponent(b.dataset.id),b.parentNode,b));
-document.querySelectorAll('.again').forEach(b=>b.onclick=()=>paint('/make?again=1&id='+encodeURIComponent(b.dataset.id),b.previousElementSibling,b));
+document.querySelectorAll('.mk').forEach(b=>b.onclick=()=>paint('/make?id='+encodeURIComponent(b.dataset.id)+wh(),b.parentNode,b));
+document.querySelectorAll('.again').forEach(b=>b.onclick=()=>paint('/make?again=1&id='+encodeURIComponent(b.dataset.id)+wh(),b.previousElementSibling,b));
 document.getElementById('own').onsubmit=e=>{{e.preventDefault();const t=document.getElementById('ownt').value.trim();if(!t)return;
   const f=document.createElement('figure');f.className='card';f.innerHTML='<div class="blank"><button class="mk">🎨</button><small class="hint"></small></div><figcaption><b></b></figcaption>';
   f.querySelector('.hint').textContent=t;f.querySelector('figcaption b').textContent=t;document.querySelector('main').prepend(f);
-  const b=f.querySelector('.mk');paint('/own?text='+encodeURIComponent(t),b.parentNode,b)}};
+  const b=f.querySelector('.mk');paint('/own?text='+encodeURIComponent(t)+wh(),b.parentNode,b)}};
 document.querySelectorAll('nav [data-k]').forEach(b=>b.onclick=()=>document.querySelectorAll('.card').forEach(c=>c.hidden=!!b.dataset.k&&c.dataset.kind!==b.dataset.k));
 document.getElementById('mix').onclick=()=>{{const m=document.querySelector('main');[...m.children].sort(()=>Math.random()-.5).forEach(c=>m.appendChild(c))}};
 </script></html>
@@ -209,6 +257,7 @@ def run(argv=None, make=None):
     ap.add_argument("--size", type=int, default=512)
     ap.add_argument("--only", default="")
     ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--online", action="store_true", help="paint on the free Hugging Face Space instead of this laptop")
     ap.add_argument("--chunk", type=int, default=5, help="pictures per chunk; the laptop rests between chunks")
     ap.add_argument("--rest", type=int, default=20, help="seconds to rest between chunks")
     ap.add_argument("--redo", action="store_true", help="make pictures again even if they exist")
@@ -225,10 +274,12 @@ def run(argv=None, make=None):
     idx_path = out / "index.json"
     index = json.loads(idx_path.read_text(encoding="utf-8")) if idx_path.exists() else {}
 
+    if a.online:
+        a.model, a.steps = ONLINE, max(a.steps, 4)
+        a.size = a.size if a.size != 512 else 768
     todo = [] if a.page_only else [
         i for i in (with_reroll(x, index) for x in pick(items, a.only, 0))
-        if a.redo or index.get(i["id"], {}).get("key") != key(i, a.model, a.steps, a.size)
-        or not (out / i["file"]).exists()]
+        if a.redo or not made_already(i, index, out)]
     if a.limit:
         todo = todo[:a.limit]
     print(f"{len(items)} pictures in the bank, {len(index)} made, {len(todo)} to make now")
@@ -236,8 +287,12 @@ def run(argv=None, make=None):
     for n, i in enumerate(todo, 1):
         if make is None:
             print(f"loading {a.model} (first run downloads it)...")
-            make = load_pipe(a.model)
-        secs = paint_one(i, style, make, out, media, index, a.model, a.steps, a.size)
+            make = load_online() if a.online else load_pipe(a.model)
+        try:
+            secs = paint_one(i, style, make, out, media, index, a.model, a.steps, a.size)
+        except QuotaError as e:
+            print(e)
+            break
         made += 1
         print(f"[{n}/{len(todo)}] {i['id']}  {secs}s")
         if a.chunk and n % a.chunk == 0 and n < len(todo):
