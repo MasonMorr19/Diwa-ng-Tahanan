@@ -26,6 +26,18 @@ Look at the picture, say the word, then open the fold. Made by tools/larawan/gen
 > **alaala** · memory · Naaalala ko = I remember (na·a·a·la·la, three a's)
 > 3 · Pinellas Park · To Think · alaala
 
+![[st-004-pinellas-park-to-imagine.jpg|300]]
+
+> [!question]- 4: what word lives here?
+> **init** · heat · Mainit! = It's hot!
+> 4 · Pinellas Park · To Imagine · init
+
+![[st-005-pinellas-park-to-reason.jpg|300]]
+
+> [!question]- 5: what word lives here?
+> **o** · or · Park o Gandy? = Park or Gandy?
+> 5 · Pinellas Park · To Reason · o
+
 ![[st-006-pinellas-park-to-understand.jpg|300]]
 
 > [!question]- 6: what word lives here?
@@ -391,3 +403,63 @@ Look at the picture, say the word, then open the fold. Made by tools/larawan/gen
 > [!question]- 66: what word lives here?
 > **alaala** · memory · Naaalala ko pa ang mga kuwento ni Lola = I still remember Lola's stories
 > 66 · Cabagan · To Think · alaala
+
+![[st-067-cabagan-to-imagine.jpg|300]]
+
+> [!question]- 67: what word lives here?
+> **bango** · fragrance · Ang bango ng mga bulaklak! = The flowers smell so good!
+> 67 · Cabagan · To Imagine · bango
+
+![[st-068-cabagan-to-reason.jpg|300]]
+
+> [!question]- 68: what word lives here?
+> **ani** · harvest · Pagkatapos mag-ani, nagluto kami ng sinigang = After harvesting, we cooked sinigang
+> 68 · Cabagan · To Reason · ani
+
+![[st-069-cabagan-to-understand.jpg|300]]
+
+> [!question]- 69: what word lives here?
+> **alin** · which one · Alin ang bangka mo? = Which one is your boat?
+> 69 · Cabagan · To Understand · alin
+
+![[st-070-cabagan-to-intend.jpg|300]]
+
+> [!question]- 70: what word lives here?
+> **bulaklak** · flower · Mamumulaklak ang mga rosas sa Abril = The roses will bloom in April
+> 70 · Cabagan · To Intend · bulaklak
+
+![[st-071-palawan-to-be.jpg|300]]
+
+> [!question]- 71: what word lives here?
+> **niyog** · coconut tree · Nasa ilalim ng niyog ang tsinelas ko = My slippers are under the coconut tree
+> 71 · Palawan · To Be · niyog
+
+![[st-072-palawan-to-live.jpg|300]]
+
+> [!question]- 72: what word lives here?
+> **hanap** · search · Hinahanap ko ang singsing ko = I'm looking for my ring
+> 72 · Palawan · To Live · hanap
+
+![[st-073-palawan-to-think.jpg|300]]
+
+> [!question]- 73: what word lives here?
+> **panaginip** · dream · Napanaginipan ko ang singsing kagabi = I dreamt about the ring last night
+> 73 · Palawan · To Think · panaginip
+
+![[st-074-palawan-to-imagine.jpg|300]]
+
+> [!question]- 74: what word lives here?
+> **dilim** · dark · Madilim at malamig sa loob ng ilog = It's dark and cold inside the river cave
+> 74 · Palawan · To Imagine · dilim
+
+![[st-075-palawan-to-reason.jpg|300]]
+
+> [!question]- 75: what word lives here?
+> **dahil** · because · Bumalik kami dahil naiwan ko ang singsing = We went back because I left the ring behind
+> 75 · Palawan · To Reason · dahil
+
+![[st-076-palawan-to-understand.jpg|300]]
+
+> [!question]- 76: what word lives here?
+> **nasaan** · where is · Nasaan na ang singsing ko? = Where's my ring now?
+> 76 · Palawan · To Understand · nasaan
