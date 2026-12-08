@@ -60,6 +60,9 @@ class Larawan(unittest.TestCase):
             idx = gen.run(args, make=paint)
             self.assertEqual(len(idx), 3)
             self.assertEqual(len(list(Path(d, "m").glob("*.jpg"))), 3)
+            note = Path(d, "m", "Larawan.md").read_text(encoding="utf-8")
+            self.assertEqual(note.count("![["), 3)
+            self.assertIn("[!question]-", note)
             gen.run(args, make=paint)                      # second run: nothing new to make
             self.assertEqual(len(calls), 3)
             page = Path(d, "L", "index.html").read_text(encoding="utf-8")

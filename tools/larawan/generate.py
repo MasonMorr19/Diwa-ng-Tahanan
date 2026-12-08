@@ -182,6 +182,19 @@ def paint_one(i, style, make, out, media, index, model, steps, size):
     return secs
 
 
+def write_note(media, items, index):
+    """An Obsidian note beside the pictures: each picture first, the word folded away."""
+    L = ["---", 'type: "larawan"', "tags:", "  - larawan", "---", "", "# Larawan",
+         "", "Look at the picture, say the word, then open the fold. Made by tools/larawan/generate.py.", ""]
+    for i in items:
+        if i["id"] not in index:
+            continue
+        word = i.get("word") or i["title"]
+        L += [f"![[{i['file']}|300]]", "", f"> [!question]- {i['title'].split(' · ')[0]}: what word lives here?",
+              f"> **{word}**" + (f" · {i['meaning']}" if i.get("meaning") else ""), f"> {i['title']}", ""]
+    (media / "Larawan.md").write_text("\n".join(L), encoding="utf-8")
+
+
 def run(argv=None, make=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--prompts", default=str(PROMPTS))
@@ -222,6 +235,8 @@ def run(argv=None, make=None):
         made += 1
         print(f"[{n}/{len(todo)}] {i['id']}  {secs}s")
     write_page(out, items, index)
+    if media:
+        write_note(media, items, index)
     print(f"made {made}; gallery: {out / 'index.html'}")
     return index
 

@@ -1425,6 +1425,102 @@ R.puno = {
   },
 };
 
+// ---------- Larawan: memory pictures by locus, made once on this computer ----------
+const LARAWAN = 'http://127.0.0.1:8765';
+function larawanCSS() {
+  if (document.getElementById('larawan-css')) return;
+  const st = document.createElement('style'); st.id = 'larawan-css';
+  st.textContent = `.lw-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin:8px 0 22px}
+.lw-card{background:var(--panel,#16202e);border:1px solid var(--line,#2a3546);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.lw-pic{position:relative;aspect-ratio:1;background:#0003;display:flex;align-items:center;justify-content:center}
+.lw-pic img{width:100%;height:100%;object-fit:cover;display:block}
+.lw-blank{padding:14px;font-size:calc(14px*var(--fz,1));line-height:1.4;color:var(--capiz,#9fb)}
+.lw-body{padding:10px 12px;display:flex;flex-direction:column;gap:8px}
+.lw-word{font-size:calc(22px*var(--fz,1));font-weight:600}
+.lw-row{display:flex;flex-wrap:wrap;gap:6px}
+.lw-locus{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-top:14px}
+.lw-own{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.lw-own input{flex:1;min-width:220px;font-size:calc(17px*var(--fz,1));padding:8px}`;
+  document.head.appendChild(st);
+}
+async function larawanPing() {
+  try { const r = await fetch(LARAWAN + '/ping', { cache: 'no-store' }); return r.ok ? await r.json() : null; } catch (e) { return null; }
+}
+R.larawan = {
+  label: 'Larawan', tl: 'memory pictures',
+  render(ctx, arg) {
+    const { D, esc, view } = ctx;
+    const L = D.larawan || { items: [], made: 0 };
+    larawanCSS();
+    const loci = (D.loci || []).map((l) => l.name);
+    const sel = loci.includes(arg) ? arg : (arg === 'chains' || arg === 'opposites' || arg === 'mine' ? arg : '');
+    const items = L.items.filter((i) => sel === '' ? i.kind === 'station' : sel === 'chains' ? i.kind === 'chain' : sel === 'opposites' ? i.kind === 'opposite' : sel === 'mine' ? false : i.locus === sel);
+    const card = (i) => `<div class="lw-card" data-id="${esc(i.id)}">
+      <div class="lw-pic">${i.pic ? `<img src="${esc(i.pic)}" alt="" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'lw-blank',textContent:'Picture not found on this computer'}))">`
+        : `<div class="lw-blank">${esc(i.prompt || '')}</div>`}</div>
+      <div class="lw-body">
+        <button class="btn lw-rev">What word lives here?</button>
+        <div class="lw-ans" hidden><div class="lw-word tl-line">${esc(i.word || i.title)}</div><div class="small">${esc(i.meaning || '')}</div><div class="muted small">${esc(i.title)}</div></div>
+        <div class="lw-row">${i.pic ? '' : `<button class="btn lw-live lw-make" hidden>🖼️ Make this picture</button>`}
+          <button class="btn lw-live lw-again" ${i.pic ? '' : 'hidden'} hidden>🎲 Try again</button>
+          <button class="btn lw-save" ${i.pic ? '' : 'hidden'}>💾 Save a copy</button>
+          ${i.locus ? `<button class="btn" data-note="${esc(i.locus)}">${esc(i.locus)}</button>` : ''}</div>
+      </div></div>`;
+    const groups = sel === '' ? loci.map((n) => [n, items.filter((i) => i.locus === n)]) : [[sel, items]];
+    const madeHere = (xs) => xs.filter((i) => i.pic).length;
+    view.innerHTML = `<h1>🖼️ Larawan</h1>
+      <p class="sub">Memory pictures for every station, chain and pair of opposites. Look at the picture first, say the word, then tap to check.
+        <b>${L.made}</b> of ${L.items.length} made on this computer.</p>
+      <p class="small" id="lwStatus">Looking for the painter on this computer…</p>
+      <form class="lw-own" id="lwOwn" hidden><input id="lwOwnT" placeholder="Make your own picture: describe a scene for a word…"><button class="btn primary">🖼️ Paint</button></form>
+      <div id="lwMine"></div>
+      <div class="row" style="flex-wrap:wrap;gap:6px"><a class="pill${sel === '' ? ' on' : ''}" href="#/larawan">All stations</a>
+        ${loci.map((n) => `<a class="pill${sel === n ? ' on' : ''}" href="#/larawan/${encodeURIComponent(n)}">${esc(n)}</a>`).join('')}
+        <a class="pill${sel === 'chains' ? ' on' : ''}" href="#/larawan/chains">Chains</a><a class="pill${sel === 'opposites' ? ' on' : ''}" href="#/larawan/opposites">Opposites</a></div>
+      ${groups.filter(([, xs]) => xs.length).map(([n, xs]) => `${sel === '' || loci.includes(sel) ? `<div class="lw-locus"><h2 style="margin:0">${esc(n)}</h2><span class="muted small">${madeHere(xs)} of ${xs.length} pictures</span></div>` : ''}
+        <div class="lw-grid">${xs.map(card).join('')}</div>`).join('')}`;
+    const byId = Object.fromEntries(L.items.map((i) => [i.id, i]));
+    const save = async (src, name) => {
+      try { const b = await (await fetch(src)).blob(); const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000); }
+      catch (e) { const a = document.createElement('a'); a.href = src; a.download = name; a.target = '_blank'; a.click(); }
+    };
+    const show = (cardEl, file) => { const pic = cardEl.querySelector('.lw-pic'); pic.innerHTML = `<img src="${LARAWAN}/${encodeURIComponent(file)}?t=${Date.now()}" alt="">`; };
+    const paint = async (url, btn, done) => {
+      const t0 = Date.now(), label = btn.textContent; btn.disabled = true;
+      const tick = setInterval(() => { btn.textContent = '🎨 Painting… ' + Math.round((Date.now() - t0) / 1000) + ' s'; }, 1000);
+      try { const r = await fetch(LARAWAN + url, { method: 'POST' }); const j = await r.json(); if (!r.ok) throw new Error(j.error || r.status); done(j); btn.textContent = label; }
+      catch (e) { btn.textContent = '⚠️ ' + e.message; } finally { clearInterval(tick); btn.disabled = false; }
+    };
+    view.querySelectorAll('.lw-rev').forEach((b) => { b.onclick = () => { b.hidden = true; b.nextElementSibling.hidden = false; }; });
+    view.querySelectorAll('.lw-card').forEach((c) => {
+      const i = byId[c.dataset.id], mk = c.querySelector('.lw-make'), ag = c.querySelector('.lw-again'), sv = c.querySelector('.lw-save');
+      let src = i.pic;
+      const got = (j) => { show(c, j.file); src = `${LARAWAN}/${encodeURIComponent(j.file)}`; if (mk) mk.remove(); ag.dataset.ok = '1'; ag.hidden = !document.body.classList.contains('lw-on'); sv.hidden = false; };
+      if (mk) mk.onclick = () => paint('/make?id=' + encodeURIComponent(i.id), mk, got);
+      ag.onclick = () => paint('/make?again=1&id=' + encodeURIComponent(i.id), ag, got);
+      if (i.pic) ag.dataset.ok = '1';
+      sv.onclick = () => save(src, i.file);
+    });
+    larawanPing().then((p) => {
+      const s = view.querySelector('#lwStatus'); if (!s) return;
+      if (!p) { s.innerHTML = 'To make pictures from here, double-click <b>tools/larawan/larawan_live.bat</b> on your PC (it paints on this computer, about a minute each, nothing is uploaded), then open this room again.'; return; }
+      document.body.classList.add('lw-on');
+      s.innerHTML = `🟢 The painter is running on this computer (${esc(p.model)}). Tap <b>🖼️ Make this picture</b> on any empty card, or paint your own scene.`;
+      view.querySelectorAll('.lw-make').forEach((b) => { b.hidden = false; });
+      view.querySelectorAll('.lw-again').forEach((b) => { b.hidden = !b.dataset.ok; });
+      const f = view.querySelector('#lwOwn'); f.hidden = false;
+      f.onsubmit = (e) => {
+        e.preventDefault(); const t = view.querySelector('#lwOwnT').value.trim(); if (!t) return;
+        const box = document.createElement('div'); box.className = 'lw-grid';
+        box.innerHTML = `<div class="lw-card"><div class="lw-pic"><div class="lw-blank"></div></div><div class="lw-body"><div class="lw-word"></div><div class="lw-row"><button class="btn">🎨</button><button class="btn" hidden>💾 Save a copy</button></div></div></div>`;
+        box.querySelector('.lw-blank').textContent = t; box.querySelector('.lw-word').textContent = t;
+        view.querySelector('#lwMine').prepend(box);
+        const [b, sv] = box.querySelectorAll('button');
+        paint('/own?text=' + encodeURIComponent(t), b, (j) => { show(box.querySelector('.lw-card'), j.file); b.remove(); sv.hidden = false; sv.onclick = () => save(`${LARAWAN}/${encodeURIComponent(j.file)}`, j.file); });
+      };
+    });
+  },
+};
+
 window.DIWA_ROOMS = R;
 window.DIWA_PUNO = { svg: punoSVG, net: punoNet, layout: punoLayout }; // also used by tools/tree/poster.js
 })();

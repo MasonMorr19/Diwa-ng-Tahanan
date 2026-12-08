@@ -72,6 +72,8 @@ class Studio:
                     and (self.out / item["file"]).exists())
             secs = 0 if done else self._paint(item, d["style"], index)
             gen.write_page(self.out, d["items"], index)
+            if self.media:
+                gen.write_note(self.media, d["items"], index)
             print(f"{pid}: {'already made' if done else f'{secs}s'}")
             return {"file": item["file"], "seconds": secs, "cached": done}
 
@@ -95,11 +97,37 @@ class Studio:
             return {"file": item["file"], "seconds": secs, "cached": done}
 
 
+def allowed_origin(origin):
+    """The app opened from disk (Origin: null) or from this computer may call the painter.
+    Websites may not: they get no CORS header, so the browser hides the answer from them."""
+    if origin == "null":
+        return True
+    u = urlparse(origin or "")
+    return u.scheme in ("http", "https") and u.hostname in ("127.0.0.1", "localhost")
+
+
 class Handler(SimpleHTTPRequestHandler):
     studio: Studio = None
 
     def log_message(self, *a):
         pass
+
+    def end_headers(self):
+        o = self.headers.get("Origin")
+        if o and allowed_origin(o):
+            self.send_header("Access-Control-Allow-Origin", o)
+            self.send_header("Vary", "Origin")
+        super().end_headers()
+
+    def do_OPTIONS(self):
+        self.send_response(204)
+        self.send_header("Access-Control-Allow-Methods", "GET, POST")
+        self.end_headers()
+
+    def do_GET(self):
+        if urlparse(self.path).path == "/ping":
+            return self._json(200, {"ok": True, "made": len(self.studio.index()), "model": self.studio.a.model})
+        return super().do_GET()
 
     def _json(self, code, obj):
         body = json.dumps(obj, ensure_ascii=False).encode("utf-8")
@@ -110,6 +138,9 @@ class Handler(SimpleHTTPRequestHandler):
         self.wfile.write(body)
 
     def do_POST(self):
+        o = self.headers.get("Origin")
+        if o and not allowed_origin(o):
+            return self._json(403, {"error": "only the app on this computer may paint"})
         u = urlparse(self.path)
         q = {k: v[0] for k, v in parse_qs(u.query).items()}
         try:

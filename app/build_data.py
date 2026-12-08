@@ -1203,6 +1203,32 @@ def rose_check(notes, max_hops=4):
 
 
 # --------------------------------------------------------------------------
+def add_larawan(loci, vault: Path):
+    """Larawan memory pictures. Returns data.larawan (every picture in the bank, with "pic" set
+    only when it was made on this computer: tools/larawan/generate.py writes _media/larawan/),
+    and gives each station st["pic"]. Nothing made, nothing shown."""
+    pj = vault / "_data" / "larawan" / "prompts.json"
+    if not pj.exists():
+        return {"items": [], "made": 0}
+    bank = json.loads(pj.read_text(encoding="utf-8"))
+    web, media = HERE / "web", vault / "_media" / "larawan"
+    keep = ("id", "kind", "station", "locus", "stair", "word", "meaning", "title", "prompt", "file", "from", "to", "pair")
+    items = []
+    for i in bank["items"]:
+        e = {k: i[k] for k in keep if k in i}
+        f = media / i["file"]
+        e["pic"] = os.path.relpath(f, web).replace(os.sep, "/") if f.exists() else ""
+        items.append(e)
+    by_station = {e["station"]: e["pic"] for e in items if e.get("kind") == "station"}
+    n = 0
+    for L in loci:
+        for st in L["stations"]:
+            n += 1
+            if by_station.get(n):
+                st["pic"] = by_station[n]
+    return {"items": items, "made": sum(1 for e in items if e["pic"]), "style": bank.get("style", "")}
+
+
 def build(vault: Path):
     notes = read_vault(vault)
     if not notes:
@@ -1226,6 +1252,7 @@ def build(vault: Path):
         L["baybayin"] = baybayin(L["name"])
         L["rose_image"] = imgs.get(L["name"], {}).get("image", "")
         L["exercise"] = imgs.get(L["name"], {}).get("exercise", "")
+    larawan = add_larawan(loci, vault)
     home = ""
     if rose_note:
         m = re.search(r"home station is \[\[([^\]|]+)", rose_note.body)
@@ -1276,7 +1303,7 @@ def build(vault: Path):
         "loci": loci, "sentences": sentences, "exercises": exercises, "grammar": grammar,
         "words": words, "people": people, "chains": chains, "bridges": bridges,
         "guides": guides, "rose_check": check, "index": index,
-        "collections": collections, "regional": regional, "pook": pook, "learn": learn, "phrases": phrases, "study": study, "audio": audio, "major": major, "verbs": [w["name"] for w in verbs], "tree": tree, "gulong": gulong,
+        "collections": collections, "regional": regional, "pook": pook, "learn": learn, "phrases": phrases, "study": study, "audio": audio, "major": major, "verbs": [w["name"] for w in verbs], "tree": tree, "gulong": gulong, "larawan": larawan,
         # Drop-in replacements for the hard-coded lists in tahanan-app.html
         "app": {
             "LOCI": [{"name": L["name"], "theme": L["theme"], "seeds": ", ".join(L["seeds"])} for L in loci],
