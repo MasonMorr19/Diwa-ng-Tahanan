@@ -57,6 +57,22 @@ function measure() {
     }
     await ctx.close();
   }
+  // Laptop and desktop headers: the A- / A+ buttons sit on the same line as the second row of rooms,
+  // never on a line of their own (a new main room once pushed them down).
+  for (const width of [1024, 1280, 1366, 1440, 1920]) for (const fz of SIZES) {
+    const ctx = await browser.newContext({ viewport: { width, height: 800 } });
+    await ctx.addInitScript((f) => localStorage.setItem('diwa-text-size', f), fz);
+    const page = await ctx.newPage();
+    await page.route(/^https?:/, (r) => r.abort());
+    await page.goto(INDEX + '#/puno'); await page.waitForTimeout(300);
+    const h = await page.evaluate(() => {
+      const mid = (el) => { const r = el.getBoundingClientRect(); return r.top + r.height / 2; };
+      const btn = document.querySelector('.textsize'), links = [...document.querySelectorAll('#tabs2 a')];
+      return { b: mid(btn), rows: [...new Set(links.map((a) => Math.round(mid(a))))] };
+    });
+    if (!h.rows.some((y) => Math.abs(y - h.b) < 12)) errors.push(`header at ${width}px, text ${fz}: A- / A+ on a line of their own (buttons at ${Math.round(h.b)}, room rows at ${h.rows.join(', ')})`);
+    await ctx.close();
+  }
   await browser.close();
   if (errors.length) { console.error('Rooms wider than the screen:\n' + errors.join('\n')); process.exit(1); }
   console.log(`All ${ROUTES.length} rooms and ${MODULES.length} modules fit at ${WIDTHS.join(', ')}px and text sizes ${SIZES.join(' and ')}.`);
