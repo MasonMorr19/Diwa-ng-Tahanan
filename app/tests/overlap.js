@@ -12,7 +12,7 @@ const SIX = 'file://' + path.join(WEB, 'tahanan-app.html');
 const ROUTES = ['', 'drill', 'forge', 'voice', 'study', 'study/S01%20Rose%20and%20the%20markers', 'exercises', 'nest',
   'nest?p=Pilipinas', 'nest?p=USA', 'map', 'pegs', 'baybayin', 'phrases', 'rehiyon', 'kultura', 'grammar', 'words',
   'rose', 'search?q=kain', 'balagtasan', 'puno'];
-const MODULES = ['mod-palace', 'mod-genii', 'mod-walk', 'mod-chain', 'mod-wheels', 'mod-pegs', 'mod-gulong'];
+const MODULES = ['mod-palace', 'mod-genii', 'mod-walk', 'mod-chain', 'mod-wheels', 'mod-pegs', 'mod-gulong', 'mod-gulong:pihit'];
 const WIDTHS = [1366, 390];
 const SIZES = ['1.15', '1.75'];
 
@@ -64,7 +64,7 @@ function crossings() {
     }
     await page.goto(SIX); await page.waitForTimeout(500);
     for (const mod of MODULES) {
-      await page.evaluate((t) => { const b = document.querySelector(`[data-target="${t}"]`); if (b) b.click(); }, mod);
+      await page.evaluate((t) => { const [m, pane] = t.split(':'); const b = document.querySelector(`[data-target="${m}"]`); if (b) b.click(); if (pane) { const q = document.querySelector(`[data-gpane="${pane}"]`); if (q) q.click(); } }, mod);
       await page.waitForTimeout(400);
       const o = await page.evaluate(crossings);
       if (o.length) errors.push(`six modules ${mod} at ${width}px, text ${fz}: ${o.length} (${o.slice(0, 3).join('; ')})`);

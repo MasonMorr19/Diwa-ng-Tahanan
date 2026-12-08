@@ -413,7 +413,7 @@ Everything is described in detail in **[`app/README.md`](app/README.md)**. In sh
 | **Palace Builder** | All 24 loci; each station starts from the vault's seal (item, meaning, image, statue, action, peg, sentence) and can be made your own. |
 | **Wheels** | Spin verb × focus × aspect × pronoun into sentences, including food verbs (*tikim, ihaw, prito, hain …*) and province verbs (*sakay, tanim, ani, tinda, igib …*). |
 | **Grammar Pegs** | Two decks: 24 Tagalog rules on the palace's Tagalog peg words (*tuwa, ina, ama …*), and 30 English agreement rules (Tie, Noah, Ham …). |
-| **Gulong ng Loob** | The seventh module, after Giordano Bruno's memory wheels: a centre (Rose, peg 40, or any vault word) with the 18 Baybayin letters turning around it, each holding one word, sentence and picture. **Ikot** (one wheel) is built; Pihit (two wheels), Hagdan (the kapwa ladder) and Tatlong Pintuan (three speech gates) come next. |
+| **Gulong ng Loob** | The seventh module, after Giordano Bruno's memory wheels: a centre (Rose, peg 40, or any vault word) with the 18 Baybayin letters turning around it, each holding one word, sentence and picture. **Ikot** (one wheel) and **Pihit** (two wheels: letter × Net relation asks a question) are built; Hagdan (the kapwa ladder) and Tatlong Pintuan (three speech gates) come next. |
 
 This file is **generated**: edit `tahanan-app.original.html`, then run `python app/tools/patch_classic.py`.
 
@@ -499,6 +499,9 @@ Example: Rose sits in the centre (peg 40). Turn the ring to ᜆ *ta* (digit 1): 
 2. Press **Turn ›** to move one letter on (or click a letter). Don't skip: the order is the point. ᜍ *ra* and ᜐ *sa* carry a rose dot: r = 4, s = 0, Rose's peg.
 3. Under **Make it yours**, write your own picture and sentence for any letter. They save to this browser.
 4. Type any vault word (try *kapayapaan*) and press **Put in the centre**. Each letter gets a word that is linked to it on the Tagalog Tree or the Net, else a word from the same twig or branch; **Another word** shows the next one. Empty letters are yours to fill.
+
+5. Open **Pihit · two wheels**. The outer ring is the letters, the inner ring the six Net relations (*kasalungat, kasingkahulugan, uri ng, bahagi ng, gawa sa, nasa*). Turn each with its ‹ › (or press **Spin both**). Where they meet, the wheel asks about a word that starts with that letter, e.g. ᜋ *ma* × *kasalungat*: *Ano ang kasalungat ng mahal?* → *mura*. Type the answer and press **Check**, or **Show**. Two things you know give you a third, as on the old paper volvelles and in Ramon Llull's art of combination.
+6. **Where the wheels meet** counts the words at every letter and relation; click a number to go there. The dots are open questions: pairs the Net does not have yet.
 
 *The Rose wheel lives in the vault (`gulong/Gulong ni Rose.md`), written by `python3 tools/gulong/make_gulong.py` from `tools/gulong/gulong_data.py`. Its sentences are my own and not yet speaker-checked (⚠️).*
 

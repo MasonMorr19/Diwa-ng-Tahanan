@@ -14,7 +14,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from gulong_data import LETTERS, ROSE_WHEEL, ROSE_PEG, ROSE_LETTERS, SOURCES
+from gulong_data import LETTERS, ROSE_WHEEL, ROSE_PEG, ROSE_LETTERS, SOURCES, RELATIONS
 
 VAULT = HERE.parent.parent / "TAHANAN Vault"
 DIR = VAULT / "gulong"
@@ -72,7 +72,15 @@ def hub():
           "",
           "1. **Ikot** (one wheel): a centre and its eighteen letters. The Rose wheel is [[Gulong ni Rose]]; any word "
           "in the vault can sit in the centre, and the app fills the letters from its links on the Tagalog Tree.",
-          "2. **Pihit** (two wheels): letters outside, Net relations inside. *(coming next)*",
+          "2. **Pihit** (two wheels): letters outside, Net relations inside. Two things you know (a letter and a "
+          "relation) give you a third: turn to ᜋ *ma* and *kasalungat* and the wheel asks *Ano ang kasalungat ng "
+          "mahal?* (answer: [[mura]], cheap, in the price sense). This is Ramon Llull's art of combination with your "
+          "own words. The six relations:",
+          "",
+          "   | Inner ring | English | The question |",
+          "   |---|---|---|",
+          *[f"   | *{lab}* | {en} | *{q.format(w='…')}* |" for _, lab, en, q, _k in RELATIONS],
+          "",
           "3. **Hagdan** (the ladder): eight levels of kapwa, from civility to oneness. *(coming)*",
           "4. **Tatlong Pintuan** (three gates): is it true, is it kind, is it needed? *(coming)*",
           "",
@@ -140,6 +148,7 @@ def data():
     return {
         "made_by": "tools/gulong/make_gulong.py",
         "letters": [{"glyph": g, "syl": s, "onsets": list(ons), "digit": d} for g, s, ons, d in LETTERS],
+        "relations": [{"key": k, "label": lab, "en": en, "q": q, "keys": list(ks)} for k, lab, en, q, ks in RELATIONS],
         "rose": {"peg": ROSE_PEG, "letters": list(ROSE_LETTERS),
                  "wheel": [{"syl": s, "word": ROSE_WHEEL[s][0], "tl": ROSE_WHEEL[s][1], "en": ROSE_WHEEL[s][2],
                             "image": ROSE_WHEEL[s][3]} for _, s, _, _ in LETTERS]},

@@ -146,6 +146,11 @@ class VaultBuild(unittest.TestCase):
             self.assertIn("Rose", r["tl"])
         digits = {l["syl"]: l["digit"] for l in g["letters"]}
         self.assertEqual(digits["ra"] + digits["sa"], "40", "Rose's two letters spell her peg")
+        keys = [r["key"] for r in g["relations"]]
+        self.assertEqual(keys[0], "kasalungat")
+        for r in g["relations"]:
+            self.assertIn("{w}", r["q"])
+            self.assertTrue(any(k in w["relations"] for w in self.data["words"] for k in r["keys"]), r["key"])
 
     def test_public_phone_copy_drops_our_own_day(self):
         sys.path.insert(0, str(APP.parent / "tools"))
