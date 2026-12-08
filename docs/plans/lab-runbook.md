@@ -288,3 +288,18 @@ The hub `tingin/Tingin ng Dayuhan.md` explains the room's purpose (reflexivity, 
 - **README updated in the same PR.** Memory and Notion progress notes.
 - **Release:** both phone copies republished with a version bump after each PR. Audio bundles are deterministic, so a patch of base files + `larawan/` is enough unless the audio changed.
 - **Fail loudly:** asserts over silent skips, and md5 checks when copying to the PC.
+
+---
+
+## 4. Merged in from the PC's plan (`Desktop\tahanan_vault\NEXT_WEEK_IMPLEMENTATION.md`, same day)
+
+The two plans agree on the pattern and the privacy rules. These items are only in the PC plan and now belong here too:
+
+- **Ikalawang Tinig, a second voice:** Meta's MMS Tagalog voice (`facebook/mms-tts-tgl`, about 145 MB, CC-BY-NC) next to Blessica. A 🔁 button plays both, so the ear learns two speakers. It needs `make_audio.py --engine mms`, about 40 min to record everything on the PC, and its own bundles in the phone build. Ask before downloading.
+- **"Pick the version that helps me remember":** in the Larawan gallery, keep both the PC and the online version of a picture, and let you choose. The choice is saved in `index.json`.
+- **Three witnesses for new sentences:** a draft (Kimi or Claude) → RoBERTa naturalness + the grammar rules + LaBSE meaning check → your approval. A sentence stays ⚠️ until a speaker confirms it.
+- **NLLB (2.5 GB):** listed on the PC as an optional translator for cousin candidates. Ask first. A machine translation is never a source, only a pointer.
+- **Phone pictures and audio packs:** already DONE on 2026-12-08 (V_2.46 audio, V_2.47 pictures).
+- **Already on the PC:** the Anthropology file in the git-ignored `_inbox\hf\` (checksum checked); ffmpeg, scipy and soundfile are present.
+
+Peace word for the plan: *pag-unawa* (understanding).
