@@ -1251,6 +1251,9 @@ def build(vault: Path):
     # The Tagalog Tree (written into the vault by tools/tree/grow.py); missing file = no Puno room data.
     tp = vault / "_data" / "puno" / "tree.json"
     tree = json.loads(tp.read_text(encoding="utf-8")) if tp.exists() else None
+    # The memory wheel (written into the vault by tools/gulong/make_gulong.py); missing file = no Gulong data.
+    gp = vault / "_data" / "gulong" / "gulong.json"
+    gulong = json.loads(gp.read_text(encoding="utf-8")) if gp.exists() else None
     index = {name: {"type": n.type, "path": n.rel} for name, n in notes.items()}
 
     data = {
@@ -1270,7 +1273,7 @@ def build(vault: Path):
         "loci": loci, "sentences": sentences, "exercises": exercises, "grammar": grammar,
         "words": words, "people": people, "chains": chains, "bridges": bridges,
         "guides": guides, "rose_check": check, "index": index,
-        "collections": collections, "regional": regional, "pook": pook, "learn": learn, "phrases": phrases, "study": study, "audio": audio, "major": major, "verbs": [w["name"] for w in verbs], "tree": tree,
+        "collections": collections, "regional": regional, "pook": pook, "learn": learn, "phrases": phrases, "study": study, "audio": audio, "major": major, "verbs": [w["name"] for w in verbs], "tree": tree, "gulong": gulong,
         # Drop-in replacements for the hard-coded lists in tahanan-app.html
         "app": {
             "LOCI": [{"name": L["name"], "theme": L["theme"], "seeds": ", ".join(L["seeds"])} for L in loci],
