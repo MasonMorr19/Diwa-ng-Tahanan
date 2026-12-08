@@ -933,13 +933,51 @@ function punoNet(T) {
   }));
   return { w2b, links, vines: Object.values(vines) };
 }
-function punoSVG(T, loci, sel, net, showVines) {
+/* Seasons sky: tree.seasons (grow.py, PAGASA general guide) and tree.year (kultura/Mga petsa). */
+const PUNO_SKY = {
+  'amihan': ['#1d3350', '#0b111c'], 'tag-init': ['#4a3a24', '#0b111c'],
+  'habagat': ['#23304a', '#090e18'], 'pagitan': ['#28334a', '#0b111c'],
+};
+function punoSeason(T, month) { return (T.seasons || []).find((x) => x.months.includes(month)) || null; }
+function punoNext(T, now) {
+  const y = now.getFullYear(), today = new Date(y, now.getMonth(), now.getDate());
+  let best = null;
+  (T.year || []).forEach((r) => {
+    if (r.d == null || r.m.length !== 1) return;
+    for (const yy of [y, y + 1]) {
+      const dt = new Date(yy, r.m[0] - 1, r.d);
+      if (dt >= today && (!best || dt < best.dt)) best = { dt, r };
+    }
+  });
+  return best;
+}
+function punoSkySVG(sky) {
+  const o = [], key = sky.season ? sky.season.key : '';
+  const c = PUNO_SKY[key] || ['#1d2c4a', '#0b111c'];
+  o.push(`<defs><radialGradient id="pGlow" cx="50%" cy="40%" r="60%"><stop offset="0" stop-color="${c[0]}"/><stop offset="1" stop-color="${c[1]}" stop-opacity="0"/></radialGradient></defs>`);
+  o.push('<rect x="0" y="0" width="1000" height="1000" fill="url(#pGlow)"/>');
+  if (key === 'tag-init') {
+    o.push('<g class="p-sky" pointer-events="none"><circle cx="880" cy="110" r="42" fill="#e6b45c" opacity=".55"/>');
+    for (let k = 0; k < 12; k++) { const a = k * Math.PI / 6; o.push(`<line x1="${(880 + 54 * Math.cos(a)).toFixed(1)}" y1="${(110 + 54 * Math.sin(a)).toFixed(1)}" x2="${(880 + 70 * Math.cos(a)).toFixed(1)}" y2="${(110 + 70 * Math.sin(a)).toFixed(1)}" stroke="#e6b45c" stroke-width="3" opacity=".45"/>`); }
+    o.push('</g>');
+  } else if (key === 'habagat' || key === 'pagitan') {
+    const n = key === 'habagat' ? 70 : 30;
+    o.push('<g class="p-sky" pointer-events="none" stroke="#86b9dc" stroke-width="1.4" opacity=".35">');
+    for (let k = 0; k < n; k++) { const x = (k * 137.5) % 1000, y = (k * 241) % 760; o.push(`<line x1="${x.toFixed(0)}" y1="${y}" x2="${(x - 9).toFixed(0)}" y2="${y + 26}"/>`); }
+    o.push('</g>');
+  } else if (key === 'amihan') {
+    o.push('<g class="p-sky" pointer-events="none" stroke="#a9c6e0" stroke-width="2" fill="none" opacity=".3">');
+    for (let k = 0; k < 6; k++) { const y = 90 + k * 110, x = k % 2 ? 40 : 700; o.push(`<path d="M${x} ${y} q60 -22 120 0 t120 0 q30 10 20 30"/>`); }
+    o.push('</g>');
+  }
+  return o.join('');
+}
+function punoSVG(T, loci, sel, net, showVines, sky) {
   const L = punoLayout(T.branches);
   const out = [];
   const f = (v) => v.toFixed(1);
   // sky glow and ground
-  out.push('<defs><radialGradient id="pGlow" cx="50%" cy="40%" r="60%"><stop offset="0" stop-color="#1d2c4a"/><stop offset="1" stop-color="#0b111c" stop-opacity="0"/></radialGradient></defs>');
-  out.push('<rect x="0" y="0" width="1000" height="1000" fill="url(#pGlow)"/>');
+  out.push(punoSkySVG(sky || {}));
   out.push('<path d="M40 802 Q500 784 960 802" stroke="#4a3b28" stroke-width="3" fill="none"/>');
   // roots: one per locus, to Rose's places
   const roots = loci.length;
@@ -1009,12 +1047,22 @@ function punoSVG(T, loci, sel, net, showVines) {
     for (let q = 0; q < Math.min(Math.ceil(seeds / 6), 3); q++) out.push(`<ellipse cx="${f(500 + (p.x - 500) * 0.8 - 6 + q * 7)}" cy="${f(806 + (q % 2) * 3)}" rx="2.2" ry="1.4" fill="#a9a798" opacity=".7" pointer-events="none"/>`);
     badges.push(`<g class="p-badge${sel === b.code ? ' on' : ''}" data-b="${b.code}"><circle cx="${f(p.x)}" cy="${f(p.y)}" r="14"/><text x="${f(p.x)}" y="${f(p.y + 4.5)}" text-anchor="middle">${b.code}</text><title>${escA(b.tl)} · ${escA(b.en)}</title></g>`);
   });
+  // ber months: small capiz lanterns hang along the crown (Setyembre to Disyembre)
+  if (sky && sky.ber) {
+    Object.values(L).forEach((p, k) => {
+      if (k % 2) return;
+      const x = 500 + (p.x - 500) * 1.12, y = p.y - 34;
+      out.push(`<g class="p-sky" pointer-events="none" transform="translate(${f(x)} ${f(y)})"><line x1="0" y1="-10" x2="0" y2="-3" stroke="#c6a15b"/><path d="M0 -4 L2.5 1.5 L8 1.5 L3.5 5 L5 10.5 L0 7 L-5 10.5 L-3.5 5 L-8 1.5 L-2.5 1.5 Z" fill="${k % 4 ? '#e07a6e' : '#86b9dc'}" opacity=".85"/></g>`);
+    });
+  }
+  // a rose by the roots on Rose's day of the month (private copy only: rose_day is not in the public data)
+  if (sky && sky.rose) out.push('<g class="p-rose-bloom" transform="translate(395 960) scale(.85)"><title>Isang rosas para kay Rose · a rose for Rose</title><circle r="13" fill="#c2566e"/><path d="M-7 -2 q7 -12 14 0 q-7 9 -14 0z" fill="#e58aa0"/><circle r="4" fill="#f4c2cf"/><path d="M0 13 q-2 8 1 16" stroke="#5c8c82" stroke-width="3" fill="none"/></g>');
   out.push(...badges);
   out.push('<text x="500" y="30" text-anchor="middle" class="p-crown">kapayapaan</text>');
   return `<svg id="punoSvg" viewBox="0 0 1000 1000" role="img" aria-label="The Tagalog Tree: 34 branches, grammar trunk, roots to Rose">${out.join('')}</svg>`;
 }
 function escA(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]); }
-let PUNO_CSS = false;
+let PUNO_CSS = false, PUNO_PREVIEW = null;
 function punoCSS() {
   if (PUNO_CSS) return; PUNO_CSS = true;
   const s = document.createElement('style');
@@ -1052,6 +1100,10 @@ function punoCSS() {
 .puno-net div{display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px;padding:3px 6px;border-radius:8px;min-width:0}
 .puno-net div:hover,.puno-net div.hot{background:#18233d}
 .puno-net i{font-style:normal;font-size:calc(12px*var(--fz,1));padding:1px 7px;border-radius:9px;border:1px solid}
+.puno-sky{margin:0 4px 8px;line-height:1.5}
+.puno-seasons{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.puno-seasons .btn{font-size:calc(12.5px*var(--fz,1));padding:4px 10px}
+.puno-seasons .btn.on{border-color:var(--brass);color:var(--brass)}
 .puno-net a.bx{font-family:var(--mono);font-size:calc(12px*var(--fz,1))}`;
   document.head.appendChild(s);
 }
@@ -1072,6 +1124,14 @@ R.puno = {
     const chip = (w) => `<span class="pill" data-note="${esc(w)}">${esc(w)}</span>`;
     const net = punoNet(T);
     let showVines = localStorage.getItem('diwa-puno-vines') !== '0';
+    const now = new Date(), month = PUNO_PREVIEW ? PUNO_PREVIEW.months[0] : now.getMonth() + 1;
+    const season = PUNO_PREVIEW || punoSeason(T, now.getMonth() + 1);
+    const sky = { season, ber: month >= 9, rose: !PUNO_PREVIEW && T.rose_day != null && !(D.meta && D.meta.public) && now.getDate() === T.rose_day };
+    const nx = punoNext(T, now);
+    const MN = ['Enero', 'Pebrero', 'Marso', 'Abril', 'Mayo', 'Hunyo', 'Hulyo', 'Agosto', 'Setyembre', 'Oktubre', 'Nobyembre', 'Disyembre'];
+    const skyBar = (T.seasons || []).length ? `<div class="puno-sky"><span class="tl-line">${esc(season ? season.tl : '')}</span> <span class="muted small">· ${esc(season ? season.en : '')}${PUNO_PREVIEW ? ' (preview)' : ''}${sky.ber && !PUNO_PREVIEW ? ' · ber months: the parols are up' : ''}</span>
+      ${nx && !PUNO_PREVIEW ? `<br><span class="small">Susunod: <b class="tl-line">${esc(nx.r.tl)}</b>, ${MN[nx.dt.getMonth()]} ${nx.dt.getDate()} <span class="muted">· ${esc(nx.r.en)}</span></span>` : ''}
+      <div class="puno-seasons"><button class="btn${PUNO_PREVIEW ? '' : ' on'}" data-season="">Ngayon</button>${T.seasons.map((x) => `<button class="btn${PUNO_PREVIEW && PUNO_PREVIEW.key === x.key ? ' on' : ''}" data-season="${esc(x.key)}" title="${esc(x.en)}">${esc(x.tl)}</button>`).join('')}</div></div>` : '';
     const kindTag = (k) => `<i style="color:${PUNO_NET[k][0]};border-color:${PUNO_NET[k][0]}">${esc(k)} · ${esc(PUNO_NET[k][1])}</i>`;
     const bLinks = b ? net.links.filter((l) => l.a === b.code || l.b === b.code) : [];
     const netBox = !b ? '' : bLinks.length ? `<div class="puno-twig"><h4>Balete · the Net <span class="muted">· ${bLinks.length} link${bLinks.length === 1 ? '' : 's'}</span></h4>
@@ -1095,7 +1155,8 @@ R.puno = {
     view.innerHTML = `<p class="eyebrow">Puno · the Tagalog Tree</p><h1>Every word on one tree</h1>
     <p class="sub">${words} words on 97 twigs, ${pct}% of the tree's estimated size, and ${fruitN} idioms and expressions as fruit.</p>
     <div class="puno-wrap"><div class="panel puno-pic"><div class="puno-zoom"><button class="btn" data-z="1" title="Zoom in">+</button><button class="btn" data-z="-1" title="Zoom out">−</button><button class="btn" data-z="0" title="Whole tree">⟲</button><button class="btn${showVines ? ' on' : ''}" id="punoVines" title="Show or hide the Balete vines">Balete</button></div>
-      ${punoSVG(T, loci, sel, net, showVines)}
+      ${skyBar}
+      ${punoSVG(T, loci, sel, net, showVines, sky)}
       <div class="puno-legend"><span><i style="background:#5c8c82"></i>word (leaf)</span><span><i style="background:#8a6a46;width:5px;height:5px"></i>bare stalk</span><span><i style="background:#b65c42"></i>idiom or expression</span><span><i style="background:#e6c374"></i>parol: branch full</span><span><i style="background:#d98a9a"></i>root: a place of Rose's</span>${Object.entries(PUNO_NET).map(([k, v]) => `<span><i style="background:${v[0]};height:3px;border-radius:2px"></i>${esc(k)}</span>`).join('')}</div></div>
       <div class="panel" id="punoPanel">${panel}</div></div>
     <div class="puno-list">${T.branches.map((x) => `<button class="${x.code === sel ? 'on' : ''}" data-b="${x.code}"><b>${x.code}</b>${esc(x.tl)}<small>${esc(x.en)}</small><div class="puno-bar"><span style="width:${fill(x)}%"></span></div></button>`).join('')}</div>`;
@@ -1103,6 +1164,7 @@ R.puno = {
     view.querySelectorAll('[data-b]').forEach((el) => { el.addEventListener('click', (e) => { if (moved) return; e.stopPropagation(); go(el.dataset.b); }); });
     view.querySelectorAll('.p-root').forEach((el) => { el.addEventListener('click', () => { if (!moved) location.hash = '#/?locus=' + encodeURIComponent(el.dataset.locus); }); });
     const trunk = view.querySelector('.p-trunk'); if (trunk) trunk.addEventListener('click', () => { if (!moved) location.hash = '#/grammar'; });
+    view.querySelectorAll('[data-season]').forEach((bt) => { bt.onclick = () => { PUNO_PREVIEW = (T.seasons || []).find((x) => x.key === bt.dataset.season) || null; R.puno.render(ctx, arg); }; });
     const vt = document.getElementById('punoVines');
     if (vt) vt.onclick = () => { localStorage.setItem('diwa-puno-vines', showVines ? '0' : '1'); R.puno.render(ctx, arg); };
     view.querySelectorAll('.puno-net [data-pair]').forEach((row) => {

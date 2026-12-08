@@ -150,6 +150,40 @@ def tag_word(text, branches):
     return text.rstrip("\n") + "\n\n## Relations\n\n" + line
 
 
+# The sky over the tree follows the Philippine year. A general guide only: regions differ.
+# Sources: PAGASA "Climate of the Philippines" (bagong.pagasa.dost.gov.ph/information/climate-philippines),
+# Wikipedia "Climate of the Philippines", Inquirer "Weather 101" (2017). Checked 2026-12-08.
+SEASONS = [
+    {"key": "amihan", "tl": "Amihan", "en": "cool northeast wind, dry and breezy", "months": [12, 1, 2]},
+    {"key": "tag-init", "tl": "Tag-init", "en": "hot dry season", "months": [3, 4, 5]},
+    {"key": "habagat", "tl": "Habagat", "en": "southwest monsoon, the rains", "months": [6, 7, 8, 9]},
+    {"key": "pagitan", "tl": "Tag-ulan, pa-amihan", "en": "rains easing, typhoons, the cool wind returns", "months": [10, 11]},
+]
+MONTHS = {m: i + 1 for i, m in enumerate("Enero Pebrero Marso Abril Mayo Hunyo Hulyo Agosto Setyembre Oktubre Nobyembre Disyembre".split())}
+
+
+def year_rows():
+    """Dates from kultura/Mga petsa - the Filipino year.md, for the sky's 'next' banner.
+    The bold private row (our own day) is kept apart as rose_day; build_phone --public drops it."""
+    p = VAULT / "kultura" / "Mga petsa - the Filipino year.md"
+    out, rose_day = [], None
+    for line in p.read_text(encoding="utf-8").splitlines():
+        c = [x.strip() for x in line.strip().strip("|").split("|")]
+        if len(c) != 4 or not c[0].split("/")[0] in MONTHS:
+            continue
+        ms = [MONTHS[m] for m in c[0].split("/")]
+        if c[2].startswith("**"):
+            d = re.match(r"\d+", c[1])
+            assert d, f"private row has no day: {line}"
+            rose_day = int(d.group())
+            continue
+        d = re.match(r"(\d+)", c[1])
+        out.append({"m": ms, "d": int(d.group(1)) if d else None, "when": c[1],
+                    "tl": c[2], "en": re.sub(r"\[\[([^\]|]+)(?:\|[^\]]+)?\]\]", r"\1", c[3])})
+    assert len(out) >= 15, f"only {len(out)} dates parsed from Mga petsa"
+    return out, rose_day
+
+
 def tree_json(rows):
     """The tree as data for the app's Puno room: _data/puno/tree.json (read by app/build_data.py)."""
     import json
@@ -175,7 +209,9 @@ def tree_json(rows):
                     "rose": list(rs) if rs else None, "twigs": twigs})
     have = sum(min(r["have"], r["target"]) for r in rows); tgt = sum(r["target"] for r in rows)
     netl = {w: [[k, x] for k, x in v] for w, v in sorted(net.table().items())}
-    data = {"made_by": "tools/tree/grow.py", "have": have, "target": tgt, "branches": out, "net": netl}
+    year, rose_day = year_rows()
+    data = {"made_by": "tools/tree/grow.py", "have": have, "target": tgt, "branches": out, "net": netl,
+            "seasons": SEASONS, "year": year, "rose_day": rose_day}
     return json.dumps(data, ensure_ascii=False, indent=1, sort_keys=False) + "\n"
 
 
