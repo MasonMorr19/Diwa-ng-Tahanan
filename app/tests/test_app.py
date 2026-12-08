@@ -155,6 +155,10 @@ class VaultBuild(unittest.TestCase):
             self.assertEqual(len(sc["pass"]), 3)
             if not all(sc["pass"]):
                 self.assertTrue(sc["why"], "a scene that stops at a gate says why: " + sc["tl"])
+        for sc in g["scenes"]:
+            if sc["better"]:
+                self.assertTrue(sc["better_en"], "better line needs English for the drill: " + sc["better"])
+        self.assertTrue((VAULT / "gulong" / "Gulong ni Rose.svg").exists())
         keys = [r["key"] for r in g["relations"]]
         self.assertEqual(keys[0], "kasalungat")
         for r in g["relations"]:

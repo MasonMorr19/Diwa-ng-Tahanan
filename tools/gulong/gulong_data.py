@@ -167,3 +167,9 @@ SCENE_SOURCES = {
     "gma": ("GMA News, *Ano ang mga dapat gawin at salitang dapat iwasan pag nakikiramay…* (counsellor Ongson)",
             "https://www.gmanetwork.com/news/balitambayan/talakayan/925610/ano-ang-mga-dapat-gawin-at-salitang-dapat-iwasan-pag-nakikiramay-sa-taong-nawalan-ng-mahal-sa-buh/story/"),
 }
+
+BETTER_EN = {
+    "Salamat sa luto mo! Kulang lang ng kaunting asin.": "Thanks for cooking! It just needs a little salt.",
+    "Ayos lang. Subukan natin ulit.": "It's okay. Let's try again.",
+    "Sige, magkuwento ka lang.": "Go ahead, just tell me about it.",
+}

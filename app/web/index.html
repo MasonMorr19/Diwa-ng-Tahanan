@@ -409,7 +409,7 @@ function locusPanel(name) {
     ${learnLinks(l.name, true)}
     ${proverbFor(l.name)}
     <div>${l.seeds.map((w) => `<button class="pill" data-note="${esc(w)}">${esc(w)}</button>`).join('')}</div>
-    <div class="row" style="margin-top:12px">${ex}<a class="btn" href="#/drill?locus=${encodeURIComponent(l.name)}">Drill ${sent} sentence${sent === 1 ? '' : 's'} here</a></div>
+    <div class="row" style="margin-top:12px">${ex}<a class="btn" href="#/drill?locus=${encodeURIComponent(l.name)}">Drill ${sent} sentence${sent === 1 ? '' : 's'} here</a><a class="btn" href="tahanan-app.html#gulong?c=${encodeURIComponent('locus:' + l.name)}" title="Gulong ng Loob: this locus in the centre of the memory wheel">☸️ Turn it on the wheel</a></div>
     <div class="stations">${st}</div>
     ${pookPanel(pooks)}`;
 }
@@ -571,7 +571,13 @@ function drillCards() {
   const many = D.sentences.filter((x) => wordCount(x) > 1), wordTl = new Set(words.map((w) => (w.tl || '').toLowerCase()));
   const sentences = many.map((x) => Object.assign({ src: 'sentences' }, x));
   D.sentences.filter((x) => wordCount(x) <= 1 && x.en && !wordTl.has(x.tl.toLowerCase().replace(/[.?!]/g, ''))).forEach((x) => words.push(Object.assign({}, x, { src: 'words' })));
-  CARDS = { sentences, phrases, words, all: sentences.concat(phrases, words) };
+  // the memory wheel (Gulong ng Loob): the Rose wheel, the kapwa ladder and the better lines from the speech gates
+  const G = D.gulong || {};
+  const wheel = [].concat(
+    ((G.rose || {}).wheel || []).map((r) => ({ key: 'gl:' + r.syl, tl: r.tl, en: r.en, rules: ['Gulong ni Rose'], locus: '', rose: true, peace: peaceRe.test(r.tl), note: 'Gulong ni Rose', src: 'wheel' })),
+    (G.ladder || []).map((r) => ({ key: 'gh:' + r.tl, tl: r.say, en: r.en, rules: ['Hagdan ng Kapwa'], locus: '', rose: /\bRose\b/.test(r.say), peace: peaceRe.test(r.say), note: 'Hagdan ng Kapwa', src: 'wheel' })),
+    (G.scenes || []).filter((x) => x.better).map((x) => ({ key: 'gp:' + x.better, tl: x.better, en: x.better_en || x.en, rules: ['Tatlong Pintuan'], locus: '', rose: false, peace: true, note: 'Tatlong Pintuan', src: 'wheel' })));
+  CARDS = { sentences, phrases, words, wheel, all: sentences.concat(phrases, words, wheel) };
   return CARDS;
 }
 function viewDrill(q) {
@@ -605,8 +611,8 @@ function viewDrill(q) {
   <h1>Say it, then check it</h1>
   <p class="sub">Each card lives in a box from 1 to 5. Get it right and it moves up and waits longer; miss it and it comes back tomorrow. Drill sentences, phrases from the phrase bank, single words, or all of them together.</p>
   <div class="panel" style="margin-bottom:14px"><div class="row">
-    <select id="fSrc">${[['sentences', 'Sentences'], ['phrases', 'Phrases'], ['words', 'Words'], ['all', 'Everything']].map(([k, l]) => `<option value="${k}" ${k === f.src ? 'selected' : ''}>${l} (${drillCards()[k].length})</option>`).join('')}</select>
-    <select id="fRule"><option value="">${f.src === 'phrases' ? 'All phrase sets' : f.src === 'words' ? 'All word kinds' : 'All rules'}</option>${rules.map((r) => `<option ${r === f.rule ? 'selected' : ''}>${esc(r)}</option>`).join('')}</select>
+    <select id="fSrc">${[['sentences', 'Sentences'], ['phrases', 'Phrases'], ['words', 'Words'], ['wheel', 'The wheel'], ['all', 'Everything']].map(([k, l]) => `<option value="${k}" ${k === f.src ? 'selected' : ''}>${l} (${drillCards()[k].length})</option>`).join('')}</select>
+    <select id="fRule"><option value="">${f.src === 'phrases' ? 'All phrase sets' : f.src === 'words' ? 'All word kinds' : f.src === 'wheel' ? 'All three wheels' : 'All rules'}</option>${rules.map((r) => `<option ${r === f.rule ? 'selected' : ''}>${esc(r)}</option>`).join('')}</select>
     <select id="fLocus"><option value="">All loci</option>${loci.map((r) => `<option ${r === f.locus ? 'selected' : ''}>${esc(r)}</option>`).join('')}</select>
     ${f.src !== 'words' ? `<select id="fLevel" title="Level 1 = short and simple. Bank sentences get a level from their length."><option value="">All levels</option>${[['1', 'Level 1 · short'], ['2', 'Level 2'], ['3', 'Level 3 · long']].map(([k, l]) => `<option value="${k}" ${k === f.level ? 'selected' : ''}>${l}</option>`).join('')}</select>` : ''}
     <select id="fMode"><option value="tl" ${f.mode === 'tl' ? 'selected' : ''}>Tagalog → English</option><option value="en" ${f.mode === 'en' ? 'selected' : ''}>English → Tagalog</option>${f.src !== 'words' ? `<option value="build" ${f.mode === 'build' ? 'selected' : ''}>Build the sentence</option>` : ''}</select>
@@ -866,6 +872,7 @@ function wordLinks(w) {
     ${ss.length ? `<p class="small">Used in <b>${ss.length}</b> sentence${ss.length === 1 ? '' : 's'}:</p><ul class="note-body">${ss.slice(0, 5).map((s) => `<li><span class="tlh">${esc(s.tl)}</span> ${spk(s.tl)} <span class="muted small">${esc(s.en)}</span></li>`).join('')}</ul>` : '<p class="small muted">No practice sentence uses this word yet.</p>'}
     <div class="row">${ss.length ? `<a class="btn primary" href="#/drill?word=${encodeURIComponent(w.name)}&all=1">Drill ${ss.length > 1 ? 'these ' + ss.length : 'it'}</a>` : ''}
     ${isVerb ? `<a class="btn" href="#/forge/${encodeURIComponent(w.name)}">All its forms in Hurno</a>` : ''}
+    <a class="btn" href="tahanan-app.html#gulong?c=${encodeURIComponent(w.name)}" title="Gulong ng Loob: this word in the centre, its linked words around it">☸️ Put it in the wheel</a>
     ${ph.map((ps) => `<a class="btn" href="#/phrases/${encodeURIComponent(ps.name)}">Phrases · ${esc(ps.name)}</a>`).join('')}</div></div>`;
 }
 
