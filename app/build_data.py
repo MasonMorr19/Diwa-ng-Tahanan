@@ -783,14 +783,16 @@ def build_words(notes):
                     forms[strip_md(row[0])] = [strip_md(x) for x in row[1:4]]
         palace = inline_fields(dict(sections(n.body)).get("My palace", ""))
         sound = inline_fields(dict(sections(n.body)).get("Sound", "")) or inline_fields(n.body)
-        sy = strip_md(str(sound.get("syllables", "")))
+        # "ga·a·no (keep the two a's apart)": the note in brackets is for the reader, not a syllable;
+        # "ba·lang a·raw": a space ends a word, so it ends a syllable too
+        sy = re.sub(r"\s*\([^)]*\)", "", strip_md(str(sound.get("syllables", ""))))
         out.append({
             "name": n.name, "tl": n.meta.get("tl", n.name), "en": n.meta.get("en", ""),
             "major_tl": major_tl(str(n.meta.get("tl", n.name))), "major_en": major_en(str(n.meta.get("tl", n.name))),
             "baybayin": baybayin(str(n.meta.get("tl", n.name))),
             "cat": n.meta.get("cat", ""), "core": str(n.meta.get("core", "")).lower() == "yes",
             "summary": first_callout(n.body), "forms": forms,
-            "syllables": [x.strip() for x in re.split(r"\s*[·•]\s*", sy) if x.strip()] if sy else [],
+            "syllables": [x for x in re.split(r"[\s·•]+", sy) if x] if sy else [],
             "palace": {k: palace.get(k, "") for k in ("placed-at", "sounds-like", "imago")},
             "relations": relations(n.body), "html": md_to_html(drop_title(n.body)), "md": drop_title(n.body),
         })
