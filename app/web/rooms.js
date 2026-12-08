@@ -911,7 +911,29 @@ function punoLayout(branches) {
   });
   return L;
 }
-function punoSVG(T, loci, sel) {
+/* Balete vines: the Net links (net.py keys) between words, drawn as aerial roots between boughs. */
+const PUNO_NET = {
+  'kasalungat': ['#e07a6e', 'opposite of'], 'kasingkahulugan': ['#86b9dc', 'same meaning as'],
+  'uri-ng': ['#9bc27a', 'a kind of'], 'bahagi-ng': ['#d9b26a', 'part of'],
+  'gawa-sa': ['#b893dc', 'made of'], 'nasa': ['#e6a070', 'found in'],
+};
+function punoNet(T) {
+  const w2b = {};
+  T.branches.forEach((b) => b.twigs.forEach((t) => t.words.forEach((w) => { if (!(w in w2b)) w2b[w] = b.code; })));
+  const links = [], vines = {}, seen = new Set();
+  Object.entries(T.net || {}).forEach(([w, ls]) => ls.forEach(([k, x]) => {
+    const sym = k === 'kasalungat' || k === 'kasingkahulugan';
+    const id = k + ':' + (sym ? [w, x].sort().join('|') : w + '|' + x);
+    if (seen.has(id)) return; seen.add(id);
+    const a = w2b[w], b = w2b[x];
+    links.push({ w, k, x, a, b });
+    if (!a || !b || a === b || !PUNO_NET[k]) return;
+    const key = [a, b].sort().join('-') + ':' + k;
+    (vines[key] = vines[key] || { a, b, k, words: [] }).words.push(w, x);
+  }));
+  return { w2b, links, vines: Object.values(vines) };
+}
+function punoSVG(T, loci, sel, net, showVines) {
   const L = punoLayout(T.branches);
   const out = [];
   const f = (v) => v.toFixed(1);
@@ -945,6 +967,16 @@ function punoSVG(T, loci, sel) {
     const on = sel === b.code;
     out.push(`<path class="p-bough${on ? ' on' : ''}" data-b="${b.code}" d="M${f(fk.x)} ${f(fk.y)} Q${f(cxp)} ${f(cyp)} ${f(p.x)} ${f(p.y)}" stroke="${on ? '#e6c374' : '#6b4f33'}" stroke-width="${f(3 + 1.6 * b.twigs.length)}" fill="none" stroke-linecap="round"/>`);
   });
+  // Balete vines between boughs: they wrap toward the trunk, like a strangler fig's aerial roots
+  if (showVines && net) {
+    net.vines.forEach((v) => {
+      const p = L[v.a], q = L[v.b];
+      const mx = (p.x + q.x) / 2, my = (p.y + q.y) / 2, cxv = mx + (500 - mx) * 0.55, cyv = my + (560 - my) * 0.55;
+      const lit = sel && (v.a === sel || v.b === sel);
+      const n = v.words.length / 2;
+      out.push(`<path class="p-vine${lit ? ' lit' : ''}${sel && !lit ? ' dim' : ''}" data-va="${v.a}" data-vb="${v.b}" data-words="${escA(v.words.join('|'))}" d="M${f(p.x)} ${f(p.y)} Q${f(cxv)} ${f(cyv)} ${f(q.x)} ${f(q.y)}" stroke="${PUNO_NET[v.k][0]}" stroke-width="${f(1.6 + Math.log2(1 + n))}" fill="none" stroke-linecap="round" stroke-dasharray="${v.k === 'kasalungat' ? '7 5' : 'none'}"><title>${escA(v.k)} · ${escA(PUNO_NET[v.k][1])}: ${escA(v.words.reduce((acc, w, i) => (i % 2 ? acc.concat(v.words[i - 1] + ' – ' + w) : acc), []).join(', '))}</title></path>`);
+    });
+  }
   // trunk (grammar) over the bough bases
   out.push('<path class="p-trunk" d="M456 800 C474 700 470 600 482 520 L518 520 C530 600 526 700 544 800 Z" fill="#6b4f33" stroke="#8a6a46" stroke-width="2"><title>Balarila · grammar is the trunk (open the grammar room)</title></path>');
   for (let k = 0; k < 6; k++) out.push(`<path d="M${476 - k * 2} ${f(580 + k * 36)} q24 -6 ${f(48 + k * 4)} 0" stroke="#8a6a46" stroke-width="1.5" fill="none" pointer-events="none"/>`);
@@ -1011,7 +1043,16 @@ function punoCSS() {
 .puno-twig{border-top:1px solid var(--panel-edge);padding-top:10px;margin-top:10px}
 .puno-twig h4{margin:0 0 6px;font-size:calc(14px*var(--fz,1))}
 .puno-seeds{color:var(--capiz-dim);font-size:calc(12.5px*var(--fz,1))}
-.pill.fruit{border-color:#b65c42;color:#e8a58f}`;
+.pill.fruit{border-color:#b65c42;color:#e8a58f}
+#punoSvg .p-vine{opacity:.32;transition:opacity .2s}
+#punoSvg .p-vine.dim{opacity:.1}#punoSvg .p-vine.lit,#punoSvg .p-vine.hot{opacity:.95}
+#punoSvg .p-vine.hot{stroke-width:5px}
+.puno-zoom .btn.on{border-color:var(--brass);color:var(--brass)}
+.puno-net{display:grid;gap:4px;margin-top:6px}
+.puno-net div{display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px;padding:3px 6px;border-radius:8px;min-width:0}
+.puno-net div:hover,.puno-net div.hot{background:#18233d}
+.puno-net i{font-style:normal;font-size:calc(12px*var(--fz,1));padding:1px 7px;border-radius:9px;border:1px solid}
+.puno-net a.bx{font-family:var(--mono);font-size:calc(12px*var(--fz,1))}`;
   document.head.appendChild(s);
 }
 R.puno = {
@@ -1029,6 +1070,14 @@ R.puno = {
     const fill = (b) => { const h = b.twigs.reduce((a, t) => a + Math.min(t.have, t.target), 0), g = b.twigs.reduce((a, t) => a + t.target, 0); return Math.round(100 * h / g); };
     const b = T.branches.find((x) => x.code === sel);
     const chip = (w) => `<span class="pill" data-note="${esc(w)}">${esc(w)}</span>`;
+    const net = punoNet(T);
+    let showVines = localStorage.getItem('diwa-puno-vines') !== '0';
+    const kindTag = (k) => `<i style="color:${PUNO_NET[k][0]};border-color:${PUNO_NET[k][0]}">${esc(k)} · ${esc(PUNO_NET[k][1])}</i>`;
+    const bLinks = b ? net.links.filter((l) => l.a === b.code || l.b === b.code) : [];
+    const netBox = !b ? '' : bLinks.length ? `<div class="puno-twig"><h4>Balete · the Net <span class="muted">· ${bLinks.length} link${bLinks.length === 1 ? '' : 's'}</span></h4>
+      <p class="small muted">Words on this branch tied to other words. Lines leaving the branch are drawn as vines; tap a row to light its vine.</p>
+      <div class="puno-net">${bLinks.map((l) => `<div data-pair="${esc(l.w + '|' + l.x)}">${chip(l.w)}${kindTag(l.k)}${chip(l.x)}${l.a !== l.b && l.b ? `<a class="bx" href="#/puno/${l.a === b.code ? l.b : l.a}" title="the other branch">→ ${l.a === b.code ? l.b : l.a}</a>` : ''}</div>`).join('')}</div></div>`
+      : '<p class="small muted" style="margin-top:12px">No Balete vines on this branch yet.</p>';
     const panel = b ? `<p class="eyebrow">Sanga ${b.code} · OCM ${esc(b.ocm)}</p><h2 class="tlh">${esc(b.tl)}</h2><p class="muted">${esc(b.en)} · ${fill(b)}% full</p>
       ${b.rose ? `<div class="callout"><div class="callout-title">Ugat · the Rose line</div><p><span class="tl-line">${esc(b.rose[0])}</span> ${ctx.spk(b.rose[0])}<br><span class="muted small">${esc(b.rose[1])}</span></p></div>` : ''}
       ${b.twigs.map((t) => `<div class="puno-twig"><h4>${esc(t.code)} ${esc(t.tl)} <span class="muted">· ${esc(t.en)}</span></h4>
@@ -1037,21 +1086,34 @@ R.puno = {
         <div style="margin-top:6px">${t.words.map(chip).join('')}</div>
         ${t.fruit.length ? `<div style="margin-top:4px">${t.fruit.map((x) => `<span class="pill fruit" data-note="${esc(x.note)}" title="${x.kind === 'idiom' ? 'idiom' : 'expression'}">${esc(x.name)}</span>`).join('')}</div>` : ''}
         ${t.seeds.length ? `<p class="puno-seeds">Seeds waiting for a second source: ${t.seeds.map((s) => esc(s[0])).join(', ')}</p>` : ''}</div>`).join('')}
+      ${netBox}
       <p class="small" style="margin-top:12px"><a data-note="${esc(b.note)}">Read the branch note</a> · <a href="#/puno">Whole tree</a></p>`
       : `<p class="eyebrow">Puno ng Tagalog</p><h2>Tap a branch</h2>
       <p class="sub">Each of the 34 branches is a part of life. Everyday things grow low and wide; ideas, faith, history and peace grow near the top. Grammar is the trunk, and the roots go down to Rose's places in the palace.</p>
-      <p class="small">Leaves are words already in the vault. Small brown dots are bare stalks: room for words still to come. Orange fruit are idioms and expressions. A parol hangs on a branch when every twig is full. Grey seeds on the ground are words waiting for a second source.</p>`;
+      <p class="small">Leaves are words already in the vault. Small brown dots are bare stalks: room for words still to come. Orange fruit are idioms and expressions. A parol hangs on a branch when every twig is full. Grey seeds on the ground are words waiting for a second source.</p>
+      <p class="small">Coloured vines are the Balete: the Net that ties words across branches (opposites dashed). Tap a branch to light its vines and list every link.</p>`;
     view.innerHTML = `<p class="eyebrow">Puno · the Tagalog Tree</p><h1>Every word on one tree</h1>
     <p class="sub">${words} words on 97 twigs, ${pct}% of the tree's estimated size, and ${fruitN} idioms and expressions as fruit.</p>
-    <div class="puno-wrap"><div class="panel puno-pic"><div class="puno-zoom"><button class="btn" data-z="1" title="Zoom in">+</button><button class="btn" data-z="-1" title="Zoom out">−</button><button class="btn" data-z="0" title="Whole tree">⟲</button></div>
-      ${punoSVG(T, loci, sel)}
-      <div class="puno-legend"><span><i style="background:#5c8c82"></i>word (leaf)</span><span><i style="background:#8a6a46;width:5px;height:5px"></i>bare stalk</span><span><i style="background:#b65c42"></i>idiom or expression</span><span><i style="background:#e6c374"></i>parol: branch full</span><span><i style="background:#d98a9a"></i>root: a place of Rose's</span></div></div>
+    <div class="puno-wrap"><div class="panel puno-pic"><div class="puno-zoom"><button class="btn" data-z="1" title="Zoom in">+</button><button class="btn" data-z="-1" title="Zoom out">−</button><button class="btn" data-z="0" title="Whole tree">⟲</button><button class="btn${showVines ? ' on' : ''}" id="punoVines" title="Show or hide the Balete vines">Balete</button></div>
+      ${punoSVG(T, loci, sel, net, showVines)}
+      <div class="puno-legend"><span><i style="background:#5c8c82"></i>word (leaf)</span><span><i style="background:#8a6a46;width:5px;height:5px"></i>bare stalk</span><span><i style="background:#b65c42"></i>idiom or expression</span><span><i style="background:#e6c374"></i>parol: branch full</span><span><i style="background:#d98a9a"></i>root: a place of Rose's</span>${Object.entries(PUNO_NET).map(([k, v]) => `<span><i style="background:${v[0]};height:3px;border-radius:2px"></i>${esc(k)}</span>`).join('')}</div></div>
       <div class="panel" id="punoPanel">${panel}</div></div>
     <div class="puno-list">${T.branches.map((x) => `<button class="${x.code === sel ? 'on' : ''}" data-b="${x.code}"><b>${x.code}</b>${esc(x.tl)}<small>${esc(x.en)}</small><div class="puno-bar"><span style="width:${fill(x)}%"></span></div></button>`).join('')}</div>`;
     const go = (c) => { location.hash = '#/puno/' + c; };
     view.querySelectorAll('[data-b]').forEach((el) => { el.addEventListener('click', (e) => { if (moved) return; e.stopPropagation(); go(el.dataset.b); }); });
     view.querySelectorAll('.p-root').forEach((el) => { el.addEventListener('click', () => { if (!moved) location.hash = '#/?locus=' + encodeURIComponent(el.dataset.locus); }); });
     const trunk = view.querySelector('.p-trunk'); if (trunk) trunk.addEventListener('click', () => { if (!moved) location.hash = '#/grammar'; });
+    const vt = document.getElementById('punoVines');
+    if (vt) vt.onclick = () => { localStorage.setItem('diwa-puno-vines', showVines ? '0' : '1'); R.puno.render(ctx, arg); };
+    view.querySelectorAll('.puno-net [data-pair]').forEach((row) => {
+      const light = (on) => {
+        const [w, x] = row.dataset.pair.split('|');
+        row.classList.toggle('hot', on);
+        view.querySelectorAll('.p-vine').forEach((v) => { const ws = v.dataset.words.split('|'); let hit = false; for (let i = 0; i < ws.length; i += 2) if (ws[i] === w && ws[i + 1] === x) hit = true; v.classList.toggle('hot', on && hit); });
+      };
+      row.addEventListener('mouseenter', () => light(true)); row.addEventListener('mouseleave', () => light(false));
+      row.addEventListener('click', (e) => { if (e.target.closest('[data-note],a')) return; const on = !row.classList.contains('hot'); view.querySelectorAll('.puno-net .hot').forEach((r) => r.classList.remove('hot')); light(on); });
+    });
     // zoom and pan by changing the viewBox
     const svg = document.getElementById('punoSvg');
     let vb = [0, 0, 1000, 1000], moved = false, drag = null;
