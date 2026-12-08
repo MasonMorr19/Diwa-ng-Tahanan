@@ -99,6 +99,34 @@ def card(s):
     return P["drill"].get(s["key"], {"box": 0, "due": ""})
 
 
+NEW_CAPS = [5, 10, 15, 20, 30, 0]  # new cards a day; 0 = no limit (same setting as the browser app)
+
+
+def new_cap():
+    return P.get("settings", {}).get("newPerDay", 10)
+
+
+def new_today():
+    return sum(1 for c in P["drill"].values() if c.get("first") == today)
+
+
+def fresh_order(s):
+    """Rose first, then easier levels, then shorter lines (the browser app's order)."""
+    try:
+        lvl = int(s.get("level") or 2)
+    except ValueError:
+        lvl = 2
+    return (0 if s.get("rose") else 1, lvl, len(s["tl"].split()), s["key"])
+
+
+def today_queue(pool):
+    reviews = [s for s in pool if card(s).get("seen") and is_due(s)]
+    fresh = sorted((s for s in pool if not card(s).get("seen")), key=fresh_order)
+    cap = new_cap()
+    left = max(0, cap - new_today()) if cap else len(fresh)
+    return reviews, fresh[:left], len(fresh)
+
+
 def is_due(s):
     c = card(s)
     return not c.get("due") or c["due"] <= today
@@ -128,8 +156,8 @@ page = st.sidebar.radio(
      "Mga Peg · major system", "Baybayin", "Pugad at Mapa · nest and map", "Parirala · phrases", "Kultura · culture", "Rehiyon · regional words",
      "Balarila · grammar", "Salita · words", "Rose check"],
 )
-due_n = sum(1 for s in D["sentences"] if is_due(s))
-st.sidebar.metric("Due today", due_n)
+_r, _f, _w = today_queue(D["sentences"])
+st.sidebar.metric("For today", len(_r) + len(_f), help="Reviews due plus today's new cards (New cards a day, in the drill)")
 st.sidebar.caption(f"Built {D['meta']['built']} from {D['meta']['vault']} · {c['notes']} notes")
 if st.sidebar.button("Rebuild from the vault now"):
     build_data.main(["--quiet"])
@@ -236,21 +264,35 @@ def page_drill():
         only_rose = st.checkbox("with Rose")
         only_peace = st.checkbox("peace words")
         everything = st.checkbox("include not-yet-due")
+        cap = st.selectbox("New cards a day", NEW_CAPS, index=NEW_CAPS.index(new_cap()) if new_cap() in NEW_CAPS else 1,
+                           format_func=lambda n: str(n) if n else "no limit")
+        if cap != new_cap():
+            P.setdefault("settings", {})["newPerDay"] = cap
+            save_progress(P)
     pool = [s for s in cards if s["en"]
             and (rule == "All" or rule in s["rules"]) and (locus == "All" or s["locus"] == locus)
             and (not only_rose or s["rose"]) and (not only_peace or s["peace"])]
-    queue = [s for s in pool if everything or is_due(s)]
-    sig = (src, rule, locus, only_rose, only_peace, everything)
+    reviews, fresh, waiting = today_queue(pool)
+    queue = pool[:] if everything else reviews + fresh
+    sig = (src, rule, locus, only_rose, only_peace, everything, cap)
     if st.session_state.get("drill_sig") != sig:
-        random.shuffle(queue)
-        queue.sort(key=lambda s: card(s).get("box", 0))
+        if everything:
+            random.shuffle(queue)
+            queue.sort(key=lambda s: card(s).get("box", 0))
+        else:
+            random.shuffle(reviews)
+            reviews.sort(key=lambda s: card(s).get("box", 0))
+            queue = reviews + fresh
         st.session_state.update(drill_sig=sig, drill_q=[s["key"] for s in queue], drill_i=0, shown=False, right=0)
     keys = st.session_state.drill_q
     by_key = {s["key"]: s for s in cards}
     i = st.session_state.drill_i
-    st.caption(f"{len(queue)} due of {len(pool)} in this set")
+    st.caption(f"{len(queue)} for today of {len(pool)} in this set · today: {new_today()} of "
+               f"{cap or 'unlimited'} new cards started · {len(reviews)} reviews due")
     if i >= len(keys):
         st.success(f"Tapos na! {st.session_state.right} right. Rose would be proud." if keys else
+                   "Tapos na for today: today's new cards are started and nothing else is due. "
+                   "Come back tomorrow, or raise “New cards a day”." if waiting and not everything else
                    "Nothing due here. Tick “include not-yet-due” to practise anyway.")
         if keys and st.button("Go again"):
             st.session_state.drill_sig = None
@@ -284,6 +326,9 @@ def page_drill():
         box = 1 if grade == 0 else min(5, old.get("box", 0) + grade)
         due = (dt.date.today() + dt.timedelta(days=INTERVALS[box])).isoformat()
         P["drill"][s["key"]] = {"box": box, "due": due, "seen": old.get("seen", 0) + 1, "last": today}
+        first = old.get("first") or ("" if old.get("seen") else today)
+        if first:
+            P["drill"][s["key"]]["first"] = first
         log_today("reviews")
         if grade:
             log_today("correct")

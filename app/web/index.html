@@ -99,6 +99,10 @@ label.chk{font-size:calc(13px*var(--fz,1));color:var(--capiz-dim);display:flex;g
 .tile.used{opacity:.25;pointer-events:none}
 .built{font-family:var(--serif);font-size:1.5rem;min-height:2em;border-bottom:1px dashed var(--panel-edge);width:100%;padding:6px}
 .boxes{display:flex;gap:6px;justify-content:center;margin-top:8px}
+.today-row{margin-top:10px;justify-content:space-between;border-top:1px solid var(--panel-edge);padding-top:10px}
+.weeks{margin-top:14px}.weeks-svg{width:100%;max-width:520px;display:block;margin:6px 0}
+.weeks-svg .wk-v{font-family:var(--mono);font-size:11px;fill:var(--capiz)}.weeks-svg .wk-l{font-family:var(--mono);font-size:10px;fill:var(--capiz-dim)}
+.weeks-svg .wk:hover path{opacity:1}
 .boxes span{font-family:var(--mono);font-size:calc(11px*var(--fz,1));padding:4px 8px;border-radius:6px;background:var(--night-2);border:1px solid var(--panel-edge)}
 .ok{color:#9cc7bd}.bad{color:#e0a08c}
 /* notes */
@@ -197,8 +201,10 @@ const PKEY = 'diwa-progress-v1';
 function loadP() { try { return Object.assign({ drill: {}, exercises: {}, log: [] }, JSON.parse(localStorage.getItem(PKEY) || '{}')); } catch (e) { return { drill: {}, exercises: {}, log: [] }; } }
 let P = loadP();
 function saveP() { try { localStorage.setItem(PKEY, JSON.stringify(P)); } catch (e) {} }
-const today = () => new Date().toISOString().slice(0, 10);
-const addDays = (n) => { const d = new Date(); d.setDate(d.getDate() + n); return d.toISOString().slice(0, 10); };
+// Local calendar dates, so a new day starts at your midnight, not at midnight in London
+const ymd = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+const today = () => ymd(new Date());
+const addDays = (n) => { const d = new Date(); d.setDate(d.getDate() + n); return ymd(d); };
 const INTERVALS = [0, 1, 2, 4, 8, 16]; // Leitner boxes 1..5 -> days until next review
 function logToday(kind) {
   const t = today(); let e = P.log.find((x) => x.date === t);
@@ -401,7 +407,7 @@ function pookPanel(pooks) {
     + `<p class="small muted">Three rooms each: the door (<i>pintuan</i>), the main room (<i>sala</i>) and the window (<i>bintana</i>). <a href="#" data-note="Mga Pook">All pook</a> · <a href="#" data-note="place-nesting">nasa … ng</a></p></div>`;
 }
 function viewHome(q) {
-  const due = dueCards().length;
+  const due = todayCount();
   const sel = q.get('locus') || D.rose.home;
   view.innerHTML = `
   <p class="eyebrow">Mind of the Hearth</p>
@@ -471,7 +477,7 @@ function streak() {
   const days = new Set(P.log.filter((e) => e.reviews || e.exercises).map((e) => e.date));
   let n = 0; const d = new Date();
   if (!days.has(today())) d.setDate(d.getDate() - 1);
-  while (days.has(d.toISOString().slice(0, 10))) { n++; d.setDate(d.getDate() - 1); }
+  while (days.has(ymd(d))) { n++; d.setDate(d.getDate() - 1); }
   return n;
 }
 
@@ -481,6 +487,27 @@ function dueCards(list) {
   const t = today();
   return (list || D.sentences).filter((s) => { const c2 = cardState(s); return !c2.due || c2.due <= t; });
 }
+/* Daily cap: a few new cards a day plus every card that is due. Reviews are never capped. */
+const NEW_CAPS = [5, 10, 15, 20, 30, 0]; // 0 = no limit
+function newCap() { const v = (P.settings || {}).newPerDay; return v === undefined ? 10 : v; }
+function newToday() { const t = today(); return Object.values(P.drill).filter((c) => c.first === t).length; }
+function wordCount(s) { return (s.tl || '').split(/\s+/).filter(Boolean).length; }
+// New cards in a fixed, gentle order: Rose first, then easier levels, then shorter lines
+function freshOrder(a, b) {
+  return (b.rose ? 1 : 0) - (a.rose ? 1 : 0) || (+a.level || 2) - (+b.level || 2) || wordCount(a) - wordCount(b) || (a.key < b.key ? -1 : a.key > b.key ? 1 : 0);
+}
+function todayQueue(pool) {
+  const t = today();
+  const reviews = pool.filter((s) => { const c2 = P.drill[s.key]; return c2 && c2.seen && (!c2.due || c2.due <= t); });
+  const fresh = pool.filter((s) => { const c2 = P.drill[s.key]; return !c2 || !c2.seen; }).sort(freshOrder);
+  const cap = newCap(), left = cap ? Math.max(0, cap - newToday()) : fresh.length;
+  return { reviews, fresh: fresh.slice(0, left), waiting: fresh.length, left, cap };
+}
+function todayLine(pool) {
+  const tq = todayQueue(pool), n = newToday(), r = tq.reviews.length;
+  return `<b>Today</b> · ${tq.cap ? `${n} of ${tq.cap} new cards started` : `${n} new cards started`} · ${r} review${r === 1 ? '' : 's'} due here`;
+}
+function todayCount() { const q = todayQueue(drillCards().all); return q.reviews.length + q.fresh.length; }
 let drill = null;
 let CARDS = null;
 function drillCards() {
@@ -503,9 +530,17 @@ function viewDrill(q) {
   const f = { src, rule: q.get('rule') || '', locus: q.get('locus') || '', rose: q.get('rose') === '1', peace: q.get('peace') === '1', mode: q.get('mode') || 'tl', all: q.get('all') === '1', weak: q.get('weak') === '1' };
   if (f.mode === 'build' && src === 'words') f.mode = 'tl';
   let pool = cards.filter((s) => (!f.rule || s.rules.includes(f.rule)) && (!f.locus || s.locus === f.locus) && (!f.rose || s.rose) && (!f.peace || s.peace) && s.en);
-  const queue = f.all ? pool.slice() : dueCards(pool);
-  queue.sort((a, b) => (f.weak ? roseDistance(b.note) - roseDistance(a.note) : 0) || cardState(a).box - cardState(b).box || Math.random() - 0.5);
-  drill = { f, queue, i: 0, shown: false, right: 0, done: 0 };
+  const tq = todayQueue(pool);
+  let queue;
+  if (f.all) {
+    queue = pool.slice();
+    queue.sort((a, b) => (f.weak ? roseDistance(b.note) - roseDistance(a.note) : 0) || cardState(a).box - cardState(b).box || Math.random() - 0.5);
+  } else {
+    // due reviews first (lowest box first), then today's new cards in their gentle order
+    queue = tq.reviews.sort((a, b) => (f.weak ? roseDistance(b.note) - roseDistance(a.note) : 0) || cardState(a).box - cardState(b).box || Math.random() - 0.5)
+      .concat(f.weak ? tq.fresh.sort((a, b) => roseDistance(b.note) - roseDistance(a.note)) : tq.fresh);
+  }
+  drill = { f, queue, pool, i: 0, shown: false, right: 0, done: 0 };
   view.innerHTML = `
   <p class="eyebrow">Pagsasanay · ${f.src === 'all' ? 'everything' : esc(f.src)} drill</p>
   <h1>Say it, then check it</h1>
@@ -520,9 +555,12 @@ function viewDrill(q) {
     <label class="chk"><input type="checkbox" id="fAll" ${f.all ? 'checked' : ''}> include not-yet-due</label>
     <label class="chk" title="Cards whose notes sit furthest from Rose in the vault come first, so the loosest links get the most practice."><input type="checkbox" id="fWeak" ${f.weak ? 'checked' : ''}> weak links first</label>
     <span class="muted small" style="margin-left:auto">${queue.length} of ${pool.length} in this set</span>
-  </div></div>
+  </div>
+  <div class="row today-row"><span class="small" id="todayLine">${todayLine(pool)}</span>
+    <label class="small muted">New cards a day <select id="fCap">${NEW_CAPS.map((n) => `<option value="${n}" ${n === tq.cap ? 'selected' : ''}>${n || 'no limit'}</option>`).join('')}</select></label></div></div>
   <div class="panel card" id="card"></div>
-  <div class="boxes" id="boxes"></div>`;
+  <div class="boxes" id="boxes"></div>
+  <div class="panel weeks" id="weeks"></div>`;
   const upd = () => {
     const p = new URLSearchParams();
     const v = { src: $('#fSrc').value, rule: $('#fSrc').value === f.src ? $('#fRule').value : '', locus: $('#fLocus').value, mode: $('#fMode').value };
@@ -531,7 +569,8 @@ function viewDrill(q) {
     location.hash = '#/drill' + (p.toString() ? '?' + p : '');
   };
   ['#fSrc', '#fRule', '#fLocus', '#fMode', '#fRose', '#fPeace', '#fAll', '#fWeak'].forEach((id) => { $(id).onchange = upd; });
-  showCard(); renderBoxes(pool);
+  $('#fCap').onchange = () => { P.settings = Object.assign({}, P.settings, { newPerDay: +$('#fCap').value }); saveP(); viewDrill(q); };
+  showCard(); renderBoxes(pool); renderWeeks();
 }
 function renderBoxes(pool) {
   const n = [0, 0, 0, 0, 0, 0]; pool.forEach((s) => { n[Math.min(5, cardState(s).box)]++; });
@@ -542,7 +581,9 @@ function showCard() {
   const el = $('#card');
   if (drill.i >= drill.queue.length) {
     el.innerHTML = drill.done ? `<div class="prompt">Tapos na! (Done)</div><p class="answer">${drill.right} of ${drill.done} right. Rose would be proud.</p><div class="row" style="justify-content:center;margin-top:12px"><a class="btn" href="#/">Back to the palace</a><a class="btn" href="#/drill?all=1">Practise more</a></div>`
-      : `<div class="prompt">Nothing due here</div><p class="answer">Every sentence in this set is resting. Tick “include not-yet-due” to practise anyway.</p>`;
+      : drill.f.all || !todayQueue(drill.pool).waiting
+        ? `<div class="prompt">Nothing due here</div><p class="answer">Every card in this set is resting. Tick “include not-yet-due” to practise anyway.</p>`
+        : `<div class="prompt">Tapos na for today</div><p class="answer">You have started today’s ${newCap()} new cards, and nothing else is due. Rest, and come back tomorrow, or raise “New cards a day” above.</p>`;
     return;
   }
   const s = drill.queue[drill.i], m = drill.f.mode;
@@ -573,10 +614,48 @@ function grade(g, msg) {
   const s = drill.queue[drill.i]; const st = cardState(s);
   const box = g === 0 ? 1 : Math.min(5, (st.box || 0) + g);
   P.drill[s.key] = { box, due: addDays(INTERVALS[box]), seen: (st.seen || 0) + 1, last: today() };
+  const first = st.first || (st.seen ? '' : today()); if (first) P.drill[s.key].first = first;
   logToday('reviews'); if (g > 0) logToday('correct'); saveP();
   drill.done++; if (g > 0) drill.right++;
   if (msg) { $('#ans').innerHTML = msg; setTimeout(() => { drill.i++; showCard(); }, 1300); }
   else { drill.i++; showCard(); }
+  renderWeeks(); const tl = document.getElementById('todayLine'); if (tl) tl.innerHTML = todayLine(drill.pool);
+}
+/* Weekly word tracker: new Tagalog words met each week, from the cards you started that week */
+function weekStart(dateStr) { const d = new Date(dateStr + 'T12:00:00'); d.setDate(d.getDate() - ((d.getDay() + 6) % 7)); return ymd(d); }
+function tlWords(tl) { return (tl || '').toLowerCase().replace(/[.,!?;:"“”()…]/g, ' ').split(/\s+/).filter((w) => /[a-zñ]/.test(w)); }
+function weekStats(nWeeks) {
+  const byKey = {}; drillCards().all.forEach((c2) => { byKey[c2.key] = c2; });
+  const started = Object.entries(P.drill).filter(([k, c2]) => c2.seen && byKey[k]).map(([k, c2]) => ({ c: byKey[k], when: c2.first || c2.last || today(), box: c2.box || 0 }))
+    .sort((a, b) => (a.when < b.when ? -1 : a.when > b.when ? 1 : 0));
+  const met = new Set(), known = new Set(), weeks = {};
+  started.forEach(({ c: c2, when, box }) => {
+    const w = weekStart(when); weeks[w] = weeks[w] || { words: 0, cards: 0 }; weeks[w].cards++;
+    tlWords(c2.tl).forEach((x) => { if (!met.has(x)) { met.add(x); weeks[w].words++; } if (box >= 3) known.add(x); });
+  });
+  const out = []; const d = new Date(weekStart(today()) + 'T12:00:00');
+  for (let i = 0; i < nWeeks; i++) { const k = ymd(d); out.unshift(Object.assign({ week: k }, weeks[k] || { words: 0, cards: 0 })); d.setDate(d.getDate() - 7); }
+  return { weeks: out, met: met.size, known: known.size };
+}
+function renderWeeks() {
+  const el = document.getElementById('weeks'); if (!el) return;
+  const st = weekStats(12), W = st.weeks, max = Math.max(5, ...W.map((w) => w.words));
+  const bw = 28, gap = 10, h = 90, top = 18, w = W.length * (bw + gap);
+  const mon = (k) => new Date(k + 'T12:00:00').toLocaleDateString(undefined, { month: 'short', day: 'numeric' });
+  const bars = W.map((x, i) => {
+    const bh = x.words ? Math.max(4, Math.round(h * x.words / max)) : 0, X = i * (bw + gap), Y = top + h - bh, now = i === W.length - 1;
+    const tip = `Week of ${mon(x.week)}: ${x.words} new word${x.words === 1 ? '' : 's'} met, ${x.cards} card${x.cards === 1 ? '' : 's'} started`;
+    return `<g class="wk"><title>${tip}</title><rect x="${X - gap / 2}" y="0" width="${bw + gap}" height="${top + h + 22}" fill="transparent"/>`
+      + (bh ? `<path d="M${X},${top + h} V${Y + 4} q0,-4 4,-4 h${bw - 8} q4,0 4,4 V${top + h} Z" fill="${now ? 'var(--brass-bright)' : 'var(--brass)'}" opacity="${now ? 1 : 0.7}"/>` : '')
+      + (now || (x.words && x.words === max) ? `<text x="${X + bw / 2}" y="${Y - 5}" text-anchor="middle" class="wk-v">${x.words}</text>` : '')
+      + (i % 2 === (W.length - 1) % 2 ? `<text x="${X + bw / 2}" y="${top + h + 16}" text-anchor="middle" class="wk-l">${now ? 'this week' : mon(x.week)}</text>` : '') + '</g>';
+  }).join('');
+  const tw = W[W.length - 1];
+  el.innerHTML = `<p class="eyebrow">Lingguhan · your weeks</p>
+    <p class="small">This week you met <b>${tw.words}</b> new Tagalog word${tw.words === 1 ? '' : 's'} in <b>${tw.cards}</b> card${tw.cards === 1 ? '' : 's'}. So far: <b>${st.met}</b> words met, <b>${st.known}</b> known well (in a card at box 3 or higher).</p>
+    <svg class="weeks-svg" viewBox="-6 0 ${w + 30} ${top + h + 22}" role="img" aria-label="New Tagalog words met each week, last 12 weeks">
+      <line x1="-6" x2="${w}" y1="${top + h}" y2="${top + h}" stroke="var(--panel-edge)"/>${bars}</svg>
+    <details class="small"><summary>As a table</summary><table><tr><th>Week of</th><th>New words</th><th>Cards started</th></tr>${W.slice().reverse().map((x) => `<tr><td>${mon(x.week)}</td><td>${x.words}</td><td>${x.cards}</td></tr>`).join('')}</table></details>`;
 }
 document.addEventListener('keydown', (e) => {
   if (e.key === '/' && !/INPUT|TEXTAREA|SELECT/.test((document.activeElement || {}).tagName || '')) { e.preventDefault(); location.hash = '#/search'; return; }
