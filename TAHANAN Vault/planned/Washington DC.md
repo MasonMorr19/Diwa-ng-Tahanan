@@ -3,6 +3,7 @@ type: "planned-locus"
 cat: "noun"
 kind: "former-capital"
 capital: "Philippine Commonwealth government in exile, 1942–1945 (also the US capital since 1800)"
+capital-now: "United States"
 lat: 38.897
 lon: -77.036
 region: "District of Columbia"

@@ -1220,6 +1220,7 @@ def build(vault: Path):
             "country": str(note.meta.get("country") or ("USA" if g and g[3] == "USA" else "Pilipinas")),
         }
         L["capital"] = str(note.meta.get("capital") or "")
+        L["capital_now"] = str(note.meta.get("capital-now") or "")  # the country's capital today: a full star
         L["baybayin"] = baybayin(L["name"])
         L["rose_image"] = imgs.get(L["name"], {}).get("image", "")
         L["exercise"] = imgs.get(L["name"], {}).get("exercise", "")
