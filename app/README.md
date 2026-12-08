@@ -101,6 +101,8 @@ Nothing here is required; a note without these fields still shows up.
 * Exercises: `rules`, `locus`, `station`, sections as `## A · …`, and the answers in a
   `> [!success]- Answer key` callout.
 * Practice tables: any `## Group · [[rule]]` section with a `| # | Tagalog | English |` table.
+  A link with an alias inside a cell (`[[maayong buntag (Bis)|maayong buntag]]`) stays one cell. Tables that
+  also have a Bisaya, Kapampangan or other language column count last, so a proper sentence note wins a tie.
 * Rose's palace order and her image for each place come from the table in `people/Rose.md`.
 
 ## Publishing on GitHub later
