@@ -17,6 +17,7 @@ from __future__ import annotations
 import argparse
 import asyncio
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -26,6 +27,44 @@ import build_data  # noqa: E402
 import tahanan_codes as codes  # noqa: E402
 
 VOICES = {"blessica": "fil-PH-BlessicaNeural", "angelo": "fil-PH-AngeloNeural"}
+
+
+SAY_KEYS = {"tl", "po", "nasa_tl", "rose_image"}      # every field the app puts behind a 🔈 button
+SAY_LISTS = {"rose_line", "rose", "lines"}
+
+
+def sweep(data):
+    """Every other speakable string in the app data (riddles, idioms, verse, wheel, tree, rooms...),
+    so the whole app speaks in the recorded voice, not only Tinig. Long texts are also split into
+    sentences, because the app plays a long text sentence by sentence when it has no single clip."""
+    found = []
+
+    def add(t):
+        t = str(t).replace("🌹", "").strip()
+        if t and any(ch.isalpha() for ch in t) and len(t) <= 400:
+            found.append(t)
+            parts = [x.strip() for x in re.split(r"(?<=[.!?…])\s+|\s+[—·]\s+", t) if x.strip()]
+            if len(parts) > 1:
+                found.extend(parts)
+
+    def walk(o):
+        if isinstance(o, dict):
+            for k, v in o.items():
+                if k in SAY_KEYS and isinstance(v, str):
+                    add(v)
+                elif k in SAY_LISTS and isinstance(v, list):
+                    for x in v:
+                        if isinstance(x, str):
+                            add(x)
+                        else:
+                            walk(x)
+                else:
+                    walk(v)
+        elif isinstance(o, list):
+            for x in o:
+                walk(x)
+    walk({k: v for k, v in data.items() if k != "audio"})
+    return found
 
 
 def texts(data):
@@ -52,6 +91,7 @@ def texts(data):
                 out.append(("word", st["item"]))
             if st.get("sentence"):
                 out.append(("sentence", st["sentence"]))
+    out += [("sentence", t) for t in sweep(data)]
     sylls = set()
     given = {w["tl"].lower(): w["syllables"] for w in data["words"] if w.get("syllables")}
     for kind, t in list(out):

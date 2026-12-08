@@ -56,7 +56,7 @@ class Larawan(unittest.TestCase):
 
         with tempfile.TemporaryDirectory() as d:
             ids = ",".join(i["id"] for i in self.data["items"][:3])
-            args = ["--out", f"{d}/L", "--media", f"{d}/m", "--only", ids]
+            args = ["--out", f"{d}/L", "--media", f"{d}/m", "--only", ids, "--chunk", "2", "--rest", "0"]
             idx = gen.run(args, make=paint)
             self.assertEqual(len(idx), 3)
             self.assertEqual(len(list(Path(d, "m").glob("*.jpg"))), 3)
@@ -68,7 +68,9 @@ class Larawan(unittest.TestCase):
             page = Path(d, "L", "index.html").read_text(encoding="utf-8")
             self.assertEqual(page.count('class="card"'), 3)
             self.assertIn("What word lives here?", page)
-            gen.run(args + ["--steps", "2"], make=paint)   # new settings: those 3 are made again
+            gen.run(args + ["--steps", "2"], make=paint)   # other settings or painter: still made once
+            self.assertEqual(len(calls), 3)
+            gen.run(args + ["--redo"], make=paint)         # only --redo paints them again
             self.assertEqual(len(calls), 6)
 
 
@@ -112,6 +114,43 @@ class Larawan(unittest.TestCase):
             finally:
                 srv.shutdown()
                 srv.server_close()
+
+
+    def test_online_painter_is_used_when_asked(self):
+        import threading
+        import urllib.request
+        lap, web = [], []
+        laptop = lambda *a: (lap.append(a[2]), FakeImage())[1]
+        online = lambda *a: (web.append((a[3], a[4])), FakeImage())[1]
+        with tempfile.TemporaryDirectory() as d:
+            srv, _ = serve.build(["--out", f"{d}/L", "--media", "", "--port", "0", "--no-browser"], make=laptop, online=online)
+            threading.Thread(target=srv.serve_forever, daemon=True).start()
+            base = f"http://127.0.0.1:{srv.server_address[1]}"
+            post = lambda path: json.loads(urllib.request.urlopen(urllib.request.Request(base + path, method="POST")).read())
+            try:
+                ids = [i["id"] for i in self.data["items"][:2]]
+                post("/make?where=online&id=" + ids[0])
+                post("/make?id=" + ids[1])
+                self.assertEqual((len(web), len(lap)), (1, 1))
+                self.assertEqual(web[0], (4, 768))                  # FLUX.1-schnell: 4 steps, 768 px
+                idx = json.loads(Path(d, "L", "index.json").read_text(encoding="utf-8"))
+                self.assertEqual(idx[ids[0]]["model"], gen.ONLINE)
+                self.assertTrue(post("/make?id=" + ids[0])["cached"])   # made online, kept on the laptop too
+                gen.run(["--out", f"{d}/L", "--media", "", "--only", ids[0]], make=laptop)
+                self.assertEqual(len(lap), 1)                       # the overnight run keeps it
+                ping = json.loads(urllib.request.urlopen(base + "/ping").read())
+                self.assertTrue(ping["online"])
+            finally:
+                srv.shutdown()
+                srv.server_close()
+
+    def test_quota_message(self):
+        class Boom:
+            def predict(self, *a, **k):
+                raise RuntimeError("You have exceeded your GPU quota (60s requested vs. 0s left).")
+        make = gen.load_online(client=Boom())
+        with self.assertRaises(gen.QuotaError):
+            make("p", "n", 1, 4, 768)
 
 
 if __name__ == "__main__":

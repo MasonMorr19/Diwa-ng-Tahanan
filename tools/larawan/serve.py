@@ -33,11 +33,12 @@ NEGATIVE_OWN = "photograph of a real person, celebrity likeness, gore, nudity, b
 class Studio:
     """Holds the model (loaded on first use) and paints one picture at a time."""
 
-    def __init__(self, a, make=None):
+    def __init__(self, a, make=None, online=None):
         self.a = a
         self.out = Path(a.out)
         self.media = Path(a.media) if a.media else None
         self.make = make
+        self.online = online
         self.lock = threading.Lock()
         self.out.mkdir(parents=True, exist_ok=True)
         if self.media:
@@ -50,14 +51,27 @@ class Studio:
         p = self.out / "index.json"
         return json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
 
-    def _paint(self, item, style, index):
+    def _paint(self, item, style, index, where="laptop"):
+        if where == "online":
+            if self.online is None:
+                self.online = gen.load_online()
+            return gen.paint_one(item, style, self.online, self.out, self.media, index, gen.ONLINE, 4, 768)
         if self.make is None:
             print(f"loading {self.a.model} (first time only)...")
             self.make = gen.load_pipe(self.a.model)
         return gen.paint_one(item, style, self.make, self.out, self.media, index,
                              self.a.model, self.a.steps, self.a.size)
 
-    def make_id(self, pid, again=False):
+    def online_ready(self):
+        if self.online is not None:
+            return True
+        try:
+            from huggingface_hub import get_token
+            return bool(get_token())
+        except Exception:
+            return False
+
+    def make_id(self, pid, again=False, where="laptop"):
         with self.lock:
             d = self.data()
             item = next((i for i in d["items"] if i["id"] == pid), None)
@@ -68,16 +82,15 @@ class Studio:
                 index.setdefault(pid, {})["reroll"] = index.get(pid, {}).get("reroll", 0) + 1
                 index[pid]["key"] = ""
             item = gen.with_reroll(item, index)
-            done = (index.get(pid, {}).get("key") == gen.key(item, self.a.model, self.a.steps, self.a.size)
-                    and (self.out / item["file"]).exists())
-            secs = 0 if done else self._paint(item, d["style"], index)
+            done = gen.made_already(item, index, self.out)
+            secs = 0 if done else self._paint(item, d["style"], index, where)
             gen.write_page(self.out, d["items"], index)
             if self.media:
                 gen.write_note(self.media, d["items"], index)
             print(f"{pid}: {'already made' if done else f'{secs}s'}")
             return {"file": item["file"], "seconds": secs, "cached": done}
 
-    def make_own(self, text):
+    def make_own(self, text, where="laptop"):
         text = " ".join(text.split())[:400]
         if not text:
             raise ValueError("type a scene first")
@@ -89,7 +102,7 @@ class Studio:
             index = self.index()
             own = gen.load_own(self.out)
             done = (self.out / item["file"]).exists()
-            secs = 0 if done else self._paint(item, d["style"], index)
+            secs = 0 if done else self._paint(item, d["style"], index, where)
             if not any(o["id"] == pid for o in own):
                 own.append({"id": pid, "text": text, "file": item["file"]})
                 (self.out / "own.json").write_text(json.dumps(own, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -126,7 +139,8 @@ class Handler(SimpleHTTPRequestHandler):
 
     def do_GET(self):
         if urlparse(self.path).path == "/ping":
-            return self._json(200, {"ok": True, "made": len(self.studio.index()), "model": self.studio.a.model})
+            return self._json(200, {"ok": True, "made": len(self.studio.index()), "model": self.studio.a.model,
+                                    "online": self.studio.online_ready(), "space": gen.ONLINE_SPACE})
         return super().do_GET()
 
     def _json(self, code, obj):
@@ -145,17 +159,19 @@ class Handler(SimpleHTTPRequestHandler):
         q = {k: v[0] for k, v in parse_qs(u.query).items()}
         try:
             if u.path == "/make":
-                return self._json(200, self.studio.make_id(q.get("id", ""), q.get("again") == "1"))
+                return self._json(200, self.studio.make_id(q.get("id", ""), q.get("again") == "1", q.get("where", "laptop")))
             if u.path == "/own":
-                return self._json(200, self.studio.make_own(q.get("text", "")))
+                return self._json(200, self.studio.make_own(q.get("text", ""), q.get("where", "laptop")))
             return self._json(404, {"error": "unknown"})
+        except gen.QuotaError as e:
+            return self._json(429, {"error": str(e)})
         except (KeyError, ValueError) as e:
             return self._json(400, {"error": str(e).strip("'")})
         except Exception as e:  # show the reason on the button instead of a silent failure
             return self._json(500, {"error": f"{type(e).__name__}: {e}"})
 
 
-def build(argv=None, make=None):
+def build(argv=None, make=None, online=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--prompts", default=str(gen.PROMPTS))
     ap.add_argument("--out", default=str(gen.OUT))
@@ -166,7 +182,7 @@ def build(argv=None, make=None):
     ap.add_argument("--port", type=int, default=8765)
     ap.add_argument("--no-browser", action="store_true")
     a = ap.parse_args(argv)
-    studio = Studio(a, make)
+    studio = Studio(a, make, online)
     d = studio.data()
     gen.write_page(studio.out, d["items"], studio.index())
     handler = partial(type("H", (Handler,), {"studio": studio}), directory=str(studio.out))

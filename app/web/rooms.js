@@ -16,8 +16,9 @@ function filVoices() {
   return f.sort((x, y) => (/natural|neural|online/i.test(y.name) ? 1 : 0) - (/natural|neural|online/i.test(x.name) ? 1 : 0));
 }
 function pickVoice() {
-  const saved = localStorage.getItem(VOICE_KEY);
-  return voices.find((v) => v.name === saved) || filVoices()[0] || null;
+  /* Blessica everywhere: the saved choice, else the browser's own Blessica (Edge has her), else any Filipino voice */
+  const saved = localStorage.getItem(VOICE_KEY), fv = filVoices();
+  return voices.find((v) => v.name === saved) || fv.find((v) => /blessica/i.test(v.name)) || fv[0] || null;
 }
 function rate() { return Number(localStorage.getItem('diwa-rate') || 0.9); }
 const AUDIO = () => (window.TAHANAN_DATA && window.TAHANAN_DATA.audio) || { files: {} };
@@ -40,13 +41,29 @@ function synth(text, r, onend) {
   speechSynthesis.speak(u);
   return true;
 }
+/* Same split as make_audio.sweep(): sentences, and parts around a dash or a middle dot */
+const pieces = (t) => String(t).replace(/🌹/g, '').split(/(?<=[.!?…])\s+|\s+[—·]\s+/).map((x) => x.trim()).filter(Boolean);
+let speakToken = 0;
 window.DIWA_SPEAK = function (text, onend, r) {
   if (!text) return false;
   stopAll();
-  const src = clipFor(audioKey(text)), sp = r || rate();
-  if (src) { playClip(src, sp, onend).then((ok) => { if (!ok) synth(text, sp, onend); }); return true; }
-  return synth(text, sp, onend);
+  const my = ++speakToken, sp = r || rate(), whole = clipFor(audioKey(String(text).replace(/🌹/g, '')));
+  if (whole) { playClip(whole, sp, onend).then((ok) => { if (!ok) synth(text, sp, onend); }); return true; }
+  /* No single recording: play it piece by piece, the recorded voice for every piece that has one */
+  const ps = pieces(text);
+  if (ps.length < 2 || !ps.some((x) => clipFor(audioKey(x)))) return synth(text, sp, onend);
+  let k = 0;
+  const next = () => {
+    if (my !== speakToken) return;
+    if (k >= ps.length) { if (onend) onend(); return; }
+    const t = ps[k++], src = clipFor(audioKey(t));
+    if (src) playClip(src, sp, next).then((ok) => { if (!ok) synth(t, sp, next); });
+    else synth(t, sp, next);
+  };
+  next();
+  return true;
 };
+window.DIWA_STOP = () => { speakToken++; stopAll(); };
 window.DIWA_HAS_CLIP = (text) => !!clipFor(audioKey(text));
 
 /* Syllables: the same rules as tahanan_codes.syllables(). 'aala' -> a · a · la, a hyphen is a glottal stop. */
@@ -1066,7 +1083,7 @@ R.balagtasan = {
     const playBtn = document.getElementById('bPlay');
     playBtn.onclick = () => {
       const run = ++token;
-      if (playBtn.dataset.on) { delete playBtn.dataset.on; playBtn.textContent = '▶ Play the debate'; window.speechSynthesis && speechSynthesis.cancel(); view.querySelectorAll('.verse p.lit').forEach((x) => x.classList.remove('lit')); return; }
+      if (playBtn.dataset.on) { delete playBtn.dataset.on; playBtn.textContent = '▶ Play the debate'; window.DIWA_STOP(); view.querySelectorAll('.verse p.lit').forEach((x) => x.classList.remove('lit')); return; }
       playBtn.dataset.on = '1'; playBtn.textContent = '■ Stop';
       const seq = [].concat(p1.lines.map((l, i) => [1, i, l.tl]), p2.lines.map((l, i) => [2, i, l.tl]), (((P.teach || {})[key] || {}).mine || mine.mine) ? lk.lines.map((l, i) => [3, i, l.tl]) : []);
       if (seq.some((x) => x[0] === 3)) document.getElementById('bLk').open = true;
@@ -1472,7 +1489,8 @@ R.larawan = {
       <p class="sub">Memory pictures for every station, chain and pair of opposites. Look at the picture first, say the word, then tap to check.
         <b>${L.made}</b> of ${L.items.length} made on this computer.</p>
       <p class="small" id="lwStatus">Looking for the painter on this computer…</p>
-      <form class="lw-own" id="lwOwn" hidden><input id="lwOwnT" placeholder="Make your own picture: describe a scene for a word…"><button class="btn primary">🖼️ Paint</button></form>
+      <form class="lw-own" id="lwOwn" hidden><input id="lwOwnT" placeholder="Make your own picture: describe a scene for a word…"><button class="btn primary">🖼️ Paint</button>
+        <select id="lwWhere" class="btn" title="Where to paint"><option value="laptop">💻 this laptop</option><option value="online">☁️ Hugging Face (free daily minutes)</option></select></form>
       <div id="lwMine"></div>
       <div class="row" style="flex-wrap:wrap;gap:6px"><a class="pill${sel === '' ? ' on' : ''}" href="#/larawan">All stations</a>
         ${loci.map((n) => `<a class="pill${sel === n ? ' on' : ''}" href="#/larawan/${encodeURIComponent(n)}">${esc(n)}</a>`).join('')}
@@ -1485,6 +1503,7 @@ R.larawan = {
       catch (e) { const a = document.createElement('a'); a.href = src; a.download = name; a.target = '_blank'; a.click(); }
     };
     const show = (cardEl, file) => { const pic = cardEl.querySelector('.lw-pic'); pic.innerHTML = `<img src="${LARAWAN}/${encodeURIComponent(file)}?t=${Date.now()}" alt="">`; };
+    const wh = () => '&where=' + ((view.querySelector('#lwWhere') || {}).value || 'laptop');
     const paint = async (url, btn, done) => {
       const t0 = Date.now(), label = btn.textContent; btn.disabled = true;
       const tick = setInterval(() => { btn.textContent = '🎨 Painting… ' + Math.round((Date.now() - t0) / 1000) + ' s'; }, 1000);
@@ -1496,8 +1515,8 @@ R.larawan = {
       const i = byId[c.dataset.id], mk = c.querySelector('.lw-make'), ag = c.querySelector('.lw-again'), sv = c.querySelector('.lw-save');
       let src = i.pic;
       const got = (j) => { show(c, j.file); src = `${LARAWAN}/${encodeURIComponent(j.file)}`; if (mk) mk.remove(); ag.dataset.ok = '1'; ag.hidden = !document.body.classList.contains('lw-on'); sv.hidden = false; };
-      if (mk) mk.onclick = () => paint('/make?id=' + encodeURIComponent(i.id), mk, got);
-      ag.onclick = () => paint('/make?again=1&id=' + encodeURIComponent(i.id), ag, got);
+      if (mk) mk.onclick = () => paint('/make?id=' + encodeURIComponent(i.id) + wh(), mk, got);
+      ag.onclick = () => paint('/make?again=1&id=' + encodeURIComponent(i.id) + wh(), ag, got);
       if (i.pic) ag.dataset.ok = '1';
       sv.onclick = () => save(src, i.file);
     });
@@ -1509,6 +1528,10 @@ R.larawan = {
       view.querySelectorAll('.lw-make').forEach((b) => { b.hidden = false; });
       view.querySelectorAll('.lw-again').forEach((b) => { b.hidden = !b.dataset.ok; });
       const f = view.querySelector('#lwOwn'); f.hidden = false;
+      const W = view.querySelector('#lwWhere');
+      W.value = localStorage.getItem('diwa-larawan-where') || 'laptop';
+      if (!p.online) { W.options[1].disabled = true; W.options[1].text = '☁️ Hugging Face (needs your token: hf auth login)'; W.value = 'laptop'; }
+      W.onchange = () => localStorage.setItem('diwa-larawan-where', W.value);
       f.onsubmit = (e) => {
         e.preventDefault(); const t = view.querySelector('#lwOwnT').value.trim(); if (!t) return;
         const box = document.createElement('div'); box.className = 'lw-grid';
@@ -1516,7 +1539,7 @@ R.larawan = {
         box.querySelector('.lw-blank').textContent = t; box.querySelector('.lw-word').textContent = t;
         view.querySelector('#lwMine').prepend(box);
         const [b, sv] = box.querySelectorAll('button');
-        paint('/own?text=' + encodeURIComponent(t), b, (j) => { show(box.querySelector('.lw-card'), j.file); b.remove(); sv.hidden = false; sv.onclick = () => save(`${LARAWAN}/${encodeURIComponent(j.file)}`, j.file); });
+        paint('/own?text=' + encodeURIComponent(t) + wh(), b, (j) => { show(box.querySelector('.lw-card'), j.file); b.remove(); sv.hidden = false; sv.onclick = () => save(`${LARAWAN}/${encodeURIComponent(j.file)}`, j.file); });
       };
     });
   },
