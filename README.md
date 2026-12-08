@@ -85,8 +85,9 @@ Diwa-ng-Tahanan/
 │   ├── run_browser.bat/.sh   rebuild data, open the browser app
 │   ├── run_streamlit.bat/.sh open the Streamlit app (installs Streamlit the first time)
 │   ├── make_audio.bat/.sh    record Filipino neural-voice audio for every word and sentence
+│   ├── voice_test.bat        ear contest: compare Tagalog voices blind (Edge, Piper, MMS)
 │   ├── requirements.txt      streamlit (only needed for the Streamlit app)
-│   ├── tools/                make_audio.py, patch_classic.py
+│   ├── tools/                make_audio.py, voice_test.py, patch_classic.py
 │   ├── tests/                test_app.py (unit), smoke.js (Playwright, offline), fit.js (screen fit) and overlap.js (no text on text)
 │   └── web/
 │       ├── index.html        the browser app (palace, drill, exercises, grammar, words, Rose check)
@@ -551,6 +552,8 @@ It has the same rooms (no microphone scoring) and saves progress to `app/progres
 `make_audio` uses Microsoft's free Filipino neural voices (Blessica, or Angelo with `--voice angelo`) through `edge-tts`. It saves clips to `TAHANAN Vault/_audio/` with an `index.json`.
 
 The app plays those clips first and falls back to the browser voice. Syllables are kept apart, so *a·a·la* never blurs into *ala*.
+
+**Ear contest (`app/voice_test.bat`).** Which voice sounds most like real Tagalog? The same 12 tricky lines (*ala/aala*, *ng/nang*, *baka/baka*, *mga*, *po/opo*, Taglish, a proverb, a two-voice greeting) are read by every engine: Edge Blessica and Angelo, the Piper `tl_PH` Filipino voice from Hugging Face, and Meta's MMS Tagalog model. `app/voice_test/voices.html` plays them as A, B, C… in a shuffled order with no names. You press **★ best** for each line, and only then does it show which engine won. `--whisper` also lets faster-whisper listen back to every clip and counts the words it recovers: a robot clarity check, not a judge of how natural it sounds. Engines that fail to install are skipped and named on the page. The Piper and MMS voices are non-commercial licences (fine for personal study), and the clips stay on your computer (`app/voice_test/` is git-ignored). The winner can then become the voice `make_audio` records with.
 
 ### Offline by design
 
