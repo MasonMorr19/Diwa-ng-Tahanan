@@ -1168,7 +1168,7 @@ R.puno = {
         <p class="small muted">${t.have} of ${t.target} words · ${esc(t.status)}</p>
         <div class="puno-bar"><span style="width:${Math.min(100, Math.round(100 * t.have / t.target))}%"></span></div>
         <div style="margin-top:6px">${t.words.map(chip).join('')}</div>
-        ${t.fruit.length ? `<div style="margin-top:4px">${t.fruit.map((x) => `<span class="pill fruit" data-note="${esc(x.note)}" title="${x.kind === 'idiom' ? 'idiom' : x.kind === 'bugtong' ? 'riddle (bugtong): guess first' : x.kind === 'tula' ? 'verse (tula)' : x.kind === 'pinsan' ? 'Bisaya cousin words' : 'expression'}">${x.kind === 'bugtong' ? '❓ ' + esc(x.tl || 'bugtong') : x.kind === 'tula' ? '📜 ' + esc(x.tl || x.name) : x.kind === 'pinsan' ? '🤝 ' + esc(x.tl || x.name) : esc(x.name)}</span>`).join('')}</div>` : ''}
+        ${t.fruit.length ? `<div style="margin-top:4px">${t.fruit.map((x) => `<span class="pill fruit" data-note="${esc(x.note)}" title="${x.kind === 'idiom' ? 'idiom' : x.kind === 'bugtong' ? 'riddle (bugtong): guess first' : x.kind === 'tula' ? 'verse (tula)' : x.kind === 'pinsan' ? 'Bisaya cousin words' : x.kind === 'usapan' ? 'conversation (usapan)' : 'expression'}">${x.kind === 'bugtong' ? '❓ ' + esc(x.tl || 'bugtong') : x.kind === 'tula' ? '📜 ' + esc(x.tl || x.name) : x.kind === 'pinsan' ? '🤝 ' + esc(x.tl || x.name) : x.kind === 'usapan' ? '💬 ' + esc(x.tl || x.name) : esc(x.name)}</span>`).join('')}</div>` : ''}
         ${t.seeds.length ? `<p class="puno-seeds">Seeds waiting for a second source: ${t.seeds.map((s) => esc(s[0])).join(', ')}</p>` : ''}</div>`).join('')}
       ${netBox}
       <p class="small" style="margin-top:12px"><a data-note="${esc(b.note)}">Read the branch note</a> · <a href="#/puno">Whole tree</a></p>`

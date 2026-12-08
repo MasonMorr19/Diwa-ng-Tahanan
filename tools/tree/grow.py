@@ -24,7 +24,8 @@ from report import build, markdown, leaves_of, fruit_of
 from riddles_data import RIDDLES
 from verse_data import VERSES
 from cousins_data import SETS as COUSINS
-RIDDLE_TL = {r[0]: r[1] for r in RIDDLES} | {v[0]: v[4][0] for v in VERSES} | {n: s[0] for n, s in COUSINS.items()}
+from usapan_data import NOTES as USAPAN
+RIDDLE_TL = {r[0]: r[1] for r in RIDDLES} | {v[0]: v[4][0] for v in VERSES} | {n: s[0] for n, s in COUSINS.items()} | {n: s[0] for n, s in USAPAN.items()}
 
 VAULT = HERE.parent.parent / "TAHANAN Vault"
 PUNO = VAULT / "puno"
@@ -206,7 +207,7 @@ def tree_json(rows):
     for code, (tl, en, ocm, _tw) in BRANCHES.items():
         twigs = []
         for r in by[code]:
-            fr = [dict({"name": f, "note": safe(f), "kind": k}, **({"tl": RIDDLE_TL[f]} if k in ("bugtong", "tula", "pinsan") else {}))
+            fr = [dict({"name": f, "note": safe(f), "kind": k}, **({"tl": RIDDLE_TL[f]} if k in ("bugtong", "tula", "pinsan", "usapan") else {}))
                   for f, k in fruit_of(r["twig"])]
             twigs.append({"code": r["twig"], "tl": r["tl"], "en": r["en"], "target": r["target"],
                           "have": r["have"], "status": r["status"], "words": leaves_of(r["twig"]),

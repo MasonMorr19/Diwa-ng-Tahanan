@@ -21,6 +21,7 @@ from idioms_data import IDIOMS, EXPRESSIONS
 from riddles_data import RIDDLES
 from verse_data import VERSES
 from cousins_data import SETS as COUSINS
+from usapan_data import NOTES as USAPAN
 from nouns_data import ALL as NOUNS
 from verbs_data import VERBS
 
@@ -50,7 +51,8 @@ def fruit_of(code):
     """Idioms, culture-bound expressions and riddles on a twig: [(name, kind)]."""
     return ([(e[0], "idiom") for e in IDIOMS if e[6] == code] + [(e[0], "pahayag") for e in EXPRESSIONS if e[6] == code]
             + [(r[0], "bugtong") for r in RIDDLES if r[5] == code] + [(v[0], "tula") for v in VERSES if v[6] == code]
-            + [(n, "pinsan") for n, s in COUSINS.items() if s[1] == code])
+            + [(n, "pinsan") for n, s in COUSINS.items() if s[1] == code]
+            + [(n, "usapan") for n, s in USAPAN.items() if s[1] == code])
 
 
 def pos_of(word):

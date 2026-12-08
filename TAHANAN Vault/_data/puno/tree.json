@@ -741,6 +741,12 @@
        "note": "Dakilang Asal - Pagkagising mo",
        "kind": "tula",
        "tl": "Pagkagising mo na ay agad nang hagkan"
+      },
+      {
+       "name": "Usapan - Short dialogues",
+       "note": "Usapan - Short dialogues",
+       "kind": "usapan",
+       "tl": "Short dialogues"
       }
      ],
      "seeds": []
@@ -2834,7 +2840,14 @@
       "tunog",
       "boses"
      ],
-     "fruit": [],
+     "fruit": [
+      {
+       "name": "Usapan - Fillers",
+       "note": "Usapan - Fillers",
+       "kind": "usapan",
+       "tl": "Fillers and talk words"
+      }
+     ],
      "seeds": [
       [
        "bigkas",
@@ -3727,6 +3740,12 @@
        "note": "Dakilang Asal - Mabuting pakinggan",
        "kind": "tula",
        "tl": "Sa lahat ng mga pakikipanayam"
+      },
+      {
+       "name": "Usapan - Quick reactions",
+       "note": "Usapan - Quick reactions",
+       "kind": "usapan",
+       "tl": "Quick reactions"
       }
      ],
      "seeds": []
