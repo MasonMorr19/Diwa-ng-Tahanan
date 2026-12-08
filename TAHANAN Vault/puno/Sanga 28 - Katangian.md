@@ -30,9 +30,9 @@ ocm: "(linguistic)"
 
 ### 28.2 Ugali ng bagay · Qualities of things
 
-17 of 40 words · thin · 420 Tatoeba sentences touch it
+37 of 40 words · full · 420 Tatoeba sentences touch it
 
-- dahon:: [[maganda]], [[mabilis]], [[dahan-dahan]], [[madali]], [[mahirap]], [[mataas]], [[matangkad]], [[mahaba]], [[maliit]], [[malakas]], [[tahimik]], [[ingay]], [[maayos]], [[tunay]], [[totoo]], [[bigla]], [[bagay]]
+- dahon:: [[maganda]], [[mabilis]], [[dahan-dahan]], [[madali]], [[mahirap]], [[mataas]], [[matangkad]], [[mahaba]], [[maliit]], [[malakas]], [[tahimik]], [[ingay]], [[maayos]], [[tunay]], [[totoo]], [[bigla]], [[bagay]], [[mabigat]], [[magaan]], [[malinis]], [[marumi]], [[bago]], [[luma]], [[mainit]], [[malamig]], [[matigas]], [[malaki]], [[maikli]], [[mababa]], [[makapal]], [[tuyo]], [[mabagal]], [[pangit]], [[mabaho]], [[maingay]], [[malalim]], [[malapad]]
 - bunga:: [[makalaglag-matsing]]
 
 ## Tulay · bridge leaves

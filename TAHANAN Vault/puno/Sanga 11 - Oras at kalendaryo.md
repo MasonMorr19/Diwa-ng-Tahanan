@@ -31,9 +31,9 @@ ocm: "800 Numbers and measures (calendar)"
 
 ### 11.2 Araw, linggo, buwan · Days, weeks and months
 
-11 of 25 words · thin · 91 Tatoeba sentences touch it
+19 of 25 words · growing · 91 Tatoeba sentences touch it
 
-- dahon:: [[Lunes]], [[Martes]], [[Miyerkules]], [[Huwebes]], [[Biyernes]], [[Sabado]], [[Linggo]], [[Oktubre]], [[Nobyembre]], [[buwan]], [[oras]]
+- dahon:: [[Lunes]], [[Martes]], [[Miyerkules]], [[Huwebes]], [[Biyernes]], [[Sabado]], [[Linggo]], [[Oktubre]], [[Nobyembre]], [[buwan]], [[oras]], [[Marso]], [[Abril]], [[Mayo]], [[Hunyo]], [[Hulyo]], [[Agosto]], [[taon]], [[siglo]]
 
 ### 11.3 Noon at mamaya · Before, now and later
 
