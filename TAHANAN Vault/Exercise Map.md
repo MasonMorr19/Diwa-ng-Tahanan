@@ -60,6 +60,8 @@ Twenty-two exercise notes, one per group of rules, each tied to a locus and to [
 | 45 | [[ex-45 Welga]] | [[mang-verbs]] · [[connectors]] · [[question-words]] · [[contemplated]] | [[Delano]] | any |
 | 47 | [[ex-47 The marsh village]] | [[mang-verbs]] · [[connectors]] · [[question-words]] · [[contemplated]] | [[Saint Malo]] | any |
 | 48 | [[ex-48 Sakada]] | [[um-pattern]] · [[mag-pattern]] · [[mang-verbs]] · [[question-words]] · [[ipag-benefactive]] | [[Hawaii]] | any |
+| 49 | [[ex-49 Two families]] | [[mag-pattern]] · [[ma-involuntary]] · [[connectors]] · [[question-words]] · [[contemplated]] | [[Juneau]] | any |
+| 50 | [[ex-50 The capital far away]] | [[nasa]] · [[maging]] · [[connectors]] · [[question-words]] · [[contemplated]] | [[Washington DC]] | any |
 | 46 | [[ex-46 Golden heritage]] | [[ma-pattern]] · [[connectors]] · [[question-words]] · [[contemplated]] | [[Los Angeles]] | any |
 
 ## Also new

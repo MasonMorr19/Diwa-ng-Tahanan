@@ -11,7 +11,7 @@ verified: "no"
 
 # Amerika
 
-> [!noun] 🟫 Third and fourth walks · Filipino America
+> [!noun] 🟫 Third, fourth and fifth walks · Filipino America
 > Five loci, stations **120–154**, in the order history happened: the first landing (1587), the farm town, the city hotel, the strike, the named neighbourhood. The walk starts from [[Maynila]] by galleon and ends at Rose's door in [[Pasig]].
 
 | Locus | Stations | Theme | Place | History | Story | Practice |
@@ -29,7 +29,16 @@ verified: "no"
 | [[Saint Malo]] | 155–161 | Haven | [[Lake Borgne]] | [[Saint Malo 1915]] | [[M09 Ang nayon sa latian]] | [[ex-47 The marsh village]] |
 | [[Hawaii]] | 162–168 | Labour | [[Hanapepe]] | [[Unang sakada 1906]] | [[M10 Ang sulat ng sakada]] | [[ex-48 Sakada]] |
 
-Chains: [[Morro Bay to Saint Malo]] · [[Hawaii to Pasig]] · [[Saint Malo to Maynila]] · [[Delano to Hawaii]]. New words: [[latian]] · [[hipon]] · [[alat]] · [[sakada]] · [[pangarap]] · [[padala]] · [[diwang]].
+## Fifth walk · the two capitals (stations 169–182)
+
+| Locus | Stations | Theme | Place | History | Story | Practice |
+|---|---|---|---|---|---|---|
+| [[Juneau]] | 169–175 | Family | [[Filipino Community Hall]] | — | [[M11 Ang bulwagan]] | [[ex-49 Two families]] |
+| [[Washington DC]] | 176–182 | Exile | — | [[Pamahalaan sa Washington 1942]] | [[M12 Ang tinig sa radyo]] | [[ex-50 The capital far away]] |
+
+Chains: [[Stockton to Juneau]] · [[Juneau to Washington DC]] · [[Washington DC to Pasig]]. New words: [[yelo]] · [[bulwagan]].
+
+Chains (fourth walk): [[Morro Bay to Saint Malo]] · [[Hawaii to Pasig]] · [[Saint Malo to Maynila]] · [[Delano to Hawaii]]. New words: [[latian]] · [[hipon]] · [[alat]] · [[sakada]] · [[pangarap]] · [[padala]] · [[diwang]].
 
 ## The thread in one breath
 
@@ -57,7 +66,7 @@ The seven US loci sit on a few roads the same people walked: the galleon road, t
 
 ## Next
 
-Planned loci: capitals and former capitals of both countries, and Indigenous places where they meet (Baguio and the Cariño case, St. Louis 1904, Juneau).
+Planned loci: capitals and former capitals of both countries, and Indigenous places where they meet (Baguio and the Cariño case, St. Louis 1904). [[Juneau]] and [[Washington DC]] became full loci on 2026-12-08.
 
 ## Peace word
 

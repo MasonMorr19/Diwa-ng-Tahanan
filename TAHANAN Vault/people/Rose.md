@@ -72,10 +72,12 @@ And the pronoun that replaces her: **siya / niya / kanya** ([[ang-pronouns]], [[
 | [[Los Angeles]] | Remembering | Rose reading the golden mural slowly, finding a lola who looks like hers | [[ex-46 Golden heritage]] |
 | [[Saint Malo]] | Haven | Rose on a stilt-house porch over the marsh, mending a net with an old fisher | [[ex-47 The marsh village]] |
 | [[Hawaii]] | Labour | Rose on the plantation road at dusk, reading a letter from Ilocos to a tired sakada | [[ex-48 Sakada]] |
+| [[Juneau]] | Family | Rose at the long table in the Filipino Community Hall, passing rice to a Lingít lola | [[ex-49 Two families]] |
+| [[Washington DC]] | Exile | Rose by an old radio, turning the dial until a voice from Manila comes through | [[ex-50 The capital far away]] |
 
 ## Chains back to Rose
 
-[[Pasig to Bulacan]] · [[Laguna to Pasig]] · [[Cebu to Pasig]] · [[Bulacan to Marilao]] · [[Tacloban to Pasig]] · [[Caloocan to Pasig]] · [[Pasig to Zambales]] · [[Baguio to Pinellas Park]] · [[Boracay to Bohol]] · [[Los Angeles to Pasig]] · [[Hawaii to Pasig]] · third and fourth walks [[Amerika]]
+[[Pasig to Bulacan]] · [[Laguna to Pasig]] · [[Cebu to Pasig]] · [[Bulacan to Marilao]] · [[Tacloban to Pasig]] · [[Caloocan to Pasig]] · [[Pasig to Zambales]] · [[Baguio to Pinellas Park]] · [[Boracay to Bohol]] · [[Los Angeles to Pasig]] · [[Hawaii to Pasig]] · [[Washington DC to Pasig]] · third, fourth and fifth walks [[Amerika]]
 
 ## Peace, not war
 
