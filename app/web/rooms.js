@@ -582,6 +582,16 @@ R.pegs = {
     const { D, esc, view, spk, $ } = ctx;
     const w0 = q.get('w') || 'Rose';
     const rows = D.major || [];
+    // The station pegs, 0 to 99: each station's peg field reads "N · word (meaning)…"; stations past 99 reuse the peg of N-100 "wearing a korona"
+    const PG = {};
+    D.loci.forEach((l) => (l.stations || []).forEach((st) => {
+      const m = /^(\d+)\s*·\s*([^(:⚠]+?)\s*(?:\(([^)]*)\))?(?=\s|:|$)/.exec(st.peg || ''); if (!m) return;
+      const n = +m[1] % 100, p = PG[n] = PG[n] || { n, word: '', en: '', warn: false, at: [] };
+      if (+m[1] < 100 || !p.word) { p.word = m[2].trim(); p.en = m[3] || p.en; }
+      p.warn = p.warn || /⚠/.test(st.peg); p.at.push({ locus: l.name, roman: st.roman, crown: +m[1] >= 100 });
+    }));
+    const pegNums = Object.keys(PG).map(Number).sort((a, b) => a - b);
+    const quizOn = q.get('quiz') === '1';
     view.innerHTML = `<p class="eyebrow">Mga Peg · the Major System</p><h1>Numbers become sounds, sounds become pictures</h1>
     <p class="sub">Type any word to get its number in both systems and its Baybayin. Type a number to find vault words that carry it. Rose is 40 in both systems.</p>
     <div class="grid g2"><div class="panel">
@@ -589,7 +599,12 @@ R.pegs = {
       <div id="encOut" style="margin-top:14px"></div></div>
       <div class="panel"><h3>Side by side</h3><div class="note-body"><table><thead><tr><th>#</th><th>English</th><th>peg</th><th>Tagalog</th><th>Baybayin</th><th>peg</th></tr></thead><tbody>
       ${rows.map((r) => `<tr><td><b>${esc(r.digit)}</b></td><td>${esc(r['english sounds'])}</td><td>${esc(r['english peg'])}</td><td>${esc(r['tagalog sounds'])}</td><td class="bay">${esc(r.baybayin)}</td><td>${esc(r['tagalog peg'])}</td></tr>`).join('') || '<tr><td colspan="6">Add pegs/Major System.md to the vault.</td></tr>'}
-      </tbody></table></div><p class="small"><a class="wl" data-note="Major System">Read the Major System note</a> · <a href="tahanan-app.html">the 30 Grammar Pegs</a></p></div></div>`;
+      </tbody></table></div><p class="small"><a class="wl" data-note="Major System">Read the Major System note</a> · <a href="tahanan-app.html">the 30 Grammar Pegs</a></p></div></div>
+    ${pegNums.length ? `<div class="panel" style="margin-top:14px"><div class="row" style="justify-content:space-between"><h3 style="margin:0">The station pegs, 0 to 99</h3>
+      <a class="btn ${quizOn ? '' : 'primary'}" href="#/pegs${quizOn ? '' : '?quiz=1'}">${quizOn ? 'Show the list' : 'Peg quiz'}</a></div>
+      <p class="small muted">Each palace station has a number, and each number a picture word built from its sounds. Stations past 99 reuse the peg of the last two digits, wearing a <i>korona</i> (crown) 👑.</p>
+      ${quizOn ? `<div id="pq" class="card" style="text-align:center"></div>` : `<div class="note-body"><table class="peg-list"><thead><tr><th>#</th><th>Peg</th><th>Used at</th></tr></thead><tbody>
+      ${pegNums.map((n) => { const p = PG[n]; return `<tr><td><b>${n}</b></td><td><b>${esc(p.word)}</b> ${spk(p.word)}${p.en ? ` <span class="muted small">${esc(p.en)}</span>` : ''}${p.warn ? ' <span title="not yet checked by a speaker">⚠</span>' : ''}</td><td class="small">${p.at.map((a) => `<a href="#/?locus=${encodeURIComponent(a.locus)}">${esc(a.locus)} ${esc(a.roman)}${a.crown ? ' 👑' : ''}</a>`).join(' · ')}</td></tr>`; }).join('')}</tbody></table></div>`}</div>` : ''}`;
     const out = () => {
       const v = $('#enc').value.trim();
       if (/^\d+$/.test(v)) {
@@ -607,6 +622,24 @@ R.pegs = {
         <div class="small muted">${tlSounds(p).map((s) => `${esc(s)}${TL_DIGIT[s] ? '=' + TL_DIGIT[s] : ''}`).join(' · ')}</div></div>`).join('');
     };
     $('#enc').oninput = out; out();
+    // Peg quiz: a number appears, say or type its peg word; a peg word appears, give its number
+    if (quizOn && pegNums.length) {
+      let right = 0, asked = 0;
+      const ask = () => {
+        const n = pegNums[Math.floor(Math.random() * pegNums.length)], p = PG[n], back = Math.random() < 0.5;
+        $('#pq').innerHTML = `<p class="eyebrow">${asked} asked · ${right} right</p><div class="prompt">${back ? esc(p.word) : n}</div>
+          <p class="small muted">${back ? 'Which number is this peg?' : 'Which word is the peg for this number?'}</p>
+          <div class="row" style="justify-content:center"><input type="text" id="pqIn" autocomplete="off" style="max-width:220px" aria-label="Your answer"><button class="btn primary" id="pqGo">Check</button></div><div id="pqRes" class="answer"></div>`;
+        const go = () => {
+          const v = $('#pqIn').value.trim().toLowerCase(), bare = (t) => t.toLowerCase().normalize('NFD').replace(/[^a-z-]/g, ''), ok = back ? +v === n && v !== '' : bare(v) === bare(p.word);
+          asked++; if (ok) right++;
+          $('#pqRes').innerHTML = `<b class="${ok ? 'ok' : 'bad'}">${ok ? 'Tama!' : 'Hindi pa'}</b> ${n} · ${esc(p.word)}${p.en ? ' (' + esc(p.en) + ')' : ''} <span class="muted small">at ${p.at.map((a) => esc(a.locus + ' ' + a.roman)).join(', ')}</span> <button class="btn" id="pqNext">Next ›</button>`;
+          $('#pqNext').onclick = ask; $('#pqNext').focus();
+        };
+        $('#pqGo').onclick = go; $('#pqIn').onkeydown = (e) => { if (e.key === 'Enter') go(); }; $('#pqIn').focus();
+      };
+      ask();
+    }
   },
 };
 
@@ -621,19 +654,42 @@ R.baybayin = {
     <div class="grid g2"><div class="panel"><h3>Write it</h3><input type="text" id="bIn" value="Rose at Belle sa Pasig" style="width:100%;font-size:1.05rem">
       <label class="chk" style="margin-top:8px"><input type="checkbox" id="bOld"> old style (no final consonants, r written as d)</label>
       <div class="bay" id="bOut" style="font-size:2.4rem;line-height:1.6;margin-top:10px;min-height:1.6em"></div>
-      <h3 style="margin-top:18px">Read it</h3><p class="small muted">Which word is this?</p><div class="bay" id="qBay" style="font-size:3rem;text-align:center"></div><div class="row" id="qOpts" style="justify-content:center"></div><p class="answer" id="qRes" style="text-align:center"></p>
+      <p class="small muted">Names from other languages are written by sound, not by English letters. <i>Rose</i> is said “rows”, so it becomes ro + s: ᜇᜓᜐ᜔. There is no separate letter for r: it shares ᜇ with d. Spellings of foreign names vary from writer to writer; this is one common way.</p>
+      <h3 style="margin-top:18px">Trace it</h3><p class="small muted">Copy each letter of the word above with your finger or mouse, over the faint guide.</p>
+      <div class="row" style="align-items:center"><canvas id="tr" width="260" height="260" style="width:min(260px,70vw);aspect-ratio:1;border:1px solid var(--panel-edge);border-radius:12px;touch-action:none;background:rgba(241,234,217,.03)"></canvas>
+        <div><p id="trInfo" class="small"></p><div class="row"><button class="btn" id="trPrev">‹</button><button class="btn" id="trClear">Clear</button><button class="btn primary" id="trNext">Next letter ›</button></div></div></div>
+      <h3 style="margin-top:18px">Read it</h3><div class="row"><select id="qDir" aria-label="Quiz direction"><option value="read">Baybayin → word</option><option value="write">word → Baybayin</option></select></div><p class="small muted" id="qAsk">Which word is this?</p><div class="bay" id="qBay" style="font-size:3rem;text-align:center"></div><div class="row" id="qOpts" style="justify-content:center"></div><p class="answer" id="qRes" style="text-align:center"></p>
       <p class="small muted">The script font travels with your vault (_fonts), so this shows on any computer.</p></div>
       <div class="panel"><div class="note-body">${note ? note.html : '<p class="muted">Add baybayin/Baybayin.md to the vault for the chart and history.</p>'}</div></div></div>`;
-    const write = () => { $('#bOut').textContent = textBay($('#bIn').value, $('#bOld').checked); };
+    // Tracing: one Baybayin letter (with its kudlit or virama) at a time, big and faint, to draw over
+    const cv = $('#tr'), cx = cv.getContext('2d');
+    let glyphs = [], gi = 0, drawing = false;
+    const glyphFont = () => getComputedStyle($('#bOut')).fontFamily;
+    const paint = () => {
+      cx.clearRect(0, 0, 260, 260); const g = glyphs[gi] || '';
+      cx.fillStyle = 'rgba(201,162,90,.22)'; cx.font = `170px ${glyphFont()}`; cx.textAlign = 'center'; cx.textBaseline = 'middle'; cx.fillText(g, 130, 140);
+      $('#trInfo').textContent = glyphs.length ? `Letter ${gi + 1} of ${glyphs.length}` : 'Type a word above.';
+    };
+    const setGlyphs = () => { glyphs = Array.from($('#bOut').textContent.replace(/\s+/g, '').matchAll(/[\u1700-\u1711\u171f][\u1712-\u1715]?/g)).map((m) => m[0]); gi = Math.min(gi, Math.max(0, glyphs.length - 1)); paint(); };
+    const pos = (e) => { const r = cv.getBoundingClientRect(); return [(e.clientX - r.left) * 260 / r.width, (e.clientY - r.top) * 260 / r.height]; };
+    cv.onpointerdown = (e) => { drawing = true; cv.setPointerCapture(e.pointerId); const [x, y] = pos(e); cx.beginPath(); cx.moveTo(x, y); cx.strokeStyle = '#f1ead9'; cx.lineWidth = 9; cx.lineCap = cx.lineJoin = 'round'; };
+    cv.onpointermove = (e) => { if (!drawing) return; const [x, y] = pos(e); cx.lineTo(x, y); cx.stroke(); };
+    cv.onpointerup = cv.onpointercancel = () => { drawing = false; };
+    $('#trClear').onclick = paint;
+    $('#trNext').onclick = () => { if (glyphs.length) gi = (gi + 1) % glyphs.length; paint(); };
+    $('#trPrev').onclick = () => { if (glyphs.length) gi = (gi - 1 + glyphs.length) % glyphs.length; paint(); };
+    const write = () => { $('#bOut').textContent = textBay($('#bIn').value, $('#bOld').checked); gi = 0; setGlyphs(); };
     $('#bIn').oninput = write; $('#bOld').onchange = write; write();
     let right = 0, n = 0;
     const quiz = () => {
       if (pool.length < 4) return;
-      const opts = shuffle(pool).slice(0, 4), ans = opts[0];
-      $('#qBay').textContent = ans.baybayin; $('#qRes').textContent = n ? `${right} / ${n}` : '';
-      $('#qOpts').innerHTML = shuffle(opts).map((w) => `<button class="btn" data-w="${esc(w.name)}">${esc(w.tl)}</button>`).join('');
+      const opts = shuffle(pool).slice(0, 4), ans = opts[0], rev = $('#qDir').value === 'write';
+      $('#qAsk').textContent = rev ? 'Which is this word in Baybayin?' : 'Which word is this?';
+      $('#qBay').textContent = rev ? ans.tl : ans.baybayin; $('#qBay').classList.toggle('bay', !rev); $('#qRes').textContent = n ? `${right} / ${n}` : '';
+      $('#qOpts').innerHTML = shuffle(opts).map((w) => `<button class="btn${rev ? ' bay' : ''}" ${rev ? 'style="font-size:1.6rem"' : ''} data-w="${esc(w.name)}">${esc(rev ? w.baybayin : w.tl)}</button>`).join('');
       $('#qOpts').querySelectorAll('[data-w]').forEach((b) => { b.onclick = () => { n++; if (b.dataset.w === ans.name) { right++; b.classList.add('primary'); } else b.style.borderColor = 'var(--ember)'; $('#qRes').textContent = `${ans.tl} · ${ans.en} · ${right} / ${n}`; setTimeout(quiz, 1100); }; });
     };
+    $('#qDir').onchange = quiz;
     quiz();
   },
 };
@@ -792,15 +848,18 @@ R.phrases = {
     const sets = D.phrases || [];
     if (!sets.length) { view.innerHTML = `<p class="eyebrow">Parirala · phrase bank</p><h1>Ready-made phrases</h1><div class="panel empty">No phrase notes yet. Notes with <code>type: phrases</code> and a “## Phrases” table show up here.</div>`; return; }
     const all = sets.flatMap((st) => st.phrases.map((p) => ({ ...p, set: st.name, locus: st.locus })));
-    const quiz = q.get('quiz') === '1';
+    const quiz = q.get('quiz') === '1', every = q.get('all') === '1';
+    // one set at a time: with no set named, open the last one you used (or the first)
+    if (!arg && !every) { const last = localStorage.getItem('diwa-phrase-set'); const go = sets.find((x) => x.name === last) || sets[0]; location.replace('#/phrases/' + encodeURIComponent(go.name) + (quiz ? '?quiz=1' : '')); return; }
     const cur = sets.find((x) => x.name === arg) || null;
+    if (cur) localStorage.setItem('diwa-phrase-set', cur.name);
     const list = cur ? cur.phrases.map((p) => ({ ...p, set: cur.name, locus: cur.locus })) : all;
     const sylBtn = (t) => `<button class="speak" title="Say it by syllable" data-syl="${esc(t)}">·a·</button>`;
     const head = `<p class="eyebrow">Parirala · phrase bank</p><h1>${cur ? esc(cur.name) : 'Ready-made phrases'}</h1>
       <p class="sub">${cur && cur.summary ? esc(cur.summary) : `${all.length} phrases in ${sets.length} sets. 🔈 says it whole, ·a· says it beat by beat. Click a linked word to open its note.`}</p>
-      <div class="panel" style="margin-bottom:14px"><div class="row"><a class="btn ${!cur ? 'primary' : ''}" href="#/phrases${quiz ? '?quiz=1' : ''}">All sets</a>
-      <a class="btn ${quiz ? 'primary' : ''}" href="#/phrases${cur ? '/' + encodeURIComponent(cur.name) : ''}${quiz ? '' : '?quiz=1'}">${quiz ? 'Back to the list' : 'Quiz me'}</a>
-      ${cur && cur.locus ? `<button class="pill" data-note="${esc(cur.locus)}">${esc(cur.locus)}</button>` : ''}${cur ? `<button class="btn" data-note="${esc(cur.name)}">Open the note</button>` : ''}</div></div>`;
+      <div class="panel" style="margin-bottom:14px"><div class="row"><a class="btn ${!cur ? 'primary' : ''}" href="#/phrases?all=1${quiz ? '&quiz=1' : ''}">Every phrase</a>
+      <a class="btn ${quiz ? 'primary' : ''}" href="#/phrases${cur ? '/' + encodeURIComponent(cur.name) : ''}?${cur ? '' : 'all=1&'}${quiz ? '' : 'quiz=1'}">${quiz ? 'Back to the list' : 'Quiz me'}</a>
+      ${cur && cur.locus ? `<button class="pill" data-note="${esc(cur.locus)}">${esc(cur.locus)}</button>` : ''}${cur ? `<button class="btn" data-note="${esc(cur.note || cur.name)}">Open the note</button>` : ''}</div></div>`;
     const side = `<div class="panel"><div class="list">${sets.map((x) => `<button class="${cur && x.name === cur.name ? 'on' : ''}" data-set="${esc(x.name)}">${esc(x.name)}<small>${x.phrases.length} phrases${x.locus ? ' · ' + esc(x.locus) : ''}</small></button>`).join('')}</div></div>`;
     let body;
     if (quiz) {
@@ -809,11 +868,21 @@ R.phrases = {
         <div id="pAns" class="answer" style="min-height:3.2em"></div>
         <div class="row" style="justify-content:center;margin-top:12px"><button class="btn primary" id="pShow">Show</button><button class="btn" id="pOk" disabled>I knew it</button><button class="btn" id="pNext">Next ›</button></div></div>`;
       view.innerHTML = head + `<div class="grid" style="grid-template-columns:minmax(200px,280px) minmax(0,1fr)">${side}${body}</div>`;
-      $('#pShow').onclick = () => { $('#pAns').innerHTML = `${esc(p.tl)} ${spk(p.tl)} ${sylBtn(p.tl)}${p.beats ? `<div class="muted small">${esc(p.beats)}</div>` : ''}`; $('#pOk').disabled = false; ctx.logToday('reviews'); ctx.saveP(); };
+      $('#pShow').onclick = () => { $('#pAns').innerHTML = `${esc(p.tl)} ${spk(p.tl)} ${sylBtn(p.tl)}${p.po ? `<div>with po: <b>${esc(p.po)}</b> ${spk(p.po)}</div>` : ''}${p.beats ? `<div class="muted small">${esc(p.beats)}</div>` : ''}`; $('#pOk').disabled = false; ctx.logToday('reviews'); ctx.saveP(); };
       $('#pOk').onclick = () => { ctx.logToday('correct'); ctx.saveP(); ctx.toast('Magaling!'); window.dispatchEvent(new HashChangeEvent('hashchange')); };
       $('#pNext').onclick = () => window.dispatchEvent(new HashChangeEvent('hashchange'));
     } else {
-      body = `<div class="panel note-body"><table><thead><tr><th>Tagalog</th><th>English</th><th>Words</th></tr></thead><tbody>${list.map((p) => `<tr><td><b>${esc(p.tl)}</b> ${spk(p.tl)} ${sylBtn(p.tl)}${p.beats ? `<div class="muted small">${esc(p.beats)}</div>` : ''}</td><td>${esc(p.en)}${!cur ? `<div class="muted small">${esc(p.set)}</div>` : ''}</td><td>${p.links.map((l) => `<a class="wl" data-note="${esc(l)}">${esc(l)}</a>`).join(' · ')}</td></tr>`).join('')}</tbody></table></div>`;
+      // rows grouped under a heading (the set, or the situation in Casual and polite), so the name is not repeated on every row
+      const hasPo = list.some((p) => p.po), cols = hasPo ? 4 : 3;
+      const groupOf = (p) => (cur ? p.situation || '' : p.set);
+      let lastG = null;
+      const rowsHtml = list.map((p) => {
+        const g = groupOf(p), headRow = g && g !== lastG ? `<tr class="grp"><th colspan="${cols}">${esc(g)}</th></tr>` : ''; lastG = g;
+        return headRow + `<tr><td><b>${esc(p.tl)}</b> ${spk(p.tl)} ${sylBtn(p.tl)}${p.beats ? `<div class="muted small">${esc(p.beats)}</div>` : ''}</td>`
+          + (hasPo ? `<td>${p.po ? `<b>${esc(p.po)}</b> ${spk(p.po)}` : '<span class="muted small">—</span>'}</td>` : '')
+          + `<td>${esc(p.en)}</td><td>${p.links.map((l) => `<a class="wl" data-note="${esc(l)}">${esc(l)}</a>`).join(' · ')}</td></tr>`;
+      }).join('');
+      body = `<div class="panel note-body">${hasPo ? '<p class="small muted">Casual first; the polite version (with <b>po</b>) is for elders, strangers and shop staff.</p>' : ''}<table><thead><tr><th>Tagalog${hasPo ? ' · casual' : ''}</th>${hasPo ? '<th>With po</th>' : ''}<th>English</th><th>Words</th></tr></thead><tbody>${rowsHtml}</tbody></table></div>`;
       view.innerHTML = head + `<div class="grid" style="grid-template-columns:minmax(200px,280px) minmax(0,1fr)">${side}${body}</div>`;
     }
     view.querySelectorAll('[data-set]').forEach((b) => { b.onclick = () => { location.hash = '#/phrases/' + encodeURIComponent(b.dataset.set) + (quiz ? '?quiz=1' : ''); }; });
@@ -835,16 +904,16 @@ R.rehiyon = {
     const themes = [...new Set(all.map((w) => w.theme).filter(Boolean))].sort();
     const seasons = [...new Set(all.map((w) => w.season).filter(Boolean))];
     const lang = q.get('lang') || langs[0], theme = q.get('theme') || '', season = q.get('season') || '';
-    const quiz = q.get('quiz') === '1';
+    const quiz = q.get('quiz') === '1', back = q.get('dir') === 'back';
     const list = all.filter((w) => w.lang === lang && (!theme || w.theme === theme) && (!season || w.season === season));
-    const href = (o) => { const p = new URLSearchParams({ lang, theme, season, quiz: quiz ? '1' : '', ...o }); [...p.keys()].forEach((k) => { if (!p.get(k)) p.delete(k); }); return '#/rehiyon' + (o.w ? '/' + encodeURIComponent(o.w) : '') + '?' + p; };
+    const href = (o) => { const p = new URLSearchParams({ lang, theme, season, quiz: quiz ? '1' : '', dir: back ? 'back' : '', ...o }); [...p.keys()].forEach((k) => { if (!p.get(k)) p.delete(k); }); return '#/rehiyon' + (o.w ? '/' + encodeURIComponent(o.w) : '') + '?' + p; };
     const sel = (id, opts, cur, blank) => `<select id="${id}">${blank ? `<option value="">${blank}</option>` : ''}${opts.map((o) => `<option ${o === cur ? 'selected' : ''}>${esc(o)}</option>`).join('')}</select>`;
     const head = `<p class="eyebrow">Rehiyon · ${esc(lang)}</p><h1>Words from beyond Manila</h1>
-      <p class="sub">Each word with its sound, its meaning and its Tagalog bridge. Click the Tagalog to open that note in your vault. Quiz mode shows the word and asks for its meaning.</p>
+      <p class="sub">Each word with its sound, its meaning and its Tagalog bridge. Click the Tagalog to open that note in your vault. Quiz mode asks both ways: the word for its meaning, or the meaning for the word. 🔈 reads the word with the Filipino voice: close, but not a native speaker of this language.</p>
       <div class="panel" style="margin-bottom:14px"><div class="row">${sel('rLang', langs, lang)}${sel('rTheme', themes, theme, 'All themes')}${seasons.length ? sel('rSeason', seasons, season, 'All seasons') : ''}
-      <a class="btn ${quiz ? 'primary' : ''}" href="${href({ quiz: quiz ? '' : '1' })}">${quiz ? 'Back to the list' : 'Quiz me'}</a><span class="small muted">${list.length} words</span></div></div>`;
+      <a class="btn ${quiz ? 'primary' : ''}" href="${href({ quiz: quiz ? '' : '1' })}">${quiz ? 'Back to the list' : 'Quiz me'}</a>${quiz ? `<a class="btn" href="${href({ dir: back ? '' : 'back' })}">${back ? `${esc(lang)} → meaning` : `meaning → ${esc(lang)}`}</a>` : ''}<span class="small muted">${list.length} words</span></div></div>`;
     const card = (w) => `<p class="eyebrow">${esc([w.pos, w.theme, w.season].filter(Boolean).join(' · '))}</p>
-      <h2>${esc(w.word)} <span class="muted small">${esc(w.sounds)}</span></h2>
+      <h2>${esc(w.word)} ${ctx.spk(w.word)} <span class="muted small">${esc(w.sounds)}</span></h2>
       <p style="font-size:1.15rem">${esc(w.en)}</p>
       ${w.tl ? `<p>Tagalog: ${w.tl_note ? `<a class="wl" data-note="${esc(w.tl_note)}">${esc(w.tl)}</a>` : `<b>${esc(w.tl)}</b>`} ${ctx.spk(w.tl)} <span class="bay muted">${esc(textBay(w.tl))}</span></p>` : ''}
       ${w.root ? `<p class="small">Root: <b>${esc(w.root)}</b></p>` : ''}
@@ -858,9 +927,12 @@ R.rehiyon = {
       if (list.length < 2) { view.innerHTML = head + '<div class="panel empty">Need at least two words for a quiz.</div>'; return; }
       const ans = list[Math.floor(Math.random() * list.length)];
       const opts = shuffle([ans, ...shuffle(list.filter((w) => w !== ans && w.en !== ans.en)).slice(0, 3)]);
-      view.innerHTML = head + `<div class="panel" style="text-align:center"><p class="eyebrow">What does this mean?</p><h1>${esc(ans.word)}</h1><p class="muted">${esc(ans.sounds)}</p>
-        <div class="row" style="justify-content:center;margin-top:12px">${opts.map((o, i) => `<button class="btn" data-i="${i}">${esc(o.en)}${o.tl ? ` <span class="muted small">(${esc(o.tl)})</span>` : ''}</button>`).join('')}</div>
-        <div id="rRes" style="margin-top:14px"></div><a class="btn primary" href="${href({ n: Date.now() })}" style="margin-top:10px">Next</a></div>`;
+      view.innerHTML = head + (back
+        ? `<div class="panel" style="text-align:center"><p class="eyebrow">Which ${esc(lang)} word means this?</p><h1>${esc(ans.en)}</h1><p class="muted">${ans.tl ? 'Tagalog: ' + esc(ans.tl) : ''}</p>
+        <div class="row" style="justify-content:center;margin-top:12px">${opts.map((o, i) => `<button class="btn" data-i="${i}" style="font-size:calc(17px*var(--fz,1))">${esc(o.word)}</button>`).join('')}</div>`
+        : `<div class="panel" style="text-align:center"><p class="eyebrow">What does this mean?</p><h1>${esc(ans.word)} ${ctx.spk(ans.word)}</h1><p class="muted">${esc(ans.sounds)}</p>
+        <div class="row" style="justify-content:center;margin-top:12px">${opts.map((o, i) => `<button class="btn" data-i="${i}">${esc(o.en)}${o.tl ? ` <span class="muted small">(${esc(o.tl)})</span>` : ''}</button>`).join('')}</div>`)
+        + `<div id="rRes" style="margin-top:14px"></div><a class="btn primary" href="${href({ n: Date.now() })}" style="margin-top:10px">Next</a></div>`;
       view.querySelectorAll('[data-i]').forEach((b) => { b.onclick = () => {
         const ok = opts[+b.dataset.i] === ans;
         ctx.logToday('reviews'); if (ok) ctx.logToday('correct'); ctx.saveP();

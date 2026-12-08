@@ -87,6 +87,19 @@ const ROUTES = ['', 'drill', 'forge', 'voice', 'study', 'exercises', 'nest', 'ma
   if (!/🏮 \d+\/\d+ lit/.test(await page.textContent('#view'))) errors.push('#/nest: circles show no lanterns');
   await page.goto(INDEX + '#/map'); await page.waitForTimeout(300);
   if (!(await page.$('#mFly')) || !(await page.$('#tlWalk'))) errors.push('#/map: no fly-to list or timeline walk');
+  // Mga Peg lists 0-99 with stations; Baybayin traces and quizzes both ways; Parirala opens one set; Rehiyon quizzes backwards
+  await page.goto(INDEX + '#/pegs'); await page.waitForTimeout(300);
+  if ((await page.$$('.peg-list tbody tr')).length < 90) errors.push('#/pegs: the 0-99 peg list is missing rows');
+  await page.goto(INDEX + '#/baybayin'); await page.waitForTimeout(300);
+  if (!/Letter 1 of/.test(await page.textContent('#trInfo'))) errors.push('#/baybayin: tracing has no letters');
+  await page.selectOption('#qDir', 'write'); await page.waitForTimeout(100);
+  if (!/Baybayin\?/.test(await page.textContent('#qAsk'))) errors.push('#/baybayin: reverse quiz did not switch');
+  await page.goto(INDEX + '#/phrases'); await page.waitForTimeout(400);
+  if (!/#\/phrases\/./.test(page.url())) errors.push('#/phrases: did not open one set');
+  await page.goto(INDEX + '#/phrases/Casual%20and%20polite'); await page.waitForTimeout(300);
+  if (!/With po/.test(await page.textContent('#view'))) errors.push('#/phrases: Casual and polite has no po column');
+  await page.goto(INDEX + '#/rehiyon?quiz=1&dir=back'); await page.waitForTimeout(300);
+  if (!/Which .+ word means this\?/.test(await page.textContent('#view'))) errors.push('#/rehiyon: reverse quiz missing');
   // rooms point to each other: a word lists its sentences, a rule its drill and exercises, a verb its drill
   await page.goto(INDEX + '#/words/kain'); await page.waitForTimeout(300);
   if (!/Used in \d+ sentences/.test(await page.textContent('.links-box'))) errors.push('#/words/kain: no "used in N sentences"');

@@ -899,6 +899,33 @@ def build_study(notes, vault: Path):
     return sorted(out, key=lambda x: x["name"].lower())
 
 
+def phrase_bank_set(n):
+    """Phrase Bank.md "## The phrases" table | Situation | Tagalog | English | ... | as the set "Casual and polite".
+    A cell "Casual. / Polite po." splits into tl (casual) and po (polite); the situation carries down blank cells."""
+    rows, sit = [], ""
+    for table in md_tables(dict(sections(n.body)).get("The phrases", "")):
+        head = [strip_md(h).lower() for h in table[0]]
+        if "tagalog" not in head:
+            continue
+        si, ti, ei = head.index("situation") if "situation" in head else None, head.index("tagalog"), head.index("english")
+        for row in table[1:]:
+            if len(row) <= max(ti, ei):
+                continue
+            if si is not None and strip_md(row[si]):
+                sit = strip_md(row[si])
+            tl = strip_md(row[ti])
+            if not tl:
+                continue
+            casual, _, polite = (x.strip() for x in tl.partition(" / "))
+            if not re.search(r"\b(po|ho|opo)\b", polite, re.I):
+                casual, polite = tl, ""
+            rows.append({"tl": casual, "po": polite, "en": strip_md(row[ei]), "situation": sit,
+                         "links": links_in(" ".join(row[ti + 1:])), "beats": ""})
+    return {"name": "Casual and polite", "locus": "", "cat": "particle", "note": n.name,
+            "summary": "Everyday phrases by situation. Where a polite version is given, it usually just adds po: say the casual one, then again with po.",
+            "phrases": rows, "html": ""}
+
+
 def build_phrases(notes):
     """phrases/ notes: a "## Phrases" table | Tagalog | English | Links |, grouped as phrase sets."""
     out = []
@@ -929,6 +956,9 @@ def build_phrases(notes):
             r["beats"] = beats.get(audio_key(r["tl"].rstrip(".?!… ")), "") or beats.get(audio_key(r["tl"]), "")
         out.append({"name": n.name, "locus": str(n.meta.get("locus") or ""), "cat": str(n.meta.get("cat") or ""),
                     "summary": first_callout(n.body), "phrases": rows, "html": md_to_html(drop_title(n.body))})
+    bank = next((n for n in notes.values() if n.name == "Phrase Bank"), None)
+    if bank:
+        out.append(phrase_bank_set(bank))
     return sorted(out, key=lambda x: x["name"].lower())
 
 
