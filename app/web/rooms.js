@@ -316,7 +316,8 @@ R.voice = {
     /* Pronunciation coach: Whisper on this computer (app/coach.bat), nothing leaves the PC */
     const COACH = 'http://127.0.0.1:8766';
     let coachOn = false, heardWords = null, stopRec = null;
-    fetch(COACH + '/ping').then((r) => r.json()).then((p) => { if (!p.ok) return; coachOn = true; const e = $('#vEar'); if (!e) return; e.style.display = ""; e.value = localStorage.getItem('diwa-ear') || 'local'; }).catch(() => {});
+    const onPC = location.protocol === 'file:' || /^(127\.0\.0\.1|localhost)$/.test(location.hostname);   // the phone copy has no coach
+    (onPC ? fetch(COACH + '/ping') : Promise.reject()).then((r) => r.json()).then((p) => { if (!p.ok) return; coachOn = true; const e = $('#vEar'); if (!e) return; e.style.display = ""; e.value = localStorage.getItem('diwa-ear') || 'local'; }).catch(() => {});
     const useCoach = () => coachOn && ($('#vEar') || {}).value !== 'browser';
     const listenLocal = (target) => new Promise((res) => {
       if (!navigator.mediaDevices || !window.MediaRecorder) { $('#vRes').innerHTML = '<span class="bad small">This browser cannot record. Try Chrome, Edge or Firefox.</span>'; res(null); return; }
