@@ -1,0 +1,81 @@
+#!/usr/bin/env python3
+"""Write Bisaya cousin tables for the Tagalog Tree into the vault.
+
+    python3 tools/tree/make_cousins.py          # write notes
+    python3 tools/tree/make_cousins.py --check  # exit 1 if anything would change
+
+Writes pinsan/<name>.md (type pinsan): Bisaya (Cebuano) words next to their Tagalog leaf,
+with the 1905 spelling, the modern spelling from Wiktionary, and Badlit (the Visayan name
+for the same script as Baybayin). Only `made-by: tree` files are overwritten. Run grow.py afterwards.
+"""
+import argparse, sys, unicodedata
+from pathlib import Path
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+from cousins_data import SETS, BOOK, WIKI
+from scheme import TWIGS
+from make_fruit import MARK, all_names, bname, twig_label, q
+from make_riddles import bay
+
+VAULT = HERE.parent.parent / "TAHANAN Vault"
+DIR = VAULT / "pinsan"
+
+
+def plain(w):
+    """Stress marks off, for the Badlit line (the script does not write stress)."""
+    return "".join(c for c in unicodedata.normalize("NFD", w) if unicodedata.category(c) != "Mn")
+
+
+def note(name, title, twig, intro, rows, names):
+    for en, old, ceb, tl, nt in rows:
+        assert tl in names, f"{name}: Tagalog leaf with no note: {tl}"
+        for link in [x.split("]]")[0] for x in nt.split("[[")[1:]]:
+            assert link in names, f"{name}: note links to a missing note: {link}"
+    tl0, ceb0 = rows[0][3], rows[0][2]
+    L = [f'---\ntype: "pinsan"\ncat: "noun"\ntl: "{q(title)}"\nlang: "Bisaya"\nsanga: "{twig}"\n'
+         f'tags:\n  - tree\n  - pinsan\n  - bisaya\ncssclasses:\n  - g-noun\nverified: "no"\n{MARK}---\n',
+         f"# {name}", "",
+         f"> [!noun] 🍊 Pinsan · cousin words · {title}", f"> {intro}", "",
+         "| English | Bisaya today | Badlit | 1905 spelling | Tagalog | Note |", "|---|---|---|---|---|---|"]
+    for en, old, ceb, tl, nt in rows:
+        L.append(f"| {en} | **{ceb}** | {bay(plain(ceb))} | *{old}* | [[{tl}]] | {nt} |")
+    L += ["", "## How to read the old spelling", "",
+          "The 1905 book spells Bisaya the Spanish way: *c* for k (*camot* = kamót), *u* before a vowel for w (*lauas* = láwas), "
+          "*o* where today's spelling has u (*olo* = ulo). Accent marks in *Bisaya today* show the stressed syllable, as Wiktionary gives it. "
+          "*Badlit* is the Visayan name for the same old script as Baybayin; it is written here with the modern final-consonant mark.", "",
+          "## Say it", "",
+          "- *Rose, unsa ni sa Tagalog?* · Rose, what is this in Tagalog? (Bisaya: *unsa* = what; see [[unsa (Bis)]])", "",
+          "⚠️ The tables pair each word by meaning; how the words feel in daily speech is not speaker-checked.", "",
+          "## Sources", "", f"- [{BOOK[0]}]({BOOK[1]})", f"- [{WIKI[0]}]({WIKI[1]})", "",
+          "## Relations", "",
+          f"- sanga:: [[{bname(TWIGS[twig][0])}]] ({twig_label(twig)})",
+          "- cousins:: [[Bisaya]], [[Bisaya cousins]]", "- map:: [[Mix-ups]]", "- script:: [[Baybayin]]",
+          "- person:: [[Rose]]", ""]
+    return "\n".join(L)
+
+
+def plan():
+    names = all_names() | set(SETS)
+    for must in ("Bisaya", "Bisaya cousins", "Mix-ups", "Baybayin", "unsa (Bis)"):
+        assert must in names, f"links to a missing note: {must}"
+    files = {DIR / f"{n}.md": note(n, *s, names) for n, s in SETS.items()}
+    for p in files:
+        for other in VAULT.rglob(p.name):
+            if other != p or MARK not in other.read_text(encoding="utf-8"):
+                raise SystemExit(f"name clash with a hand-made note: {other}")
+    return files
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser(); ap.add_argument("--check", action="store_true")
+    a = ap.parse_args()
+    changed = 0
+    for p, txt in plan().items():
+        old = p.read_text(encoding="utf-8") if p.exists() else None
+        if old != txt:
+            changed += 1
+            if not a.check:
+                p.parent.mkdir(parents=True, exist_ok=True)
+                p.write_text(txt, encoding="utf-8")
+    print(f"{'would change' if a.check else 'wrote'} {changed} files")
+    sys.exit(1 if a.check and changed else 0)

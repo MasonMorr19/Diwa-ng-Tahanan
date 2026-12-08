@@ -349,10 +349,13 @@ Idioms, culture-bound expressions and anthropology words live as data in `tools/
 
 **Tula (short verse)** live in `tools/tree/verse_data.py`, written by `make_verse.py` into `tula/`. They come from public-domain Tagalog books on Project Gutenberg; the first is Aurelio Tolentino's *Dakilang Asal* (1907), a rhymed handbook of manners. Each note keeps the lines exactly as printed (old spelling such as *n~g*) next to my modern spelling and English, marked ⚠️, with any doubtful reading named. They hang on the tree as 📜 fruit.
 
+**Pinsan (Bisaya cousin words)** live in `tools/tree/cousins_data.py`, written by `make_cousins.py` into `pinsan/`. Each set is a table: English, today's Cebuano (Bisaya) with stress marks, Badlit (the same Baybayin letters), the spelling printed in Gregorio de Santiago Vela's 1905 phrasebook *Mga Paquigpulong sa Iningles ug Binisaya* (public domain, Project Gutenberg #41540) and the Tagalog leaf. Every word has two sources: the 1905 book and Wiktionary's Cebuano entry. False friends are flagged (Bisaya *baba* is the mouth, Tagalog *baba* is down). The first set is the body; sets hang on the tree as 🤝 fruit.
+
 ```
 python3 tools/tree/make_fruit.py    # write idioms, expressions and anthropology words
 python3 tools/tree/make_riddles.py  # write bugtong/ (riddles with two sources) and the Mga Bugtong hub
 python3 tools/tree/make_verse.py    # write tula/ (short verse from public-domain Tagalog books) and a hub per book
+python3 tools/tree/make_cousins.py  # write pinsan/ (Bisaya cousin words beside their Tagalog leaves)
 python3 tools/tree/make_leaves.py   # write nouns that have Tatoeba evidence
 python3 tools/tree/make_verbs.py    # write verbs whose built forms appear in Tatoeba
 python3 tools/tree/grow.py          # rewrite puno/, _data/puno/tree.json (the app's Puno room) and the sanga:: lines
