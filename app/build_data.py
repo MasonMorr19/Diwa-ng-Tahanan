@@ -742,7 +742,7 @@ def build_exercises(notes):
         rules = n.meta.get("rules") or []
         out.append({
             "name": n.name,
-            "num": (re.match(r"ex-(\d+)", n.name) or [None, ""])[1],
+            "num": (re.match(r"ex-(\d+)", n.name) or [None, "B"])[1],  # notes not named ex-NN (Baybayin practice) get "B"
             "title": re.sub(r"^ex-\d+\s*", "", n.name),
             "rules": rules if isinstance(rules, list) else [rules],
             "locus": n.meta.get("locus", ""), "station": n.meta.get("station", ""),

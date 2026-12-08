@@ -76,6 +76,16 @@ const ROUTES = ['', 'drill', 'forge', 'voice', 'study', 'exercises', 'nest', 'ma
   if (vtl > 4) errors.push(`#/voice: first line should be short (level 1), got ${vtl} words`);
   const al = await page.evaluate(() => JSON.stringify(window.DIWA_ALIGN(['kumain', 'na', 'ako'], ['kumain', 'ako', 'po'])));
   if (al !== '[["kumain","kumain"],["na",""],["ako","ako"],["","po"]]') errors.push('#/voice: word alignment wrong: ' + al);
+  // Exercises open the first one not done; Aral's Next task finds the first unticked task; Pugad shows lanterns; Mapa has a fly-to list
+  await page.goto(INDEX + '#/exercises'); await page.waitForTimeout(400);
+  if (!/#\/exercises\/./.test(page.url())) errors.push('#/exercises: did not open the first unfinished exercise');
+  await page.goto(INDEX + '#/study'); await page.waitForTimeout(300); await page.click('#stNext'); await page.waitForTimeout(200);
+  if (!(await page.$('.task-now'))) errors.push('#/study: Next task did not mark a task');
+  if (!/Practise it/.test(await page.textContent('#view'))) errors.push('#/study: no Practise it buttons');
+  await page.goto(INDEX + '#/nest?p=Pilipinas'); await page.waitForTimeout(300);
+  if (!/🏮 \d+\/\d+ lit/.test(await page.textContent('#view'))) errors.push('#/nest: circles show no lanterns');
+  await page.goto(INDEX + '#/map'); await page.waitForTimeout(300);
+  if (!(await page.$('#mFly')) || !(await page.$('#tlWalk'))) errors.push('#/map: no fly-to list or timeline walk');
   // rooms point to each other: a word lists its sentences, a rule its drill and exercises, a verb its drill
   await page.goto(INDEX + '#/words/kain'); await page.waitForTimeout(300);
   if (!/Used in \d+ sentences/.test(await page.textContent('.links-box'))) errors.push('#/words/kain: no "used in N sentences"');

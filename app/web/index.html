@@ -78,6 +78,7 @@ textarea{width:100%;min-height:90px;resize:vertical;line-height:1.5}
 label.chk{font-size:calc(13px*var(--fz,1));color:var(--capiz-dim);display:flex;gap:6px;align-items:center}
 .pill{display:inline-block;font-family:var(--mono);font-size:calc(10.5px*var(--fz,1));letter-spacing:.06em;padding:3px 8px;border-radius:999px;border:1px solid var(--panel-edge);color:var(--capiz-dim);margin:2px 4px 2px 0;cursor:pointer;background:transparent}
 .word-pairs{display:flex;flex-wrap:wrap;gap:6px 10px;justify-content:center;margin:8px 0}.wp{display:inline-flex;flex-direction:column;align-items:center;min-width:3ch;font-size:calc(17px*var(--fz,1)*var(--tlz,1))}.wp small{font-size:calc(12px*var(--fz,1));opacity:.85}.wp.ok{color:var(--verdigris)}.wp.bad{color:var(--ember)}
+.task-now{outline:2px solid var(--brass);outline-offset:4px;border-radius:6px}
 .pill.rose{border-color:var(--rose);color:var(--rose)} .pill.peace{border-color:var(--verdigris);color:#9cc7bd} .pill.warn{border-color:var(--ember);color:#e0a08c}
 .muted{color:var(--capiz-dim)} .small{font-size:calc(12.5px*var(--fz,1))}
 /* palace */
@@ -156,6 +157,7 @@ footer{margin-top:40px;color:var(--capiz-dim);font-size:calc(12px*var(--fz,1));t
 .nest-ring.mine{background:rgba(217,138,154,.14);border-color:#d98a9a}
 .nest-name{font-family:'Tahanan PH Scripts','Cormorant Garamond',serif;font-style:italic;font-size:1.6rem;line-height:1.1;overflow-wrap:anywhere}
 .nest-sub{font-size:.85rem;color:#a9a798;margin-top:4px}
+.nest-bar{display:block;width:60%;height:6px;border-radius:3px;background:rgba(241,234,217,.15);margin-top:8px;overflow:hidden}.nest-bar i{display:block;height:100%;background:var(--brass)}
 #mapBox.far .diwa-tip .bay{display:none}
 .leaflet-container .leaflet-pane svg,.leaflet-container .leaflet-pane canvas{max-width:none!important;max-height:none!important}
 /* Fit any screen at any text size: nothing is ever wider than the window */
@@ -494,6 +496,13 @@ function lanterns() {
   D.loci.forEach((l) => (l.stations || []).forEach((st) => { const k = byNote[(st.links || {}).sentence]; if (k && P.drill[k] && P.drill[k].seen) n++; }));
   return n;
 }
+// lanterns for one locus: [lit, stations with a seal sentence]
+function lanternsOf(l) {
+  const byNote = {}; D.sentences.forEach((x) => { byNote[x.note] = x.key; });
+  let lit = 0, all = 0;
+  (l.stations || []).forEach((st) => { const k = byNote[(st.links || {}).sentence]; if (k) { all++; if (P.drill[k] && P.drill[k].seen) lit++; } });
+  return [lit, all];
+}
 function streak() {
   const days = new Set(P.log.filter((e) => e.reviews || e.exercises).map((e) => e.date));
   let n = 0; const d = new Date();
@@ -722,20 +731,32 @@ document.addEventListener('keydown', (e) => {
 });
 
 /* ---------------- Exercises ---------------- */
+const exF = { locus: '', rule: '' };
 function viewExercises(name) {
-  const ex = D.exercises; const cur = EXN[name] || null;
+  const isDone = (e) => (P.exercises[e.name] || {}).done;
+  // no exercise named: open the first one not done yet, so the room starts where you left off
+  if (!name) { const first = D.exercises.find((e) => !isDone(e)); if (first) { location.replace('#/exercises/' + encodeURIComponent(first.name)); return; } }
+  const ex = D.exercises.filter((e) => (!exF.locus || e.locus === exF.locus) && (!exF.rule || e.rules.includes(exF.rule))); const cur = EXN[name] || null;
+  const nDone = D.exercises.filter(isDone).length;
+  const exLoci = [...new Set(D.exercises.map((e) => e.locus).filter(Boolean))], exRules = [...new Set(D.exercises.flatMap((e) => e.rules))].sort();
+  const filters = `<div class="row" style="margin-bottom:8px"><select id="exLocus" aria-label="Locus"><option value="">Every locus</option>${exLoci.map((l) => `<option ${l === exF.locus ? 'selected' : ''}>${esc(l)}</option>`).join('')}</select>
+    <select id="exRule" aria-label="Rule"><option value="">Every rule</option>${exRules.map((r) => `<option ${r === exF.rule ? 'selected' : ''}>${esc(r)}</option>`).join('')}</select></div>
+    <p class="small muted" style="margin:0 0 8px">${nDone} of ${D.exercises.length} done${ex.length < D.exercises.length ? ` · showing ${ex.length}` : ''}</p>`;
   const list = ex.map((e) => { const st = P.exercises[e.name] || {}; return `<button class="${cur && cur.name === e.name ? 'on' : ''}" data-ex="${esc(e.name)}">${st.done ? '✓ ' : ''}${esc(e.num)} · ${esc(e.title)}<small>${esc(e.locus)}${e.station ? ' · ' + esc(e.station) : ''}</small></button>`; }).join('');
   let body = '<div class="empty">Choose an exercise. Each one lives at a place in the palace, so you picture Rose there while you work.</div>';
   if (cur) {
     const st = P.exercises[cur.name] || { answers: {} };
+    const ci = D.exercises.indexOf(cur), nextEx = D.exercises.slice(ci + 1).concat(D.exercises.slice(0, ci)).find((e) => !isDone(e));
     body = `<p class="eyebrow">${esc(cur.locus)} · ${esc(cur.station)}</p><h2>${esc(cur.title)}</h2>
       <div class="callout"><div class="note-body small">${esc(cur.recap)}</div><div style="margin-top:6px">${cur.rules.map((r) => `<button class="pill" data-note="${esc(r)}">${esc(r)}</button>`).join('')}</div></div>
       ${cur.parts.map((p, i) => (p.checks && p.checks.length ? checkPart(p, i, st) : `<div class="ex-part"><h3>${esc(p.title)}</h3><div class="note-body">${p.html}</div><textarea data-part="${i}" placeholder="Write your answers here. They save on this computer.">${esc((st.answers || {})[i] || '')}</textarea></div>`)).join('')}
       <div class="ex-part"><details class="callout c-success"><summary>Answer key</summary><div class="note-body">${cur.answer_html || '<p class="muted">No answer key yet.</p>'}</div></details>
-      <div class="row" style="margin-top:12px"><button class="btn primary" id="exDone">${st.done ? 'Done ✓ (click to undo)' : 'Mark as done'}</button><a class="btn" href="#/drill?${cur.rules[0] ? 'rule=' + encodeURIComponent(cur.rules[0]) + '&' : ''}all=1">Drill these rules</a></div></div>`;
+      <div class="row" style="margin-top:12px"><button class="btn primary" id="exDone">${st.done ? 'Done ✓ (click to undo)' : 'Mark as done'}</button>${st.done && nextEx ? `<a class="btn" href="#/exercises/${encodeURIComponent(nextEx.name)}">Next: ${esc(nextEx.num)} · ${esc(nextEx.title)} ›</a>` : ''}<a class="btn" href="#/drill?${cur.rules[0] ? 'rule=' + encodeURIComponent(cur.rules[0]) + '&' : ''}all=1">Drill these rules</a></div></div>`;
   }
   view.innerHTML = `<p class="eyebrow">Mga gawain · exercises</p><h1>${D.exercises.length} rooms of practice</h1>
-    <div class="grid" style="grid-template-columns:minmax(220px,300px) minmax(0,1fr)"><div class="panel"><div class="list">${list}</div></div><div class="panel">${body}</div></div>`;
+    <div class="grid" style="grid-template-columns:minmax(220px,300px) minmax(0,1fr)"><div class="panel">${filters}<div class="list">${list || '<p class="muted small">No exercise fits both filters.</p>'}</div></div><div class="panel">${body}</div></div>`;
+  $('#exLocus').onchange = () => { exF.locus = $('#exLocus').value; viewExercises(name); };
+  $('#exRule').onchange = () => { exF.rule = $('#exRule').value; viewExercises(name); };
   view.querySelectorAll('[data-ex]').forEach((b) => { b.onclick = () => { location.hash = '#/exercises/' + encodeURIComponent(b.dataset.ex); }; });
   if (cur) {
     bindChecks(cur);
@@ -882,7 +903,7 @@ function route() {
   window.scrollTo(0, top === lastTop ? keepY : 0);
   lastTop = top;
 }
-const CTX = { D, $, esc, view, NOTES, openNote, toast, today, logToday, saveP, spk, speak, get P() { return P; }, locusPanel, palaceSVG };
+const CTX = { D, $, esc, view, NOTES, openNote, toast, today, logToday, saveP, spk, speak, get P() { return P; }, locusPanel, palaceSVG, lanternsOf };
 window.addEventListener('hashchange', () => { stopWalk(); route(); });
 route();
 })();
