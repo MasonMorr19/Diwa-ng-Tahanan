@@ -30,6 +30,7 @@ jobs:
           python3 tools/tree/grow.py --check
           python3 tools/tree/net.py --check
           python3 tools/gulong/make_gulong.py --check
+          python3 tools/larawan/make_prompts.py --check
 
       - name: App builds from the vault
         run: |
@@ -44,7 +45,7 @@ jobs:
 
       - name: Python and JavaScript compile
         run: |
-          python3 -m py_compile app/*.py app/tools/*.py tools/*.py tools/tree/*.py
+          python3 -m py_compile app/*.py app/tools/*.py tools/*.py tools/tree/*.py tools/larawan/*.py
           for f in app/web/*.js; do node --check "$f"; done
 
       - name: Show the report

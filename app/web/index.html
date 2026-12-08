@@ -52,6 +52,7 @@ nav.tabs.subnav a{font-size:calc(12px*var(--fz,1));padding:5px 8px}
 .speak{all:unset;cursor:pointer;color:var(--brass-bright);font-size:calc(15px*var(--fz,1));padding:0 4px}
 .walking .locus-dot circle.dot{transition:all .3s}
 .seal{margin-top:6px;font-size:calc(12.5px*var(--fz,1));line-height:1.45;color:var(--capiz)}
+.larawan{display:block;width:100%;max-width:300px;aspect-ratio:1;object-fit:cover;border-radius:12px;margin:6px 0}
 .seal b{font-family:var(--mono);font-weight:500;font-size:calc(10.5px*var(--fz,1));color:var(--brass);letter-spacing:.06em;text-transform:uppercase;margin-right:4px}
 nav.tabs a .tl{display:block;font-family:var(--mono);font-size:calc(9.5px*var(--fz,1));letter-spacing:.08em;opacity:.8}
 h1,h2,h3{font-family:var(--serif);font-weight:600;color:var(--capiz);margin:0 0 10px}
@@ -399,6 +400,7 @@ function locusPanel(name) {
   const pooks = (D.pook || []).filter((p) => p.locus === l.name);
   const st = l.stations.map((s, i) => `<div class="station" data-st="${i}"><div class="rn">${s.roman}<span class="stno">${base + i + 1}</span></div><div><div class="st">${esc(s.stair)} · ${esc(s.slot)}</div>`
     + pooks.filter((p) => p.parent_station === base + i + 1).map((p) => `<button class="pill pook-pill" data-pook="${esc(p.name)}" title="A pook hangs from this station">⌂ ${esc(p.name)}</button>`).join('')
+    + (s.pic ? `<img class="larawan" src="${esc(s.pic)}" alt="" loading="lazy" title="Larawan: picture first, then the word" onerror="this.remove()">` : '')
     + (s.item ? `<div class="it note-body">${H(s, 'item')} ${spk(s.item)}<span class="muted small">${H(s, 'meaning')}</span></div>${s.imago ? `<div class="small note-body">${H(s, 'imago')}</div>` : ''}` : `<div class="muted small">empty: place a word here in Obsidian</div>`)
     + ['statue', 'action', 'peg', 'sentence'].filter((k) => s[k]).map((k) => `<div class="seal note-body"><b>${k}</b>${H(s, k)}${k === 'sentence' ? ' ' + spk(s[k]) : ''}</div>`).join('')
     + `</div></div>`).join('');
@@ -409,7 +411,7 @@ function locusPanel(name) {
     ${learnLinks(l.name, true)}
     ${proverbFor(l.name)}
     <div>${l.seeds.map((w) => `<button class="pill" data-note="${esc(w)}">${esc(w)}</button>`).join('')}</div>
-    <div class="row" style="margin-top:12px">${ex}<a class="btn" href="#/drill?locus=${encodeURIComponent(l.name)}">Drill ${sent} sentence${sent === 1 ? '' : 's'} here</a><a class="btn" href="tahanan-app.html#gulong?c=${encodeURIComponent('locus:' + l.name)}" title="Gulong ng Loob: this locus in the centre of the memory wheel">☸️ Turn it on the wheel</a></div>
+    <div class="row" style="margin-top:12px">${ex}<a class="btn" href="#/drill?locus=${encodeURIComponent(l.name)}">Drill ${sent} sentence${sent === 1 ? '' : 's'} here</a><a class="btn" href="tahanan-app.html#gulong?c=${encodeURIComponent('locus:' + l.name)}" title="Gulong ng Loob: this locus in the centre of the memory wheel">☸️ Turn it on the wheel</a><a class="btn" href="#/larawan/${encodeURIComponent(l.name)}" title="Larawan: the memory pictures of this locus">🖼️ Pictures here</a></div>
     <div class="stations">${st}</div>
     ${pookPanel(pooks)}`;
 }

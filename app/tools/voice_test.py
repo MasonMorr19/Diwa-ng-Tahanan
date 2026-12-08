@@ -74,7 +74,7 @@ def write_wav(path: Path, samples, rate: int):
 
 # ---------- engines: each returns a function text, path_stem -> file path ----------
 def eng_edge(voice):
-    pip("edge-tts")
+    pip("edge-tts>=7.4.2")   # older edge-tts gets "403 Invalid response status" from Microsoft
     import edge_tts
 
     def say(text, stem):
@@ -148,8 +148,29 @@ def word_score(said, heard):
     return hit, len(a)
 
 
+def av_compat():
+    """faster-whisper 1.2 passes metadata_errors= to av.open, which newer PyAV (the only kind
+    with wheels for Python 3.13) no longer accepts. Drop that one argument."""
+    import av
+    if getattr(av.open, "_diwa", False):
+        return
+    real = av.open
+
+    def open_(*a, **kw):
+        try:
+            return real(*a, **kw)
+        except TypeError as e:
+            if "metadata_errors" not in str(e):
+                raise
+            kw.pop("metadata_errors", None)
+            return real(*a, **kw)
+    open_._diwa = True
+    av.open = open_
+
+
 def whisper_all(clips):
     pip("faster-whisper")
+    av_compat()
     from faster_whisper import WhisperModel
     m = WhisperModel("small", device="cpu", compute_type="int8")
     for c in clips:

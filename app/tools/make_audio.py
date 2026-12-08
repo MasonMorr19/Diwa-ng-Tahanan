@@ -110,7 +110,7 @@ def main(argv=None):
     try:
         import edge_tts  # noqa: F401
     except ImportError:
-        sys.exit("Please install the voice package first:   py -m pip install edge-tts")
+        sys.exit("Please install the voice package first:   py -m pip install -U edge-tts")
     vault = Path(a.vault).resolve()
     voice = VOICES[a.voice]
     data = build_data.build(vault)
