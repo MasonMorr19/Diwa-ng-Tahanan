@@ -2838,6 +2838,6 @@ p, li, td, th, h1, h2, h3, h4, .genii-card, .mode-btn { overflow-wrap: anywhere;
 function set(v){document.documentElement.style.setProperty('--fz',String(v));try{localStorage.setItem('diwa-text-size',String(v))}catch(e){}}
 document.addEventListener('click',function(e){var b=e.target.closest('[data-fz]');if(!b)return;var i=S.indexOf(cur());if(i<0)i=1;i=Math.max(0,Math.min(S.length-1,i+(+b.dataset.fz)));set(S[i]);});})();
 </script>
-<script>/* open each chamber guide the first time it is seen */document.querySelectorAll('details.chamber-guide').forEach(function(d){var k='diwa-guide-seen-'+d.dataset.guide;try{if(!localStorage.getItem(k)){d.open=true;localStorage.setItem(k,'1')}}catch(e){}});</script>
+<script>/* the How to use boxes stay folded: one line at the top of each module, open it when you want it */</script>
 </body>
 </html>

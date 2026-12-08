@@ -80,6 +80,8 @@ label.chk{font-size:calc(13px*var(--fz,1));color:var(--capiz-dim);display:flex;g
 .word-pairs{display:flex;flex-wrap:wrap;gap:6px 10px;justify-content:center;margin:8px 0}.wp{display:inline-flex;flex-direction:column;align-items:center;min-width:3ch;font-size:calc(17px*var(--fz,1)*var(--tlz,1))}.wp small{font-size:calc(12px*var(--fz,1));opacity:.85}.wp.ok{color:var(--verdigris)}.wp.bad{color:var(--ember)}
 .task-now{outline:2px solid var(--brass);outline-offset:4px;border-radius:6px}
 tr.grp th{background:transparent;color:var(--brass);font-family:var(--mono);font-size:calc(11px*var(--fz,1));letter-spacing:.08em;text-transform:uppercase;padding-top:14px;text-align:left}
+.pill.on{background:var(--brass);color:var(--night);border-color:var(--brass)}
+.verse p.lit{background:rgba(201,162,90,.16);border-radius:6px;padding:2px 6px;margin-left:-6px;margin-right:-6px;outline:1px solid var(--brass)}
 .pill.rose{border-color:var(--rose);color:var(--rose)} .pill.peace{border-color:var(--verdigris);color:#9cc7bd} .pill.warn{border-color:var(--ember);color:#e0a08c}
 .muted{color:var(--capiz-dim)} .small{font-size:calc(12.5px*var(--fz,1))}
 /* palace */
@@ -808,9 +810,23 @@ function bindChecks(cur) {
 }
 
 /* ---------------- Grammar & words ---------------- */
+// Learning path: grammar notes in the order the study guides (S01, S02 ...) and then the exercises (ex-01 ...) first use them; the rest after
+let GPATH = null;
+function grammarPath() {
+  if (GPATH) return GPATH;
+  const seen = [], add = (n) => { if (GRAMMAR_BY[n] && !seen.includes(n)) seen.push(n); };
+  (D.study || []).slice().sort((a, b) => a.name.localeCompare(b.name)).forEach((g) => (g.links || []).forEach(add));
+  (D.exercises || []).slice().sort((a, b) => (+a.num || 999) - (+b.num || 999)).forEach((e) => (e.rules || []).forEach(add));
+  D.grammar.slice().sort((a, b) => a.name.localeCompare(b.name)).forEach((g) => add(g.name));
+  GPATH = seen; return seen;
+}
+// A plain title from the note's own summary: its first clause, short
+const plainTitle = (g) => { const t = String(g.summary || '').split(/(?<=[a-z)])[.:;](?:\s|$)| \(|: /)[0].trim(); return t.length > 70 ? t.slice(0, 67).replace(/\s+\S*$/, '') + '…' : t; };
 function viewLibrary(kind, sel, q) {
   const isG = kind === 'grammar';
-  const items = isG ? D.grammar : D.words;
+  const path = isG ? grammarPath() : [];
+  const order = isG ? (q.get('order') || 'path') : '';
+  const items = isG ? (order === 'path' ? path.map((n) => GRAMMAR_BY[n]) : D.grammar) : D.words;
   const term = (q.get('q') || '').toLowerCase();
   const cats = [...new Set(items.map((x) => x.cat).filter(Boolean))].sort();
   const cat = q.get('cat') || '';
@@ -818,17 +834,18 @@ function viewLibrary(kind, sel, q) {
   const cur = items.find((x) => x.name === sel) || shown[0];
   view.innerHTML = `<p class="eyebrow">${isG ? 'Balarila · grammar' : 'Salita · words'}</p><h1>${isG ? 'The rules, one idea per note' : 'Every word in the vault'}</h1>
   <div class="grid" style="grid-template-columns:minmax(220px,300px) minmax(0,1fr)">
-    <div class="panel"><div class="row" style="margin-bottom:10px"><input type="search" id="q" placeholder="Search" value="${esc(q.get('q') || '')}" style="flex:1"><select id="cat"><option value="">All</option>${cats.map((x) => `<option ${x === cat ? 'selected' : ''}>${esc(x)}</option>`).join('')}</select></div>
-      <div class="list">${shown.map((x) => `<button class="${cur && cur.name === x.name ? 'on' : ''}" data-item="${esc(x.name)}">${esc(isG ? x.name : x.tl)}<small>${esc(isG ? x.cat : (x.en || x.cat))}</small></button>`).join('') || '<p class="muted small">Nothing matches.</p>'}</div></div>
-    <div class="panel">${cur ? `<p class="eyebrow">${esc(cur.cat || kind)}</p><h2${isG ? '' : ' class="tlh"'}>${esc(isG ? cur.name : cur.tl)} ${isG ? '' : spk(cur.tl)}</h2>
+    <div class="panel"><div class="row" style="margin-bottom:10px"><input type="search" id="q" placeholder="Search" value="${esc(q.get('q') || '')}" style="flex:1"><select id="cat"><option value="">All</option>${cats.map((x) => `<option ${x === cat ? 'selected' : ''}>${esc(x)}</option>`).join('')}</select>${isG ? `<select id="ord" aria-label="Order"><option value="path" ${order === 'path' ? 'selected' : ''}>Learning path</option><option value="az" ${order === 'az' ? 'selected' : ''}>A to Z</option></select>` : ''}</div>
+      <div class="list">${shown.map((x) => `<button class="${cur && cur.name === x.name ? 'on' : ''}" data-item="${esc(x.name)}">${isG && order === 'path' ? `<span class="muted">${path.indexOf(x.name) + 1}.</span> ` : ''}${esc(isG ? x.name : x.tl)}${!isG && (P.drill['w:' + x.name] || {}).seen ? ` <span class="pill" title="box ${P.drill['w:' + x.name].box} of 5 in the drill">${'●'.repeat(P.drill['w:' + x.name].box)}${'○'.repeat(5 - P.drill['w:' + x.name].box)}</span>` : ''}<small>${esc(isG ? (plainTitle(x) || x.cat) : (x.en || x.cat))}</small></button>`).join('') || '<p class="muted small">Nothing matches.</p>'}</div></div>
+    <div class="panel">${cur ? `<p class="eyebrow">${esc(cur.cat || kind)}${isG ? ` · step ${path.indexOf(cur.name) + 1} of ${path.length} on the path` : ''}</p><h2${isG ? '' : ' class="tlh"'}>${esc(isG ? cur.name : cur.tl)} ${isG ? '' : spk(cur.tl)}</h2>${isG && plainTitle(cur) ? `<p class="sub" style="margin-top:-6px">${esc(plainTitle(cur))}</p>` : ''}
       ${isG ? '' : `<p class="small"><span class="bay" style="font-size:1.4rem">${esc(cur.baybayin)}</span> &nbsp; <span class="pill">Major, Tagalog sounds: ${esc(cur.major_tl || '–')}</span><span class="pill">English sounds: ${esc(cur.major_en || '–')}</span> <a class="small" href="#/pegs?w=${encodeURIComponent(cur.tl)}">open in the encoder</a></p>`}
       <div class="note-body">${cur.html}</div>
       ${isG ? grammarLinks(cur) : wordLinks(cur)}
-      ${isG ? teachBack(cur.name) : ''}` : ''}</div>
+      ${isG ? teachBack(cur.name) : ''}
+      ${isG && path[path.indexOf(cur.name) + 1] ? `<div class="row" style="margin-top:12px"><a class="btn primary" href="#/grammar/${encodeURIComponent(path[path.indexOf(cur.name) + 1])}">Next on the path: ${esc(path[path.indexOf(cur.name) + 1])} ›</a></div>` : ''}` : ''}</div>
   </div>`;
-  const nav = (name) => { const p = new URLSearchParams(); if ($('#q').value) p.set('q', $('#q').value); if ($('#cat').value) p.set('cat', $('#cat').value); location.hash = `#/${kind}/${encodeURIComponent(name || '')}${p.toString() ? '?' + p : ''}`; };
+  const nav = (name) => { const p = new URLSearchParams(); if ($('#q').value) p.set('q', $('#q').value); if ($('#cat').value) p.set('cat', $('#cat').value); if ($('#ord') && $('#ord').value !== 'path') p.set('order', $('#ord').value); location.hash = `#/${kind}/${encodeURIComponent(name || '')}${p.toString() ? '?' + p : ''}`; };
   view.querySelectorAll('[data-item]').forEach((b) => { b.onclick = () => nav(b.dataset.item); });
-  $('#q').onchange = () => nav(''); $('#cat').onchange = () => nav('');
+  $('#q').onchange = () => nav(''); $('#cat').onchange = () => nav(''); if ($('#ord')) $('#ord').onchange = () => nav(sel || '');
   bindTeach();
 }
 
@@ -842,7 +859,10 @@ function grammarLinks(g) {
 function wordLinks(w) {
   const ss = sentencesFor(w), isVerb = w.forms && Object.keys(w.forms).length;
   const ph = (D.phrases || []).filter((ps) => ps.phrases.some((x) => usesWord(x, w))).slice(0, 4);
-  return `<div class="links-box"><p class="eyebrow">Where this word lives</p>
+  // drill status: the word's own card, and the sentences with it
+  const wc = P.drill['w:' + w.name] || {}, seenS = ss.filter((x) => (P.drill[x.key] || {}).seen), knownS = ss.filter((x) => (P.drill[x.key] || {}).box >= 3);
+  const status = `<p class="small drill-status"><b>In your drill:</b> ${wc.seen ? `word card in box ${wc.box} of 5${wc.box >= 3 ? ' (known well)' : ''}, next due ${esc(wc.due || 'today')}` : 'word card not started yet'}${ss.length ? ` · sentences: ${seenS.length} of ${ss.length} practised, ${knownS.length} known well` : ''}.</p>`;
+  return `<div class="links-box"><p class="eyebrow">Where this word lives</p>${status}
     ${ss.length ? `<p class="small">Used in <b>${ss.length}</b> sentence${ss.length === 1 ? '' : 's'}:</p><ul class="note-body">${ss.slice(0, 5).map((s) => `<li><span class="tlh">${esc(s.tl)}</span> ${spk(s.tl)} <span class="muted small">${esc(s.en)}</span></li>`).join('')}</ul>` : '<p class="small muted">No practice sentence uses this word yet.</p>'}
     <div class="row">${ss.length ? `<a class="btn primary" href="#/drill?word=${encodeURIComponent(w.name)}&all=1">Drill ${ss.length > 1 ? 'these ' + ss.length : 'it'}</a>` : ''}
     ${isVerb ? `<a class="btn" href="#/forge/${encodeURIComponent(w.name)}">All its forms in Hurno</a>` : ''}
@@ -876,12 +896,22 @@ function bindTeach() {
 function viewRose() {
   const r = D.rose_check;
   const li = (arr, withPath) => arr.map((e) => `<li><a class="wl" data-note="${esc(e.note)}">${esc(e.note)}</a> <span class="muted small">${esc(e.type)}</span>${withPath && e.path ? `<div class="path">${e.path.map(esc).join(' → ')}</div>` : ''}</li>`).join('');
+  const named = r.named_by_rose || [], total = r.direct.length + r.via.length + named.length + r.loose.length;
+  const steps = r.via.map((e) => (e.path || []).length - 1).filter((n) => n > 0), far = steps.filter((n) => n > 3).length;
+  const avg = steps.length ? (steps.reduce((a, b) => a + b, 0) + r.direct.length) / (steps.length + r.direct.length) : 1;
+  const pct = total ? Math.round(100 * (total - r.loose.length) / total) : 100;
+  const types = [...new Set(r.direct.concat(r.via, named, r.loose).map((e) => e.type))].sort();
   view.innerHTML = `<p class="eyebrow">Tali kay Rose · the Rose check</p><h1>Does everything lead back to her?</h1>
-  <p class="sub">Each place, person, exercise and sentence should link to Rose, either directly or through a short chain of links. Maps and indexes don’t count, because they link to everything. Loose notes are the ones to tie in next time you are in Obsidian.</p>
-  <div class="stats"><div class="stat"><b>${r.direct.length}</b><span>link to Rose directly</span></div><div class="stat"><b>${r.via.length}</b><span>reach her through other notes</span></div><div class="stat"><b>${r.loose.length}</b><span>loose</span></div></div>
-  <div class="grid g3"><div class="panel"><h3>Loose</h3><ul class="note-body small">${li(r.loose) || '<li>None. Everything leads home.</li>'}</ul></div>
-  <div class="panel"><h3>Through other notes</h3><ul class="note-body small">${li(r.via, true)}</ul></div>
-  <div class="panel"><h3>Direct</h3><ul class="note-body small">${li(r.direct)}</ul></div></div>`;
+  <div class="panel health-card" style="margin-bottom:14px"><div class="stats">
+    <div class="stat"><b>${pct}%</b><span>tied to Rose</span></div>
+    <div class="stat"><b>${r.loose.length}</b><span>loose</span></div>
+    <div class="stat"><b>${avg.toFixed(1)}</b><span>steps to Rose on average</span></div>
+    <div class="stat"><b class="${far ? 'bad' : 'ok'}">${far}</b><span>more than 3 steps away</span></div></div>
+    <p class="small" style="margin-top:10px">${r.loose.length ? `<b>${r.loose.length}</b> note${r.loose.length === 1 ? '' : 's'} to tie in next time you are in Obsidian (list below).` : 'Every counted note leads home to Rose. ✓'} ${far ? `${far} reach her only in more than 3 steps; a direct link would bring them closer.` : 'All are within 3 steps, as the project rule asks.'}</p>
+    <details class="small"><summary>What is counted</summary><p>Counted: ${types.map(esc).join(', ')} notes (${total} in all). A note is <b>tied</b> if it links to Rose, reaches her through a chain of links (up to 4 steps), or Rose’s own note names it. Maps, guides and indexes are not used as links in a chain, because they link to everything and would prove nothing. Words, grammar and culture notes are not counted here.</p></details></div>
+  <div class="grid g3"><div class="panel"><h3>Loose · ${r.loose.length}</h3><ul class="note-body small">${li(r.loose) || '<li>None. Everything leads home.</li>'}</ul></div>
+  <details class="panel"><summary><b>Through other notes · ${r.via.length}</b></summary><ul class="note-body small">${li(r.via, true)}</ul></details>
+  <details class="panel"><summary><b>Direct · ${r.direct.length}</b>${named.length ? ` · named by Rose · ${named.length}` : ''}</summary><ul class="note-body small">${li(r.direct)}${li(named)}</ul></details></div>`;
 }
 
 /* ---------------- router ---------------- */
