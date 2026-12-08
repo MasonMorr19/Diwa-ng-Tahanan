@@ -35,12 +35,11 @@ sleepless nights, sweat, hardship, their whole life.
 
 The debt to parents is the deepest *utang na loob*: a debt of the inner self that can never be paid back in full, only honoured.
 
-## As printed in 1907
-
-*¿May mahal pa kaya sa hinin~gang tan~gan?*  
-*Ang iyong hinin~ga sa kanila'y utang.*  
-*Ang pinagpalaki sa iyo'y paghirang,*  
-*puyat, pawis, hirap at sampu n~g buhay.*  
+> [!old]- Old spelling · as printed in 1907
+> *¿May mahal pa kaya sa hinin~gang tan~gan?*  
+> *Ang iyong hinin~ga sa kanila'y utang.*  
+> *Ang pinagpalaki sa iyo'y paghirang,*  
+> *puyat, pawis, hirap at sampu n~g buhay.*  
 
 ⚠️ The modern spelling and the English are mine. Not speaker-checked.
 

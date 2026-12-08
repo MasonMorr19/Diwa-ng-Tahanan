@@ -35,12 +35,11 @@ what can be done today, do not leave for tomorrow.
 
 The last line is the Tagalog of 'don't put off till tomorrow what you can do today': *ngayon* (now, today) against *bukas* (tomorrow).
 
-## As printed in 1907
-
-*Kailan~gang harapi't siyasating lahat*  
-*ang sa pamamahay gawang nararapat,*  
-*at huag sayan~gin ang kabit nang oras,*  
-*magagawa n~gayo'y huag ipagpabukas.*  
+> [!old]- Old spelling · as printed in 1907
+> *Kailan~gang harapi't siyasating lahat*  
+> *ang sa pamamahay gawang nararapat,*  
+> *at huag sayan~gin ang kabit nang oras,*  
+> *magagawa n~gayo'y huag ipagpabukas.*  
 
 ⚠️ The modern spelling and the English are mine. Not speaker-checked. *kabit nang oras* is unclear to me; it may be a misprint for *kahit isang oras* (even one hour).
 

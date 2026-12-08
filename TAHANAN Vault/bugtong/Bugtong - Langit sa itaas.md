@@ -32,10 +32,8 @@ made-by: "tree"
 
 The two 'skies' are the halves of the shell, the water is coconut water. The same picture in two languages.
 
-## The old form
-
-*Langit ngato, langit baba, danom ti tengana.*  
-as printed in Starr no. 120 (Ilocano; Starr notes it in Tagalog too).
+> [!old]- Old spelling · as printed in Starr no. 120 (Ilocano; Starr notes it in Tagalog too)
+> *Langit ngato, langit baba, danom ti tengana.*
 
 ## Say it
 

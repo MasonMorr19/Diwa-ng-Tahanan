@@ -112,6 +112,7 @@ label.chk{font-size:calc(13px*var(--fz,1));color:var(--capiz-dim);display:flex;g
 .callout{border-left:3px solid var(--brass);background:var(--night-2);border-radius:8px;padding:10px 14px;margin:10px 0}
 .callout-title{font-weight:600;margin-bottom:4px;font-size:calc(1em + var(--en-down))}
 details.callout summary{cursor:pointer;font-weight:600;color:var(--brass-bright);font-size:calc(1em + var(--en-down))}
+.c-old{border-color:#8a8f9c} .old-switch{display:block;margin:0 0 8px auto;font-size:calc(13px*var(--fz,1))}
 .c-success{border-color:var(--verdigris)} .c-warning{border-color:var(--ember)}
 .field{font-size:calc(13px*var(--fz,1));margin:2px 0}.field .k{font-family:var(--mono);color:var(--brass)}.field i{color:var(--capiz-dim)}
 .list{display:grid;gap:6px;max-height:70vh;overflow:auto;padding-right:4px}
@@ -230,8 +231,20 @@ function openNote(name) {
   $('#noteType').textContent = n ? n.type : 'not in the app yet';
   $('#noteTitle').textContent = n ? n.title : name;
   $('#noteBody').innerHTML = (n ? n.html : '<p class="muted">This note is linked from the vault but has no page yet. Create it in Obsidian and run the build again.</p>') + learnLinks(name);
+  oldSpelling($('#noteBody'));
   const dlg = $('#noteDlg'); if (!dlg.open) dlg.showModal();
   dlg.scrollTop = 0;
+}
+// Old spellings (1905 / 1907 / 1909 prints) sit in "[!old]-" folds; one switch shows or hides them all, saved in diwa-old-spelling.
+function oldSpelling(root) {
+  const folds = root.querySelectorAll('details.c-old');
+  if (!folds.length) return;
+  const on = () => localStorage.getItem('diwa-old-spelling') === '1';
+  const sw = document.createElement('button');
+  sw.className = 'pill old-switch';
+  const paint = () => { sw.textContent = on() ? '📜 Old spelling: shown · hide' : '📜 Old spelling: hidden · show'; sw.setAttribute('aria-pressed', on()); folds.forEach((d) => { d.open = on(); }); };
+  sw.onclick = () => { localStorage.setItem('diwa-old-spelling', on() ? '0' : '1'); paint(); };
+  root.prepend(sw); paint();
 }
 $('#noteClose').onclick = () => $('#noteDlg').close();
 document.addEventListener('click', (ev) => {

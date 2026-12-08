@@ -33,7 +33,7 @@ def verse_note(v, names):
     L += [f"> *{line}*" for line in modern]
     L += ["", "## In English", ""] + [f"{line}  " for line in en] + ["",
           "## Why it matters", "", note, "",
-          "## As printed in " + str(B["year"]), ""] + [f"*{line}*  " for line in orig] + ["",
+          f"> [!old]- Old spelling · as printed in {B['year']}"] + [f"> *{line}*  " for line in orig] + ["",
           "⚠️ The modern spelling and the English are mine. Not speaker-checked." + (f" {doubt}" if doubt else ""), "",
           "## Baybayin (first line)", "", bay(modern[0]), "",
           "## Say it", "", f"- *Rose, basahin natin ito nang malakas.* · Rose, let's read this aloud.", "",

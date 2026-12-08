@@ -35,12 +35,11 @@ of habits short of good teaching.
 
 The house shows the *loob* of the people inside: order outside, gentleness inside.
 
-## As printed in 1907
-
-*Bahay na maayos ay parang salamin*  
-*n~g nagawing buhay sa pagka-mahinhin;*  
-*bahay na magulo'y nagpasabing tambing*  
-*n~g ugaling salat sa turong magaling.*  
+> [!old]- Old spelling · as printed in 1907
+> *Bahay na maayos ay parang salamin*  
+> *n~g nagawing buhay sa pagka-mahinhin;*  
+> *bahay na magulo'y nagpasabing tambing*  
+> *n~g ugaling salat sa turong magaling.*  
 
 ⚠️ The modern spelling and the English are mine. Not speaker-checked.
 

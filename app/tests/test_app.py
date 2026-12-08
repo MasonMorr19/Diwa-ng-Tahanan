@@ -109,6 +109,13 @@ class VaultBuild(unittest.TestCase):
         cousins = [f for b in t["branches"] for tw in b["twigs"] for f in tw["fruit"] if f["kind"] == "pinsan"]
         self.assertGreaterEqual(len(cousins), 1)
         self.assertTrue(all(f.get("tl") for f in cousins))
+        vault = APP.parent / "TAHANAN Vault"
+        for sub in ("bugtong", "tula", "pinsan"):
+            for f in (vault / sub).glob("*.md"):
+                txt = f.read_text(encoding="utf-8")
+                if "Old spelling" in txt:
+                    self.assertIn("> [!old]- Old spelling", txt, f"{f.name}: old spelling must sit in a closed fold")
+        self.assertNotIn("| 1905 spelling | Tagalog", (vault / "pinsan" / "Pinsan - Ang lawas.md").read_text(encoding="utf-8"))
 
     def test_public_phone_copy_drops_our_own_day(self):
         sys.path.insert(0, str(APP.parent / "tools"))

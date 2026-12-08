@@ -32,10 +32,8 @@ made-by: "tree"
 
 Starr no. 365 (Bisayan) has the same picture: "When pulled it is a cane; when pushed a tent."
 
-## The old form
-
-*Maguin bongbong isimpan, / Saca maguing mongmongan.*  
-as printed in the old form quoted in the Tuttle notes.
+> [!old]- Old spelling · as printed in the old form quoted in the Tuttle notes
+> *Maguin bongbong isimpan, / Saca maguing mongmongan.*
 
 ## Say it
 

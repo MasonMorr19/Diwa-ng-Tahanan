@@ -32,12 +32,10 @@ made-by: "tree"
 
 The 'bullets' are the black seeds. The Hawaiʻi lesson's version is a house full of pebbles, and Starr no. 137 (Pampangan) is a pocket full of peppercorns.
 
-## The old form
+> [!old]- Old spelling · as printed in Starr no. 136 (Tagalog)
+> *Bahay ni Santa Ana punong puno nang bala.*
 
-*Bahay ni Santa Ana punong puno nang bala.*  
-as printed in Starr no. 136 (Tagalog).
-
-⚠️ The spelling above is my own modern spelling of the old form. Not speaker-checked.
+⚠️ The riddle above is my own modern spelling of the old form. Not speaker-checked.
 
 ## Say it
 

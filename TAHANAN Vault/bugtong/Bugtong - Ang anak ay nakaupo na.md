@@ -32,10 +32,8 @@ made-by: "tree"
 
 The vine (the mother) creeps on the ground; the fruit (the child) sits. Same picture in Bisayan in 1909 and in Tagalog today.
 
-## The old form
-
-*Ang iloy naga camang ang bata naga pungco.*  
-as printed in Starr no. 402 (Bisayan, Hiligaynon-like).
+> [!old]- Old spelling · as printed in Starr no. 402 (Bisayan, Hiligaynon-like)
+> *Ang iloy naga camang ang bata naga pungco.*
 
 ## Say it
 

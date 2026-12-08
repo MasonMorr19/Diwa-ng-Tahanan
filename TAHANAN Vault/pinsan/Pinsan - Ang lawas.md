@@ -19,41 +19,74 @@ made-by: "tree"
 > [!noun] 🍊 Pinsan · cousin words · Ang lawas · the body in Bisaya and Tagalog
 > Twenty-nine body words. Most are close cousins of Tagalog (*ulo*, *mata*, *ilong*, *dugo*, *tuhod*); a few are false friends that point at a different part of the body.
 
-| English | Bisaya today | Badlit | 1905 spelling | Tagalog | Note |
-|---|---|---|---|---|---|
-| body | **láwas** | ᜎᜏᜐ᜔ | *Ang lauas sa tao* | [[katawan]] |  |
-| head | **ulo** | ᜂᜎᜓ | *Ang olo* | [[ulo]] |  |
-| face | **náwong** | ᜈᜏᜓᜅ᜔ | *Naong* | [[mukha]] | Also in [[bagag nawong (Bis)]]. |
-| hair | **buhók** | ᜊᜓᜑᜓᜃ᜔ | *Buhoc* | [[buhok]] |  |
-| eye | **matá** | ᜋᜆ | *Usa ca mata* | [[mata]] |  |
-| ear | **dalúnggan** | ᜇᜎᜓᜅᜈ᜔ | *Ang dalonggan* | [[tenga]] | Wiktionary marks *dalonggan* as the obsolete spelling. |
-| nose | **ilong** | ᜁᜎᜓᜅ᜔ | *Ang ilong* | [[ilong]] |  |
-| mouth | **bâbâ** | ᜊᜊ | *Ang baba* | [[bibig]] | False friend: Tagalog [[baba]] means down. |
-| tooth | **ngipon** | ᜅᜒᜉᜓᜈ᜔ | *Usa ca ngipon* | [[ngipin]] |  |
-| tongue | **dilà** | ᜇᜒᜎ | *Ang dilá* | [[dila]] |  |
-| cheek | **áping** | ᜀᜉᜒᜅ᜔ | *Ang mga aping* | [[pisngi]] |  |
-| neck | **liog** | ᜎᜒᜂᜄ᜔ | *Ang li-og* | [[leeg]] |  |
-| shoulder | **abaga** | ᜀᜊᜄ | *Mga abaga* | [[balikat]] |  |
-| throat | **tutunlan** | ᜆᜓᜆᜓᜈ᜔ᜎᜈ᜔ | *Totonlan* | [[lalamunan]] |  |
-| belly | **tiyan** | ᜆᜒᜌᜈ᜔ | *Tiyan* | [[tiyan]] |  |
-| back | **bukòbukò** | ᜊᜓᜃᜓᜊᜓᜃᜓ | *Ang boco boco* | [[likod]] |  |
-| waist | **hawak** | ᜑᜏᜃ᜔ | *Ang hauac* | [[baywang]] | False friend: Tagalog [[hawak]] means hold. |
-| arm | **bukton** | ᜊᜓᜃ᜔ᜆᜓᜈ᜔ | *Usa ca bucton* | [[braso]] |  |
-| hand | **kamót** | ᜃᜋᜓᜆ᜔ | *Usa ca camot* | [[kamay]] |  |
-| palm | **palád** | ᜉᜎᜇ᜔ | *Ang palad* | [[palad]] | In both languages *palad* is also fate. |
-| thigh, leg | **páa** | ᜉᜀ | *Usa ca pa-a* | [[binti]] | False friend: Tagalog [[paa]] is the foot. |
-| knee | **túhod** | ᜆᜓᜑᜓᜇ᜔ | *Ang tohod* | [[tuhod]] |  |
-| foot | **tiíl** | ᜆᜒᜁᜎ᜔ | *Usa ca ti-il* | [[paa]] |  |
-| skin | **panit** | ᜉᜈᜒᜆ᜔ | *Panit* | [[balat]] |  |
-| bone | **bukog** | ᜊᜓᜃᜓᜄ᜔ | *Ang mga bucog* | [[buto]] |  |
-| heart | **kásingkásing** | ᜃᜐᜒᜅ᜔ᜃᜐᜒᜅ᜔ | *Ang casing casing* | [[puso]] | Also [[kasingkasing (Bis)]]. |
-| lung | **bagà** | ᜊᜄ | *Mga bag-a* | [[baga]] |  |
-| blood | **dugó** | ᜇᜓᜄᜓ | *Dugo* | [[dugo]] |  |
-| nail | **kukó** | ᜃᜓᜃᜓ | *Ang mga coco* | [[kuko]] |  |
+| English | Bisaya today | Badlit | Tagalog | Note |
+|---|---|---|---|---|
+| body | **láwas** | ᜎᜏᜐ᜔ | [[katawan]] |  |
+| head | **ulo** | ᜂᜎᜓ | [[ulo]] |  |
+| face | **náwong** | ᜈᜏᜓᜅ᜔ | [[mukha]] | Also in [[bagag nawong (Bis)]]. |
+| hair | **buhók** | ᜊᜓᜑᜓᜃ᜔ | [[buhok]] |  |
+| eye | **matá** | ᜋᜆ | [[mata]] |  |
+| ear | **dalúnggan** | ᜇᜎᜓᜅᜈ᜔ | [[tenga]] | Wiktionary marks *dalonggan* as the obsolete spelling. |
+| nose | **ilong** | ᜁᜎᜓᜅ᜔ | [[ilong]] |  |
+| mouth | **bâbâ** | ᜊᜊ | [[bibig]] | False friend: Tagalog [[baba]] means down. |
+| tooth | **ngipon** | ᜅᜒᜉᜓᜈ᜔ | [[ngipin]] |  |
+| tongue | **dilà** | ᜇᜒᜎ | [[dila]] |  |
+| cheek | **áping** | ᜀᜉᜒᜅ᜔ | [[pisngi]] |  |
+| neck | **liog** | ᜎᜒᜂᜄ᜔ | [[leeg]] |  |
+| shoulder | **abaga** | ᜀᜊᜄ | [[balikat]] |  |
+| throat | **tutunlan** | ᜆᜓᜆᜓᜈ᜔ᜎᜈ᜔ | [[lalamunan]] |  |
+| belly | **tiyan** | ᜆᜒᜌᜈ᜔ | [[tiyan]] |  |
+| back | **bukòbukò** | ᜊᜓᜃᜓᜊᜓᜃᜓ | [[likod]] |  |
+| waist | **hawak** | ᜑᜏᜃ᜔ | [[baywang]] | False friend: Tagalog [[hawak]] means hold. |
+| arm | **bukton** | ᜊᜓᜃ᜔ᜆᜓᜈ᜔ | [[braso]] |  |
+| hand | **kamót** | ᜃᜋᜓᜆ᜔ | [[kamay]] |  |
+| palm | **palád** | ᜉᜎᜇ᜔ | [[palad]] | In both languages *palad* is also fate. |
+| thigh, leg | **páa** | ᜉᜀ | [[binti]] | False friend: Tagalog [[paa]] is the foot. |
+| knee | **túhod** | ᜆᜓᜑᜓᜇ᜔ | [[tuhod]] |  |
+| foot | **tiíl** | ᜆᜒᜁᜎ᜔ | [[paa]] |  |
+| skin | **panit** | ᜉᜈᜒᜆ᜔ | [[balat]] |  |
+| bone | **bukog** | ᜊᜓᜃᜓᜄ᜔ | [[buto]] |  |
+| heart | **kásingkásing** | ᜃᜐᜒᜅ᜔ᜃᜐᜒᜅ᜔ | [[puso]] | Also [[kasingkasing (Bis)]]. |
+| lung | **bagà** | ᜊᜄ | [[baga]] |  |
+| blood | **dugó** | ᜇᜓᜄᜓ | [[dugo]] |  |
+| nail | **kukó** | ᜃᜓᜃᜓ | [[kuko]] |  |
 
-## How to read the old spelling
+Accent marks in *Bisaya today* show the stressed syllable, as Wiktionary gives it. *Badlit* is the Visayan name for the same old script as Baybayin; it is written here with the modern final-consonant mark.
 
-The 1905 book spells Bisaya the Spanish way: *c* for k (*camot* = kamót), *u* before a vowel for w (*lauas* = láwas), *o* where today's spelling has u (*olo* = ulo). Accent marks in *Bisaya today* show the stressed syllable, as Wiktionary gives it. *Badlit* is the Visayan name for the same old script as Baybayin; it is written here with the modern final-consonant mark.
+> [!old]- Old spelling · as printed in 1905
+> The 1905 book spells Bisaya the Spanish way: *c* for k (*camot* = kamót), *u* before a vowel for w (*lauas* = láwas), *o* where today's spelling has u (*olo* = ulo).
+>
+> | English | 1905 spelling | Bisaya today |
+> |---|---|---|
+> | body | *Ang lauas sa tao* | láwas |
+> | head | *Ang olo* | ulo |
+> | face | *Naong* | náwong |
+> | hair | *Buhoc* | buhók |
+> | eye | *Usa ca mata* | matá |
+> | ear | *Ang dalonggan* | dalúnggan |
+> | nose | *Ang ilong* | ilong |
+> | mouth | *Ang baba* | bâbâ |
+> | tooth | *Usa ca ngipon* | ngipon |
+> | tongue | *Ang dilá* | dilà |
+> | cheek | *Ang mga aping* | áping |
+> | neck | *Ang li-og* | liog |
+> | shoulder | *Mga abaga* | abaga |
+> | throat | *Totonlan* | tutunlan |
+> | belly | *Tiyan* | tiyan |
+> | back | *Ang boco boco* | bukòbukò |
+> | waist | *Ang hauac* | hawak |
+> | arm | *Usa ca bucton* | bukton |
+> | hand | *Usa ca camot* | kamót |
+> | palm | *Ang palad* | palád |
+> | thigh, leg | *Usa ca pa-a* | páa |
+> | knee | *Ang tohod* | túhod |
+> | foot | *Usa ca ti-il* | tiíl |
+> | skin | *Panit* | panit |
+> | bone | *Ang mga bucog* | bukog |
+> | heart | *Ang casing casing* | kásingkásing |
+> | lung | *Mga bag-a* | bagà |
+> | blood | *Dugo* | dugó |
+> | nail | *Ang mga coco* | kukó |
 
 ## Say it
 

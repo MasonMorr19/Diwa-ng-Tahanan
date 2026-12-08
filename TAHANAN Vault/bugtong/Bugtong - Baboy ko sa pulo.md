@@ -32,10 +32,8 @@ made-by: "tree"
 
 The nails are the jackfruit's knobbly skin.
 
-## The old form
-
-*Babuy sa pulo, ang balahibu ay paco.*  
-as printed in Starr no. 128 (Tagalog).
+> [!old]- Old spelling · as printed in Starr no. 128 (Tagalog)
+> *Babuy sa pulo, ang balahibu ay paco.*
 
 ## Say it
 
