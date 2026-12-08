@@ -384,7 +384,7 @@ Everything is described in detail in **[`app/README.md`](app/README.md)**. In sh
 |---|---|
 | **Tahanan** | Rose at the centre with the 24 loci. Each station shows its number, and a station that holds a pook shows a ⌂ button; under the stations, **Mga pook** opens each barangay or nayon with its three rooms. Walk any locus's seven stations, see each seal, or auto-walk the whole palace. Each locus shows its **salawikain** (proverb seal). The counters show sentences, exercises, stations filled and **lanterns lit**: a station's lantern lights once you have practised its seal sentence, and it never goes out. |
 | **Pagsasanay** | Sentence drill with five Leitner boxes. Three modes: Tagalog → English, English → Tagalog, and build the sentence. Filter by rule, locus, Rose or peace. **Weak links first** puts the cards whose notes sit furthest from Rose at the front. **A day's practice** is every review that is due plus a few new cards (10 by default; *New cards a day* sets 5 to 30 or no limit). New cards come Rose first, then the easier and shorter lines. *Lingguhan · your weeks* under the drill shows how many new Tagalog words you met each week for the last 12 weeks, and how many you know well (box 3 or higher). Days start at your own midnight. |
-| **Hurno** | Verb forge: every root as a focus × aspect grid with Baybayin; *Quiz me* hides forms. |
+| **Hurno** | Verb forge: every root as a focus × aspect grid with Baybayin; *Quiz me* hides forms. *Drill all sentences with* a root practises every sentence that uses one of its forms. |
 | **Tinig** | Listen and speak: a recorded neural voice or the browser voice, microphone scoring, shadowing and syllable-by-syllable playback. |
 | **Aral** | The study guides with canvas maps, saved tasks and fold-out questions. |
 | **Parirala** | Every phrase set with audio, beats and an English-first quiz. |
@@ -397,7 +397,7 @@ Everything is described in detail in **[`app/README.md`](app/README.md)**. In sh
 | **Baybayin** | Live transliteration + a reading quiz from your own words. |
 | **Rehiyon** | Bisaya and Kapampangan words: pick the language, then a theme; each word shows its sound, meaning and Tagalog bridge, with a quiz. Kapampangan words also have pictures and seasons. |
 | **Kultura** | Culture, story and side-wing notes with their vocabulary. Each note says **where it comes from**, and a **Loob muna** box asks for the inside (Filipino) view first, then your own comparison. |
-| **Balarila / Salita** | Searchable grammar and word notes; wikilinks open in place. Every grammar note has a **Turo · teach it back** box: say it simply, your own example, where it gets fuzzy, and a sentence that breaks it. |
+| **Balarila / Salita** | Searchable grammar and word notes; wikilinks open in place. Every grammar note has a **Turo · teach it back** box: say it simply, your own example, where it gets fuzzy, and a sentence that breaks it. Each rule links to its drill, exercises and study guides; each word lists the sentences that use it, with a drill button and, for verbs, a jump to Hurno. |
 | **Rose check** | Which notes lead back to Rose, and by which path. |
 | **Six modules** | Opens `tahanan-app.html` (below). |
 

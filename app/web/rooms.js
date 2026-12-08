@@ -173,7 +173,8 @@ R.forge = {
     const hidden = new Set(); if (quiz) foci.forEach((f, i) => ASP.forEach((_, j) => { if (Math.random() < 0.55) hidden.add(i + ':' + j); }));
     const cell = (f, i, j) => { const form = cur.forms[f][j]; const id = i + ':' + j;
       return hidden.has(id) ? `<td><input type="text" data-ans="${esc(form)}" placeholder="?" style="width:100%"></td>` : `<td><b>${esc(form)}</b> ${spk(form)}<div class="bay muted small">${esc(baybayin(form))}</div></td>`; };
-    const ex = D.sentences.filter((s) => s.words && s.words.some((w) => (w.links || []).includes(cur.name))).slice(0, 6);
+    const uses = window.DIWA_USES || ((s, w) => s.words && s.words.some((x) => (x.links || []).includes(w.name)));
+    const exAll = D.sentences.filter((s) => s.en && uses(s, cur)), ex = exAll.slice(0, 6);
     const pat = (cur.relations && cur.relations.pattern) || [];
     view.innerHTML = `<p class="eyebrow">Hurno ng Pandiwa · verb forge</p><h1>Every form of a root, in one grid</h1>
     <p class="sub">The affix chooses the focus (who or what is the topic); the repeated first syllable marks the aspect. Tap 🔈 to hear a form. Quiz mode hides about half the forms for you to forge.</p>
@@ -184,7 +185,8 @@ R.forge = {
           <a class="btn" href="#/forge/${encodeURIComponent(cur.name)}${quiz ? '' : '?quiz=1'}">${quiz ? 'Show all forms' : 'Quiz me'}</a>${quiz ? '<button class="btn primary" id="chk">Check</button><span id="score" class="small"></span>' : ''}</div>
         <div class="note-body"><table><thead><tr><th>Focus</th>${ASP.map((a, j) => `<th>${a}<div class="muted small">${ASP_TL[j]}</div></th>`).join('')}</tr></thead>
         <tbody>${foci.map((f, i) => `<tr><th>${esc(f)}</th>${ASP.map((_, j) => cell(f, i, j)).join('')}</tr>`).join('')}</tbody></table></div>
-        ${ex.length ? `<h3 style="margin-top:16px">In your sentences</h3><ul class="note-body">${ex.map((s) => `<li>${esc(s.tl)} ${spk(s.tl)} <span class="muted small">${esc(s.en)}</span></li>`).join('')}</ul>` : ''}
+        ${ex.length ? `<h3 style="margin-top:16px">In your sentences</h3><ul class="note-body">${ex.map((s) => `<li>${esc(s.tl)} ${spk(s.tl)} <span class="muted small">${esc(s.en)}</span></li>`).join('')}</ul>
+        <div class="row"><a class="btn primary" href="#/drill?word=${encodeURIComponent(cur.name)}&all=1">Drill ${exAll.length > 1 ? 'all ' + exAll.length + ' sentences' : 'this sentence'} with ${esc(cur.tl)}</a><a class="btn" href="#/words/${encodeURIComponent(cur.name)}">Open in Salita</a></div>` : ''}
         <p class="small muted" style="margin-top:12px">Forms come from the word note’s Forms table: <a class="wl" data-note="${esc(cur.name)}">open ${esc(cur.name)}</a>.</p></div></div>`;
     view.querySelectorAll('[data-v]').forEach((b) => { b.onclick = () => { location.hash = '#/forge/' + encodeURIComponent(b.dataset.v) + (quiz ? '?quiz=1' : ''); }; });
     if (quiz) $('#chk').onclick = () => { let ok = 0, n = 0; view.querySelectorAll('input[data-ans]').forEach((inp) => { n++; const good = norm(inp.value) === norm(inp.dataset.ans); if (good) ok++; inp.style.borderColor = good ? 'var(--verdigris)' : 'var(--ember)'; if (!good) inp.title = inp.dataset.ans; }); $('#score').textContent = `${ok} of ${n} right` + (ok < n ? ' · hover a red box for the answer' : ' · Magaling!'); if (ok === n) ctx.logToday('correct'); ctx.saveP(); };

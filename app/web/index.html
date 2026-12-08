@@ -99,6 +99,7 @@ label.chk{font-size:calc(13px*var(--fz,1));color:var(--capiz-dim);display:flex;g
 .tile.used{opacity:.25;pointer-events:none}
 .built{font-family:var(--serif);font-size:1.5rem;min-height:2em;border-bottom:1px dashed var(--panel-edge);width:100%;padding:6px}
 .boxes{display:flex;gap:6px;justify-content:center;margin-top:8px}
+.links-box{margin-top:16px;border-top:1px solid var(--panel-edge);padding-top:12px}
 .today-row{margin-top:10px;justify-content:space-between;border-top:1px solid var(--panel-edge);padding-top:10px}
 .weeks{margin-top:14px}.weeks-svg{width:100%;max-width:520px;display:block;margin:6px 0}
 .weeks-svg .wk-v{font-family:var(--mono);font-size:11px;fill:var(--capiz)}.weeks-svg .wk-l{font-family:var(--mono);font-size:10px;fill:var(--capiz-dim)}
@@ -487,6 +488,21 @@ function dueCards(list) {
   const t = today();
   return (list || D.sentences).filter((s) => { const c2 = cardState(s); return !c2.due || c2.due <= t; });
 }
+/* Links between rooms: which sentences use a word (by its links or any of its forms) */
+const WORDS_BY = {}; (D.words || []).forEach((w) => { WORDS_BY[w.name] = w; });
+function wordForms(w) {
+  if (!w._forms) { w._forms = new Set([(w.tl || w.name).toLowerCase()]); Object.values(w.forms || {}).forEach((a) => a.forEach((x) => String(x).toLowerCase().split(/[\s/,]+/).forEach((y) => y && w._forms.add(y)))); }
+  return w._forms;
+}
+function usesWord(s, w) {
+  if (!w) return false;
+  if ((s.words || []).some((x) => (x.links || []).includes(w.name))) return true;
+  const f = wordForms(w); return tlWords(s.tl).some((t) => f.has(t));
+}
+window.DIWA_USES = usesWord;
+function sentencesFor(w) { return w ? D.sentences.filter((s) => s.en && usesWord(s, w)) : []; }
+function exercisesFor(rule) { return D.exercises.filter((e) => (e.rules || []).includes(rule)); }
+function guidesFor(name) { return (D.study || []).filter((g) => (g.links || []).includes(name)); }
 /* Daily cap: a few new cards a day plus every card that is due. Reviews are never capped. */
 const NEW_CAPS = [5, 10, 15, 20, 30, 0]; // 0 = no limit
 function newCap() { const v = (P.settings || {}).newPerDay; return v === undefined ? 10 : v; }
@@ -527,9 +543,10 @@ function viewDrill(q) {
   const cards = drillCards()[src] || drillCards().sentences;
   const rules = [...new Set(cards.flatMap((s) => s.rules))].sort();
   const loci = D.loci.map((l) => l.name);
-  const f = { src, rule: q.get('rule') || '', locus: q.get('locus') || '', rose: q.get('rose') === '1', peace: q.get('peace') === '1', mode: q.get('mode') || 'tl', all: q.get('all') === '1', weak: q.get('weak') === '1' };
+  const f = { src, rule: q.get('rule') || '', locus: q.get('locus') || '', rose: q.get('rose') === '1', peace: q.get('peace') === '1', mode: q.get('mode') || 'tl', all: q.get('all') === '1', weak: q.get('weak') === '1', word: q.get('word') || '' };
   if (f.mode === 'build' && src === 'words') f.mode = 'tl';
-  let pool = cards.filter((s) => (!f.rule || s.rules.includes(f.rule)) && (!f.locus || s.locus === f.locus) && (!f.rose || s.rose) && (!f.peace || s.peace) && s.en);
+  const fw = f.word ? WORDS_BY[f.word] : null;
+  let pool = cards.filter((s) => (!fw || (s.src !== 'words' && usesWord(s, fw))) && (!f.rule || s.rules.includes(f.rule)) && (!f.locus || s.locus === f.locus) && (!f.rose || s.rose) && (!f.peace || s.peace) && s.en);
   const tq = todayQueue(pool);
   let queue;
   if (f.all) {
@@ -554,6 +571,7 @@ function viewDrill(q) {
     <label class="chk"><input type="checkbox" id="fPeace" ${f.peace ? 'checked' : ''}> peace words</label>
     <label class="chk"><input type="checkbox" id="fAll" ${f.all ? 'checked' : ''}> include not-yet-due</label>
     <label class="chk" title="Cards whose notes sit furthest from Rose in the vault come first, so the loosest links get the most practice."><input type="checkbox" id="fWeak" ${f.weak ? 'checked' : ''}> weak links first</label>
+    ${fw ? `<span class="pill">with <b>${esc(fw.tl)}</b> <a href="#" id="fWordX" title="Drill everything again">×</a></span>` : ''}
     <span class="muted small" style="margin-left:auto">${queue.length} of ${pool.length} in this set</span>
   </div>
   <div class="row today-row"><span class="small" id="todayLine">${todayLine(pool)}</span>
@@ -565,10 +583,12 @@ function viewDrill(q) {
     const p = new URLSearchParams();
     const v = { src: $('#fSrc').value, rule: $('#fSrc').value === f.src ? $('#fRule').value : '', locus: $('#fLocus').value, mode: $('#fMode').value };
     Object.entries(v).forEach(([k, x]) => { if (x && !(k === 'mode' && x === 'tl') && !(k === 'src' && x === 'sentences')) p.set(k, x); });
+    if (f.word) p.set('word', f.word);
     if ($('#fRose').checked) p.set('rose', '1'); if ($('#fPeace').checked) p.set('peace', '1'); if ($('#fAll').checked) p.set('all', '1'); if ($('#fWeak').checked) p.set('weak', '1');
     location.hash = '#/drill' + (p.toString() ? '?' + p : '');
   };
   ['#fSrc', '#fRule', '#fLocus', '#fMode', '#fRose', '#fPeace', '#fAll', '#fWeak'].forEach((id) => { $(id).onchange = upd; });
+  if ($('#fWordX')) $('#fWordX').onclick = (e) => { e.preventDefault(); f.word = ''; upd(); };
   $('#fCap').onchange = () => { P.settings = Object.assign({}, P.settings, { newPerDay: +$('#fCap').value }); saveP(); viewDrill(q); };
   showCard(); renderBoxes(pool); renderWeeks();
 }
@@ -703,13 +723,30 @@ function viewLibrary(kind, sel, q) {
     <div class="panel">${cur ? `<p class="eyebrow">${esc(cur.cat || kind)}</p><h2${isG ? '' : ' class="tlh"'}>${esc(isG ? cur.name : cur.tl)} ${isG ? '' : spk(cur.tl)}</h2>
       ${isG ? '' : `<p class="small"><span class="bay" style="font-size:1.4rem">${esc(cur.baybayin)}</span> &nbsp; <span class="pill">Major, Tagalog sounds: ${esc(cur.major_tl || '–')}</span><span class="pill">English sounds: ${esc(cur.major_en || '–')}</span> <a class="small" href="#/pegs?w=${encodeURIComponent(cur.tl)}">open in the encoder</a></p>`}
       <div class="note-body">${cur.html}</div>
-      <div class="row" style="margin-top:14px">${isG ? `<a class="btn" href="#/drill?rule=${encodeURIComponent(cur.name)}&all=1">Drill sentences that use this</a>` : ''}</div>
+      ${isG ? grammarLinks(cur) : wordLinks(cur)}
       ${isG ? teachBack(cur.name) : ''}` : ''}</div>
   </div>`;
   const nav = (name) => { const p = new URLSearchParams(); if ($('#q').value) p.set('q', $('#q').value); if ($('#cat').value) p.set('cat', $('#cat').value); location.hash = `#/${kind}/${encodeURIComponent(name || '')}${p.toString() ? '?' + p : ''}`; };
   view.querySelectorAll('[data-item]').forEach((b) => { b.onclick = () => nav(b.dataset.item); });
   $('#q').onchange = () => nav(''); $('#cat').onchange = () => nav('');
   bindTeach();
+}
+
+function grammarLinks(g) {
+  const n = D.sentences.filter((s) => s.en && s.rules.includes(g.name)).length, ex = exercisesFor(g.name), gd = guidesFor(g.name);
+  return `<div class="links-box"><p class="eyebrow">Practise this rule</p><div class="row">
+    ${n ? `<a class="btn primary" href="#/drill?rule=${encodeURIComponent(g.name)}&all=1">Drill ${n} sentence${n === 1 ? '' : 's'} that use this</a>` : '<span class="muted small">No sentences are tagged with this rule yet.</span>'}
+    ${ex.map((e) => `<a class="btn" href="#/exercises/${encodeURIComponent(e.name)}">${esc(e.name.replace(/^ex-/, 'Exercise '))}</a>`).join('')}
+    ${gd.map((x) => `<a class="btn" href="#/study/${encodeURIComponent(x.name)}">Guide ${esc(x.name)}</a>`).join('')}</div></div>`;
+}
+function wordLinks(w) {
+  const ss = sentencesFor(w), isVerb = w.forms && Object.keys(w.forms).length;
+  const ph = (D.phrases || []).filter((ps) => ps.phrases.some((x) => usesWord(x, w))).slice(0, 4);
+  return `<div class="links-box"><p class="eyebrow">Where this word lives</p>
+    ${ss.length ? `<p class="small">Used in <b>${ss.length}</b> sentence${ss.length === 1 ? '' : 's'}:</p><ul class="note-body">${ss.slice(0, 5).map((s) => `<li><span class="tlh">${esc(s.tl)}</span> ${spk(s.tl)} <span class="muted small">${esc(s.en)}</span></li>`).join('')}</ul>` : '<p class="small muted">No practice sentence uses this word yet.</p>'}
+    <div class="row">${ss.length ? `<a class="btn primary" href="#/drill?word=${encodeURIComponent(w.name)}&all=1">Drill ${ss.length > 1 ? 'these ' + ss.length : 'it'}</a>` : ''}
+    ${isVerb ? `<a class="btn" href="#/forge/${encodeURIComponent(w.name)}">All its forms in Hurno</a>` : ''}
+    ${ph.map((ps) => `<a class="btn" href="#/phrases/${encodeURIComponent(ps.name)}">Phrases · ${esc(ps.name)}</a>`).join('')}</div></div>`;
 }
 
 /* ---------------- Turo: teach it back (Feynman) ---------------- */
