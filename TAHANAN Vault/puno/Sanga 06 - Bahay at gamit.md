@@ -34,12 +34,14 @@ ocm: "340 Structures, 350 Equipment of buildings, 410 Tools"
 9 of 15 words · growing · 51 Tatoeba sentences touch it
 
 - dahon:: [[mesa]], [[upuan]], [[kama]], [[silya]], [[aparador]], [[kumot]], [[kurtina]], [[banig]], [[bangko]]
+- bunga:: [[Bugtong - Sa araw ay bungbong]]
 
 ### 06.3 Gamit sa bahay · Household objects
 
 18 of 30 words · growing · 78 Tatoeba sentences touch it
 
 - dahon:: [[baso]], [[kutsara]], [[tinidor]], [[pinggan]], [[plato]], [[susi]], [[ilaw]], [[tela]], [[baraha]], [[larawan]], [[tasa]], [[kutsilyo]], [[kahon]], [[bote]], [[mangkok]], [[gunting]], [[lampara]], [[orasan]]
+- bunga:: [[Bugtong - Isang butil ng palay]], [[Bugtong - Hindi madangkal]], [[Bugtong - Nang ibaba ko]]
 
 ### 06.4 Gawaing bahay · Housework
 

@@ -27,6 +27,7 @@ ocm: "240 Agriculture, 220 Food quest (fishing)"
 14 of 25 words · growing · 21 Tatoeba sentences touch it
 
 - dahon:: [[ani]], [[bungkal]], [[tanim]], [[pitas]], [[palay]], [[bigas]], [[bukid]], [[kalabaw]], [[magsasaka]], [[mais]], [[gulay]], [[patatas]], [[mani]], [[trigo]]
+- bunga:: [[Bugtong - Tiningnan nang tiningnan]]
 
 ### 17.2 Pangingisda · Fishing
 

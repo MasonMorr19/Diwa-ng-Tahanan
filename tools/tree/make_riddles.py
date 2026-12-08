@@ -33,7 +33,8 @@ def bay(line):
 
 
 def riddle_note(r, names):
-    name, tl, en, ans, ans_en, twig, old, old_src, srcs, mine, note = r
+    name, tl, en, ans, ans_en, twig, old, old_src, srcs, mine, note = r[:11]
+    kin = r[11] if len(r) > 11 else []
     code = TWIGS[twig][0]
     ans_link = f"[[{ans}]]" if ans in names else f"*{ans}*"
     L = [f'---\ntype: "bugtong"\ncat: "noun"\ntl: "{q(tl)}"\nen: "{q(en)}"\nanswer: "{ans}"\nlang: "Tagalog"\nsanga: "{twig}"\n'
@@ -48,6 +49,11 @@ def riddle_note(r, names):
          "## Why it works", "", note, ""]
     if old:
         L += ["> [!old]- Old spelling · as printed in " + old_src, f"> *{old}*", ""]
+    if kin:
+        L += ["## The same picture in another language", ""]
+        L += [f"- Starr no. {no} ({lang}): {en_k}" for no, lang, _, en_k in kin] + [""]
+        L += ["> [!old]- Old spelling · the 1909 " + " and ".join(sorted({k[1].split(',')[0] for k in kin})) + " text"]
+        L += [f"> *{txt}* (no. {no})  " for no, _, txt, _ in kin] + [""]
     if mine:
         L += ["⚠️ The riddle above is my own modern spelling of the old form. Not speaker-checked.", ""]
     L += ["## Say it", "",
@@ -82,8 +88,13 @@ def hub(names):
           "not the Cebuano of the [[Bisaya]] wing. Bawdy riddles and ones that need church history to make sense are left out.", "",
           f"> [!old]- Old spelling · {len(WAITING)} riddles as printed in 1909",
           "> | No. | Language | Riddle (1909 spelling) | English | Answer | Twig |", "> |---|---|---|---|---|---|"]
-    for no, lang, txt, en, ans, twig in WAITING:
+    for no, lang, txt, en, ans, twig, why in WAITING:
         L.append(f"> | {no} | {lang} | *{txt}* | {en} | {ans} | {twig} |")
+    L += ["", "### What they mean", "",
+          "Starr's English (shortened) and why each one works. Open the fold above for the riddles as printed in 1909.", "",
+          "| No. | Language | English | Answer | Why it works |", "|---|---|---|---|---|"]
+    for no, lang, txt, en, ans, twig, why in WAITING:
+        L.append(f"| {no} | {lang.split(',')[0]} | {en} | {ans} | {why} |")
     L += ["", "## Relations", "", "- tree:: [[Tagalog Tree]]", "- culture:: [[Kultura]]",
           "- cousins:: [[Bisaya]], [[Kapampangan]]", "- script:: [[Baybayin]]", "- person:: [[Rose]]", ""]
     return "\n".join(L)

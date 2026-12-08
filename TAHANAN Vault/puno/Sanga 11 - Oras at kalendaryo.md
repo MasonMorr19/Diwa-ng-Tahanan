@@ -27,7 +27,7 @@ ocm: "800 Numbers and measures (calendar)"
 7 of 12 words · growing · 95 Tatoeba sentences touch it
 
 - dahon:: [[madaling araw]], [[umaga]], [[tanghali]], [[hapon]], [[gabi]], [[hatinggabi]], [[bukang-liwayway]]
-- bunga:: [[takipsilim]]
+- bunga:: [[takipsilim]], [[Bugtong - Dumaan si Ulikba]]
 
 ### 11.2 Araw, linggo, buwan · Days, weeks and months
 

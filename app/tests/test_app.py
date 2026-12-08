@@ -102,7 +102,7 @@ class VaultBuild(unittest.TestCase):
         self.assertEqual(months, list(range(1, 13)), "every month has exactly one season")
         self.assertGreaterEqual(len(t["year"]), 15)
         riddles = [f for b in t["branches"] for tw in b["twigs"] for f in tw["fruit"] if f["kind"] == "bugtong"]
-        self.assertGreaterEqual(len(riddles), 10)
+        self.assertGreaterEqual(len(riddles), 46)
         self.assertTrue(all(f.get("tl") for f in riddles), "every bugtong fruit carries its riddle line")
         verses = [f for b in t["branches"] for tw in b["twigs"] for f in tw["fruit"] if f["kind"] == "tula"]
         self.assertGreaterEqual(len(verses), 9)

@@ -27,6 +27,7 @@ ocm: "480 Travel and transportation, 490 Land transport, 500 Water and air trans
 13 of 20 words · growing · 160 Tatoeba sentences touch it
 
 - dahon:: [[dyip]], [[tren]], [[barko]], [[bangka]], [[paraw]], [[kotse]], [[sasakyan]], [[bus]], [[bisikleta]], [[taksi]], [[eroplano]], [[motorsiklo]], [[trak]]
+- bunga:: [[Bugtong - Naligo ang kapitan]]
 
 ### 14.2 Pagbiyahe · Travelling
 

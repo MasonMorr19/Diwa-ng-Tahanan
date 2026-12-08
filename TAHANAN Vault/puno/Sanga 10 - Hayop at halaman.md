@@ -27,12 +27,14 @@ ocm: "130 Geography (fauna, flora), 230 Animal husbandry"
 14 of 20 words · growing · 102 Tatoeba sentences touch it
 
 - dahon:: [[kalabaw]], [[manok]], [[baboy]], [[aso]], [[pusa]], [[kabayo]], [[baka]], [[pato]], [[kuneho]], [[daga]], [[tandang]], [[inahin]], [[tuta]], [[hayop]]
+- bunga:: [[Bugtong - Kahoy ko sa Marigundong]], [[Bugtong - Dalawang patukod-langit]]
 
 ### 10.2 Hayop sa gubat at dagat · Wild and sea creatures
 
 24 of 25 words · full · 54 Tatoeba sentences touch it
 
 - dahon:: [[ibon]], [[isda]], [[palaka]], [[paruparo]], [[paniki]], [[dikya]], [[alimango]], [[hipon]], [[alulong]], [[ahas]], [[unggoy]], [[buwaya]], [[lamok]], [[langaw]], [[langgam]], [[pating]], [[pagong]], [[tigre]], [[elepante]], [[oso]], [[lobo]], [[uwak]], [[bubuyog]], [[butiki]]
+- bunga:: [[Bugtong - Bahay ni Ka Huli]], [[Bugtong - Aling bagay sa mundo]], [[Bugtong - Pag munti'y may buntot]], [[Bugtong - Narito na si Katoto]]
 
 ### 10.3 Halaman at puno · Plants, trees and flowers
 

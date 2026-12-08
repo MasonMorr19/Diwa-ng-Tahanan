@@ -27,7 +27,7 @@ ocm: "140 Human biology, 750 Sickness"
 29 of 40 words · growing · 213 Tatoeba sentences touch it
 
 - dahon:: [[buhok]], [[dugo]], [[mukha]], [[palad]], [[puso]], [[tiyan]], [[ulo]], [[kamay]], [[mata]], [[tenga]], [[ilong]], [[bibig]], [[ngipin]], [[dila]], [[leeg]], [[balikat]], [[braso]], [[kuko]], [[likod]], [[baywang]], [[binti]], [[paa]], [[tuhod]], [[balat]], [[buto]], [[baga]], [[pisngi]], [[katawan]], [[lalamunan]]
-- bunga:: [[buto't balat]], [[Bugtong - Dalawang batong itim]], [[Pinsan - Ang lawas]]
+- bunga:: [[buto't balat]], [[Bugtong - Dalawang batong itim]], [[Bugtong - Dalawang balon]], [[Bugtong - Dalawa kong kahon]], [[Bugtong - Dalawang balahibuhin]], [[Bugtong - Isang bayabas]], [[Bugtong - Limang puno ng niyog]], [[Bugtong - Tubo sa punso]], [[Bugtong - Dalawang magkaibigan]], [[Bugtong - Isang balong malalim]], [[Pinsan - Ang lawas]]
 
 ### 01.2 Pandama · The senses
 

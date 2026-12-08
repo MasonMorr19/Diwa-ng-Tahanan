@@ -27,7 +27,7 @@ ocm: "290 Clothing, 300 Adornment"
 17 of 25 words · growing · 60 Tatoeba sentences touch it
 
 - dahon:: [[tela]], [[damit]], [[sapatos]], [[tsinelas]], [[pantalon]], [[palda]], [[kamiseta]], [[sumbrero]], [[medyas]], [[dyaket]], [[bestida]], [[payong]], [[bulsa]], [[butones]], [[uniporme]], [[kurbata]], [[bag]]
-- bunga:: [[Bugtong - Bumili ako ng alipin]], [[Bugtong - Maging bumbong]]
+- bunga:: [[Bugtong - Bumili ako ng alipin]], [[Bugtong - Maging bumbong]], [[Bugtong - Dala mo, dala ka]]
 
 ### 07.2 Palamuti · Jewellery and adornment
 
