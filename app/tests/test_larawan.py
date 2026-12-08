@@ -92,10 +92,16 @@ class Larawan(unittest.TestCase):
                 self.assertFalse(r["cached"])
                 self.assertTrue(Path(d, "L", r["file"]).exists())
                 self.assertTrue(post("/make?id=" + pid)["cached"])          # made once
+                self.assertFalse(post("/make?again=1&id=" + pid)["cached"])  # 🎲 try again: new seed
+                idx = json.loads(Path(d, "L", "index.json").read_text(encoding="utf-8"))
+                self.assertEqual(idx[pid]["reroll"], 1)
+                self.assertEqual(idx[pid]["seed"], self.data["items"][0]["seed"] + 1)
+                self.assertTrue(post("/make?id=" + pid)["cached"])          # the new version is kept
+                self.assertEqual(gen.run(["--out", f"{d}/L", "--media", "", "--only", pid], make=paint), idx)
                 r = post("/own?text=" + urllib.parse.quote("a carabao reading a book under a mango tree"))
                 self.assertTrue(r["file"].startswith("own-"))
-                self.assertEqual(len(calls), 2)
-                self.assertTrue(calls[1].startswith(self.data["style"]))
+                self.assertEqual(len(calls), 3)
+                self.assertTrue(calls[2].startswith(self.data["style"]))
                 page = Path(d, "L", "index.html").read_text(encoding="utf-8")
                 self.assertIn("carabao reading", page)
                 with self.assertRaises(urllib.error.HTTPError):

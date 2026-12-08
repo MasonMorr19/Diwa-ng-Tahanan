@@ -60,6 +60,12 @@ def key(item, model, steps, size):
     return hashlib.sha1(s.encode("utf-8")).hexdigest()[:12]
 
 
+def with_reroll(item, index):
+    """A picture you asked to paint again keeps its new seed: seed + number of re-rolls."""
+    n = index.get(item["id"], {}).get("reroll", 0)
+    return dict(item, seed=item["seed"] + n) if n else item
+
+
 def full_prompt(item, style):
     # style first: the model reads only the first 77 tokens
     return f"{style}. {item['prompt']}"
@@ -109,7 +115,8 @@ def write_page(out, items, index):
         sub = i.get("meaning") or i.get("title", "")
         done = i["id"] in index
         made += done
-        pic = (f'<img loading="lazy" src="{html.escape(i["file"])}" alt="">' if done else
+        pic = (f'<div class="pic"><img loading="lazy" src="{html.escape(i["file"])}" alt="">'
+               f'<button class="again" data-id="{html.escape(i["id"])}" title="Paint a new version">🎲 Try again</button></div>' if done else
                f'<div class="blank"><button class="mk" data-id="{html.escape(i["id"])}">🖼️ Make this picture</button>'
                f'<small class="hint">{html.escape(i["prompt"])}</small></div>')
         cards.append(
@@ -128,7 +135,8 @@ figcaption{{padding:10px 12px}}figcaption button{{font-size:17px;padding:6px 10p
 .ans b{{display:block;font-size:24px}}.ans span{{display:block}}.ans small{{color:#776}}
 .blank{{aspect-ratio:1;display:flex;flex-direction:column;justify-content:center;gap:10px;padding:16px;background:#f1ebe2}}
 .blank .hint{{color:#665;font-size:15px}}.mk{{font-size:18px;padding:10px}}body:not(.live) .mk{{display:none}}
-body:not(.live) .todo,body.made-only .todo{{display:none}}#own{{display:none;margin-top:8px}}body.live #own{{display:flex;gap:6px}}
+body:not(.live) .todo,body:not(.live) .again{{display:none}}.pic{{position:relative}}
+.again{{position:absolute;right:8px;bottom:8px;font-size:15px;padding:4px 8px;opacity:.85}}#own{{display:none;margin-top:8px}}body.live #own{{display:flex;gap:6px}}
 #own input{{flex:1;font-size:17px;padding:6px}}#own button{{font-size:17px;padding:6px 12px}}</style>
 <header><h1>🖼️ Larawan</h1><p>Look at the picture first. Say the word out loud, then tap to check.</p>
 <p>{made} of {len(items)} pictures made · made once on this computer, never uploaded.</p>
@@ -147,6 +155,7 @@ async function paint(url,box,btn){{btn.disabled=true;const t0=Date.now();
     box.outerHTML='<img src="'+j.file+'?t='+Date.now()+'" alt="">'}}
   catch(e){{btn.textContent='⚠️ '+e.message;btn.disabled=false}}finally{{clearInterval(tick)}}}}
 document.querySelectorAll('.mk').forEach(b=>b.onclick=()=>paint('/make?id='+encodeURIComponent(b.dataset.id),b.parentNode,b));
+document.querySelectorAll('.again').forEach(b=>b.onclick=()=>paint('/make?again=1&id='+encodeURIComponent(b.dataset.id),b.previousElementSibling,b));
 document.getElementById('own').onsubmit=e=>{{e.preventDefault();const t=document.getElementById('ownt').value.trim();if(!t)return;
   const f=document.createElement('figure');f.className='card';f.innerHTML='<div class="blank"><button class="mk">🎨</button><small class="hint"></small></div><figcaption><b></b></figcaption>';
   f.querySelector('.hint').textContent=t;f.querySelector('figcaption b').textContent=t;document.querySelector('main').prepend(f);
@@ -166,8 +175,9 @@ def paint_one(i, style, make, out, media, index, model, steps, size):
     if media:
         shutil.copyfile(out / i["file"], media / i["file"])
     secs = round(time.time() - t, 1)
+    reroll = index.get(i["id"], {}).get("reroll", 0)
     index[i["id"]] = {"key": key(i, model, steps, size), "model": model, "seed": i["seed"],
-                      "steps": steps, "size": size, "seconds": secs}
+                      "steps": steps, "size": size, "seconds": secs, **({"reroll": reroll} if reroll else {})}
     (out / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1), encoding="utf-8")
     return secs
 
@@ -197,7 +207,7 @@ def run(argv=None, make=None):
     index = json.loads(idx_path.read_text(encoding="utf-8")) if idx_path.exists() else {}
 
     todo = [] if a.page_only else [
-        i for i in pick(items, a.only, 0)
+        i for i in (with_reroll(x, index) for x in pick(items, a.only, 0))
         if a.redo or index.get(i["id"], {}).get("key") != key(i, a.model, a.steps, a.size)
         or not (out / i["file"]).exists()]
     if a.limit:

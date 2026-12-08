@@ -57,13 +57,17 @@ class Studio:
         return gen.paint_one(item, style, self.make, self.out, self.media, index,
                              self.a.model, self.a.steps, self.a.size)
 
-    def make_id(self, pid):
+    def make_id(self, pid, again=False):
         with self.lock:
             d = self.data()
             item = next((i for i in d["items"] if i["id"] == pid), None)
             if not item:
                 raise KeyError(f"no picture called {pid}")
             index = self.index()
+            if again:       # a new seed; the old picture is replaced, the new one is kept from now on
+                index.setdefault(pid, {})["reroll"] = index.get(pid, {}).get("reroll", 0) + 1
+                index[pid]["key"] = ""
+            item = gen.with_reroll(item, index)
             done = (index.get(pid, {}).get("key") == gen.key(item, self.a.model, self.a.steps, self.a.size)
                     and (self.out / item["file"]).exists())
             secs = 0 if done else self._paint(item, d["style"], index)
@@ -110,7 +114,7 @@ class Handler(SimpleHTTPRequestHandler):
         q = {k: v[0] for k, v in parse_qs(u.query).items()}
         try:
             if u.path == "/make":
-                return self._json(200, self.studio.make_id(q.get("id", "")))
+                return self._json(200, self.studio.make_id(q.get("id", ""), q.get("again") == "1"))
             if u.path == "/own":
                 return self._json(200, self.studio.make_own(q.get("text", "")))
             return self._json(404, {"error": "unknown"})
