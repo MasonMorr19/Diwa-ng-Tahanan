@@ -39,7 +39,7 @@ ocm: "100-120 Orientation and methods, 180 Total culture, 550 Individuation"
 10 of 20 words · growing · 13 Tatoeba sentences touch it
 
 - dahon:: [[kapwa]], [[loob]], [[hiya]], [[utang]], [[malasakit]], [[dangal]], [[tiwala]], [[pakikibaka]], [[pananaw]], [[kanlungan]]
-- bunga:: [[bahala na]], [[utang na loob]], [[pakikisama]], [[lakas ng loob]], [[pakiramdam]], [[kagandahang-loob]]
+- bunga:: [[bahala na]], [[utang na loob]], [[pakikisama]], [[lakas ng loob]], [[pakiramdam]], [[kagandahang-loob]], [[Dakilang Asal - Katapusan]]
 
 ## Tulay · bridge leaves
 

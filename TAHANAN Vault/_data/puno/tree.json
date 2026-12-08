@@ -515,6 +515,12 @@
        "name": "ilaw ng tahanan",
        "note": "ilaw ng tahanan",
        "kind": "idiom"
+      },
+      {
+       "name": "Dakilang Asal - Ang iyong hininga",
+       "note": "Dakilang Asal - Ang iyong hininga",
+       "kind": "tula",
+       "tl": "May mahal pa kaya sa hiningang tangan?"
       }
      ],
      "seeds": [
@@ -675,6 +681,12 @@
        "name": "tao po",
        "note": "tao po",
        "kind": "pahayag"
+      },
+      {
+       "name": "Dakilang Asal - Pagkagising mo",
+       "note": "Dakilang Asal - Pagkagising mo",
+       "kind": "tula",
+       "tl": "Pagkagising mo na ay agad nang hagkan"
       }
      ],
      "seeds": []
@@ -768,6 +780,12 @@
        "name": "bukal sa loob",
        "note": "bukal sa loob",
        "kind": "idiom"
+      },
+      {
+       "name": "Dakilang Asal - Huwag magbulaan",
+       "note": "Dakilang Asal - Huwag magbulaan",
+       "kind": "tula",
+       "tl": "Huwag magbulaan sa alinmang bagay,"
       }
      ],
      "seeds": []
@@ -1019,7 +1037,14 @@
       "kubo",
       "tahanan"
      ],
-     "fruit": [],
+     "fruit": [
+      {
+       "name": "Dakilang Asal - Marahang tumugtog",
+       "note": "Dakilang Asal - Marahang tumugtog",
+       "kind": "tula",
+       "tl": "Sa alinmang pinto bago ka pumasok"
+      }
+     ],
      "seeds": []
     },
     {
@@ -1139,6 +1164,12 @@
        "note": "Bugtong - Hindi hari hindi pari",
        "kind": "bugtong",
        "tl": "Hindi hari, hindi pari, ang suot ay sari-sari."
+      },
+      {
+       "name": "Dakilang Asal - Bahay na maayos",
+       "note": "Dakilang Asal - Bahay na maayos",
+       "kind": "tula",
+       "tl": "Bahay na maayos ay parang salamin"
       }
      ],
      "seeds": [
@@ -1755,6 +1786,12 @@
        "name": "Filipino time",
        "note": "Filipino time",
        "kind": "pahayag"
+      },
+      {
+       "name": "Dakilang Asal - Huwag ipagpabukas",
+       "note": "Dakilang Asal - Huwag ipagpabukas",
+       "kind": "tula",
+       "tl": "Kailangang harapi't siyasating lahat"
       }
      ],
      "seeds": []
@@ -3450,6 +3487,12 @@
        "name": "makati ang dila",
        "note": "makati ang dila",
        "kind": "idiom"
+      },
+      {
+       "name": "Dakilang Asal - Mabuting pakinggan",
+       "note": "Dakilang Asal - Mabuting pakinggan",
+       "kind": "tula",
+       "tl": "Sa lahat ng mga pakikipanayam"
       }
      ],
      "seeds": []
@@ -3832,6 +3875,12 @@
        "name": "kagandahang-loob",
        "note": "kagandahang-loob",
        "kind": "pahayag"
+      },
+      {
+       "name": "Dakilang Asal - Katapusan",
+       "note": "Dakilang Asal - Katapusan",
+       "kind": "tula",
+       "tl": "Mabuti ang batang may dakilang asal"
       }
      ],
      "seeds": []
@@ -3870,7 +3919,14 @@
       "hapunan",
       "panaginip"
      ],
-     "fruit": [],
+     "fruit": [
+      {
+       "name": "Dakilang Asal - Pagbangon mo",
+       "note": "Dakilang Asal - Pagbangon mo",
+       "kind": "tula",
+       "tl": "Pagbangon mo na'y agad maghilamos,"
+      }
+     ],
      "seeds": [
       [
        "sipilyo",

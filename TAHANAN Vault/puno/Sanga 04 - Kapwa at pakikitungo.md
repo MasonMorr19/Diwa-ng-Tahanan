@@ -33,7 +33,7 @@ ocm: "570 Interpersonal relations, 580 Marriage"
 14 of 20 words · growing · 165 Tatoeba sentences touch it
 
 - dahon:: [[ingat]], [[bahala]], [[galang]], [[salamat]], [[paumanhin]], [[mano]], [[kumusta]], [[pasensya]], [[po]], [[opo]], [[oo]], [[hindi]], [[sige]], [[tuloy]]
-- bunga:: [[tao po]]
+- bunga:: [[tao po]], [[Dakilang Asal - Pagkagising mo]]
 
 ### 04.3 Ligawan at kasal · Courtship and marriage
 
@@ -47,7 +47,7 @@ ocm: "570 Interpersonal relations, 580 Marriage"
 12 of 15 words · full · 92 Tatoeba sentences touch it
 
 - dahon:: [[utang]], [[tiwala]], [[bayanihan]], [[kapwa]], [[malasakit]], [[alaga]], [[tulong]], [[hiram]], [[pasalubong]], [[padala]], [[pangako]], [[tupad]]
-- bunga:: [[bukas ang palad]], [[itaga sa bato]], [[bukal sa loob]]
+- bunga:: [[bukas ang palad]], [[itaga sa bato]], [[bukal sa loob]], [[Dakilang Asal - Huwag magbulaan]]
 
 ## Tulay · bridge leaves
 

@@ -22,7 +22,8 @@ from rose_lines import ROSE
 from fruit import FRUIT
 from report import build, markdown, leaves_of, fruit_of
 from riddles_data import RIDDLES
-RIDDLE_TL = {r[0]: r[1] for r in RIDDLES}
+from verse_data import VERSES
+RIDDLE_TL = {r[0]: r[1] for r in RIDDLES} | {v[0]: v[4][0] for v in VERSES}
 
 VAULT = HERE.parent.parent / "TAHANAN Vault"
 PUNO = VAULT / "puno"
@@ -204,7 +205,7 @@ def tree_json(rows):
     for code, (tl, en, ocm, _tw) in BRANCHES.items():
         twigs = []
         for r in by[code]:
-            fr = [dict({"name": f, "note": safe(f), "kind": k}, **({"tl": RIDDLE_TL[f]} if k == "bugtong" else {}))
+            fr = [dict({"name": f, "note": safe(f), "kind": k}, **({"tl": RIDDLE_TL[f]} if k in ("bugtong", "tula") else {}))
                   for f, k in fruit_of(r["twig"])]
             twigs.append({"code": r["twig"], "tl": r["tl"], "en": r["en"], "target": r["target"],
                           "have": r["have"], "status": r["status"], "words": leaves_of(r["twig"]),
