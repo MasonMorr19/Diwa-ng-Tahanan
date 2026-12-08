@@ -119,7 +119,6 @@ def load_online(space=ONLINE_SPACE, client=None):
             client = Client(space, token=tok, verbose=False)
 
     def make(prompt, negative, seed, steps, size):
-        from PIL import Image
         try:
             res = client.predict(prompt, seed, False, size, size, max(steps, 4), api_name="/infer")
         except Exception as e:
@@ -129,6 +128,7 @@ def load_online(space=ONLINE_SPACE, client=None):
         path = res[0] if isinstance(res, (list, tuple)) else res
         if isinstance(path, dict):
             path = path.get("path") or path.get("url")
+        from PIL import Image                   # only needed once a picture comes back
         return Image.open(path)
     return make
 
