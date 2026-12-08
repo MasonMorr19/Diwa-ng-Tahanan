@@ -92,9 +92,9 @@ class VaultBuild(unittest.TestCase):
         d = self.data
         for key in ("loci", "sentences", "exercises", "grammar", "words", "phrases", "study", "regional", "major"):
             self.assertTrue(d.get(key), f"{key} is empty")
-        self.assertGreaterEqual(len(d["loci"]), 24)  # 13 + 4 + 5 California + Saint Malo + Hawaii
+        self.assertGreaterEqual(len(d["loci"]), 26)  # 13 + 4 + 5 California + Saint Malo + Hawaii + Juneau + Washington DC
         away = [L["name"] for L in d["loci"] if L["geo"]["country"] == "USA"]
-        for n in ("Morro Bay", "Stockton", "San Francisco", "Delano", "Los Angeles", "Saint Malo", "Hawaii"):
+        for n in ("Morro Bay", "Stockton", "San Francisco", "Delano", "Los Angeles", "Saint Malo", "Hawaii", "Juneau", "Washington DC"):
             self.assertIn(n, away)
         for L in d["loci"]:
             self.assertEqual(len(L["stations"]), 7, L["name"])
