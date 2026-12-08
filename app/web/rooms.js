@@ -149,6 +149,20 @@ window.DIWA_CODES = { majorTl, majorEn, baybayin, textBay };
 const shuffle = (a) => a.map((x) => [Math.random(), x]).sort((p, q) => p[0] - q[0]).map((p) => p[1]);
 function norm(t) { return plain(String(t).replace(/\s+/g, ' ')).trim(); }
 function words(t) { return String(t).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z\s-]/g, ' ').split(/\s+/).filter(Boolean); }
+// Line up the target words with the words heard (longest common run), so each word shows what was heard in its place.
+function alignWords(t, h) {
+  const n = t.length, m = h.length, L = Array.from({ length: n + 1 }, () => new Array(m + 1).fill(0));
+  for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--) L[i][j] = t[i] === h[j] ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
+  const out = []; let i = 0, j = 0;
+  while (i < n || j < m) {
+    if (i < n && j < m && t[i] === h[j]) { out.push([t[i++], h[j++]]); continue; }
+    // a target word and a heard word both unmatched here: pair them as a swap
+    if (i < n && j < m && L[i + 1][j + 1] === L[i][j]) { out.push([t[i++], h[j++]]); continue; }
+    if (i < n && (j >= m || L[i + 1][j] >= L[i][j + 1])) out.push([t[i++], '']); else out.push(['', h[j++]]);
+  }
+  return out;
+}
+window.DIWA_ALIGN = alignWords;
 function similarity(a, b) {
   const x = norm(a), y = norm(b); if (!x && !y) return 1;
   const m = x.length, n = y.length; let prev = Array.from({ length: n + 1 }, (_, j) => j);
@@ -216,14 +230,18 @@ R.voice = {
     const { D, esc, view, $ } = ctx;
     const loci = D.loci.map((l) => l.name);
     const locus = q.get('locus') || '';
-    let pool = D.sentences.filter((s) => s.en && (!locus || s.locus === locus));
-    pool = shuffle(pool);
+    const level = q.get('level') || '';
+    const lv = (s) => s.level || (words(s.tl).length <= 4 ? 1 : words(s.tl).length <= 8 ? 2 : 3);
+    let pool = D.sentences.filter((s) => s.en && words(s.tl).length > 1 && (!locus || s.locus === locus) && (!level || String(lv(s)) === level));
+    // short lines first: shuffled inside each level, level 1 before 2 before 3
+    pool = shuffle(pool).map((s, k) => [s, k]).sort((a, b) => lv(a[0]) - lv(b[0]) || a[1] - b[1]).map((x) => x[0]);
     let i = 0;
     const fv = filVoices();
     view.innerHTML = `<p class="eyebrow">Pakinig at Salita · listen and speak</p><h1>Hear it, say it, shadow it</h1>
     <p class="sub">Listen to the sentence, then say it back. In Chrome or Edge the microphone checks how close you were. Shadowing plays the sentence and starts listening as soon as it ends, so you echo it straight away.</p>
     <div class="panel" style="margin-bottom:14px"><div class="row">
       <select id="vLocus"><option value="">All loci</option>${loci.map((l) => `<option ${l === locus ? 'selected' : ''}>${esc(l)}</option>`).join('')}</select>
+      <select id="vLevel" aria-label="Sentence length"><option value="">Short first, then longer</option>${[['1', 'Level 1 · up to 4 words'], ['2', 'Level 2 · 5 to 8 words'], ['3', 'Level 3 · longer']].map(([v, t]) => `<option value="${v}" ${v === level ? 'selected' : ''}>${t}</option>`).join('')}</select>
       <select id="vVoice">${(fv.length ? fv : voices).map((v) => `<option ${pickVoice() && pickVoice().name === v.name ? 'selected' : ''} value="${esc(v.name)}">${esc(v.name)} (${esc(v.lang)})</option>`).join('') || '<option>Default voice</option>'}</select>
       <label class="chk">speed <input type="range" id="vRate" min="0.5" max="1.2" step="0.05" value="${rate()}"></label>
       <span style="margin-left:auto;max-width:520px">${voiceStatus(esc)}</span>
@@ -250,10 +268,11 @@ R.voice = {
       const s = pool[i]; const alts = await listen(); if (!alts) return;
       const best = alts.map((a) => [a, similarity(a, s.tl)]).sort((x, y) => y[1] - x[1])[0];
       const pct = Math.round(best[1] * 100);
-      const target = words(s.tl), heard = new Set(words(best[0]));
+      const target = words(s.tl), said = words(best[0]), pairs = alignWords(target, said);
       ctx.logToday('reviews'); if (pct >= 80) ctx.logToday('correct'); ctx.saveP();
       $('#vRes').innerHTML = `<div><b class="${pct >= 80 ? 'ok' : pct >= 55 ? '' : 'bad'}">${pct}%</b> ${pct >= 90 ? 'Ang galing!' : pct >= 80 ? 'Magaling!' : pct >= 55 ? 'Malapit na (almost)' : 'Subukan ulit (try again)'}</div>
-        <div class="small">${target.map((w) => `<span class="${heard.has(w) ? 'ok' : 'bad'}">${esc(w)}</span>`).join(' ')}</div><div class="muted small">heard: “${esc(best[0])}”</div>`;
+        <div class="word-pairs">${pairs.map(([t, h]) => `<span class="wp ${t && t === h ? 'ok' : 'bad'}"><b>${esc(t || '+')}</b><small>${t === h ? '✓' : h ? esc(h) : '—'}</small></span>`).join('')}</div>
+        <div class="muted small">Top: the sentence. Under each word: what the microphone heard (— = missed, + = an extra word). Whole line heard: “${esc(best[0])}”</div>`;
     };
     $('#vPlay').onclick = () => window.DIWA_SPEAK(pool[i] && pool[i].tl);
     $('#vSlow').onclick = () => window.DIWA_SPEAK(pool[i] && pool[i].tl, null, 0.65);
@@ -269,7 +288,8 @@ R.voice = {
     chips($('#sIn').value);
     $('#vShadow').onclick = () => window.DIWA_SPEAK(pool[i] && pool[i].tl, () => setTimeout(score, 150)) || score();
     $('#vNext').onclick = () => { i = (i + 1) % Math.max(1, pool.length); show(); };
-    $('#vLocus').onchange = () => { location.hash = '#/voice' + ($('#vLocus').value ? '?locus=' + encodeURIComponent($('#vLocus').value) : ''); };
+    const go = () => { const p = new URLSearchParams(); if ($('#vLocus').value) p.set('locus', $('#vLocus').value); if ($('#vLevel').value) p.set('level', $('#vLevel').value); location.hash = '#/voice' + (p.toString() ? '?' + p : ''); };
+    $('#vLocus').onchange = go; $('#vLevel').onchange = go;
     $('#vVoice').onchange = () => localStorage.setItem(VOICE_KEY, $('#vVoice').value);
     $('#vRate').oninput = () => localStorage.setItem('diwa-rate', $('#vRate').value);
     show();
