@@ -624,6 +624,94 @@ def auto_tag_sentences(sentences, loci, words):
             s["auto"] = auto
 
 
+NUM_ITEM = re.compile(r"(?:(?<=\s)|^)(\d{1,2})\.\s+")
+
+
+def numbered_items(text: str):
+    """Split '1. a 2. b' (on one line or many) into {1: 'a', 2: 'b'}, numbers counting up from 1."""
+    out, want, last, pos = {}, 1, None, 0
+    for m in NUM_ITEM.finditer(text):
+        if int(m.group(1)) != want:
+            continue
+        if last is not None:
+            out[last[0]] = text[last[1]:m.start()].strip()
+        last, want = (want, m.end()), want + 1
+    if last is not None:
+        rest = text[last[1]:]
+        out[last[0]] = re.split(r"\n\s*\n", rest.strip())[0].strip()
+    return out
+
+
+def key_section(answer_md: str, letter: str) -> str:
+    m = re.search(r"\*\*" + letter + r"\b[^*\n]*\*\*(.*?)(?=\n\s*\*\*[A-Z]\b|\Z)", answer_md, re.S)
+    return m.group(1) if m else ""
+
+
+def blank_answers(ans: str, k: int):
+    """The expected words for k blanks, from one answer-key line; None when it can't be read safely."""
+    note = " ".join(re.findall(r"\*\(([^)]*)\)\*", ans))
+    bold = re.findall(r"\*\*([^*]+)\*\*", ans)
+    if bold:
+        parts = bold
+        if len(parts) < k:
+            parts = " ".join(parts).split()
+    else:
+        plain = re.sub(r"\*\([^)]*\)\*", "", ans)
+        plain = re.sub(r"\([^)]*\)", lambda m: "", plain) if k > 1 else plain
+        plain = plain.replace("⚠️", "").replace("*", "").strip(" .;")
+        parts = [x.strip() for x in plain.split(",")] if k > 1 else [plain]
+    if len(parts) != k:
+        return None, note
+    out = []
+    for x in parts:
+        alts = [x.strip()]
+        m = re.match(r"^(.*?)\s*\(([^)]+)\)\s*$", x.strip())  # "mag- (nagluto)": either is right
+        if m:
+            alts = [m.group(1).strip(), m.group(2).strip()]
+        alts += [a for y in list(alts) for a in y.split(" / ") if " / " in y]
+        if "," in x and k == 1:
+            alts.append(x.split(",")[0].strip())
+        alts = [a for a in alts if a and len(a.split()) <= 4]
+        if not alts:
+            return None, note
+        out.append(alts)
+    return out, note
+
+
+def exercise_checks(title: str, part_md: str, answer_md: str):
+    """Fill-the-blank items that the app can mark: text around each ___ and the right answers."""
+    m = re.match(r"\s*([A-Z])\b", title or "")
+    if not m or "___" not in part_md:
+        return []
+    keys = numbered_items(key_section(answer_md, m.group(1)))
+    checks = []
+    for n, item in numbered_items(part_md).items():
+        k = item.count("___")
+        if not k or n not in keys:
+            continue
+        answers, note = blank_answers(keys[n], k)
+        if not answers:
+            continue
+        segs = item.split("___")
+        for j, alts in enumerate(answers):
+            before = re.sub(r"[*_]", "", segs[j]).rstrip()
+            after = re.sub(r"[*_]", "", segs[j + 1]).lstrip()
+            pre = re.findall(r"(\S+)$", before) if not segs[j].endswith(" ") else []
+            nxt = re.findall(r"^(\S+)", after) if not segs[j + 1].startswith(" ") or True else []
+            extra = []
+            for a in alts:
+                if "," in a:
+                    extra.append(a.split(",")[0].strip())  # "hanapbuhay, livelihood": the word is enough
+                if pre and a.lower().startswith(pre[0].lower()) and len(a) > len(pre[0]):
+                    extra.append(a[len(pre[0]):])  # "T___" + "Tinulungan": typing "inulungan" is right
+                w = nxt[0].strip(".,!?") if nxt else ""
+                if w and a.lower().endswith(" " + w.lower()):
+                    extra.append(a[: -len(w) - 1].strip())  # "malalaking parol" when "parol" is printed after the blank
+            answers[j] = list(dict.fromkeys(alts + extra))
+        checks.append({"n": n, "segments": [inline_html(x) for x in segs], "answers": answers, "note": inline_html(note) if note else ""})
+    return checks
+
+
 def build_exercises(notes):
     out = []
     for n in notes.values():
@@ -639,7 +727,18 @@ def build_exercises(notes):
         parts = []
         for title, text in sections(questions):
             if title:
-                parts.append({"title": title, "md": text.strip(), "html": md_to_html(text)})
+                part = {"title": title, "md": text.strip(), "html": md_to_html(text),
+                        "checks": exercise_checks(title, text, key_md)}
+                items = numbered_items(text)
+                if part["checks"] and len(part["checks"]) == len(items):
+                    # every item can be marked: the app shows the lead-in, the items as inputs, then the rest
+                    first = re.search(r"(?:(?<=\s)|^)1\.\s+", text)
+                    last_item = items[max(items)]
+                    tail = text[text.rfind(last_item) + len(last_item):] if last_item in text else ""
+                    part["intro_html"] = md_to_html(text[: first.start()]) if first else ""
+                    part["outro_html"] = md_to_html(tail) if tail.strip() else ""
+                    part["checks_all"] = True
+                parts.append(part)
         rules = n.meta.get("rules") or []
         out.append({
             "name": n.name,

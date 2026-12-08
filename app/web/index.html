@@ -99,6 +99,9 @@ label.chk{font-size:calc(13px*var(--fz,1));color:var(--capiz-dim);display:flex;g
 .tile.used{opacity:.25;pointer-events:none}
 .built{font-family:var(--serif);font-size:1.5rem;min-height:2em;border-bottom:1px dashed var(--panel-edge);width:100%;padding:6px}
 .boxes{display:flex;gap:6px;justify-content:center;margin-top:8px}
+input.blank{width:7.5em;max-width:40vw;padding:2px 6px;margin:0 2px;font:inherit;font-size:1em}
+input.blank.ok{border-color:var(--verdigris);background:rgba(92,140,130,.15)}input.blank.bad{border-color:var(--ember)}
+.blanks li{margin:8px 0;line-height:2}.blanks .mark.ok{color:var(--verdigris)}.blanks .mark.bad{color:var(--brass-bright)}
 .links-box{margin-top:16px;border-top:1px solid var(--panel-edge);padding-top:12px}
 .today-row{margin-top:10px;justify-content:space-between;border-top:1px solid var(--panel-edge);padding-top:10px}
 .weeks{margin-top:14px}.weeks-svg{width:100%;max-width:520px;display:block;margin:6px 0}
@@ -696,7 +699,7 @@ function viewExercises(name) {
     const st = P.exercises[cur.name] || { answers: {} };
     body = `<p class="eyebrow">${esc(cur.locus)} · ${esc(cur.station)}</p><h2>${esc(cur.title)}</h2>
       <div class="callout"><div class="note-body small">${esc(cur.recap)}</div><div style="margin-top:6px">${cur.rules.map((r) => `<button class="pill" data-note="${esc(r)}">${esc(r)}</button>`).join('')}</div></div>
-      ${cur.parts.map((p, i) => `<div class="ex-part"><h3>${esc(p.title)}</h3><div class="note-body">${p.html}</div><textarea data-part="${i}" placeholder="Write your answers here. They save on this computer.">${esc((st.answers || {})[i] || '')}</textarea></div>`).join('')}
+      ${cur.parts.map((p, i) => (p.checks && p.checks.length ? checkPart(p, i, st) : `<div class="ex-part"><h3>${esc(p.title)}</h3><div class="note-body">${p.html}</div><textarea data-part="${i}" placeholder="Write your answers here. They save on this computer.">${esc((st.answers || {})[i] || '')}</textarea></div>`)).join('')}
       <div class="ex-part"><details class="callout c-success"><summary>Answer key</summary><div class="note-body">${cur.answer_html || '<p class="muted">No answer key yet.</p>'}</div></details>
       <div class="row" style="margin-top:12px"><button class="btn primary" id="exDone">${st.done ? 'Done ✓ (click to undo)' : 'Mark as done'}</button><a class="btn" href="#/drill?${cur.rules[0] ? 'rule=' + encodeURIComponent(cur.rules[0]) + '&' : ''}all=1">Drill these rules</a></div></div>`;
   }
@@ -704,9 +707,51 @@ function viewExercises(name) {
     <div class="grid" style="grid-template-columns:minmax(220px,300px) minmax(0,1fr)"><div class="panel"><div class="list">${list}</div></div><div class="panel">${body}</div></div>`;
   view.querySelectorAll('[data-ex]').forEach((b) => { b.onclick = () => { location.hash = '#/exercises/' + encodeURIComponent(b.dataset.ex); }; });
   if (cur) {
+    bindChecks(cur);
     view.querySelectorAll('textarea[data-part]').forEach((t) => { t.oninput = () => { const st = P.exercises[cur.name] = P.exercises[cur.name] || { answers: {} }; st.answers = st.answers || {}; st.answers[t.dataset.part] = t.value; saveP(); }; });
     $('#exDone').onclick = () => { const st = P.exercises[cur.name] = P.exercises[cur.name] || { answers: {} }; st.done = !st.done; if (st.done) { st.date = today(); logToday('exercises'); toast('Magaling! Exercise done'); } saveP(); viewExercises(cur.name); };
   }
+}
+
+/* Fill-the-blank parts the app can mark: one box per ___, checked against the answer key */
+const normAns = (x) => String(x || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[.,!?;:"“”'’*]/g, '').replace(/\s+/g, ' ').trim();
+function checkPart(p, i, st) {
+  const saved = ((st.blanks || {})[i]) || {};
+  const item = (c) => `<li value="${c.n}" data-n="${c.n}">${c.segments.map((seg, j) => seg + (j < c.answers.length ? `<input class="blank" type="text" data-p="${i}" data-n="${c.n}" data-j="${j}" value="${esc((saved[c.n] || [])[j] || '')}" aria-label="Blank ${j + 1} of item ${c.n}" autocomplete="off" spellcheck="false">` : '')).join(' ')}<span class="mark"></span>${c.note ? `<div class="why small muted" hidden>${c.note}</div>` : ''}</li>`;
+  return `<div class="ex-part checkable"><h3>${esc(p.title)}</h3>
+    ${p.checks_all ? `<div class="note-body">${p.intro_html || ''}</div>` : `<div class="note-body">${p.html}</div><p class="eyebrow" style="margin-top:10px">Fill in and check</p>`}
+    <ol class="blanks note-body">${p.checks.map(item).join('')}</ol>${p.checks_all ? `<div class="note-body">${p.outro_html || ''}</div>` : ''}
+    <div class="row"><button class="btn primary" data-check="${i}">Check</button><button class="btn" data-clear="${i}">Clear</button><span class="small" data-score="${i}"></span></div></div>`;
+}
+function bindChecks(cur) {
+  const save = (inp) => { const st = P.exercises[cur.name] = P.exercises[cur.name] || { answers: {} }; st.blanks = st.blanks || {}; const b = st.blanks[inp.dataset.p] = st.blanks[inp.dataset.p] || {}; const a = b[inp.dataset.n] = b[inp.dataset.n] || []; a[+inp.dataset.j] = inp.value; saveP(); };
+  view.querySelectorAll('input.blank').forEach((inp) => {
+    inp.oninput = () => { inp.classList.remove('ok', 'bad'); save(inp); };
+    inp.onkeydown = (e) => { if (e.key === 'Enter') { e.preventDefault(); const b = view.querySelector(`[data-check="${inp.dataset.p}"]`); if (b) b.click(); } };
+  });
+  view.querySelectorAll('[data-check]').forEach((b) => { b.onclick = () => {
+    const i = +b.dataset.check, p = cur.parts[i]; let ok = 0, n = 0;
+    p.checks.forEach((c) => {
+      const li = view.querySelector(`.checkable ol li[data-n="${c.n}"] .mark`).parentElement; let all = true;
+      li.querySelectorAll(`input.blank[data-p="${i}"]`).forEach((inp) => {
+        const alts = c.answers[+inp.dataset.j], good = inp.value.trim() && alts.some((a) => normAns(a) === normAns(inp.value));
+        n++; if (good) ok++; else all = false;
+        inp.classList.toggle('ok', !!good); inp.classList.toggle('bad', !good);
+        inp.title = good ? '' : 'Answer: ' + alts[0];
+      });
+      li.querySelector('.mark').textContent = all ? ' ✓' : ' · ' + c.answers.map((a) => a[0]).join(', ');
+      li.querySelector('.mark').className = 'mark ' + (all ? 'ok' : 'bad');
+      const why = li.querySelector('.why'); if (why) why.hidden = false;
+    });
+    view.querySelector(`[data-score="${i}"]`).textContent = `${ok} of ${n} right` + (ok === n ? ' · Magaling!' : ' · the right answers are shown in gold');
+    if (ok === n) logToday('correct'); saveP();
+  }; });
+  view.querySelectorAll('[data-clear]').forEach((b) => { b.onclick = () => {
+    const i = b.dataset.clear; view.querySelectorAll(`input.blank[data-p="${i}"]`).forEach((inp) => { inp.value = ''; inp.classList.remove('ok', 'bad'); save(inp); });
+    view.querySelectorAll(`.checkable .mark`).forEach((m) => { if (m.closest('li').querySelector(`input[data-p="${i}"]`)) { m.textContent = ''; m.className = 'mark'; } });
+    view.querySelectorAll('.checkable .why').forEach((w) => { if (w.closest('li').querySelector(`input[data-p="${i}"]`)) w.hidden = true; });
+    view.querySelector(`[data-score="${i}"]`).textContent = '';
+  }; });
 }
 
 /* ---------------- Grammar & words ---------------- */

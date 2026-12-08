@@ -78,6 +78,12 @@ const ROUTES = ['', 'drill', 'forge', 'voice', 'study', 'exercises', 'nest', 'ma
   if (!(await page.locator('.links-box a[href^="#/exercises/"]').count())) errors.push('#/grammar/actor-focus: no exercise link');
   await page.goto(INDEX + '#/drill?word=kain&all=1'); await page.waitForTimeout(300);
   if (!/with kain/.test(await page.textContent('#view'))) errors.push('#/drill?word=kain: word filter not shown');
+  // exercises mark fill-the-blank answers
+  await page.goto(INDEX + '#/exercises/' + encodeURIComponent('ex-01 Markers and Rose')); await page.waitForTimeout(300);
+  const blanks = page.locator('input.blank');
+  if ((await blanks.count()) < 20) errors.push('#/exercises ex-01: fill-the-blank boxes missing');
+  else { await blanks.nth(0).fill('si'); await blanks.nth(1).fill('sa'); await page.click('[data-check="0"]');
+    if (!/^1 of \d+ right/.test(await page.textContent('[data-score="0"]'))) errors.push('#/exercises ex-01: checking did not mark 1 right'); }
   // English body is 2pt smaller than Tagalog's base; Tagalog word headings keep their size
   const fz = await page.evaluate(() => { const r = parseFloat(getComputedStyle(document.documentElement).fontSize); return { root: r, body: parseFloat(getComputedStyle(document.body).fontSize) }; });
   if (Math.abs(fz.root - fz.body - 8 / 3) > 0.05) errors.push(`English body is not 2pt smaller (root ${fz.root}px, body ${fz.body}px)`);
