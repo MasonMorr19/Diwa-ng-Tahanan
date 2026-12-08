@@ -105,6 +105,8 @@ def hub(rows):
          "> Modelled on two tools from the Bashkir palace: the **OCM culture codes** (the anthropologists' "
          "Outline of Cultural Materials, which says *which part of life* a word belongs to) and **BashkortNet** "
          "(which says *how words touch each other*).", "",
+         "![[Puno.svg]]", "",
+         "*The picture is drawn by `tools/tree/poster.js` with the app's Puno room code; the app's Puno room is the same tree to tap and zoom.*", "",
          "## How the tree is built", "",
          "- **Ugat · roots = [[Rose]].** Every branch opens with a Rose sentence.",
          "- **Katawan · trunk = grammar.** One root grows many words through affixes: see [[Grammar Map]] and [[Root families]].",

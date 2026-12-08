@@ -23,6 +23,9 @@ jobs:
       - name: Build the app data from the vault
         run: python3 app/build_data.py
 
+      - name: Puno poster SVG in the vault is up to date
+        run: node tools/tree/poster.js --check
+
       - name: Set up the browser
         run: |
           npm install --no-save --no-package-lock playwright@1

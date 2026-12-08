@@ -6,7 +6,7 @@ const { chromium } = require('playwright');
 
 const INDEX = 'file://' + path.resolve(__dirname, '..', 'web', 'index.html');
 const ROUTES = ['', 'drill', 'forge', 'voice', 'study', 'exercises', 'nest', 'map', 'pegs', 'baybayin',
-  'phrases', 'rehiyon', 'kultura', 'grammar', 'words', 'rose', 'search?q=kain', 'search?q=rose', 'drill?src=phrases', 'drill?src=words', 'drill?src=all&mode=build', 'phrases?quiz=1', 'rehiyon?quiz=1', 'forge?quiz=1', 'puno', 'puno/23'];
+  'phrases', 'rehiyon', 'kultura', 'grammar', 'words', 'rose', 'search?q=kain', 'search?q=rose', 'drill?src=phrases', 'drill?src=words', 'drill?src=all&mode=build', 'phrases?quiz=1', 'rehiyon?quiz=1', 'forge?quiz=1', 'puno', 'puno/23', 'puno/poster'];
 
 (async () => {
   const browser = await chromium.launch(process.env.CHROMIUM ? { executablePath: process.env.CHROMIUM } : {});
@@ -41,6 +41,8 @@ const ROUTES = ['', 'drill', 'forge', 'voice', 'study', 'exercises', 'nest', 'ma
   await page.locator('#punoVines').click(); await page.waitForTimeout(300);
   if (await page.locator('.p-vine').count()) errors.push('#/puno: Balete toggle did not hide the vines');
   await page.locator('#punoVines').click(); await page.waitForTimeout(300);
+  await page.goto(INDEX + '#/puno/poster'); await page.waitForTimeout(400);
+  if ((await page.locator('.puno-poster-key li').count()) !== 34) errors.push('#/puno/poster: branch key is not 34 lines');
   // progress survives a reload
   await page.goto(INDEX + '#/study'); await page.waitForTimeout(400);
   const box = page.locator('[data-t]').first();
