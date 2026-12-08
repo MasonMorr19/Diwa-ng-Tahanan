@@ -61,7 +61,8 @@ def key(item, model, steps, size):
 
 
 def full_prompt(item, style):
-    return f"{item['prompt']} {style}"
+    # style first: the model reads only the first 77 tokens
+    return f"{style}. {item['prompt']}"
 
 
 def load_pipe(model):

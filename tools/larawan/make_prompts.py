@@ -22,9 +22,11 @@ VAULT = ROOT / "TAHANAN Vault"
 OUT = VAULT / "_data" / "larawan" / "prompts.json"
 sys.path.insert(0, str(ROOT / "app"))
 
-# Small CPU models (SD-Turbo) read only about 75 words of prompt, so the scene comes first
-# and the generator adds this short style at the end.
-STYLE = "warm storybook illustration, bright natural colours, one clear action, everyday Filipino life"
+# Small CPU models (SD-Turbo, CLIP) read only 77 tokens, about 55 English words, and drop the rest.
+# So the generator puts this short style FIRST, and every prompt is cut to MAX_WORDS, most
+# important part first: the scene, then the peg (the Major System picture), then who and what.
+STYLE = "storybook illustration, warm colours"
+MAX_WORDS = 45
 NEGATIVE = ("photograph of a real person, celebrity likeness, face close-up, gore, blood, weapons pointed at people, "
             "nudity, blurry, extra limbs, watermark")
 ROSE = "a young woman seen from behind with a red rose in her hair"
@@ -71,6 +73,17 @@ class Guard:
         return text
 
 
+def cut(text, n=None):
+    """Keep the first n words (the model never sees the rest), ending on a full stop if one is near."""
+    n = n or MAX_WORDS
+    w = text.split()
+    if len(w) <= n:
+        return text
+    t = " ".join(w[:n])
+    stop = t.rfind(".")
+    return t[:stop + 1] if stop > len(t) * 0.6 else t.rstrip(",;:") + "."
+
+
 def peg_detail(peg):
     """'29 · *nipa* (nipa palm, n·p)' -> 'nipa palm'; '1 · tuwa (joy): ...' -> 'joy: ...'."""
     p = plain(peg)
@@ -92,18 +105,18 @@ def station_entries(data, guard):
             if not s.get("imago"):
                 continue
             bits = [plain(s["imago"]).rstrip(".") + "."]
-            who = "; ".join(plain(s[k]) for k in ("statue", "action") if s.get(k))
-            if who:
-                bits.append(who[0].upper() + who[1:] + ".")
             if s.get("peg"):
-                bits.append(f"Somewhere in the picture, small but clear: {peg_detail(s['peg'])}.")
-            bits.append(f"Place: {place}.")
+                bits.append(f"Also visible: {peg_detail(s['peg'])}.")
+            for k in ("statue", "action"):
+                if s.get(k):
+                    t = plain(s[k]).rstrip(".")
+                    bits.append(t[0].upper() + t[1:] + ".")
             pid = f"st-{n:03d}-{slug(place)}-{slug(s.get('stair', ''))}"
             out.append({
                 "id": pid, "kind": "station", "station": n, "locus": place, "stair": s.get("stair", ""),
                 "word": plain(s.get("item", "")), "meaning": plain(s.get("meaning", "")),
                 "title": f"{n} · {place} · {s.get('stair', '')} · {plain(s.get('item', ''))}",
-                "prompt": guard(" ".join(bits)),
+                "prompt": cut(guard(" ".join(bits))),
             })
     return out
 
@@ -113,13 +126,13 @@ def chain_entries(data, guard):
     for ch in data["chains"]:
         if not (ch.get("from") and ch.get("to")):
             continue
-        scene = (f"A road or river that leads from {ch['from']} to {ch['to']}, both places visible at once. "
+        scene = (f"A long road from {ch['from']} to {ch['to']}, both places visible at once. "
                  f"Mood: {plain(ch.get('resonance', ''))}.")
         if ch.get("rose"):
-            scene += f" On the path: {plain(ch['rose'])}"
+            scene += f" On the road: {plain(ch['rose'])}"
         pid = f"ch-{slug(ch['from'])}-to-{slug(ch['to'])}"
         out.append({"id": pid, "kind": "chain", "from": ch["from"], "to": ch["to"],
-                    "title": f"{ch['from']} → {ch['to']}", "prompt": guard(scene)})
+                    "title": f"{ch['from']} → {ch['to']}", "prompt": cut(guard(scene))})
     return out
 
 
@@ -134,10 +147,10 @@ def opposite_entries(guard):
             continue
         a, b = m.group(1).strip(), m.group(2).strip()
         ea, eb = (x.strip() for x in m.group(3).split("·", 1))
-        scene = (f"A picture split down the middle: left half shows {ea}, right half shows {eb}; "
-                 f"same person, same place, only the feeling or state changes.")
+        scene = (f"Split picture, two halves: left half {ea}, right half {eb}. "
+                 f"Same person, same place; only the feeling or state changes.")
         out.append({"id": f"op-{slug(a)}-{slug(b)}", "kind": "opposite", "word": a, "pair": b,
-                    "title": f"{a} · {b} ({ea} · {eb})", "prompt": guard(scene)})
+                    "title": f"{a} · {b} ({ea} · {eb})", "prompt": cut(guard(scene))})
     return out
 
 

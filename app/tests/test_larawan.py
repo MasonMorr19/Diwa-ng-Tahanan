@@ -39,6 +39,13 @@ class Larawan(unittest.TestCase):
             self.assertIsNone(re.search(r"\bRose\b(?! (?:bud|bush|petal|garden|bloom))", i["prompt"]), i["id"])
             self.assertIn("face close-up", i["negative"])
 
+    def test_fits_77_tokens(self):
+        # SD-Turbo's text encoder reads 77 tokens (~55 words); style goes first, prompts are cut
+        for i in self.data["items"]:
+            full = gen.full_prompt(i, self.data["style"])
+            self.assertTrue(full.startswith(self.data["style"]), i["id"])
+            self.assertLessEqual(len(full.split()), 52, i["id"])
+
     def test_made_once(self):
         calls = []
 
