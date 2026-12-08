@@ -132,12 +132,21 @@ footer{margin-top:40px;color:var(--capiz-dim);font-size:calc(12px*var(--fz,1));t
 .leaflet-container.leaflet-container{background:#0b1424;font-family:var(--sans)}
 .leaflet-tooltip{font-family:var(--sans)}
 #mapBox.far .near-home{display:none}
+.nest-row{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:18px;padding:12px 0}
+.nest-ring{width:min(var(--d),62vw);height:min(var(--d),62vw);border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:12px;text-decoration:none;background:rgba(92,140,130,.10);border:2px solid #5c8c82;color:var(--ink,#f1ead9);transition:transform .15s}
+.nest-ring:hover,.nest-ring:focus{transform:scale(1.04)}
+.nest-ring.mine{background:rgba(217,138,154,.14);border-color:#d98a9a}
+.nest-name{font-family:'Tahanan PH Scripts','Cormorant Garamond',serif;font-style:italic;font-size:1.6rem;line-height:1.1;overflow-wrap:anywhere}
+.nest-sub{font-size:.85rem;color:#a9a798;margin-top:4px}
+#mapBox.far .diwa-tip .bay{display:none}
 .leaflet-container .leaflet-pane svg,.leaflet-container .leaflet-pane canvas{max-width:none!important;max-height:none!important}
 /* Fit any screen at any text size: nothing is ever wider than the window */
 html,body{max-width:100%}body{overflow-x:clip}
 .boxes{flex-wrap:wrap}
 .grid>*,.row>*,.g2>*,.g3>*,.panel,.callout,.station>*{min-width:0}
-.panel,.callout,.note-body,.verse,.list,.tl-ev,.seal,.field,h1,h2,h3,p,li,td,th,.bay,.pill{overflow-wrap:anywhere}
+.panel,.callout,.note-body,.verse,.list,.tl-ev,.seal,.field,h1,h2,h3,p,li,.bay,.pill{overflow-wrap:anywhere}
+/* table cells wrap only between words, so headers never break mid-word; a wide table scrolls sideways inside its panel */
+td,th{overflow-wrap:break-word;word-break:normal;hyphens:manual}
 img,svg,canvas,video,iframe,input,select,textarea,.btn{max-width:100%}
 .note-body table,.panel table{display:block;max-width:100%;overflow-x:auto}
 @media (max-width:720px){.grid[style]{grid-template-columns:minmax(0,1fr)!important}.row [style*="min-width"]{min-width:0!important}}
@@ -256,33 +265,66 @@ $('#impFile').onchange = async (e) => { const f = e.target.files[0]; if (!f) ret
 
 /* ---------------- Tahanan: Rose's palace ---------------- */
 function palaceSVG(sel) {
-  const L = D.loci, n = L.length, cx = 390, cy = 330, R = 226;
+  // On a phone: a smaller circle, bigger names and no theme line, so the names stay readable
+  const phone = window.innerWidth < 600, FS = phone ? 23 : 16;
+  const L = D.loci, n = L.length, cx = 390, R = phone ? 170 : 214, H = Math.max(660, 120 + Math.ceil(n / 2) * 36), cy = H / 2;
   const rings = D.meta.rings.slice().reverse(); // kapwa innermost
-  let s = `<svg viewBox="0 0 780 660" role="img" aria-label="Rose at the centre of the memory palace">`;
+  let s = '';
   rings.forEach((r, i) => {
     const rr = 74 + i * 30;
     s += `<circle cx="${cx}" cy="${cy}" r="${rr}" fill="none" stroke="#2a3752" stroke-dasharray="3 5"/>`;
     s += `<text x="${cx}" y="${cy - rr + 12}" text-anchor="middle" font-size="10.5" fill="#6f7487" font-family="IBM Plex Mono">${r}</text>`;
   });
-  L.forEach((l, i) => {
+  // Labels: each half of the wheel gets its own column of labels, pushed apart so two
+  // names never sit on top of each other (24+ loci crowd the top and bottom of the circle).
+  const GAP = phone ? 29 : 36, TOP = 26, BOT = H - 30;
+  const items = L.map((l, i) => {
     const a = -Math.PI / 2 + Math.PI / n + (i * 2 * Math.PI) / n;
-    const x = cx + R * Math.cos(a), y = cy + R * Math.sin(a);
+    const right = Math.cos(a) >= 0;
+    return { l, a, right, x: cx + R * Math.cos(a), y: cy + R * Math.sin(a), ty: cy + (R + 22) * Math.sin(a) };
+  });
+  [true, false].forEach((side) => {
+    const col = items.filter((it) => it.right === side).sort((p, q) => p.ty - q.ty);
+    for (let pass = 0; pass < 60; pass++) {
+      let moved = false;
+      for (let k = 1; k < col.length; k++) {
+        const over = GAP - (col[k].ty - col[k - 1].ty);
+        if (over > 0.5) { col[k - 1].ty -= over / 2; col[k].ty += over / 2; moved = true; }
+      }
+      col.forEach((it) => { it.ty = Math.min(BOT - 16, Math.max(TOP, it.ty)); });
+      if (!moved) break;
+    }
+    col.forEach((it) => {
+      // keep the label outside the circle of dots at its new height
+      const dy = it.ty - cy, reach = R + 26;
+      const rim = Math.abs(dy) < reach ? Math.sqrt(reach * reach - dy * dy) : 0;
+      const nat = Math.abs((R + 22) * Math.cos(it.a));
+      it.tx = cx + (side ? 1 : -1) * Math.max(nat, rim, 30);
+    });
+  });
+  items.forEach(({ l, x, y, a, right, tx, ty }) => {
     const x0 = cx + 54 * Math.cos(a), y0 = cy + 54 * Math.sin(a);
     const home = l.name === D.rose.home, on = l.name === sel;
-    const lx = cx + (R + 20) * Math.cos(a), ly = cy + (R + 20) * Math.sin(a);
-    const anchor = Math.cos(a) > 0.25 ? 'start' : Math.cos(a) < -0.25 ? 'end' : 'middle';
-    const dy = anchor === 'middle' ? (Math.sin(a) > 0 ? 16 : -10) : 4;
+    const anchor = right ? 'start' : 'end';
     const fill = (l.filled / Math.max(1, l.stations.length));
+    const far = Math.hypot(tx - x, ty - y) > 34;
     s += `<line x1="${x0}" y1="${y0}" x2="${x}" y2="${y}" stroke="${on ? '#e6c374' : '#33405e'}" stroke-width="${on ? 2 : 1}"/>`;
     s += `<g class="locus-dot" data-locus="${esc(l.name)}" tabindex="0">`
+      + (far ? `<line x1="${x}" y1="${y}" x2="${tx + (right ? -4 : 4)}" y2="${ty - 5}" stroke="#3d4a68" stroke-width="1"/>` : '')
       + `<circle class="dot" cx="${x}" cy="${y}" r="${on ? 11 : 9}" fill="${home ? '#d98a9a' : '#172038'}" stroke="${on ? '#e6c374' : home ? '#d98a9a' : '#5c8c82'}" stroke-width="2"/>`
       + (fill > 0 ? `<circle cx="${x}" cy="${y}" r="4" fill="#e6c374" opacity="${0.3 + 0.7 * fill}"/>` : '')
-      + `<text x="${lx}" y="${ly + dy}" text-anchor="${anchor}" font-size="16" font-weight="600" fill="#f1ead9" font-family="Inter">${esc(l.name)}</text>`
-      + `<text x="${lx}" y="${ly + dy + 15}" text-anchor="${anchor}" font-size="13" fill="#a9a798" font-family="Inter">${esc(l.theme || 'theme open')}</text></g>`;
+      + `<text x="${tx}" y="${ty}" text-anchor="${anchor}" font-size="${FS}" font-weight="600" fill="#f1ead9" font-family="Inter">${esc(l.name)}</text>`
+      + (phone ? '' : `<text x="${tx}" y="${ty + 15}" text-anchor="${anchor}" font-size="13" fill="#a9a798" font-family="Inter">${esc(l.theme || 'theme open')}</text>`) + `<title>${esc(l.name)} · ${esc(l.theme || 'theme open')}</title></g>`;
   });
   s += `<circle cx="${cx}" cy="${cy}" r="52" fill="rgba(217,138,154,.14)" stroke="#d98a9a" stroke-width="2"/>`
     + `<text x="${cx}" y="${cy + 2}" text-anchor="middle" font-family="Cormorant Garamond" font-style="italic" font-weight="600" font-size="30" fill="#f1ead9">Rose</text>`
     + `<text x="${cx}" y="${cy + 22}" text-anchor="middle" font-size="11" fill="#a9a798" font-family="IBM Plex Mono">kapayapaan</text></svg>`;
+  // crop the picture to what is drawn, so the wheel is as large as possible on a phone
+  const tw = (it) => Math.max(it.l.name.length * FS * 0.59, phone ? 0 : (it.l.theme || 'theme open').length * 7.4);
+  const xs = items.map((it) => (it.right ? it.tx + tw(it) : it.tx - tw(it))).concat([cx - R - 12, cx + R + 12]);
+  const ys = items.map((it) => it.ty - FS).concat(items.map((it) => it.ty + (phone ? 8 : 20)), [cy - R - 12, cy + R + 12]);
+  const vx = Math.floor(Math.min(...xs) - 10), vy = Math.floor(Math.min(...ys) - 6), vw = Math.ceil(Math.max(...xs) + 10 - vx), vh = Math.ceil(Math.max(...ys) + 6 - vy);
+  s = `<svg viewBox="${vx} ${vy} ${vw} ${vh}" role="img" aria-label="Rose at the centre of the memory palace">` + s;
   return s;
 }
 function proverbFor(name) {

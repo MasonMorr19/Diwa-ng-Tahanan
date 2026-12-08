@@ -26,7 +26,7 @@ if (!window.storage) {
 }
 window.TD = window.TAHANAN_DATA || null;
 </script>
-<style>.diwa-back{position:fixed;bottom:14px;left:14px;z-index:99;font:600 12px Inter,sans-serif;color:#0b111c;background:#c6a15b;padding:7px 12px;border-radius:999px;text-decoration:none}</style>
+<style>.diwa-back{display:inline-block;margin:8px 14px 0;font:600 12px Inter,sans-serif;color:#0b111c;background:#c6a15b;padding:7px 12px;border-radius:999px;text-decoration:none}</style>
 """
 REPL = [
     ("const LOCI = [", "const LOCI = (window.TD && TD.app.LOCI.length) ? TD.app.LOCI : ["),
