@@ -23,9 +23,9 @@ from fruit import FRUIT
 from report import build, markdown, leaves_of, fruit_of
 from riddles_data import RIDDLES
 from verse_data import VERSES
-from cousins_data import SETS as COUSINS
+from cousins_data import SETS as COUSINS, KAP_SETS as KAP
 from usapan_data import NOTES as USAPAN
-RIDDLE_TL = {r[0]: r[1] for r in RIDDLES} | {v[0]: v[4][0] for v in VERSES} | {n: s[0] for n, s in COUSINS.items()} | {n: s[0] for n, s in USAPAN.items()}
+RIDDLE_TL = {r[0]: r[1] for r in RIDDLES} | {v[0]: v[4][0] for v in VERSES} | {n: s[0] for n, s in (COUSINS | KAP).items()} | {n: s[0] for n, s in USAPAN.items()}
 
 VAULT = HERE.parent.parent / "TAHANAN Vault"
 PUNO = VAULT / "puno"

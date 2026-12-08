@@ -13,7 +13,7 @@ verified: "no"
 | Twig | Tagalog | English | Words | Target | Status | n / v / d | Idioms and expressions | Tatoeba sentences |
 |---|---|---|---:|---:|---|---|---:|---:|
 | **01** | **[[Sanga 01 - Katawan at kalusugan\|Katawan at kalusugan]]** | **Body and health** · OCM 140 Human biology, 750 Sickness | | | | | | |
-| 01.1 | Bahagi ng katawan | Body parts | 29 | 40 | growing | 29 / 0 / 0 | 11 | 213 |
+| 01.1 | Bahagi ng katawan | Body parts | 29 | 40 | growing | 29 / 0 / 0 | 12 | 213 |
 | 01.2 | Pandama | The senses | 8 | 15 | growing | 5 / 2 / 1 | 0 | 188 |
 | 01.3 | Sakit at lunas | Illness and cure | 16 | 30 | growing | 14 / 1 / 1 | 2 | 120 |
 | 01.4 | Linis at ayos | Hygiene and grooming | 10 | 15 | growing | 6 / 4 / 0 | 0 | 52 |
@@ -42,7 +42,7 @@ verified: "no"
 | **06** | **[[Sanga 06 - Bahay at gamit\|Bahay at gamit]]** | **Home and household things** · OCM 340 Structures, 350 Equipment of buildings, 410 Tools | | | | | | |
 | 06.1 | Bahagi ng bahay | Parts of the house | 10 | 20 | growing | 10 / 0 / 0 | 1 | 203 |
 | 06.2 | Kasangkapan | Furniture | 9 | 15 | growing | 9 / 0 / 0 | 1 | 51 |
-| 06.3 | Gamit sa bahay | Household objects | 18 | 30 | growing | 18 / 0 / 0 | 3 | 78 |
+| 06.3 | Gamit sa bahay | Household objects | 18 | 30 | growing | 18 / 0 / 0 | 4 | 78 |
 | 06.4 | Gawaing bahay | Housework | 9 | 15 | growing | 5 / 4 / 0 | 2 | 50 |
 | **07** | **[[Sanga 07 - Damit at palamuti\|Damit at palamuti]]** | **Clothing and adornment** · OCM 290 Clothing, 300 Adornment | | | | | | |
 | 07.1 | Kasuotan | Clothes | 17 | 25 | growing | 17 / 0 / 0 | 3 | 60 |
@@ -144,7 +144,7 @@ verified: "no"
 | 34.2 | Tulong at sakuna | Welfare and disaster aid | 8 | 15 | growing | 6 / 1 / 1 | 0 | 81 |
 | 34.3 | Pandarayuhan at OFW | Migration and work abroad | 5 | 15 | thin | 5 / 0 / 0 | 0 | 114 |
 
-Filled: 1238 of 1818 target slots (68 %). Idioms and expressions: 112.
+Filled: 1238 of 1818 target slots (68 %). Idioms and expressions: 114.
 
 Status: bare under 25 %, thin under 50 %, growing under 80 %, full from 80 %.
 

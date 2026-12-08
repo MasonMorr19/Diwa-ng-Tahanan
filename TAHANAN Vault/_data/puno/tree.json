@@ -117,6 +117,12 @@
        "note": "Pinsan - Ang lawas",
        "kind": "pinsan",
        "tl": "Ang lawas · the body in Bisaya and Tagalog"
+      },
+      {
+       "name": "Pinsan - Kapampangan na katawan",
+       "note": "Pinsan - Kapampangan na katawan",
+       "kind": "pinsan",
+       "tl": "Ing katawan · the body in Kapampangan and Tagalog"
       }
      ],
      "seeds": [
@@ -1243,6 +1249,12 @@
        "note": "Bugtong - Nang ibaba ko",
        "kind": "bugtong",
        "tl": "Nang ibaba ko ay tuyo, nang hilahin ko'y tumutulo."
+      },
+      {
+       "name": "Pinsan - Ang balay",
+       "note": "Pinsan - Ang balay",
+       "kind": "pinsan",
+       "tl": "Ang balay · the house and the table in Bisaya and Tagalog"
       }
      ],
      "seeds": [

@@ -46,4 +46,48 @@ SETS = {
             ("blood", "Dugo", "dugó", "dugo", ""),
             ("nail", "Ang mga coco", "kukó", "kuko", ""),
         ]),
+    "Pinsan - Ang balay": (
+        "Ang balay · the house and the table in Bisaya and Tagalog", "06.3",
+        "Thirteen house and table words. Over half are Spanish loans that Bisaya and Tagalog share (*kusina*, *kutsara*, *tasa*); "
+        "the rest are old Austronesian cousins (*balay* and *bahay*) or different words for the same thing (*atop* and *bubong*).",
+        [
+            ("house", "Usa ca balay", "baláy", "bahay", "An old shared word: *baláy* and *bahay* are cousins."),
+            ("door", "Pulta. Tacop", "pultáhan", "pinto", "*pulta* + *-an*, as Wiktionary gives it; *pulta* looks like Spanish *puerta* (my guess ⚠️). The 1905 book also gives *tacop*."),
+            ("window", "Talamboan. Ventana", "bintanà", "bintana", "Spanish *ventana*; Wiktionary also lists the native *tamboanan*, like the 1905 *talamboan*."),
+            ("roof", "Atop", "atóp", "bubong", "Different words. Tagalog *atip* is a thatched roof, a close cousin of *atop*."),
+            ("stairs", "Hagdan", "hágdan", "hagdan", "Same word in both. Wiktionary's first sense is *ladder*."),
+            ("kitchen", "Cocina", "kusina", "kusina", "Spanish *cocina*, shared."),
+            ("table", "Usa ca lamesa", "lamesa", "mesa", "Bisaya kept the Spanish article: *la mesa* became *lamesa*."),
+            ("plate", "Pinggan", "pinggan", "pinggan", "Same word in both."),
+            ("spoon", "Usa ca cuchara", "kutsára", "kutsara", "Spanish *cuchara*, shared."),
+            ("knife", "Usa ca cuchillo", "kutsílyo", "kutsilyo", "Spanish *cuchillo*, shared."),
+            ("fork", "Usa ca tenedor", "tinidór", "tinidor", "Spanish *tenedor*, shared."),
+            ("cup", "Taza. Copa", "tása", "tasa", "Spanish *taza*, shared."),
+            ("sleeping mat", "Banig (the book's English: straw-bed)", "banig", "banig", "Same word; a mat woven from pandan or buri leaves. See [[Bugtong - Sa araw ay bungbong]]."),
+        ],
+    ),
+}
+
+# Kapampangan cousins. Two sources for every word: the ABVD wordlist by Eduardo John A. Balatbat and Wiktionary.
+ABVD_KAP = ("Austronesian Basic Vocabulary Database (ed. Greenhill, Blust and Gray), Kapampangan wordlist by Eduardo John A. Balatbat",
+            "https://abvd.eva.mpg.de/austronesian/language.php?id=1200")
+WIKI_KAP = ("Wiktionary, Kapampangan entries, read through kaikki.org on 8 December 2026", "https://kaikki.org/dictionary/Kapampangan/")
+# name -> (title, twig, intro, [(English, Kapampangan with stress as Wiktionary gives it, Tagalog leaf, note)])
+KAP_SETS = {
+    "Pinsan - Kapampangan na katawan": (
+        "Ing katawan · the body in Kapampangan and Tagalog", "01.1",
+        "Nine body words. One is the same as Tagalog (*mata*), a few look like cousins (*ípan* and *ngipin*), "
+        "and many are quite different (*buntuk* for head, *asbuk* for mouth): Kapampangan is a sister language, not a dialect of Tagalog.",
+        [
+            ("head", "buntuk", "ulo", "A different word."),
+            ("hair", "buak", "buhok", "They look like cousins (my guess ⚠️)."),
+            ("eye", "mata", "mata", "The same word."),
+            ("nose", "árung", "ilong", "A different word."),
+            ("mouth", "asbuk", "bibig", "A different word."),
+            ("tooth", "ípan", "ngipin", "They look like cousins: take *ng-* off *ngipin* (my guess ⚠️)."),
+            ("ear", "balugbug", "tenga", "A different word; Wiktionary puts the stress on the last syllable."),
+            ("hand", "gámat", "kamay", "A different word."),
+            ("blood", "dáyâ", "dugo", "A different word."),
+        ],
+    ),
 }
