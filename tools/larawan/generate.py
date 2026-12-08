@@ -93,17 +93,28 @@ def pick(items, only, limit):
     return items[:limit] if limit else items
 
 
+def load_own(out):
+    p = out / "own.json"
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else []
+
+
 def write_page(out, items, index):
     """Gallery: picture first, tap to reveal the word (recall before reading)."""
-    cards = []
+    cards, made = [], 0
+    for o in reversed(load_own(out)):          # your own pictures first, newest first
+        cards.append(f'<figure class="card" data-kind="own"><img loading="lazy" src="{html.escape(o["file"])}" alt="">'
+                     f'<figcaption><b>{html.escape(o["text"])}</b></figcaption></figure>')
     for i in items:
-        if i["id"] not in index:
-            continue
         word = i.get("word") or i.get("title", "")
         sub = i.get("meaning") or i.get("title", "")
+        done = i["id"] in index
+        made += done
+        pic = (f'<img loading="lazy" src="{html.escape(i["file"])}" alt="">' if done else
+               f'<div class="blank"><button class="mk" data-id="{html.escape(i["id"])}">🖼️ Make this picture</button>'
+               f'<small class="hint">{html.escape(i["prompt"])}</small></div>')
         cards.append(
-            f'<figure class="card" data-kind="{i["kind"]}"><img loading="lazy" src="{html.escape(i["file"])}" alt="">'
-            f'<figcaption><button>What word lives here?</button><div class="ans" hidden><b>{html.escape(word)}</b>'
+            f'<figure class="card{"" if done else " todo"}" data-kind="{i["kind"]}">{pic}'
+            f'<figcaption><button class="rev">What word lives here?</button><div class="ans" hidden><b>{html.escape(word)}</b>'
             f'<span>{html.escape(sub)}</span><small>{html.escape(i["title"])}</small></div></figcaption></figure>')
     page = f"""<!doctype html><html lang="tl"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>Larawan · memory pictures</title>
@@ -114,18 +125,51 @@ main{{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap
 .card{{margin:0;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 1px 4px #0002}}
 .card img{{width:100%;aspect-ratio:1;display:block;background:#eee}}
 figcaption{{padding:10px 12px}}figcaption button{{font-size:17px;padding:6px 10px}}
-.ans b{{display:block;font-size:24px}}.ans span{{display:block}}.ans small{{color:#776}}</style>
+.ans b{{display:block;font-size:24px}}.ans span{{display:block}}.ans small{{color:#776}}
+.blank{{aspect-ratio:1;display:flex;flex-direction:column;justify-content:center;gap:10px;padding:16px;background:#f1ebe2}}
+.blank .hint{{color:#665;font-size:15px}}.mk{{font-size:18px;padding:10px}}body:not(.live) .mk{{display:none}}
+body:not(.live) .todo,body.made-only .todo{{display:none}}#own{{display:none;margin-top:8px}}body.live #own{{display:flex;gap:6px}}
+#own input{{flex:1;font-size:17px;padding:6px}}#own button{{font-size:17px;padding:6px 12px}}</style>
 <header><h1>🖼️ Larawan</h1><p>Look at the picture first. Say the word out loud, then tap to check.</p>
-<p>{len(cards)} pictures · made once on this computer, never uploaded.</p>
-<nav><button data-k="">All</button><button data-k="station">Stations</button><button data-k="chain">Chains</button><button data-k="opposite">Opposites</button><button id="mix">Shuffle</button></nav></header>
+<p>{made} of {len(items)} pictures made · made once on this computer, never uploaded.</p>
+<p class="livehint">Open <b>larawan_live.bat</b> to make any missing picture on the spot (about a minute each).</p>
+<form id="own"><input id="ownt" placeholder="Make your own picture: describe a scene for a word…"><button>🖼️ Paint</button></form>
+<nav><button data-k="">All</button><button data-k="station">Stations</button><button data-k="chain">Chains</button><button data-k="opposite">Opposites</button><button data-k="own">Mine</button><button id="mix">Shuffle</button></nav></header>
 <main>{''.join(cards)}</main>
 <script>
-document.querySelectorAll('figcaption button').forEach(b=>b.onclick=()=>{{b.hidden=true;b.nextElementSibling.hidden=false}});
+document.querySelectorAll('.rev').forEach(b=>b.onclick=()=>{{b.hidden=true;b.nextElementSibling.hidden=false}});
+const live=location.protocol.startsWith('http');
+if(live){{document.body.classList.add('live');document.querySelector('.livehint').hidden=true}}
+async function paint(url,box,btn){{btn.disabled=true;const t0=Date.now();
+  const tick=setInterval(()=>btn.textContent='🎨 Painting… '+Math.round((Date.now()-t0)/1000)+' s',1000);
+  try{{const r=await fetch(url,{{method:'POST'}});const j=await r.json();
+    if(!r.ok)throw new Error(j.error||r.status);
+    box.outerHTML='<img src="'+j.file+'?t='+Date.now()+'" alt="">'}}
+  catch(e){{btn.textContent='⚠️ '+e.message;btn.disabled=false}}finally{{clearInterval(tick)}}}}
+document.querySelectorAll('.mk').forEach(b=>b.onclick=()=>paint('/make?id='+encodeURIComponent(b.dataset.id),b.parentNode,b));
+document.getElementById('own').onsubmit=e=>{{e.preventDefault();const t=document.getElementById('ownt').value.trim();if(!t)return;
+  const f=document.createElement('figure');f.className='card';f.innerHTML='<div class="blank"><button class="mk">🎨</button><small class="hint"></small></div><figcaption><b></b></figcaption>';
+  f.querySelector('.hint').textContent=t;f.querySelector('figcaption b').textContent=t;document.querySelector('main').prepend(f);
+  const b=f.querySelector('.mk');paint('/own?text='+encodeURIComponent(t),b.parentNode,b)}};
 document.querySelectorAll('nav [data-k]').forEach(b=>b.onclick=()=>document.querySelectorAll('.card').forEach(c=>c.hidden=!!b.dataset.k&&c.dataset.kind!==b.dataset.k));
 document.getElementById('mix').onclick=()=>{{const m=document.querySelector('main');[...m.children].sort(()=>Math.random()-.5).forEach(c=>m.appendChild(c))}};
 </script></html>
 """
     (out / "index.html").write_text(page, encoding="utf-8")
+
+
+def paint_one(i, style, make, out, media, index, model, steps, size):
+    """Paint one picture, save it (and the Obsidian copy) and record it in index.json."""
+    t = time.time()
+    img = make(full_prompt(i, style), i["negative"], i["seed"], steps, size)
+    img.convert("RGB").save(out / i["file"], "JPEG", quality=88)
+    if media:
+        shutil.copyfile(out / i["file"], media / i["file"])
+    secs = round(time.time() - t, 1)
+    index[i["id"]] = {"key": key(i, model, steps, size), "model": model, "seed": i["seed"],
+                      "steps": steps, "size": size, "seconds": secs}
+    (out / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1), encoding="utf-8")
+    return secs
 
 
 def run(argv=None, make=None):
@@ -164,15 +208,7 @@ def run(argv=None, make=None):
         if make is None:
             print(f"loading {a.model} (first run downloads it)...")
             make = load_pipe(a.model)
-        t = time.time()
-        img = make(full_prompt(i, style), i["negative"], i["seed"], a.steps, a.size)
-        img.convert("RGB").save(out / i["file"], "JPEG", quality=88)
-        if media:
-            shutil.copyfile(out / i["file"], media / i["file"])
-        secs = round(time.time() - t, 1)
-        index[i["id"]] = {"key": key(i, a.model, a.steps, a.size), "model": a.model, "seed": i["seed"],
-                          "steps": a.steps, "size": a.size, "seconds": secs}
-        idx_path.write_text(json.dumps(index, ensure_ascii=False, indent=1), encoding="utf-8")
+        secs = paint_one(i, style, make, out, media, index, a.model, a.steps, a.size)
         made += 1
         print(f"[{n}/{len(todo)}] {i['id']}  {secs}s")
     write_page(out, items, index)

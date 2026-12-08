@@ -12,6 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent.parent
 sys.path.insert(0, str(ROOT / "tools" / "larawan"))
 import generate as gen  # noqa: E402
+import serve  # noqa: E402
 
 PROMPTS = ROOT / "TAHANAN Vault" / "_data" / "larawan" / "prompts.json"
 
@@ -66,6 +67,42 @@ class Larawan(unittest.TestCase):
             self.assertIn("What word lives here?", page)
             gen.run(args + ["--steps", "2"], make=paint)   # new settings: those 3 are made again
             self.assertEqual(len(calls), 6)
+
+
+    def test_live_server_paints_on_the_spot(self):
+        import threading
+        import urllib.parse
+        import urllib.request
+        calls = []
+
+        def paint(prompt, negative, seed, steps, size):
+            calls.append(prompt)
+            return FakeImage()
+
+        with tempfile.TemporaryDirectory() as d:
+            srv, _ = serve.build(["--out", f"{d}/L", "--media", "", "--port", "0", "--no-browser"], make=paint)
+            threading.Thread(target=srv.serve_forever, daemon=True).start()
+            base = f"http://127.0.0.1:{srv.server_address[1]}"
+            try:
+                page = urllib.request.urlopen(base + "/").read().decode("utf-8")
+                self.assertIn("Make this picture", page)
+                pid = self.data["items"][0]["id"]
+                post = lambda path: json.loads(urllib.request.urlopen(urllib.request.Request(base + path, method="POST")).read())
+                r = post("/make?id=" + pid)
+                self.assertFalse(r["cached"])
+                self.assertTrue(Path(d, "L", r["file"]).exists())
+                self.assertTrue(post("/make?id=" + pid)["cached"])          # made once
+                r = post("/own?text=" + urllib.parse.quote("a carabao reading a book under a mango tree"))
+                self.assertTrue(r["file"].startswith("own-"))
+                self.assertEqual(len(calls), 2)
+                self.assertTrue(calls[1].startswith(self.data["style"]))
+                page = Path(d, "L", "index.html").read_text(encoding="utf-8")
+                self.assertIn("carabao reading", page)
+                with self.assertRaises(urllib.error.HTTPError):
+                    post("/make?id=nope")
+            finally:
+                srv.shutdown()
+                srv.server_close()
 
 
 if __name__ == "__main__":
