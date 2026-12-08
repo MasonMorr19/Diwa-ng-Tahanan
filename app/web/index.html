@@ -288,7 +288,7 @@ const TABS2 = Object.entries(ROOMS).filter(([, r]) => !r.primary && !r.hidden).m
 function renderTabs(cur) {
   $('#tabs').innerHTML = TABS.map(([k, label, tl]) => `<a href="#/${k}" class="${k === cur ? 'on' : ''}">${label}<span class="tl">${tl}</span></a>`).join('');
   $('#tabs2').innerHTML = TABS2.map(([k, label]) => `<a href="#/${k}" class="${k === cur ? 'on' : ''}">${label}</a>`).join('')
-    + '<a href="tahanan-app.html">Six modules</a><a href="#/search" class="' + (cur === 'search' ? 'on' : '') + '" title="Search (press /)">🔎 Hanap</a>';
+    + '<a href="tahanan-app.html">Seven modules</a><a href="#/search" class="' + (cur === 'search' ? 'on' : '') + '" title="Search (press /)">🔎 Hanap</a>';
 }
 const H = (s, k) => (s.html && s.html[k]) || esc(s[k] || '');
 const speak = (t) => (window.DIWA_SPEAK ? window.DIWA_SPEAK(t) : null);
@@ -939,7 +939,7 @@ window.addEventListener('hashchange', () => { stopWalk(); route(); });
 route();
 })();
 
-/* text size (shared with the six modules): A- / A+ */
+/* text size (shared with the seven modules): A- / A+ */
 (function(){var S=[1,1.15,1.3,1.5,1.75];function cur(){var v=parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--fz'))||1.15;return v}
 function set(v){document.documentElement.style.setProperty('--fz',String(v));try{localStorage.setItem('diwa-text-size',String(v))}catch(e){}}
 document.addEventListener('click',function(e){var b=e.target.closest('[data-fz]');if(!b)return;var i=S.indexOf(cur());if(i<0)i=1;i=Math.max(0,Math.min(S.length-1,i+(+b.dataset.fz)));set(S[i]);});})();

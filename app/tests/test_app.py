@@ -133,6 +133,20 @@ class VaultBuild(unittest.TestCase):
                     self.assertIn("> [!old]- Old spelling", txt, f"{f.name}: old spelling must sit in a closed fold")
         self.assertNotIn("| 1905 spelling | Tagalog", (vault / "pinsan" / "Pinsan - Ang lawas.md").read_text(encoding="utf-8"))
 
+    def test_gulong_wheel_for_the_seventh_module(self):
+        g = self.data["gulong"]
+        self.assertIsNotNone(g, "TAHANAN Vault/_data/gulong/gulong.json is missing: run tools/gulong/make_gulong.py")
+        syls = [l["syl"] for l in g["letters"]]
+        self.assertEqual(len(syls), len(set(syls)))
+        self.assertEqual(g["rose"]["peg"], "40")
+        words = {w["name"] for w in self.data["words"]}
+        self.assertEqual([r["syl"] for r in g["rose"]["wheel"]], syls, "one Rose word per letter, in ring order")
+        for r in g["rose"]["wheel"]:
+            self.assertIn(r["word"], words)
+            self.assertIn("Rose", r["tl"])
+        digits = {l["syl"]: l["digit"] for l in g["letters"]}
+        self.assertEqual(digits["ra"] + digits["sa"], "40", "Rose's two letters spell her peg")
+
     def test_public_phone_copy_drops_our_own_day(self):
         sys.path.insert(0, str(APP.parent / "tools"))
         import build_phone

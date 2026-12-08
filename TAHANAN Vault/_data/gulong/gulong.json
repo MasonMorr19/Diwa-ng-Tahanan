@@ -1,0 +1,292 @@
+{
+ "made_by": "tools/gulong/make_gulong.py",
+ "letters": [
+  {
+   "glyph": "ᜀ",
+   "syl": "a",
+   "onsets": [
+    "a"
+   ],
+   "digit": ""
+  },
+  {
+   "glyph": "ᜁ",
+   "syl": "i",
+   "onsets": [
+    "i",
+    "e"
+   ],
+   "digit": ""
+  },
+  {
+   "glyph": "ᜂ",
+   "syl": "u",
+   "onsets": [
+    "u",
+    "o"
+   ],
+   "digit": ""
+  },
+  {
+   "glyph": "ᜃ",
+   "syl": "ka",
+   "onsets": [
+    "k",
+    "c",
+    "q"
+   ],
+   "digit": "7"
+  },
+  {
+   "glyph": "ᜄ",
+   "syl": "ga",
+   "onsets": [
+    "g"
+   ],
+   "digit": "7"
+  },
+  {
+   "glyph": "ᜅ",
+   "syl": "nga",
+   "onsets": [
+    "ng"
+   ],
+   "digit": "6"
+  },
+  {
+   "glyph": "ᜆ",
+   "syl": "ta",
+   "onsets": [
+    "t"
+   ],
+   "digit": "1"
+  },
+  {
+   "glyph": "ᜇ",
+   "syl": "da",
+   "onsets": [
+    "d"
+   ],
+   "digit": "4"
+  },
+  {
+   "glyph": "ᜈ",
+   "syl": "na",
+   "onsets": [
+    "n"
+   ],
+   "digit": "2"
+  },
+  {
+   "glyph": "ᜉ",
+   "syl": "pa",
+   "onsets": [
+    "p",
+    "f"
+   ],
+   "digit": "9"
+  },
+  {
+   "glyph": "ᜊ",
+   "syl": "ba",
+   "onsets": [
+    "b",
+    "v"
+   ],
+   "digit": "9"
+  },
+  {
+   "glyph": "ᜋ",
+   "syl": "ma",
+   "onsets": [
+    "m"
+   ],
+   "digit": "3"
+  },
+  {
+   "glyph": "ᜌ",
+   "syl": "ya",
+   "onsets": [
+    "y"
+   ],
+   "digit": ""
+  },
+  {
+   "glyph": "ᜍ",
+   "syl": "ra",
+   "onsets": [
+    "r"
+   ],
+   "digit": "4"
+  },
+  {
+   "glyph": "ᜎ",
+   "syl": "la",
+   "onsets": [
+    "l"
+   ],
+   "digit": "5"
+  },
+  {
+   "glyph": "ᜏ",
+   "syl": "wa",
+   "onsets": [
+    "w"
+   ],
+   "digit": ""
+  },
+  {
+   "glyph": "ᜐ",
+   "syl": "sa",
+   "onsets": [
+    "s",
+    "z"
+   ],
+   "digit": "0"
+  },
+  {
+   "glyph": "ᜑ",
+   "syl": "ha",
+   "onsets": [
+    "h",
+    "j"
+   ],
+   "digit": "8"
+  }
+ ],
+ "rose": {
+  "peg": "40",
+  "letters": [
+   "ra",
+   "sa"
+  ],
+  "wheel": [
+   {
+    "syl": "a",
+    "word": "alaga",
+    "tl": "Aalagaan kita, Rose.",
+    "en": "I will take care of you, Rose.",
+    "image": "Rose's hands cupping a small rose plant, keeping it out of the wind"
+   },
+   {
+    "syl": "i",
+    "word": "ilaw",
+    "tl": "Ikaw ang ilaw ng tahanan ko, Rose.",
+    "en": "You are the light of my home, Rose.",
+    "image": "a lamp left on in the window, the one Rose leaves on in Caloocan"
+   },
+   {
+    "syl": "u",
+    "word": "uwi",
+    "tl": "Uuwi ako sa iyo, Rose.",
+    "en": "I will come home to you, Rose.",
+    "image": "the road bending back along the river to Pasig"
+   },
+   {
+    "syl": "ka",
+    "word": "kapayapaan",
+    "tl": "Kapayapaan ang dala mo, Rose.",
+    "en": "You bring peace, Rose.",
+    "image": "a dove asleep on the warm kalan"
+   },
+   {
+    "syl": "ga",
+    "word": "galang",
+    "tl": "Iginagalang kita, Rose.",
+    "en": "I respect you, Rose.",
+    "image": "a head bowed for the mano, an elder's hand lifted to the forehead"
+   },
+   {
+    "syl": "nga",
+    "word": "ngiti",
+    "tl": "Ang ganda ng ngiti mo, Rose.",
+    "en": "Your smile is beautiful, Rose.",
+    "image": "a smile so wide it lights the whole jeepney"
+   },
+   {
+    "syl": "ta",
+    "word": "tahanan",
+    "tl": "Nasa tahanan ang puso ko, kasama si Rose.",
+    "en": "My heart is at home, with Rose.",
+    "image": "a heart sitting at the head of the table, waiting for dinner"
+   },
+   {
+    "syl": "da",
+    "word": "dasal",
+    "tl": "Kasama ka sa dasal ko, Rose.",
+    "en": "You are in my prayers, Rose.",
+    "image": "a rosary with one bead shaped like a rose"
+   },
+   {
+    "syl": "na",
+    "word": "natin",
+    "tl": "Tahanan natin ito, Rose.",
+    "en": "This is our home, Rose.",
+    "image": "two names written together on one doorframe"
+   },
+   {
+    "syl": "pa",
+    "word": "patawad",
+    "tl": "Patawad, Rose, at salamat.",
+    "en": "Forgive me, Rose, and thank you.",
+    "image": "a knot in a rope loosening by itself (Bruno's forgiveness wheel)"
+   },
+   {
+    "syl": "ba",
+    "word": "bulaklak",
+    "tl": "May bulaklak ako para sa iyo, Rose.",
+    "en": "I have a flower for you, Rose.",
+    "image": "a whole jeepney filled to the roof with sampaguita"
+   },
+   {
+    "syl": "ma",
+    "word": "mahal",
+    "tl": "Mahal kita, Rose.",
+    "en": "I love you, Rose.",
+    "image": "the number 40 glowing in gold over the hearth"
+   },
+   {
+    "syl": "ya",
+    "word": "yakap",
+    "tl": "Gusto kitang yakapin, Rose.",
+    "en": "I want to hug you, Rose.",
+    "image": "two coats hanging so close on the hook they hug"
+   },
+   {
+    "syl": "ra",
+    "word": "rosas",
+    "tl": "Ikaw ang rosas ng buhay ko, Rose.",
+    "en": "You are the rose of my life, Rose.",
+    "image": "a single red rose growing out of the letter R"
+   },
+   {
+    "syl": "la",
+    "word": "loob",
+    "tl": "Magaan ang loob ko sa iyo, Rose.",
+    "en": "I feel at ease with you, Rose.",
+    "image": "a stone in the chest turning into a feather"
+   },
+   {
+    "syl": "wa",
+    "word": "wika",
+    "tl": "Natututo ako ng wika mo, Rose.",
+    "en": "I am learning your language, Rose.",
+    "image": "Baybayin letters climbing out of a book like vines"
+   },
+   {
+    "syl": "sa",
+    "word": "salamat",
+    "tl": "Salamat sa lahat, Rose.",
+    "en": "Thank you for everything, Rose.",
+    "image": "a thank-you note so long it rolls out of the door and down the street"
+   },
+   {
+    "syl": "ha",
+    "word": "hawak",
+    "tl": "Hawak ko ang kamay mo, Rose.",
+    "en": "I am holding your hand, Rose.",
+    "image": "two hands holding each other across a river"
+   }
+  ]
+ }
+}
