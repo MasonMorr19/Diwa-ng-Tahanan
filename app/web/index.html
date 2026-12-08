@@ -30,7 +30,7 @@ h3{font-size:calc(1.17em + 1.17*var(--en-down))}h4{font-size:calc(1em + var(--en
 .tlh{font-size:1.5rem!important}.card .prompt.tlh{font-size:clamp(1.6rem,3.6vw,2.4rem)!important}
 .list button{font-size:calc(15px*var(--fz,1))}.bay{font-size:1.25em}
 .textsize{display:inline-flex;gap:4px}.textsize button{font:inherit;font-size:calc(13px*var(--fz,1));color:var(--capiz,#f1ead9);background:transparent;border:1px solid var(--panel-edge,#2a3752);border-radius:8px;padding:4px 9px;cursor:pointer}.textsize button:hover{border-color:var(--brass,#c6a15b)}
-@media (max-width:600px){.wrap{padding:14px 12px 60px}header.top{gap:10px}nav.tabs{margin-left:0}nav.tabs.subnav{justify-content:flex-start;margin-top:0}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.panel{padding:14px}.station{grid-template-columns:34px 1fr}.row{flex-wrap:wrap}}
+@media (max-width:600px){.wrap{padding:14px 12px 60px}header.top{gap:10px}nav.tabs{margin-left:0}nav.tabs.subnav{justify-content:flex-start;margin-top:0}.navrow2{margin-top:0;justify-content:flex-start}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.panel{padding:14px}.station{grid-template-columns:34px 1fr}.row{flex-wrap:wrap}}
 html,body{margin:0;background:var(--night);color:var(--capiz);font-family:var(--sans);-webkit-font-smoothing:antialiased}
 body{background:radial-gradient(ellipse 900px 500px at 50% -10%,#1a2440 0%,transparent 60%),var(--night);min-height:100vh}
 a{color:var(--brass-bright)}
@@ -43,8 +43,11 @@ nav.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-left:auto}
 nav.tabs a{font-size:calc(13px*var(--fz,1));text-decoration:none;color:var(--capiz-dim);padding:8px 12px;border-radius:999px;border:1px solid transparent}
 nav.tabs a:hover{color:var(--capiz);border-color:var(--panel-edge)}
 nav.tabs a.on{color:var(--night);background:var(--brass);font-weight:600}
-nav.tabs.subnav{margin-left:0;flex:1 0 100%;justify-content:flex-end;margin-top:-8px}
-nav.tabs.subnav a{font-size:calc(12px*var(--fz,1));padding:5px 10px}
+/* second row: rooms, then A- / A+ at its end, so adding a main room never pushes the size buttons onto a line of their own */
+.navrow2{flex:1 0 100%;display:flex;align-items:flex-end;justify-content:flex-end;gap:10px;margin-top:-8px;min-width:0}
+nav.tabs.subnav{margin-left:0;flex:0 1 auto;min-width:0;justify-content:flex-end;row-gap:2px}
+.navrow2 .textsize{flex:0 0 auto}
+nav.tabs.subnav a{font-size:calc(12px*var(--fz,1));padding:5px 8px}
 .bay{font-family:'Tahanan PH Scripts','Noto Sans Tagalog',serif}
 .speak{all:unset;cursor:pointer;color:var(--brass-bright);font-size:calc(15px*var(--fz,1));padding:0 4px}
 .walking .locus-dot circle.dot{transition:all .3s}
@@ -167,8 +170,8 @@ details.pook[open]{background:rgba(92,140,130,.1)}
   <header class="top">
     <a class="brand" href="#/">Diwa ng Tahanan<small>Mind of the Hearth · Kapayapaan</small></a>
     <nav class="tabs" id="tabs"></nav>
-    <span class="textsize" role="group" aria-label="Text size"><button type="button" data-fz="-1" title="Smaller text">A−</button><button type="button" data-fz="1" title="Bigger text">A+</button></span>
-    <nav class="tabs subnav" id="tabs2"></nav>
+    <div class="navrow2"><nav class="tabs subnav" id="tabs2"></nav>
+    <span class="textsize" role="group" aria-label="Text size"><button type="button" data-fz="-1" title="Smaller text">A−</button><button type="button" data-fz="1" title="Bigger text">A+</button></span></div>
   </header>
   <main id="view"></main>
   <footer id="foot"></footer>
