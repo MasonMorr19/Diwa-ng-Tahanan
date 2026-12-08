@@ -12,7 +12,7 @@ import argparse, sys, unicodedata
 from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from cousins_data import SETS, BOOK, WIKI
+from cousins_data import SETS, BOOK, WIKI, KAP_SETS, ABVD_KAP, WIKI_KAP
 from scheme import TWIGS
 from make_fruit import MARK, all_names, bname, twig_label, q
 from make_riddles import bay
@@ -58,11 +58,32 @@ def note(name, title, twig, intro, rows, names):
     return "\n".join(L)
 
 
+def note_kap(name, title, twig, intro, rows, names):
+    for en, kap, tl, nt in rows:
+        assert tl in names, f"{name}: Tagalog leaf with no note: {tl}"
+    L = [f'---\ntype: "pinsan"\ncat: "noun"\ntl: "{q(title)}"\nlang: "Kapampangan"\nsanga: "{twig}"\n'
+         f'tags:\n  - tree\n  - pinsan\n  - kapampangan\ncssclasses:\n  - g-noun\nverified: "no"\n{MARK}---\n',
+         f"# {name}", "",
+         f"> [!noun] 🍊 Pinsan · cousin words · {title}", f"> {intro}", "",
+         "| English | Kapampangan | Tagalog | Note |", "|---|---|---|---|"]
+    L += [f"| {en} | **{kap}** | [[{tl}]] | {nt} |" for en, kap, tl, nt in rows]
+    L += ["", "Accent marks show the stressed syllable, as Wiktionary gives it. Kapampangan has its own old script, "
+          "*Kulitan*, which is not drawn here (Baybayin letters would be the wrong script).", "",
+          "## Say it", "", "- *Rose, ano ito sa Kapampangan?* · Rose, what is this in Kapampangan?", "",
+          "⚠️ The tables pair each word by meaning; how the words feel in daily speech is not speaker-checked.", "",
+          "## Sources", "", f"- [{ABVD_KAP[0]}]({ABVD_KAP[1]})", f"- [{WIKI_KAP[0]}]({WIKI_KAP[1]})", "",
+          "## Relations", "",
+          f"- sanga:: [[{bname(TWIGS[twig][0])}]] ({twig_label(twig)})",
+          "- cousins:: [[Kapampangan]], [[Pinsan - Ang lawas]]", "- person:: [[Rose]]", ""]
+    return "\n".join(L)
+
+
 def plan():
-    names = all_names() | set(SETS)
+    names = all_names() | set(SETS) | set(KAP_SETS)
     for must in ("Bisaya", "Bisaya cousins", "Mix-ups", "Baybayin", "unsa (Bis)"):
         assert must in names, f"links to a missing note: {must}"
     files = {DIR / f"{n}.md": note(n, *s, names) for n, s in SETS.items()}
+    files |= {DIR / f"{n}.md": note_kap(n, *s, names) for n, s in KAP_SETS.items()}
     for p in files:
         for other in VAULT.rglob(p.name):
             if other != p or MARK not in other.read_text(encoding="utf-8"):
