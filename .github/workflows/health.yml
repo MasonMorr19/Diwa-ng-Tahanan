@@ -22,6 +22,7 @@ jobs:
         run: |
           python3 tools/tree/make_fruit.py --check
           python3 tools/tree/make_riddles.py --check
+          python3 tools/tree/make_verse.py --check
           python3 tools/tree/make_leaves.py --check
           python3 tools/tree/make_verbs.py --check
           python3 tools/tree/grow.py --check

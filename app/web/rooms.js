@@ -1168,16 +1168,16 @@ R.puno = {
         <p class="small muted">${t.have} of ${t.target} words · ${esc(t.status)}</p>
         <div class="puno-bar"><span style="width:${Math.min(100, Math.round(100 * t.have / t.target))}%"></span></div>
         <div style="margin-top:6px">${t.words.map(chip).join('')}</div>
-        ${t.fruit.length ? `<div style="margin-top:4px">${t.fruit.map((x) => `<span class="pill fruit" data-note="${esc(x.note)}" title="${x.kind === 'idiom' ? 'idiom' : x.kind === 'bugtong' ? 'riddle (bugtong): guess first' : 'expression'}">${x.kind === 'bugtong' ? '❓ ' + esc(x.tl || 'bugtong') : esc(x.name)}</span>`).join('')}</div>` : ''}
+        ${t.fruit.length ? `<div style="margin-top:4px">${t.fruit.map((x) => `<span class="pill fruit" data-note="${esc(x.note)}" title="${x.kind === 'idiom' ? 'idiom' : x.kind === 'bugtong' ? 'riddle (bugtong): guess first' : x.kind === 'tula' ? 'verse (tula)' : 'expression'}">${x.kind === 'bugtong' ? '❓ ' + esc(x.tl || 'bugtong') : x.kind === 'tula' ? '📜 ' + esc(x.tl || x.name) : esc(x.name)}</span>`).join('')}</div>` : ''}
         ${t.seeds.length ? `<p class="puno-seeds">Seeds waiting for a second source: ${t.seeds.map((s) => esc(s[0])).join(', ')}</p>` : ''}</div>`).join('')}
       ${netBox}
       <p class="small" style="margin-top:12px"><a data-note="${esc(b.note)}">Read the branch note</a> · <a href="#/puno">Whole tree</a></p>`
       : `<p class="eyebrow">Puno ng Tagalog</p><h2>Tap a branch</h2>
       <p class="sub">Each of the 34 branches is a part of life. Everyday things grow low and wide; ideas, faith, history and peace grow near the top. Grammar is the trunk, and the roots go down to Rose's places in the palace.</p>
-      <p class="small">Leaves are words already in the vault. Small brown dots are bare stalks: room for words still to come. Orange fruit are idioms, expressions and riddles (❓ tap one, guess, then open it for the answer). A parol hangs on a branch when every twig is full. Grey seeds on the ground are words waiting for a second source.</p>
+      <p class="small">Leaves are words already in the vault. Small brown dots are bare stalks: room for words still to come. Orange fruit are idioms, expressions, riddles (❓ guess first, then open it for the answer) and verse (📜). A parol hangs on a branch when every twig is full. Grey seeds on the ground are words waiting for a second source.</p>
       <p class="small">Coloured vines are the Balete: the Net that ties words across branches (opposites dashed). Tap a branch to light its vines and list every link.</p>`;
     view.innerHTML = `<p class="eyebrow">Puno · the Tagalog Tree</p><h1>Every word on one tree</h1>
-    <p class="sub">${words} words on 97 twigs, ${pct}% of the tree's estimated size, and ${fruitN} idioms, expressions and riddles as fruit.</p>
+    <p class="sub">${words} words on 97 twigs, ${pct}% of the tree's estimated size, and ${fruitN} idioms, expressions, riddles and verses as fruit.</p>
     <div class="puno-wrap"><div class="panel puno-pic"><div class="puno-zoom"><button class="btn" data-z="1" title="Zoom in">+</button><button class="btn" data-z="-1" title="Zoom out">−</button><button class="btn" data-z="0" title="Whole tree">⟲</button><button class="btn${showVines ? ' on' : ''}" id="punoVines" title="Show or hide the Balete vines">Balete</button><a class="btn" href="#/puno/poster" title="The whole tree as a poster to print or save">Poster</a></div>
       ${skyBar}
       ${punoSVG(T, loci, sel, net, showVines, sky)}

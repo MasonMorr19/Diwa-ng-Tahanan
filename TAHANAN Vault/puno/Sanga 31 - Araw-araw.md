@@ -27,6 +27,7 @@ ocm: "510 Living standards and routines"
 12 of 20 words · growing · 156 Tatoeba sentences touch it
 
 - dahon:: [[gising]], [[tulog]], [[ligo]], [[almusal]], [[antok]], [[pagod]], [[suot]], [[pahinga]], [[sipilyo]], [[tanghalian]], [[hapunan]], [[panaginip]]
+- bunga:: [[Dakilang Asal - Pagbangon mo]]
 
 ### 31.2 Lakad at bilin · Errands and plans
 

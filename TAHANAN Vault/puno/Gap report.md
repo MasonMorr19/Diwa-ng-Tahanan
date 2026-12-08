@@ -23,15 +23,15 @@ verified: "no"
 | 02.3 | Pag-ibig at pananabik | Love and longing | 10 | 20 | growing | 7 / 2 / 1 | 2 | 87 |
 | 02.4 | Loob at pagkatao | Inner self and character | 11 | 20 | growing | 10 / 0 / 1 | 4 | 48 |
 | **03** | **[[Sanga 03 - Pamilya at kamag-anak\|Pamilya at kamag-anak]]** | **Family and kin** · OCM 590 Family, 600 Kinship | | | | | | |
-| 03.1 | Magulang at anak | Parents and children | 12 | 15 | full | 12 / 0 / 0 | 2 | 146 |
+| 03.1 | Magulang at anak | Parents and children | 12 | 15 | full | 12 / 0 / 0 | 3 | 146 |
 | 03.2 | Kapatid at pinsan | Siblings and cousins | 6 | 12 | growing | 6 / 0 / 0 | 0 | 52 |
 | 03.3 | Lolo, lola, angkan | Elders and the wider clan | 8 | 15 | growing | 8 / 0 / 0 | 0 | 55 |
 | 03.4 | Ninong, ninang, kumpare | Godparents and ritual kin | 4 | 10 | thin | 4 / 0 / 0 | 0 | 1 |
 | **04** | **[[Sanga 04 - Kapwa at pakikitungo\|Kapwa at pakikitungo]]** | **Kapwa, manners and social life** · OCM 570 Interpersonal relations, 580 Marriage | | | | | | |
 | 04.1 | Kaibigan at kapitbahay | Friends and neighbours | 10 | 15 | growing | 8 / 2 / 0 | 0 | 36 |
-| 04.2 | Galang at po | Respect and courtesy | 14 | 20 | growing | 6 / 1 / 0 | 1 | 165 |
+| 04.2 | Galang at po | Respect and courtesy | 14 | 20 | growing | 6 / 1 / 0 | 2 | 165 |
 | 04.3 | Ligawan at kasal | Courtship and marriage | 12 | 20 | growing | 10 / 1 / 1 | 3 | 68 |
-| 04.4 | Utang na loob at pakikisama | Reciprocity and getting along | 12 | 15 | full | 9 / 3 / 0 | 3 | 92 |
+| 04.4 | Utang na loob at pakikisama | Reciprocity and getting along | 12 | 15 | full | 9 / 3 / 0 | 4 | 92 |
 | **05** | **[[Sanga 05 - Pagkain at inumin\|Pagkain at inumin]]** | **Food and drink** · OCM 250 Food processing, 260 Food consumption, 270 Drink | | | | | | |
 | 05.1 | Ulam at kanin | Dishes and rice | 21 | 40 | growing | 21 / 0 / 0 | 0 | 97 |
 | 05.2 | Prutas at gulay | Fruit and vegetables | 18 | 30 | growing | 18 / 0 / 0 | 6 | 39 |
@@ -40,10 +40,10 @@ verified: "no"
 | 05.5 | Inumin | Drinks | 6 | 12 | growing | 4 / 1 / 1 | 0 | 177 |
 | 05.6 | Kainan | Meals and eating out | 22 | 15 | full | 20 / 1 / 1 | 1 | 155 |
 | **06** | **[[Sanga 06 - Bahay at gamit\|Bahay at gamit]]** | **Home and household things** · OCM 340 Structures, 350 Equipment of buildings, 410 Tools | | | | | | |
-| 06.1 | Bahagi ng bahay | Parts of the house | 10 | 20 | growing | 10 / 0 / 0 | 0 | 203 |
+| 06.1 | Bahagi ng bahay | Parts of the house | 10 | 20 | growing | 10 / 0 / 0 | 1 | 203 |
 | 06.2 | Kasangkapan | Furniture | 9 | 15 | growing | 9 / 0 / 0 | 0 | 51 |
 | 06.3 | Gamit sa bahay | Household objects | 18 | 30 | growing | 18 / 0 / 0 | 0 | 78 |
-| 06.4 | Gawaing bahay | Housework | 9 | 15 | growing | 5 / 4 / 0 | 1 | 50 |
+| 06.4 | Gawaing bahay | Housework | 9 | 15 | growing | 5 / 4 / 0 | 2 | 50 |
 | **07** | **[[Sanga 07 - Damit at palamuti\|Damit at palamuti]]** | **Clothing and adornment** · OCM 290 Clothing, 300 Adornment | | | | | | |
 | 07.1 | Kasuotan | Clothes | 17 | 25 | growing | 17 / 0 / 0 | 2 | 60 |
 | 07.2 | Palamuti | Jewellery and adornment | 7 | 10 | growing | 7 / 0 / 0 | 0 | 58 |
@@ -62,7 +62,7 @@ verified: "no"
 | **11** | **[[Sanga 11 - Oras at kalendaryo\|Oras at kalendaryo]]** | **Time and the calendar** · OCM 800 Numbers and measures (calendar) | | | | | | |
 | 11.1 | Bahagi ng araw | Parts of the day | 7 | 12 | growing | 7 / 0 / 0 | 1 | 95 |
 | 11.2 | Araw, linggo, buwan | Days, weeks and months | 19 | 25 | growing | 19 / 0 / 0 | 0 | 91 |
-| 11.3 | Noon at mamaya | Before, now and later | 10 | 20 | growing | 8 / 0 / 2 | 1 | 345 |
+| 11.3 | Noon at mamaya | Before, now and later | 10 | 20 | growing | 8 / 0 / 2 | 2 | 345 |
 | 11.4 | Gaano kadalas | How often | 5 | 10 | growing | 0 / 0 / 5 | 0 | 160 |
 | **12** | **[[Sanga 12 - Bilang at sukat\|Bilang at sukat]]** | **Numbers and measures** · OCM 800 Numbers and measures | | | | | | |
 | 12.1 | Bilang | Counting | 18 | 25 | growing | 18 / 0 / 0 | 0 | 282 |
@@ -118,7 +118,7 @@ verified: "no"
 | 26.2 | Hawak at bigay | Handling things | 22 | 30 | growing | 1 / 21 / 0 | 0 | 247 |
 | **27** | **[[Sanga 27 - Isip at pananalita\|Isip at pananalita]]** | **Thinking and speaking verbs** · OCM 150 Behaviour processes, 200 Communication | | | | | | |
 | 27.1 | Pag-iisip | Thinking | 18 | 20 | full | 5 / 13 / 0 | 1 | 535 |
-| 27.2 | Pananalita | Saying and asking | 15 | 20 | growing | 4 / 11 / 0 | 1 | 298 |
+| 27.2 | Pananalita | Saying and asking | 15 | 20 | growing | 4 / 11 / 0 | 2 | 298 |
 | **28** | **[[Sanga 28 - Katangian\|Katangian]]** | **Qualities and descriptions** · OCM (linguistic) | | | | | | |
 | 28.1 | Kulay at hugis | Colour and shape | 13 | 15 | full | 5 / 0 / 8 | 0 | 133 |
 | 28.2 | Ugali ng bagay | Qualities of things | 37 | 40 | full | 2 / 0 / 35 | 1 | 420 |
@@ -129,9 +129,9 @@ verified: "no"
 | **30** | **[[Sanga 30 - Agham-tao\|Agham-tao]]** | **Anthropology: studying people** · OCM 100-120 Orientation and methods, 180 Total culture, 550 Individuation | | | | | | |
 | 30.1 | Kultura at kaugalian | Culture and custom | 12 | 20 | growing | 11 / 0 / 1 | 0 | 6 |
 | 30.2 | Pagkakakilanlan | Identity and belonging | 11 | 15 | growing | 10 / 0 / 1 | 0 | 6 |
-| 30.3 | Mga konseptong Pilipino | Filipino value concepts | 10 | 20 | growing | 10 / 0 / 0 | 6 | 13 |
+| 30.3 | Mga konseptong Pilipino | Filipino value concepts | 10 | 20 | growing | 10 / 0 / 0 | 7 | 13 |
 | **31** | **[[Sanga 31 - Araw-araw\|Araw-araw]]** | **Daily routines** · OCM 510 Living standards and routines | | | | | | |
-| 31.1 | Gising hanggang tulog | From waking to sleeping | 12 | 20 | growing | 6 / 5 / 1 | 0 | 156 |
+| 31.1 | Gising hanggang tulog | From waking to sleeping | 12 | 20 | growing | 6 / 5 / 1 | 1 | 156 |
 | 31.2 | Lakad at bilin | Errands and plans | 8 | 15 | growing | 6 / 1 / 1 | 0 | 56 |
 | **32** | **[[Sanga 32 - Gawaan at enerhiya\|Gawaan at enerhiya]]** | **Making, building and power** · OCM 320 Basic materials, 330 Building, 370 Energy, 400 Machines | | | | | | |
 | 32.1 | Paggawa ng bahay | Building and repair | 14 | 15 | full | 11 / 3 / 0 | 0 | 13 |
@@ -144,7 +144,7 @@ verified: "no"
 | 34.2 | Tulong at sakuna | Welfare and disaster aid | 8 | 15 | growing | 6 / 1 / 1 | 0 | 81 |
 | 34.3 | Pandarayuhan at OFW | Migration and work abroad | 5 | 15 | thin | 5 / 0 / 0 | 0 | 114 |
 
-Filled: 1238 of 1818 target slots (68 %). Idioms and expressions: 63.
+Filled: 1238 of 1818 target slots (68 %). Idioms and expressions: 72.
 
 Status: bare under 25 %, thin under 50 %, growing under 80 %, full from 80 %.
 

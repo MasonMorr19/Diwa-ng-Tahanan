@@ -40,7 +40,7 @@ ocm: "800 Numbers and measures (calendar)"
 10 of 20 words · growing · 345 Tatoeba sentences touch it
 
 - dahon:: [[balang araw]], [[simula]], [[kahapon]], [[ngayon]], [[bukas]], [[mamaya]], [[kanina]], [[dati]], [[kaagad]], [[susunod]]
-- bunga:: [[Filipino time]]
+- bunga:: [[Filipino time]], [[Dakilang Asal - Huwag ipagpabukas]]
 
 ### 11.4 Gaano kadalas · How often
 

@@ -25,7 +25,7 @@ HUB = "Mga Bugtong"
 def bay(line):
     """Baybayin for a whole line, word by word, punctuation kept."""
     out = []
-    for tok in line.replace("'", " ").split():
+    for tok in line.replace("'", "").replace('"', '').split():
         core = tok.strip(".,;:!?/")
         b = codes.baybayin(core.lower()) if core else ""
         out.append(b + ("᜶" if tok.endswith((".", "?", "!")) else "᜵" if tok.endswith((",", ";")) else ""))

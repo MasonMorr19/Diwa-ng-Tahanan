@@ -104,6 +104,8 @@ class VaultBuild(unittest.TestCase):
         riddles = [f for b in t["branches"] for tw in b["twigs"] for f in tw["fruit"] if f["kind"] == "bugtong"]
         self.assertGreaterEqual(len(riddles), 10)
         self.assertTrue(all(f.get("tl") for f in riddles), "every bugtong fruit carries its riddle line")
+        verses = [f for b in t["branches"] for tw in b["twigs"] for f in tw["fruit"] if f["kind"] == "tula"]
+        self.assertGreaterEqual(len(verses), 9)
 
     def test_public_phone_copy_drops_our_own_day(self):
         sys.path.insert(0, str(APP.parent / "tools"))
