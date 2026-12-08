@@ -1079,7 +1079,7 @@ function punoCSS() {
 #punoSvg .p-rose{fill:#d98a9a;font:italic 20px var(--serif)}
 #punoSvg .p-crown{fill:#e6c374;font:italic 22px var(--serif);letter-spacing:.08em}
 .puno-zoom{display:flex;gap:6px;justify-content:flex-end;margin-bottom:6px}
-.puno-zoom button{min-width:34px}
+.puno-zoom button,.puno-zoom a.btn{min-width:34px;text-decoration:none}
 .puno-legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:8px;font-size:calc(12px*var(--fz,1));color:var(--capiz-dim)}
 .puno-legend i{display:inline-block;width:12px;height:8px;border-radius:50%;margin-right:5px;vertical-align:middle}
 .puno-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(190px,100%),1fr));gap:8px;margin-top:14px}
@@ -1100,12 +1100,35 @@ function punoCSS() {
 .puno-net div{display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px;padding:3px 6px;border-radius:8px;min-width:0}
 .puno-net div:hover,.puno-net div.hot{background:#18233d}
 .puno-net i{font-style:normal;font-size:calc(12px*var(--fz,1));padding:1px 7px;border-radius:9px;border:1px solid}
+.puno-poster{max-width:1000px;margin:0 auto}
+.puno-poster-pic{background:#0b111c;border-radius:14px;padding:6px}
+.puno-poster-key{columns:2 260px;column-gap:28px;padding-left:0;list-style:none;margin:14px 0}
+.puno-poster-key li{break-inside:avoid;margin:3px 0;font-size:calc(13.5px*var(--fz,1))}
+.puno-poster-key b{font-family:var(--mono);color:var(--brass);margin-right:4px}
+@media print{body{background:#fff}nav,header,footer,#foot,.noprint,.topbar{display:none!important}.puno-poster{max-width:none}.puno-poster-key li,.puno-poster h1,.puno-poster .sub{color:#000}}
 .puno-sky{margin:0 4px 8px;line-height:1.5}
 .puno-seasons{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
 .puno-seasons .btn{font-size:calc(12.5px*var(--fz,1));padding:4px 10px}
 .puno-seasons .btn.on{border-color:var(--brass);color:var(--brass)}
 .puno-net a.bx{font-family:var(--mono);font-size:calc(12px*var(--fz,1))}`;
   document.head.appendChild(s);
+}
+function punoPoster(ctx, T) {
+  const { D, esc, view } = ctx;
+  punoCSS();
+  const loci = (D.loci || []).map((l) => ({ name: l.name, theme: l.theme || '' }));
+  const pct = Math.round(100 * T.have / T.target);
+  const words = T.branches.reduce((s, b) => s + b.twigs.reduce((a, t) => a + t.words.length, 0), 0);
+  const order = PUNO_HEIGHT.slice().reverse().map((c) => T.branches.find((b) => b.code === c)).filter(Boolean);
+  view.innerHTML = `<div class="puno-poster"><p class="eyebrow noprint"><a href="#/puno">← back to the tree</a> · <a href="#" id="punoPrint">Print or save as PDF</a></p>
+    <h1>Puno ng Tagalog <span class="muted">· the Tagalog Tree</span></h1>
+    <p class="sub">${words} words on 97 twigs, ${pct}% of the tree's estimated size. Grammar is the trunk; the roots go down to Rose's places. Coloured vines are the Balete Net.</p>
+    <div class="puno-poster-pic">${punoSVG(T, loci, '', punoNet(T), true, {})}</div>
+    <ol class="puno-poster-key">${order.map((b) => `<li><b>${b.code}</b> <span class="tl-line">${esc(b.tl)}</span> <span class="muted">· ${esc(b.en)}</span></li>`).join('')}</ol>
+    <p class="small muted">Branches listed from the crown (peace, history, faith, ideas) down to everyday life. Made from the vault by the Puno room.</p></div>`;
+  const pr = document.getElementById('punoPrint');
+  if (pr) pr.onclick = (e) => { e.preventDefault(); try { window.print(); } catch (err) { /* printing may be blocked in some viewers */ } };
+  const svg = document.getElementById('punoSvg'); if (svg) svg.style.cursor = 'default';
 }
 R.puno = {
   label: 'Puno', tl: 'the Tagalog Tree', primary: true,
@@ -1114,6 +1137,7 @@ R.puno = {
     const T = D.tree;
     if (!T || !T.branches) { view.innerHTML = '<h1>Puno</h1><p class="sub">No tree data yet. Run tools/tree/grow.py, then build the app again.</p>'; return; }
     punoCSS();
+    if (arg === 'poster') { punoPoster(ctx, T); return; }
     const sel = T.branches.some((b) => b.code === arg) ? arg : '';
     const loci = (D.loci || []).map((l) => ({ name: l.name, theme: l.theme || '' }));
     const pct = Math.round(100 * T.have / T.target);
@@ -1154,7 +1178,7 @@ R.puno = {
       <p class="small">Coloured vines are the Balete: the Net that ties words across branches (opposites dashed). Tap a branch to light its vines and list every link.</p>`;
     view.innerHTML = `<p class="eyebrow">Puno · the Tagalog Tree</p><h1>Every word on one tree</h1>
     <p class="sub">${words} words on 97 twigs, ${pct}% of the tree's estimated size, and ${fruitN} idioms and expressions as fruit.</p>
-    <div class="puno-wrap"><div class="panel puno-pic"><div class="puno-zoom"><button class="btn" data-z="1" title="Zoom in">+</button><button class="btn" data-z="-1" title="Zoom out">−</button><button class="btn" data-z="0" title="Whole tree">⟲</button><button class="btn${showVines ? ' on' : ''}" id="punoVines" title="Show or hide the Balete vines">Balete</button></div>
+    <div class="puno-wrap"><div class="panel puno-pic"><div class="puno-zoom"><button class="btn" data-z="1" title="Zoom in">+</button><button class="btn" data-z="-1" title="Zoom out">−</button><button class="btn" data-z="0" title="Whole tree">⟲</button><button class="btn${showVines ? ' on' : ''}" id="punoVines" title="Show or hide the Balete vines">Balete</button><a class="btn" href="#/puno/poster" title="The whole tree as a poster to print or save">Poster</a></div>
       ${skyBar}
       ${punoSVG(T, loci, sel, net, showVines, sky)}
       <div class="puno-legend"><span><i style="background:#5c8c82"></i>word (leaf)</span><span><i style="background:#8a6a46;width:5px;height:5px"></i>bare stalk</span><span><i style="background:#b65c42"></i>idiom or expression</span><span><i style="background:#e6c374"></i>parol: branch full</span><span><i style="background:#d98a9a"></i>root: a place of Rose's</span>${Object.entries(PUNO_NET).map(([k, v]) => `<span><i style="background:${v[0]};height:3px;border-radius:2px"></i>${esc(k)}</span>`).join('')}</div></div>
@@ -1200,4 +1224,5 @@ R.puno = {
 };
 
 window.DIWA_ROOMS = R;
+window.DIWA_PUNO = { svg: punoSVG, net: punoNet, layout: punoLayout }; // also used by tools/tree/poster.js
 })();
