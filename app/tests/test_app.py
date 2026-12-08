@@ -88,6 +88,12 @@ class VaultBuild(unittest.TestCase):
     def setUpClass(cls):
         cls.data = build_data.build(VAULT)
 
+    def test_word_syllables_are_only_syllables(self):
+        # "ga·a·no (keep the two a's apart)" once recorded the bracket note as a syllable clip
+        for w in self.data["words"]:
+            for y in w.get("syllables") or []:
+                self.assertRegex(y, r"^[^\s()]+$", w["tl"])
+
     def test_every_room_has_data(self):
         d = self.data
         for key in ("loci", "sentences", "exercises", "grammar", "words", "phrases", "study", "regional", "major"):
