@@ -957,17 +957,28 @@ R.kultura = {
   render(ctx, arg, q) {
     const { D, esc, view, spk } = ctx;
     const col = D.collections || {};
-    const skip = new Set(['baybayin', 'pegs']);
-    const NAMES = { stories: 'Kuwentuhan · stories', kuwento: 'Kuwentuhan · stories', kultura: 'Kultura', balagtasan: 'Balagtasan', aklatan: 'Aklatan · library', kaisipan: 'Kaisipan · ideas', salawikain: 'Salawikain · proverbs', kasaysayan: 'Kasaysayan · history', media: 'Media', 'side-wing': 'Side wings · War, Chinita, Rehiyon' };
+    // working folders (drill banks, the tree, single notes other rooms show) stay out; the rest sits on five shelves
+    const skip = new Set(['baybayin', 'pegs', 'drills', 'sentence-bank', 'puno', 'grammar', 'loci', 'pook', 'study']);
+    const SHELVES = [['Kuwento · stories', ['kuwento', 'stories', 'tula', 'bugtong', 'salawikain', 'sawikain', 'balagtasan']],
+      ['Kultura · culture and ideas', ['kultura', 'kaisipan', 'pahayag', 'aklatan', 'media']],
+      ['Kasaysayan · history and peace', ['kasaysayan', 'diplomasya', 'side-wing']],
+      ['Lugar · places', ['places', 'planned', 'rehiyon']],
+      ['Ugnayan · connection maps', ['connections', 'pinsan']]];
+    const NAMES = { stories: 'Kuwentuhan · stories', kuwento: 'Kuwentuhan · stories', tula: 'Tula · poems', bugtong: 'Bugtong · riddles', sawikain: 'Sawikain · idioms', pahayag: 'Pahayag · sayings', diplomasya: 'Diplomasya · diplomacy', places: 'Places', planned: 'Planned loci', rehiyon: 'Rehiyon', connections: 'Connection maps', pinsan: 'Pinsan · cousin languages', kultura: 'Kultura', balagtasan: 'Balagtasan', aklatan: 'Aklatan · library', kaisipan: 'Kaisipan · ideas', salawikain: 'Salawikain · proverbs', kasaysayan: 'Kasaysayan · history', media: 'Media', 'side-wing': 'Side wings · War, Chinita, Rehiyon' };
     const groups = Object.keys(col).filter((k) => !skip.has(k));
-    const g = q.get('g') || groups[0] || '';
+    const shelfOf = (k) => { const i = SHELVES.findIndex(([, ks]) => ks.includes(k)); return i < 0 ? SHELVES.length : i; };
+    const shelves = SHELVES.map(([label, ks]) => [label, ks.filter((k) => col[k] && col[k].length && !skip.has(k))])
+      .concat([['Iba pa · other', groups.filter((k) => shelfOf(k) === SHELVES.length)]]).filter(([, ks]) => ks.length);
+    const g = q.get('g') || (col.kuwento ? 'kuwento' : groups[0]) || '';
+    const shelf = shelves.find(([, ks]) => ks.includes(g)) || shelves[0];
     const items = col[g] || [];
     const cur = items.find((x) => x.name === arg) || items[0];
     const P = ctx.P;
     const src = cur && cur.meta ? [cur.meta.source, cur.meta.sources].filter(Boolean).join('; ') : '';
     view.innerHTML = `<p class="eyebrow">Kultura · stories, culture and the side wings</p><h1>The rooms beyond the grammar</h1>
-    <p class="sub">Folktales, proverbs, the timeline, philosophy and the regional and side-wing notes. This room fills by itself as notes arrive in stories/, kultura/, media/ and side-wing/.</p>
-    <div class="row" style="margin-bottom:12px">${groups.map((k) => `<a class="btn ${k === g ? 'primary' : ''}" href="#/kultura?g=${encodeURIComponent(k)}">${esc(NAMES[k] || k)} (${col[k].length})</a>`).join('') || '<span class="muted">No story or culture notes yet.</span>'}</div>
+    <p class="sub">Folktales, proverbs, the timeline, philosophy and the regional and side-wing notes. Five shelves: stories, culture and ideas, history and peace, places, and connection maps. The room fills by itself as notes arrive in the vault.</p>
+    <div class="row" style="margin-bottom:8px">${shelves.map(([label, ks]) => `<a class="btn ${shelf && label === shelf[0] ? 'primary' : ''}" href="#/kultura?g=${encodeURIComponent(ks[0])}">${esc(label)} (${ks.reduce((n, k) => n + col[k].length, 0)})</a>`).join('') || '<span class="muted">No story or culture notes yet.</span>'}</div>
+    ${shelf && shelf[1].length > 1 ? `<div class="row" style="margin-bottom:12px">${shelf[1].map((k) => `<a class="pill ${k === g ? 'on' : ''}" href="#/kultura?g=${encodeURIComponent(k)}">${esc(NAMES[k] || k)} · ${col[k].length}</a>`).join('')}</div>` : ''}
     ${cur ? `<div class="grid" style="grid-template-columns:minmax(220px,300px) minmax(0,1fr)"><div class="panel"><div class="list">${items.map((x) => `<button class="${x.name === cur.name ? 'on' : ''}" data-k="${esc(x.name)}">${esc(x.name)}<small>${esc(x.meta.wing || x.type)}${x.meta.locus ? ' · ' + esc(x.meta.locus) : ''}</small></button>`).join('')}</div></div>
       <div class="panel"><p class="eyebrow">${esc(cur.type)}</p><h2>${esc(cur.name)}</h2>
         ${cur.vocab.length ? `<details class="callout" open><summary>Vocabulary (${cur.vocab.length})</summary><div class="note-body"><table><tbody>${cur.vocab.map((v) => `<tr><td>${esc(v.tl)} ${spk(v.tl)}</td><td>${esc(v.en)}</td></tr>`).join('')}</tbody></table></div></details>` : ''}
@@ -975,7 +986,7 @@ R.kultura = {
         ${src ? `<p class="small muted" style="margin-top:12px"><b>Where this comes from:</b> ${esc(src)}</p>` : ''}
         <details class="callout"><summary>Loob muna · the inside view first</summary>
           <p class="small muted">First say how a Filipino would explain this, in their own words and terms. Only then compare it with your own world, and notice what your view might miss.</p>
-          ${[['inside', 'From the inside', 'How would a lola, a vendor or a friend explain it?'], ['outside', 'From my side', 'What does it remind me of at home, and where does that comparison fail?']].map(([k, l, h]) => `<label class="small" style="display:block;margin-top:8px"><b>${l}</b> <span class="muted">${h}</span><textarea data-emic="${k}" rows="2" style="width:100%;margin-top:4px">${esc(((P.teach || {})['k:' + cur.name] || {})[k] || '')}</textarea></label>`).join('')}
+          ${[['inside', 'From the inside', 'How would a lola, a vendor or a friend explain it?'], ['setting', 'Setting and feeling', 'Where and when is this said or told? Who says it to whom, and how does it feel?'], ['outside', 'From my side', 'What does it remind me of at home, and where does that comparison fail?']].map(([k, l, h]) => `<label class="small" style="display:block;margin-top:8px"><b>${l}</b> <span class="muted">${h}</span><textarea data-emic="${k}" rows="2" style="width:100%;margin-top:4px">${esc(((P.teach || {})['k:' + cur.name] || {})[k] || '')}</textarea></label>`).join('')}
         </details></div></div>` : ''}`;
     view.querySelectorAll('textarea[data-emic]').forEach((ta) => { ta.oninput = () => { P.teach = P.teach || {}; const t = P.teach['k:' + cur.name] = P.teach['k:' + cur.name] || {}; t[ta.dataset.emic] = ta.value; t.date = new Date().toISOString().slice(0, 10); ctx.saveP(); }; });
     view.querySelectorAll('[data-k]').forEach((b) => { b.onclick = () => { location.hash = `#/kultura/${encodeURIComponent(b.dataset.k)}?g=${encodeURIComponent(g)}`; }; });
@@ -1008,7 +1019,7 @@ R.balagtasan = {
     const key = 'b:' + cur.name;
     const mine = ((P.teach || {})[key] || {});
     const m = cur.meta || {};
-    const verse = (s) => `<div class="verse">${s.lines.map((l) => `<p><span class="tl-line">${esc(l.tl)}</span> ${spk(l.tl)}<br><span class="muted small">${esc(l.en)}</span></p>`).join('')}</div>`;
+    const verse = (s, side) => `<div class="verse">${s.lines.map((l, i) => `<p data-line="${side}-${i}"><span class="tl-line">${esc(l.tl)}</span> ${spk(l.tl)}<br><span class="muted small">${esc(l.en)}</span></p>`).join('')}</div>`;
     view.innerHTML = `<p class="eyebrow">Balagtasan · debate in verse</p><h1>Opposites, and the word that holds both</h1>
     <p class="sub">Two poets argue opposite sides. Before the <b>lakandiwa</b> (the judge) speaks, write your own synthesis: keep what is true in both sides, then compare. Every debate ends on a peace word.</p>
     <div class="grid" style="grid-template-columns:minmax(220px,280px) minmax(0,1fr)">
@@ -1018,20 +1029,46 @@ R.balagtasan = {
         <p class="eyebrow">Paksa · ${esc(m.locus || '')} · level ${esc(m.level || '1')}</p>
         <h2 class="tlh">${esc(m.title_tl || cur.name)} <span class="muted" style="font-size:1rem">${esc(m.title_en || '')}</span></h2>
         <div class="grid g2" style="margin-top:12px">
-          <div class="callout"><div class="callout-title">Panig 1 · thesis · ${esc(p1.title)}</div>${verse(p1)}</div>
-          <div class="callout" style="border-left-color:#5cc0a8"><div class="callout-title">Panig 2 · antithesis · ${esc(p2.title)}</div>${verse(p2)}</div>
+          <div class="callout"><div class="callout-title">Panig 1 · thesis · ${esc(p1.title)}</div>${verse(p1, 1)}</div>
+          <div class="callout" style="border-left-color:#5cc0a8"><div class="callout-title">Panig 2 · antithesis · ${esc(p2.title)}</div>${verse(p2, 2)}</div>
         </div>
+        <div class="row" style="margin-top:10px"><button class="btn primary" id="bPlay">▶ Play the debate</button><span class="small muted">Panig 1, then Panig 2; the lakandiwa waits until you have written yours.</span></div>
         <label class="small" style="display:block;margin-top:12px"><b>Your synthesis</b> <span class="muted">one sentence, in Tagalog if you can. What is true on both sides?</span>
           <textarea id="bMine" rows="2" style="width:100%;margin-top:4px">${esc(mine.mine || '')}</textarea></label>
-        <details class="callout" id="bLk"><summary>Lakandiwa · synthesis${m.synthesis ? ' · <b>' + esc(m.synthesis) + '</b>' : ''}</summary>${verse(lk)}
+        <details class="callout" id="bLk"><summary>Lakandiwa · synthesis${m.synthesis ? ' · <b>' + esc(m.synthesis) + '</b>' : ''}</summary>${verse(lk, 3)}
           ${why ? `<p class="small" style="margin-top:8px"><b>Why this synthesis:</b> ${esc(why.replace(/\[\[([^\]|]+)(\|[^\]]+)?\]\]/g, '$1').replace(/\*/g, ''))}</p>` : ''}</details>
         <label class="small" style="display:block;margin-top:8px"><b>After reading it</b> <span class="muted">did the lakandiwa keep something you dropped, or the other way round?</span>
           <textarea id="bAfter" rows="2" style="width:100%;margin-top:4px">${esc(mine.after || '')}</textarea></label>
+        ${m.synthesis ? `<div class="row" style="margin-top:10px"><a class="btn" href="#/drill?word=${encodeURIComponent(m.synthesis)}&all=1">Drill the peace word: ${esc(m.synthesis)}</a>${m.thesis ? `<a class="btn" href="#/drill?word=${encodeURIComponent(m.thesis)}&all=1">${esc(m.thesis)}</a>` : ''}${m.antithesis ? `<a class="btn" href="#/drill?word=${encodeURIComponent(m.antithesis)}&all=1">${esc(m.antithesis)}</a>` : ''}</div>` : ''}
+        <label class="small" style="display:block;margin-top:12px"><b>Your own Panig</b> <span class="muted">two to four lines for a side of your choosing, or a third side nobody argued. Keep it simple; end on a peace word.</span>
+          <textarea id="bPanig" rows="4" style="width:100%;margin-top:4px" placeholder="Sa ..., ...&#10;Ang ... ay ...!">${esc(mine.panig || '')}</textarea></label>
         <p class="small muted" style="margin-top:10px"><a data-note="${esc(cur.name)}">Open the full note</a> for words, grammar and questions.</p>
       </div></div>`;
     const save = (k, v) => { P.teach = P.teach || {}; const t = P.teach[key] = P.teach[key] || {}; t[k] = v; t.date = new Date().toISOString().slice(0, 10); ctx.saveP(); };
     document.getElementById('bMine').oninput = (e) => save('mine', e.target.value);
     document.getElementById('bAfter').oninput = (e) => save('after', e.target.value);
+    document.getElementById('bPanig').oninput = (e) => save('panig', e.target.value);
+    // Play the debate: each line in turn, lit while it is said; the lakandiwa only once you have your own synthesis
+    let token = 0;
+    const playBtn = document.getElementById('bPlay');
+    playBtn.onclick = () => {
+      const run = ++token;
+      if (playBtn.dataset.on) { delete playBtn.dataset.on; playBtn.textContent = '▶ Play the debate'; window.speechSynthesis && speechSynthesis.cancel(); view.querySelectorAll('.verse p.lit').forEach((x) => x.classList.remove('lit')); return; }
+      playBtn.dataset.on = '1'; playBtn.textContent = '■ Stop';
+      const seq = [].concat(p1.lines.map((l, i) => [1, i, l.tl]), p2.lines.map((l, i) => [2, i, l.tl]), (((P.teach || {})[key] || {}).mine || mine.mine) ? lk.lines.map((l, i) => [3, i, l.tl]) : []);
+      if (seq.some((x) => x[0] === 3)) document.getElementById('bLk').open = true;
+      const step = (k) => {
+        if (run !== token) return;
+        view.querySelectorAll('.verse p.lit').forEach((x) => x.classList.remove('lit'));
+        if (k >= seq.length) { delete playBtn.dataset.on; playBtn.textContent = '▶ Play the debate'; return; }
+        const [side, i, tl] = seq[k], el = view.querySelector(`[data-line="${side}-${i}"]`);
+        if (el) { el.classList.add('lit'); el.scrollIntoView({ block: 'nearest' }); }
+        let done = false; const next = () => { if (done) return; done = true; setTimeout(() => step(k + 1), 350); };
+        window.DIWA_SPEAK(tl, next);
+        setTimeout(next, 1800 + tl.length * 110); // carry on even if the voice never reports the end
+      };
+      step(0);
+    };
     view.querySelectorAll('[data-b]').forEach((b) => { b.onclick = () => { location.hash = '#/balagtasan/' + encodeURIComponent(b.dataset.b); }; });
   },
 };

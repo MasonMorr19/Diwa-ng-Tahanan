@@ -100,6 +100,17 @@ const ROUTES = ['', 'drill', 'forge', 'voice', 'study', 'exercises', 'nest', 'ma
   if (!/With po/.test(await page.textContent('#view'))) errors.push('#/phrases: Casual and polite has no po column');
   await page.goto(INDEX + '#/rehiyon?quiz=1&dir=back'); await page.waitForTimeout(300);
   if (!/Which .+ word means this\?/.test(await page.textContent('#view'))) errors.push('#/rehiyon: reverse quiz missing');
+  // Kultura shelves; Balagtasan play button and own Panig; Balarila path; Salita drill status; Rose check health card
+  await page.goto(INDEX + '#/kultura'); await page.waitForTimeout(300);
+  if (!/Kuwento · stories/.test(await page.textContent('#view')) || /sentence-bank|drills \(/.test(await page.textContent('#view'))) errors.push('#/kultura: shelves missing or working folders shown');
+  await page.goto(INDEX + '#/balagtasan'); await page.waitForTimeout(300);
+  if (!(await page.$('#bPlay')) || !(await page.$('#bPanig'))) errors.push('#/balagtasan: no play button or own Panig box');
+  await page.goto(INDEX + '#/grammar'); await page.waitForTimeout(300);
+  if (!/step 1 of \d+ on the path/.test(await page.textContent('#view'))) errors.push('#/grammar: no learning path');
+  await page.goto(INDEX + '#/words/kain'); await page.waitForTimeout(300);
+  if (!/In your drill:/.test(await page.textContent('#view'))) errors.push('#/words: no drill status');
+  await page.goto(INDEX + '#/rose'); await page.waitForTimeout(300);
+  if (!/tied to Rose/.test(await page.textContent('.health-card'))) errors.push('#/rose: no health card');
   // rooms point to each other: a word lists its sentences, a rule its drill and exercises, a verb its drill
   await page.goto(INDEX + '#/words/kain'); await page.waitForTimeout(300);
   if (!/Used in \d+ sentences/.test(await page.textContent('.links-box'))) errors.push('#/words/kain: no "used in N sentences"');
