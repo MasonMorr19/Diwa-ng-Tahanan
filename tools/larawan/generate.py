@@ -1,0 +1,183 @@
+#!/usr/bin/env python3
+"""Larawan: make the memory pictures once, on this computer, from the vault's prompts.
+
+    py tools/larawan/generate.py --limit 3          (or double-click tools/larawan/larawan.bat)
+    py tools/larawan/generate.py                    all pictures not made yet (run overnight)
+    py tools/larawan/generate.py --only station     only station pictures (or chain, opposite, or picture ids)
+    py tools/larawan/generate.py --page-only        just rebuild the gallery page
+
+Prompts come from "TAHANAN Vault/_data/larawan/prompts.json" (written by make_prompts.py
+from the station images, chains and opposites; Rose appears only as a red rose, never a face).
+Each picture is made ONCE: a picture already in Larawan/index.json with the same prompt,
+seed and model is skipped. A fixed seed per picture means a rerun gives the same picture.
+
+Pictures go to two places:
+  Larawan/<id>.jpg                        next to the vault, with Larawan/index.html (gallery + picture-first quiz)
+  TAHANAN Vault/_media/larawan/<id>.jpg   so Obsidian can show them with ![[<id>.jpg]]
+Neither folder is committed to git (see .gitignore).
+
+Model: stabilityai/sd-turbo by default (runs on the processor, no graphics card needed,
+1 step at 512 px). Its licence is Stability AI's non-commercial community licence: fine for
+personal study, not for selling the pictures. --model picks another diffusers model.
+"""
+from __future__ import annotations
+
+import argparse
+import hashlib
+import html
+import json
+import os
+import shutil
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent.parent     # tahanan_vault (repo root)
+VAULT = ROOT / "TAHANAN Vault"
+PROMPTS = VAULT / "_data" / "larawan" / "prompts.json"
+OUT = ROOT / "Larawan"
+MEDIA = VAULT / "_media" / "larawan"
+MODEL = "stabilityai/sd-turbo"
+NEEDS = ["torch", "diffusers", "transformers", "accelerate", "PIL"]
+PIP = {"PIL": "pillow"}
+
+
+def ensure(mods):
+    missing = []
+    for m in mods:
+        try:
+            __import__(m)
+        except Exception:
+            missing.append(PIP.get(m, m))
+    if missing:
+        print("installing", " ".join(missing), "(first run only)...")
+        subprocess.check_call([sys.executable, "-m", "pip", "install", "--quiet", *missing])
+
+
+def key(item, model, steps, size):
+    s = json.dumps([item["prompt"], item["seed"], model, steps, size], ensure_ascii=False)
+    return hashlib.sha1(s.encode("utf-8")).hexdigest()[:12]
+
+
+def full_prompt(item, style):
+    return f"{item['prompt']} {style}"
+
+
+def load_pipe(model):
+    ensure(NEEDS)
+    import torch
+    from diffusers import AutoPipelineForText2Image
+    torch.set_num_threads(max(1, os.cpu_count() or 1))
+    cuda = torch.cuda.is_available()
+    pipe = AutoPipelineForText2Image.from_pretrained(model, torch_dtype=torch.float16 if cuda else torch.float32)
+    pipe = pipe.to("cuda" if cuda else "cpu")
+    pipe.set_progress_bar_config(disable=True)
+
+    def make(prompt, negative, seed, steps, size):
+        g = torch.Generator("cpu").manual_seed(seed)
+        guidance = 0.0 if "turbo" in model.lower() else 5.0
+        kw = dict(prompt=prompt, num_inference_steps=steps, guidance_scale=guidance,
+                  width=size, height=size, generator=g)
+        if guidance > 0:
+            kw["negative_prompt"] = negative
+        return pipe(**kw).images[0]
+    return make
+
+
+def pick(items, only, limit):
+    if only:
+        want = set(only.split(","))
+        items = [i for i in items if i["kind"] in want or i["id"] in want]
+    return items[:limit] if limit else items
+
+
+def write_page(out, items, index):
+    """Gallery: picture first, tap to reveal the word (recall before reading)."""
+    cards = []
+    for i in items:
+        if i["id"] not in index:
+            continue
+        word = i.get("word") or i.get("title", "")
+        sub = i.get("meaning") or i.get("title", "")
+        cards.append(
+            f'<figure class="card" data-kind="{i["kind"]}"><img loading="lazy" src="{html.escape(i["file"])}" alt="">'
+            f'<figcaption><button>What word lives here?</button><div class="ans" hidden><b>{html.escape(word)}</b>'
+            f'<span>{html.escape(sub)}</span><small>{html.escape(i["title"])}</small></div></figcaption></figure>')
+    page = f"""<!doctype html><html lang="tl"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Larawan · memory pictures</title>
+<style>body{{font:18px system-ui,sans-serif;margin:0;background:#fbf7f0;color:#2b2420}}
+header{{padding:16px 20px}}h1{{margin:0 0 4px;font-size:28px}}p{{margin:4px 0}}
+nav button{{font-size:17px;margin:4px 4px 0 0;padding:6px 12px;border-radius:16px;border:1px solid #b9a;background:#fff}}
+main{{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;padding:0 20px 40px}}
+.card{{margin:0;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 1px 4px #0002}}
+.card img{{width:100%;aspect-ratio:1;display:block;background:#eee}}
+figcaption{{padding:10px 12px}}figcaption button{{font-size:17px;padding:6px 10px}}
+.ans b{{display:block;font-size:24px}}.ans span{{display:block}}.ans small{{color:#776}}</style>
+<header><h1>🖼️ Larawan</h1><p>Look at the picture first. Say the word out loud, then tap to check.</p>
+<p>{len(cards)} pictures · made once on this computer, never uploaded.</p>
+<nav><button data-k="">All</button><button data-k="station">Stations</button><button data-k="chain">Chains</button><button data-k="opposite">Opposites</button><button id="mix">Shuffle</button></nav></header>
+<main>{''.join(cards)}</main>
+<script>
+document.querySelectorAll('figcaption button').forEach(b=>b.onclick=()=>{{b.hidden=true;b.nextElementSibling.hidden=false}});
+document.querySelectorAll('nav [data-k]').forEach(b=>b.onclick=()=>document.querySelectorAll('.card').forEach(c=>c.hidden=!!b.dataset.k&&c.dataset.kind!==b.dataset.k));
+document.getElementById('mix').onclick=()=>{{const m=document.querySelector('main');[...m.children].sort(()=>Math.random()-.5).forEach(c=>m.appendChild(c))}};
+</script></html>
+"""
+    (out / "index.html").write_text(page, encoding="utf-8")
+
+
+def run(argv=None, make=None):
+    ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    ap.add_argument("--prompts", default=str(PROMPTS))
+    ap.add_argument("--out", default=str(OUT))
+    ap.add_argument("--media", default=str(MEDIA), help="copy for Obsidian ('' to skip)")
+    ap.add_argument("--model", default=MODEL)
+    ap.add_argument("--steps", type=int, default=1)
+    ap.add_argument("--size", type=int, default=512)
+    ap.add_argument("--only", default="")
+    ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--redo", action="store_true", help="make pictures again even if they exist")
+    ap.add_argument("--page-only", action="store_true")
+    a = ap.parse_args(argv)
+
+    data = json.loads(Path(a.prompts).read_text(encoding="utf-8"))
+    items, style = data["items"], data["style"]
+    out = Path(a.out)
+    out.mkdir(parents=True, exist_ok=True)
+    media = Path(a.media) if a.media else None
+    if media:
+        media.mkdir(parents=True, exist_ok=True)
+    idx_path = out / "index.json"
+    index = json.loads(idx_path.read_text(encoding="utf-8")) if idx_path.exists() else {}
+
+    todo = [] if a.page_only else [
+        i for i in pick(items, a.only, 0)
+        if a.redo or index.get(i["id"], {}).get("key") != key(i, a.model, a.steps, a.size)
+        or not (out / i["file"]).exists()]
+    if a.limit:
+        todo = todo[:a.limit]
+    print(f"{len(items)} pictures in the bank, {len(index)} made, {len(todo)} to make now")
+    made = 0
+    for n, i in enumerate(todo, 1):
+        if make is None:
+            print(f"loading {a.model} (first run downloads it)...")
+            make = load_pipe(a.model)
+        t = time.time()
+        img = make(full_prompt(i, style), i["negative"], i["seed"], a.steps, a.size)
+        img.convert("RGB").save(out / i["file"], "JPEG", quality=88)
+        if media:
+            shutil.copyfile(out / i["file"], media / i["file"])
+        secs = round(time.time() - t, 1)
+        index[i["id"]] = {"key": key(i, a.model, a.steps, a.size), "model": a.model, "seed": i["seed"],
+                          "steps": a.steps, "size": a.size, "seconds": secs}
+        idx_path.write_text(json.dumps(index, ensure_ascii=False, indent=1), encoding="utf-8")
+        made += 1
+        print(f"[{n}/{len(todo)}] {i['id']}  {secs}s")
+    write_page(out, items, index)
+    print(f"made {made}; gallery: {out / 'index.html'}")
+    return index
+
+
+if __name__ == "__main__":
+    run()

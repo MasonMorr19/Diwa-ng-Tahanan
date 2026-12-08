@@ -75,6 +75,7 @@ Diwa-ng-Tahanan/
 │   ├── vault_health.py       counts notes, links, stations, steps to Rose, weak and broken links
 │   ├── fetch_sources.py      refreshes the PSGC list and barangay outlines, cut to the palace towns
 │   ├── gulong/               gulong_data.py + make_gulong.py: the memory wheel notes and _data/gulong/gulong.json
+│   ├── larawan/              make_prompts.py (vault → _data/larawan/prompts.json), generate.py + larawan.bat (memory pictures, made once on the PC)
 │   ├── build_phone.py        builds the phone copies (private, and public with --public), bumps tools/phone/VERSION
 │   └── monthsary/            makes the monthly Instagram carousel for Rose (tiles, caption, check list)
 ├── TAHANAN Vault/            the Obsidian vault (open this folder as a vault)
@@ -554,6 +555,12 @@ It has the same rooms (no microphone scoring) and saves progress to `app/progres
 The app plays those clips first and falls back to the browser voice. Syllables are kept apart, so *a·a·la* never blurs into *ala*.
 
 **Ear contest (`app/voice_test.bat`).** Which voice sounds most like real Tagalog? The same 12 tricky lines (*ala/aala*, *ng/nang*, *baka/baka*, *mga*, *po/opo*, Taglish, a proverb, a two-voice greeting) are read by every engine: Edge Blessica and Angelo, the Piper `tl_PH` Filipino voice from Hugging Face, and Meta's MMS Tagalog model. `app/voice_test/voices.html` plays them as A, B, C… in a shuffled order with no names. You press **★ best** for each line, and only then does it show which engine won. `--whisper` also lets faster-whisper listen back to every clip and counts the words it recovers: a robot clarity check, not a judge of how natural it sounds. Engines that fail to install are skipped and named on the page. The Piper and MMS voices are non-commercial licences (fine for personal study), and the clips stay on your computer (`app/voice_test/` is git-ignored). The winner can then become the voice `make_audio` records with.
+
+### Larawan: memory pictures
+
+A mental picture sticks better than a line read a hundred times, so every connection in the palace can become one strange, active picture. `tools/larawan/make_prompts.py` reads the vault and writes `_data/larawan/prompts.json`: one prompt per station (its image, statue, action and peg), per chain (both places on one road) and per opposite pair (one picture split in two). That is 248 pictures today. Each has a fixed seed, so the same prompt always gives the same picture. Kapwa rule: Rose is drawn only as a woman seen from behind with a red rose, Belle and the codenamed people as "a friend", and no prompt asks for a real person's face (the test checks this).
+
+`tools/larawan/larawan.bat` (or `py tools/larawan/generate.py --limit 3` for a first try) makes the pictures **once** on your own computer with the small `stabilityai/sd-turbo` model. It needs no graphics card and makes one 512 px picture in about a minute on a laptop processor. A picture already made with the same prompt and settings is skipped. Pictures go to `Larawan/` next to the vault, with `Larawan/index.html`, a gallery where you see the picture first, say the word, then tap to check. A copy goes to `TAHANAN Vault/_media/larawan/` so Obsidian can show it with `![[st-001-….jpg]]`. Neither folder is committed. SD-Turbo's licence is Stability AI's non-commercial community licence: fine for study, not for selling the pictures. `--model` takes another diffusers model if you later have a graphics card.
 
 ### Offline by design
 

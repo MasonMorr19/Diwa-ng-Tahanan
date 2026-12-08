@@ -13,3 +13,7 @@ _cache/
 
 # Ear contest clips (app/tools/voice_test.py): stay on the PC
 app/voice_test/
+
+# Larawan memory pictures (tools/larawan/generate.py): made on the PC, never committed
+/Larawan/
+TAHANAN Vault/_media/larawan/
