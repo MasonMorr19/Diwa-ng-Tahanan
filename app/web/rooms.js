@@ -1439,6 +1439,7 @@ function larawanCSS() {
 .lw-word{font-size:calc(22px*var(--fz,1));font-weight:600}
 .lw-row{display:flex;flex-wrap:wrap;gap:6px}
 .lw-locus{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-top:14px}
+.lw-own[hidden],.lw-card [hidden]{display:none!important}
 .lw-own{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.lw-own input{flex:1;min-width:220px;font-size:calc(17px*var(--fz,1));padding:8px}`;
   document.head.appendChild(st);
 }
