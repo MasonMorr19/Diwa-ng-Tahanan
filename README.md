@@ -5,7 +5,7 @@
 **Diwa ng Tahanan** is a Tagalog learning system built around peace. It has two halves:
 
 - **TAHANAN Vault** is an Obsidian Zettelkasten (a second brain). It holds grammar, words, phrases, sentences, exercises, stories, culture, diplomacy and a 168-station memory palace (four walks: the Philippines twice, Filipino California, then Saint Malo and Hawaii). Everything is cross-linked, and every note leads back to **Rose**.
-- **app/** reads the vault and turns it into practice: a browser app with sixteen rooms, the six classic modules, and a private Streamlit version. All of it runs offline.
+- **app/** reads the vault and turns it into practice: a browser app with sixteen rooms, the seven classic modules, and a private Streamlit version. All of it runs offline.
 
 Diplomacy makes the most connections, but Rose binds everything.
 
@@ -46,7 +46,7 @@ Diplomacy makes the most connections, but Rose binds everything.
 | Practice | **49** exercises with folded answer keys, **33** phrase sets, **10** interactive study guides |
 | Reading | **39** story companions (Joi Barrios) + 10 own stories, **17** culture notes, **10** diplomacy notes |
 | Ties to Rose | every note is at most **3 steps** from Rose; **0** broken links |
-| App | browser app (16 rooms) + six classic modules + private Streamlit app, fully offline |
+| App | browser app (16 rooms) + seven classic modules + private Streamlit app, fully offline |
 
 The numbers come from `python tools/vault_health.py` on 2026-12-07; the health check reports the live figures on every pull request.
 
@@ -74,6 +74,7 @@ Diwa-ng-Tahanan/
 ├── tools/
 │   ├── vault_health.py       counts notes, links, stations, steps to Rose, weak and broken links
 │   ├── fetch_sources.py      refreshes the PSGC list and barangay outlines, cut to the palace towns
+│   ├── gulong/               gulong_data.py + make_gulong.py: the memory wheel notes and _data/gulong/gulong.json
 │   ├── build_phone.py        builds the phone copies (private, and public with --public), bumps tools/phone/VERSION
 │   └── monthsary/            makes the monthly Instagram carousel for Rose (tiles, caption, check list)
 ├── TAHANAN Vault/            the Obsidian vault (open this folder as a vault)
@@ -90,7 +91,7 @@ Diwa-ng-Tahanan/
 │   └── web/
 │       ├── index.html        the browser app (palace, drill, exercises, grammar, words, Rose check)
 │       ├── rooms.js          the extra rooms (forge, voice, nest, map, pegs, Baybayin, Rehiyon …)
-│       ├── tahanan-app.html  the six classic modules, generated from tahanan-app.original.html
+│       ├── tahanan-app.html  the seven classic modules, generated from tahanan-app.original.html
 │       ├── fonts/            Philippine script fonts (copied from the vault on build)
 │       ├── map/ph-map.js     Natural Earth province shapes for the offline map
 │       ├── map/ph-barangays.js  barangay outlines of the 20 palace towns (PSA/NAMRIA, made by fetch_sources.py)
@@ -155,6 +156,7 @@ To move your practice progress, use **export progress** in the browser app. That
 | `balagtasan/` | 11 | `balagtasan`, `hub` | ten debates in verse: thesis (*Panig 1*), antithesis (*Panig 2*) and the lakandiwa's synthesis, each tied to a locus; the hub tells the 1924 history |
 | `salawikain/` | 14 | `salawikain`, `hub` | thirteen proverbs, one seal per locus, shown in the palace panel |
 | `puno/` | 36 | `hub`, `sanga`, `index` | the **Tagalog Tree**: 34 branches of life (OCM culture codes) with their twigs and word leaves, the Net link key and the gap report; made by `tools/tree/grow.py` |
+| `gulong/` | 2 | `gulong` | the **memory wheel** (seventh module): the hub *Gulong ng Loob* and the Rose wheel *Gulong ni Rose*, one word, sentence and picture per Baybayin letter; made by `tools/gulong/make_gulong.py` |
 | `sawikain/` | 36 | `idiom`, `hub` | 35 idioms (*butas ang bulsa*, *balat-sibuyas*, *ningas-kugon* …): the word-for-word picture, what it means from the inside, who says it to whom, an example and two or more sources each |
 | `pahayag/` | 19 | `pahayag`, `hub` | 18 culture-bound expressions (*bahala na*, *utang na loob*, *pakikisama*, *tampo*, *lambing*, *gigil*, *tao po* …) where a dictionary gloss fails, plus a list of ones still waiting for a second source |
 | `connections/` | 18 | `map` | Pacific crossings, Paggawa at puhunan, Dialectics, Opposites, Root families, Sound twins, Peg words, Cousin words, Landscape words, Peace thread, Diplomacy web, Hapag web, Mix-ups, Loanword roads, Respect ladder, Time river, Feelings compass |
@@ -399,9 +401,9 @@ Everything is described in detail in **[`app/README.md`](app/README.md)**. In sh
 | **Kultura** | Culture, story and side-wing notes with their vocabulary. Each note says **where it comes from**, and a **Loob muna** box asks for the inside (Filipino) view first, then your own comparison. Notes sit on five shelves (stories; culture and ideas; history and peace; places; connection maps); working folders such as drill banks stay out. It opens on the first story. The *Loob muna* box adds *Setting and feeling* (where, who says it to whom, how it feels). |
 | **Balarila / Salita** | Searchable grammar and word notes; wikilinks open in place. Every grammar note has a **Turo · teach it back** box: say it simply, your own example, where it gets fuzzy, and a sentence that breaks it. Each rule links to its drill, exercises and study guides; each word lists the sentences that use it, with a drill button and, for verbs, a jump to Hurno. Balarila lists rules as a *learning path* (the order the study guides, then the exercises, first use them; A to Z is a choice), each with a plain title from its summary and *Next on the path*. Salita shows each word's drill status (word card box, sentences practised and known) and ●○ dots in the list. |
 | **Rose check** | Which notes lead back to Rose, and by which path. A health card on top: % tied, loose notes, average steps to Rose and how many are more than 3 steps away, with *What is counted* explained. |
-| **Six modules** | Opens `tahanan-app.html` (below). |
+| **Seven modules** | Opens `tahanan-app.html` (below). |
 
-### The six classic modules (`app/web/tahanan-app.html`)
+### The seven classic modules (`app/web/tahanan-app.html`)
 
 | Module | What it does |
 |---|---|
@@ -411,14 +413,15 @@ Everything is described in detail in **[`app/README.md`](app/README.md)**. In sh
 | **Palace Builder** | All 24 loci; each station starts from the vault's seal (item, meaning, image, statue, action, peg, sentence) and can be made your own. |
 | **Wheels** | Spin verb × focus × aspect × pronoun into sentences, including food verbs (*tikim, ihaw, prito, hain …*) and province verbs (*sakay, tanim, ani, tinda, igib …*). |
 | **Grammar Pegs** | Two decks: 24 Tagalog rules on the palace's Tagalog peg words (*tuwa, ina, ama …*), and 30 English agreement rules (Tie, Noah, Ham …). |
+| **Gulong ng Loob** | The seventh module, after Giordano Bruno's memory wheels: a centre (Rose, peg 40, or any vault word) with the 18 Baybayin letters turning around it, each holding one word, sentence and picture. **Ikot** (one wheel) is built; Pihit (two wheels), Hagdan (the kapwa ladder) and Tatlong Pintuan (three speech gates) come next. |
 
 This file is **generated**: edit `tahanan-app.original.html`, then run `python app/tools/patch_classic.py`.
 
-### The six modules: a guided tour
+### The seven modules: a guided tour
 
-Open **Six modules** from the app's top bar (or `app/web/tahanan-app.html`). Every module has a folded **How to use** box at the top: click it when you want the steps. Use **A−/A+** in the top bar to change the text size (it is shared with the main app).
+Open **Seven modules** from the app's top bar (or `app/web/tahanan-app.html`). Every module has a folded **How to use** box at the top: click it when you want the steps. Use **A−/A+** in the top bar to change the text size (it is shared with the main app).
 
-A gentle first week: day 1 Genii Loci, day 2 Palace Builder (one locus), day 3 Wheels, day 4 Grammar Pegs, day 5 Chain, day 6 Contraction Walk, day 7 rest or walk the palace.
+A gentle first week: day 1 Genii Loci, day 2 Palace Builder (one locus), day 3 Wheels, day 4 Grammar Pegs, day 5 Chain, day 6 Contraction Walk, day 7 Gulong ng Loob (turn the Rose wheel once, slowly).
 
 #### Genii Loci
 
@@ -486,6 +489,19 @@ Each grammar rule hangs on a peg word from the Major System, so a station number
 
 *Cards you mark as known are saved to this browser.*
 
+#### Gulong ng Loob (the seventh module)
+
+A memory wheel is a memory palace bent into a circle: the centre is the subject, the letters around it are the places. The idea comes from Giordano Bruno's memory wheels as Martin Faulks explains them (*Giordano Bruno's Memory Wheels and How to Use Them*, a YouTube talk); the letters here are the Baybayin letters, each with its Tagalog Major digit.
+
+Example: Rose sits in the centre (peg 40). Turn the ring to ᜆ *ta* (digit 1): the word is *tahanan*, and the sentence is *Nasa tahanan ang puso ko, kasama si Rose* (My heart is at home, with Rose).
+
+1. Press **🌹 Rose · 40**. The ring starts at ᜀ *a*. Read the word, say the sentence aloud, see the picture.
+2. Press **Turn ›** to move one letter on (or click a letter). Don't skip: the order is the point. ᜍ *ra* and ᜐ *sa* carry a rose dot: r = 4, s = 0, Rose's peg.
+3. Under **Make it yours**, write your own picture and sentence for any letter. They save to this browser.
+4. Type any vault word (try *kapayapaan*) and press **Put in the centre**. Each letter gets a word that is linked to it on the Tagalog Tree or the Net, else a word from the same twig or branch; **Another word** shows the next one. Empty letters are yours to fill.
+
+*The Rose wheel lives in the vault (`gulong/Gulong ni Rose.md`), written by `python3 tools/gulong/make_gulong.py` from `tools/gulong/gulong_data.py`. Its sentences are my own and not yet speaker-checked (⚠️).*
+
 ### How the app teaches
 
 The project's working rules are built into the rooms:
@@ -503,13 +519,13 @@ Answers are saved in the browser with your other progress (`teach` in `progress.
 - **Baybayin and the other Philippine scripts** draw 40% larger than the Latin text around them (`size-adjust` in `_fonts/tahanan-fonts.css`, also in the Obsidian snippet), and Tagalog words in tables, bold text, tiles and lists are one step larger than English.
 - **English is 2pt smaller than Tagalog's base size.** English body text, note text, intro paragraphs and the big page and module titles are cut by 2pt (`--en-down` in `app/web/index.html` and `tahanan-app.html`; the same cut in the Streamlit styles). Subheadings (h3, callout titles), tabs, labels and other small text keep their size, and Tagalog words, headings, prompts and tiles keep their larger size.
 - **Clicking keeps your place.** Choosing a word, a note, a station or an answer inside a room no longer jumps to the top of the page; only moving to a different room starts at the top. `app/tests/smoke.js` checks both.
-- **A− / A+** (at the end of the second row of rooms in the main app's top bar, and in the six modules' top bar) makes all text smaller or bigger (five steps, starting one step above normal). The choice is remembered in that browser and shared by both pages.
-- **Fits any screen at any text size.** On a phone the menus become one row you swipe sideways, side-by-side panels stack, wide tables scroll inside their own box, and long words break instead of pushing the page wider. `app/tests/fit.js` checks every room and all six modules at 320, 375, 412 and 768 px wide, at the normal text size and at the largest A+ size, and fails if anything sticks out.
-- **Nothing sits on top of anything else.** `app/tests/overlap.js` reads every visible line of text in every room and all six modules (map name labels and drawings included) on a desktop (1366 px) and a phone (390 px), at normal and A+ text, and fails if two lines cross. What it led to: the palace wheel gives each half of the circle its own column of names, pushed apart so Hawaii and Pinellas Park (and any loci added later) never collide, and on a phone it shows bigger names without the theme line; the Mapa hides Baybayin when zoomed out and holds back a name that would land on another one until you zoom in (Rose's home first, then capitals; hovering a dot still shows it); Pugad draws its places as separate circles side by side; table headers wrap only between words; the Aral maps put link labels where no card covers them; the Wheels module writes the aspect names outside the ring; the six modules' "Diwa ng Tahanan" button sits at the top instead of floating over the text.
+- **A− / A+** (at the end of the second row of rooms in the main app's top bar, and in the seven modules' top bar) makes all text smaller or bigger (five steps, starting one step above normal). The choice is remembered in that browser and shared by both pages.
+- **Fits any screen at any text size.** On a phone the menus become one row you swipe sideways, side-by-side panels stack, wide tables scroll inside their own box, and long words break instead of pushing the page wider. `app/tests/fit.js` checks every room and all seven modules at 320, 375, 412 and 768 px wide, at the normal text size and at the largest A+ size, and fails if anything sticks out.
+- **Nothing sits on top of anything else.** `app/tests/overlap.js` reads every visible line of text in every room and all seven modules (map name labels and drawings included) on a desktop (1366 px) and a phone (390 px), at normal and A+ text, and fails if two lines cross. What it led to: the palace wheel gives each half of the circle its own column of names, pushed apart so Hawaii and Pinellas Park (and any loci added later) never collide, and on a phone it shows bigger names without the theme line; the Mapa hides Baybayin when zoomed out and holds back a name that would land on another one until you zoom in (Rose's home first, then capitals; hovering a dot still shows it); Pugad draws its places as separate circles side by side; table headers wrap only between words; the Aral maps put link labels where no card covers them; the Wheels module writes the aspect names outside the ring; the six modules' "Diwa ng Tahanan" button sits at the top instead of floating over the text.
 - **On the phone** the app lives as two claude.ai artifacts, republished together after every PR with the same version (`tools/phone/VERSION`: V_2 → V_2.1 → V_2.2 …):
   - **private** (only you): the full app, built with `python3 tools/build_phone.py` into `/home/user/diwa-phone`.
   - **public** (anyone with the link): `python3 tools/build_phone.py --same --public --out /home/user/diwa-phone-public`. Rose stays; every other person note is left out, and the second person in the examples is renamed *Bea*. The build stops if the old name is still anywhere.
-  Drilling, the palace, the map, the six modules and Baybayin work there. Three things don't work in an artifact: microphone scoring, the *Export progress* download, and progress that reliably survives (the browser may clear it).
+  Drilling, the palace, the map, the seven modules and Baybayin work there. Three things don't work in an artifact: microphone scoring, the *Export progress* download, and progress that reliably survives (the browser may clear it).
 - The vault itself is already on the phone as `Remote_Tahanan` in Obsidian, and the drill notes in `drills/` work there.
 
 ### Streamlit (`app/streamlit_app.py`)
