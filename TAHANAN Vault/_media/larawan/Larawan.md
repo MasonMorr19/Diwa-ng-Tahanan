@@ -331,3 +331,63 @@ Look at the picture, say the word, then open the fold. Made by tools/larawan/gen
 > [!question]- 56: what word lives here?
 > **langoy** · swim · Lalangoy tayo bukas ng madaling-araw = We'll go swimming tomorrow at dawn
 > 56 · Boracay · To Intend · langoy
+
+![[st-057-bohol-to-be.jpg|300]]
+
+> [!question]- 57: what word lives here?
+> **po-opo** · po, the respect word · Kumain na po ba kayo? = Have you eaten? (to an elder)
+> 57 · Bohol · To Be · po-opo
+
+![[st-058-bohol-to-live.jpg|300]]
+
+> [!question]- 58: what word lives here?
+> **trabaho** · work · Nagtatrabaho nang mabuti ang manlililok = The woodcarver works carefully
+> 58 · Bohol · To Live · trabaho
+
+![[st-059-bohol-to-think.jpg|300]]
+
+> [!question]- 59: what word lives here?
+> **tanda** · remember · Natatandaan mo pa ba ako? = Do you still remember me?
+> 59 · Bohol · To Think · tanda
+
+![[st-060-bohol-to-imagine.jpg|300]]
+
+> [!question]- 60: what word lives here?
+> **maliit** · small · Napakaliit ng tarsier, pero malalaki ang mga mata nito = The tarsier is so small, but its eyes are big
+> 60 · Bohol · To Imagine · maliit
+
+![[st-061-bohol-to-reason.jpg|300]]
+
+> [!question]- 61: what word lives here?
+> **para** · so that · Dahan-dahan tayo para hindi magising ang tarsier = Let's go slowly so the tarsier doesn't wake up
+> 61 · Bohol · To Reason · para
+
+![[st-062-bohol-to-understand.jpg|300]]
+
+> [!question]- 62: what word lives here?
+> **paano** · how · Paano po kayo nagdiriwang ng pista? = How do you celebrate the fiesta?
+> 62 · Bohol · To Understand · paano
+
+![[st-063-bohol-to-intend.jpg|300]]
+
+> [!question]- 63: what word lives here?
+> **mano** · the blessing gesture · Magmamano ako kay Lola pagdating ko = I'll do the mano to Lola when I arrive
+> 63 · Bohol · To Intend · mano
+
+![[st-064-cabagan-to-be.jpg|300]]
+
+> [!question]- 64: what word lives here?
+> **upuan** · chair · May upuan sa gitna ng hardin = There is a chair in the middle of the garden
+> 64 · Cabagan · To Be · upuan
+
+![[st-065-cabagan-to-live.jpg|300]]
+
+> [!question]- 65: what word lives here?
+> **tanim** · plant · Nagtatanim si Rose ng mga rosas sa taniman = Rose is planting roses in the plot
+> 65 · Cabagan · To Live · tanim
+
+![[st-066-cabagan-to-think.jpg|300]]
+
+> [!question]- 66: what word lives here?
+> **alaala** · memory · Naaalala ko pa ang mga kuwento ni Lola = I still remember Lola's stories
+> 66 · Cabagan · To Think · alaala
