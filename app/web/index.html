@@ -81,6 +81,10 @@ label.chk{font-size:calc(13px*var(--fz,1));color:var(--capiz-dim);display:flex;g
 .muted{color:var(--capiz-dim)} .small{font-size:calc(12.5px*var(--fz,1))}
 /* palace */
 #palace svg{width:100%;height:auto;display:block}
+@media(min-width:900px){#palace{position:sticky;top:12px;align-self:start}}
+.locus-chips{display:none;flex-wrap:wrap;gap:6px;margin-top:10px}.locus-chips .on{border-color:var(--rose);color:var(--rose)}
+@media(max-width:600px){.locus-chips{display:flex}}
+a.stat-link{text-decoration:none;color:inherit}a.stat-link:hover{border-color:var(--brass)}
 .locus-dot{cursor:pointer}
 .locus-dot circle{transition:r .15s}
 .locus-dot:hover circle.dot{r:11}
@@ -290,6 +294,17 @@ $('#imp').onclick = (e) => { e.preventDefault(); $('#impFile').click(); };
 $('#impFile').onchange = async (e) => { const f = e.target.files[0]; if (!f) return; try { const x = JSON.parse(await f.text()); P = Object.assign({ drill: {}, exercises: {}, log: [] }, x); saveP(); toast('Progress imported'); route(); } catch (err) { toast('That file is not progress.json'); } };
 
 /* ---------------- Tahanan: Rose's palace ---------------- */
+// The wheel, plus (on a phone) the loci as a plain list of buttons that are easy to read and tap
+function palaceBlock(sel) {
+  return palaceSVG(sel) + `<div class="locus-chips">${D.loci.map((l) => `<button class="locus-dot pill${l.name === sel ? ' on' : ''}" data-locus="${esc(l.name)}">${l.name === D.rose.home ? '⌂ ' : ''}${esc(l.name)}</button>`).join('')}</div>`;
+}
+// Seal sentences in palace order, starting at Rose's home: practising one lights that station's lantern
+function sealKeys() {
+  const byNote = {}; D.sentences.forEach((x) => { byNote[x.note] = x.key; });
+  const L = D.loci, h = Math.max(0, L.findIndex((l) => l.name === D.rose.home)), out = [];
+  L.slice(h).concat(L.slice(0, h)).forEach((l) => (l.stations || []).forEach((st) => { const k = byNote[(st.links || {}).sentence]; if (k) out.push(k); }));
+  return out;
+}
 function palaceSVG(sel) {
   // On a phone: a smaller circle, bigger names and no theme line, so the names stay readable
   const phone = window.innerWidth < 600, FS = phone ? 23 : 16;
@@ -421,10 +436,10 @@ function viewHome(q) {
     <div class="stat"><b>${c.sentences}</b><span>practice sentences</span></div>
     <div class="stat"><b>${c.exercises}</b><span>exercises</span></div>
     <div class="stat"><b>${c.stations_filled}/${c.stations}</b><span>stations filled</span></div>
-    <div class="stat" title="A station's lantern lights once you have practised its seal sentence. Lanterns never go out."><b>${lanterns()}/${c.stations}</b><span>lanterns lit</span></div>
+    <a class="stat stat-link" href="#/drill?seals=1" title="A station's lantern lights once you have practised its seal sentence. Lanterns never go out. Click to light the next ones, starting from Pasig."><b>${lanterns()}/${c.stations}</b><span>lanterns lit · light the next →</span></a>
   </div>
   <div class="grid g2">
-    <div class="panel" id="palace">${palaceSVG(sel)}</div>
+    <div class="panel" id="palace">${palaceBlock(sel)}</div>
     <div class="panel locus-panel" id="lp">${locusPanel(sel)}</div>
   </div>
   <div class="row" style="margin-top:18px;justify-content:center"><a class="btn primary" href="#/drill">Start today’s practice (${due})</a><button class="btn" id="walkLoci">Walk the palace</button><button class="btn" id="walkStairs">Walk this locus’s stairs</button><label class="chk"><input type="checkbox" id="walkVoice"> say it aloud</label><button class="btn" data-note="Rose">Read Rose’s note</button></div>
@@ -432,13 +447,13 @@ function viewHome(q) {
   $('#walkLoci').onclick = () => startWalk('loci', sel);
   $('#walkStairs').onclick = () => startWalk('stairs', new URLSearchParams(location.hash.split('?')[1] || '').get('locus') || sel);
   view.querySelectorAll('.locus-dot').forEach((g) => {
-    const go = () => { history.replaceState(null, '', '#/?locus=' + encodeURIComponent(g.dataset.locus)); $('#palace').innerHTML = palaceSVG(g.dataset.locus); $('#lp').innerHTML = locusPanel(g.dataset.locus); viewHomeBind(); };
+    const go = () => { history.replaceState(null, '', '#/?locus=' + encodeURIComponent(g.dataset.locus)); $('#palace').innerHTML = palaceBlock(g.dataset.locus); $('#lp').innerHTML = locusPanel(g.dataset.locus); viewHomeBind(); };
     g.onclick = go; g.onkeydown = (e) => { if (e.key === 'Enter') go(); };
   });
 }
 let walkTimer = null;
 function stopWalk() { if (walkTimer) { clearInterval(walkTimer); walkTimer = null; const b = document.getElementById('walkLoci'); if (b) b.textContent = 'Walk the palace'; } }
-function showLocus(name) { $('#palace').innerHTML = palaceSVG(name); $('#lp').innerHTML = locusPanel(name); viewHomeBind(); }
+function showLocus(name) { $('#palace').innerHTML = palaceBlock(name); $('#lp').innerHTML = locusPanel(name); viewHomeBind(); }
 function startWalk(kind, from) {
   if (walkTimer) { stopWalk(); return; }
   const voice = () => $('#walkVoice') && $('#walkVoice').checked;
@@ -546,13 +561,19 @@ function viewDrill(q) {
   const cards = drillCards()[src] || drillCards().sentences;
   const rules = [...new Set(cards.flatMap((s) => s.rules))].sort();
   const loci = D.loci.map((l) => l.name);
-  const f = { src, rule: q.get('rule') || '', locus: q.get('locus') || '', rose: q.get('rose') === '1', peace: q.get('peace') === '1', mode: q.get('mode') || 'tl', all: q.get('all') === '1', weak: q.get('weak') === '1', word: q.get('word') || '', level: q.get('level') || '' };
+  const f = { src, rule: q.get('rule') || '', locus: q.get('locus') || '', rose: q.get('rose') === '1', peace: q.get('peace') === '1', mode: q.get('mode') || 'tl', all: q.get('all') === '1', weak: q.get('weak') === '1', word: q.get('word') || '', level: q.get('level') || '', seals: q.get('seals') === '1' };
   if (f.mode === 'build' && src === 'words') f.mode = 'tl';
   const fw = f.word ? WORDS_BY[f.word] : null;
   let pool = cards.filter((s) => (!fw || (s.src !== 'words' && usesWord(s, fw))) && (!f.level || String(s.level) === f.level) && (!f.rule || s.rules.includes(f.rule)) && (!f.locus || s.locus === f.locus) && (!f.rose || s.rose) && (!f.peace || s.peace) && s.en);
+  if (f.seals) {
+    const order = sealKeys(), rank = {}; order.forEach((k, i) => { rank[k] = i; });
+    pool = pool.filter((s) => s.key in rank && !(P.drill[s.key] || {}).seen).sort((a, b) => rank[a.key] - rank[b.key]);
+  }
   const tq = todayQueue(pool);
   let queue;
-  if (f.all) {
+  if (f.seals) {
+    queue = pool.slice(0, 7); // one locus-worth of unlit lanterns at a time
+  } else if (f.all) {
     queue = pool.slice();
     queue.sort((a, b) => (f.weak ? roseDistance(b.note) - roseDistance(a.note) : 0) || cardState(a).box - cardState(b).box || Math.random() - 0.5);
   } else {
@@ -575,6 +596,7 @@ function viewDrill(q) {
     <label class="chk"><input type="checkbox" id="fPeace" ${f.peace ? 'checked' : ''}> peace words</label>
     <label class="chk"><input type="checkbox" id="fAll" ${f.all ? 'checked' : ''}> include not-yet-due</label>
     <label class="chk" title="Cards whose notes sit furthest from Rose in the vault come first, so the loosest links get the most practice."><input type="checkbox" id="fWeak" ${f.weak ? 'checked' : ''}> weak links first</label>
+    ${f.seals ? `<span class="pill">lighting lanterns · ${pool.length} still dark <a href="#/drill" title="Back to today's practice">×</a></span>` : ''}
     ${fw ? `<span class="pill">with <b>${esc(fw.tl)}</b> <a href="#" id="fWordX" title="Drill everything again">×</a></span>` : ''}
     <span class="muted small" style="margin-left:auto">${queue.length} of ${pool.length} in this set</span>
   </div>
@@ -588,6 +610,7 @@ function viewDrill(q) {
     const v = { src: $('#fSrc').value, rule: $('#fSrc').value === f.src ? $('#fRule').value : '', locus: $('#fLocus').value, mode: $('#fMode').value };
     Object.entries(v).forEach(([k, x]) => { if (x && !(k === 'mode' && x === 'tl') && !(k === 'src' && x === 'sentences')) p.set(k, x); });
     if (f.word) p.set('word', f.word);
+    if (f.seals) p.set('seals', '1');
     if ($('#fLevel') && $('#fLevel').value) p.set('level', $('#fLevel').value);
     if ($('#fRose').checked) p.set('rose', '1'); if ($('#fPeace').checked) p.set('peace', '1'); if ($('#fAll').checked) p.set('all', '1'); if ($('#fWeak').checked) p.set('weak', '1');
     location.hash = '#/drill' + (p.toString() ? '?' + p : '');

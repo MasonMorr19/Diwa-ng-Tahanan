@@ -78,6 +78,9 @@ const ROUTES = ['', 'drill', 'forge', 'voice', 'study', 'exercises', 'nest', 'ma
   if (!(await page.locator('.links-box a[href^="#/exercises/"]').count())) errors.push('#/grammar/actor-focus: no exercise link');
   await page.goto(INDEX + '#/drill?word=kain&all=1'); await page.waitForTimeout(300);
   if (!/with kain/.test(await page.textContent('#view'))) errors.push('#/drill?word=kain: word filter not shown');
+  // the lanterns tile lights the next seal sentences, starting at Rose's home
+  await page.goto(INDEX + '#/'); await page.waitForTimeout(300); await page.click('a.stat-link'); await page.waitForTimeout(300);
+  if (!/lighting lanterns/.test(await page.textContent('#view'))) errors.push('#/: lanterns tile did not open the lantern drill');
   // exercises mark fill-the-blank answers
   await page.goto(INDEX + '#/exercises/' + encodeURIComponent('ex-01 Markers and Rose')); await page.waitForTimeout(300);
   const blanks = page.locator('input.blank');
