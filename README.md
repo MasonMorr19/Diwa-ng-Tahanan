@@ -544,6 +544,7 @@ Answers are saved in the browser with your other progress (`teach` in `progress.
 - **On the phone** the app lives as two claude.ai artifacts, republished together after every PR with the same version (`tools/phone/VERSION`: V_2 → V_2.1 → V_2.2 …):
   - **private** (only you): the full app, built with `python3 tools/build_phone.py` into `/home/user/diwa-phone`.
   - **public** (anyone with the link): `python3 tools/build_phone.py --same --public --out /home/user/diwa-phone-public`. Rose stays; every other person note is left out, and the second person in the examples is renamed *Bea*. The build stops if the old name is still anywhere.
+  **Blessica on the phone:** both copies carry the recordings, packed into about 50 bundles of 1.5 MB (`audio/a-NN.mp3`; one file per clip would be thousands). A bundle downloads the first time a 🔈 needs one of its clips, so the page still opens fast. The public copy packs only clips for text that is in the public data, and the build stops if a recording of the second person's name or a private line would slip in. The pictures stay off the phone.
   Drilling, the palace, the map, the seven modules and Baybayin work there. Three things don't work in an artifact: microphone scoring, the *Export progress* download, and progress that reliably survives (the browser may clear it).
 - The vault itself is already on the phone as `Remote_Tahanan` in Obsidian, and the drill notes in `drills/` work there.
 

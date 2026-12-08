@@ -26,6 +26,18 @@ Look at the picture, say the word, then open the fold. Made by tools/larawan/gen
 > **alaala** · memory · Naaalala ko = I remember (na·a·a·la·la, three a's)
 > 3 · Pinellas Park · To Think · alaala
 
+![[st-004-pinellas-park-to-imagine.jpg|300]]
+
+> [!question]- 4: what word lives here?
+> **init** · heat · Mainit! = It's hot!
+> 4 · Pinellas Park · To Imagine · init
+
+![[st-005-pinellas-park-to-reason.jpg|300]]
+
+> [!question]- 5: what word lives here?
+> **o** · or · Park o Gandy? = Park or Gandy?
+> 5 · Pinellas Park · To Reason · o
+
 ![[st-006-pinellas-park-to-understand.jpg|300]]
 
 > [!question]- 6: what word lives here?
@@ -301,3 +313,153 @@ Look at the picture, say the word, then open the fold. Made by tools/larawan/gen
 > [!question]- 51: what word lives here?
 > **salo-salo** · shared meal · Nagkuwentuhan at nagtawanan kami sa salo-salo = We swapped stories and laughed together at the feast
 > 51 · Boracay · To Live · salo-salo
+
+![[st-052-boracay-to-think.jpg|300]]
+
+> [!question]- 52: what word lives here?
+> **limot** · forget · Hindi kita makakalimutan = I'll never forget you
+> 52 · Boracay · To Think · limot
+
+![[st-053-boracay-to-imagine.jpg|300]]
+
+> [!question]- 53: what word lives here?
+> **masaya** · happy · Masayang-masaya ang limang magkakaibigan = The five friends are so very happy
+> 53 · Boracay · To Imagine · masaya
+
+![[st-054-boracay-to-reason.jpg|300]]
+
+> [!question]- 54: what word lives here?
+> **at** · and · Naglaro kami ng volleyball at lumangoy pagkatapos = We played volleyball and went swimming afterward
+> 54 · Boracay · To Reason · at
+
+![[st-055-boracay-to-understand.jpg|300]]
+
+> [!question]- 55: what word lives here?
+> **sino** · who · Sino-sino ang dumating? = Who (all) came?
+> 55 · Boracay · To Understand · sino
+
+![[st-056-boracay-to-intend.jpg|300]]
+
+> [!question]- 56: what word lives here?
+> **langoy** · swim · Lalangoy tayo bukas ng madaling-araw = We'll go swimming tomorrow at dawn
+> 56 · Boracay · To Intend · langoy
+
+![[st-057-bohol-to-be.jpg|300]]
+
+> [!question]- 57: what word lives here?
+> **po-opo** · po, the respect word · Kumain na po ba kayo? = Have you eaten? (to an elder)
+> 57 · Bohol · To Be · po-opo
+
+![[st-058-bohol-to-live.jpg|300]]
+
+> [!question]- 58: what word lives here?
+> **trabaho** · work · Nagtatrabaho nang mabuti ang manlililok = The woodcarver works carefully
+> 58 · Bohol · To Live · trabaho
+
+![[st-059-bohol-to-think.jpg|300]]
+
+> [!question]- 59: what word lives here?
+> **tanda** · remember · Natatandaan mo pa ba ako? = Do you still remember me?
+> 59 · Bohol · To Think · tanda
+
+![[st-060-bohol-to-imagine.jpg|300]]
+
+> [!question]- 60: what word lives here?
+> **maliit** · small · Napakaliit ng tarsier, pero malalaki ang mga mata nito = The tarsier is so small, but its eyes are big
+> 60 · Bohol · To Imagine · maliit
+
+![[st-061-bohol-to-reason.jpg|300]]
+
+> [!question]- 61: what word lives here?
+> **para** · so that · Dahan-dahan tayo para hindi magising ang tarsier = Let's go slowly so the tarsier doesn't wake up
+> 61 · Bohol · To Reason · para
+
+![[st-062-bohol-to-understand.jpg|300]]
+
+> [!question]- 62: what word lives here?
+> **paano** · how · Paano po kayo nagdiriwang ng pista? = How do you celebrate the fiesta?
+> 62 · Bohol · To Understand · paano
+
+![[st-063-bohol-to-intend.jpg|300]]
+
+> [!question]- 63: what word lives here?
+> **mano** · the blessing gesture · Magmamano ako kay Lola pagdating ko = I'll do the mano to Lola when I arrive
+> 63 · Bohol · To Intend · mano
+
+![[st-064-cabagan-to-be.jpg|300]]
+
+> [!question]- 64: what word lives here?
+> **upuan** · chair · May upuan sa gitna ng hardin = There is a chair in the middle of the garden
+> 64 · Cabagan · To Be · upuan
+
+![[st-065-cabagan-to-live.jpg|300]]
+
+> [!question]- 65: what word lives here?
+> **tanim** · plant · Nagtatanim si Rose ng mga rosas sa taniman = Rose is planting roses in the plot
+> 65 · Cabagan · To Live · tanim
+
+![[st-066-cabagan-to-think.jpg|300]]
+
+> [!question]- 66: what word lives here?
+> **alaala** · memory · Naaalala ko pa ang mga kuwento ni Lola = I still remember Lola's stories
+> 66 · Cabagan · To Think · alaala
+
+![[st-067-cabagan-to-imagine.jpg|300]]
+
+> [!question]- 67: what word lives here?
+> **bango** · fragrance · Ang bango ng mga bulaklak! = The flowers smell so good!
+> 67 · Cabagan · To Imagine · bango
+
+![[st-068-cabagan-to-reason.jpg|300]]
+
+> [!question]- 68: what word lives here?
+> **ani** · harvest · Pagkatapos mag-ani, nagluto kami ng sinigang = After harvesting, we cooked sinigang
+> 68 · Cabagan · To Reason · ani
+
+![[st-069-cabagan-to-understand.jpg|300]]
+
+> [!question]- 69: what word lives here?
+> **alin** · which one · Alin ang bangka mo? = Which one is your boat?
+> 69 · Cabagan · To Understand · alin
+
+![[st-070-cabagan-to-intend.jpg|300]]
+
+> [!question]- 70: what word lives here?
+> **bulaklak** · flower · Mamumulaklak ang mga rosas sa Abril = The roses will bloom in April
+> 70 · Cabagan · To Intend · bulaklak
+
+![[st-071-palawan-to-be.jpg|300]]
+
+> [!question]- 71: what word lives here?
+> **niyog** · coconut tree · Nasa ilalim ng niyog ang tsinelas ko = My slippers are under the coconut tree
+> 71 · Palawan · To Be · niyog
+
+![[st-072-palawan-to-live.jpg|300]]
+
+> [!question]- 72: what word lives here?
+> **hanap** · search · Hinahanap ko ang singsing ko = I'm looking for my ring
+> 72 · Palawan · To Live · hanap
+
+![[st-073-palawan-to-think.jpg|300]]
+
+> [!question]- 73: what word lives here?
+> **panaginip** · dream · Napanaginipan ko ang singsing kagabi = I dreamt about the ring last night
+> 73 · Palawan · To Think · panaginip
+
+![[st-074-palawan-to-imagine.jpg|300]]
+
+> [!question]- 74: what word lives here?
+> **dilim** · dark · Madilim at malamig sa loob ng ilog = It's dark and cold inside the river cave
+> 74 · Palawan · To Imagine · dilim
+
+![[st-075-palawan-to-reason.jpg|300]]
+
+> [!question]- 75: what word lives here?
+> **dahil** · because · Bumalik kami dahil naiwan ko ang singsing = We went back because I left the ring behind
+> 75 · Palawan · To Reason · dahil
+
+![[st-076-palawan-to-understand.jpg|300]]
+
+> [!question]- 76: what word lives here?
+> **nasaan** · where is · Nasaan na ang singsing ko? = Where's my ring now?
+> 76 · Palawan · To Understand · nasaan

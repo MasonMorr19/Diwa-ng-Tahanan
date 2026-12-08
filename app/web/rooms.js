@@ -23,10 +23,48 @@ function pickVoice() {
 function rate() { return Number(localStorage.getItem('diwa-rate') || 0.9); }
 const AUDIO = () => (window.TAHANAN_DATA && window.TAHANAN_DATA.audio) || { files: {} };
 const audioKey = (t) => String(t).normalize('NFC').trim().toLowerCase().replace(/\s+/g, ' ');
-function clipFor(key) { const A = AUDIO(); const f = A.files && A.files[key]; return f ? A.base + '/' + f : null; }
+function clipFor(key) {
+  const A = AUDIO(); const f = A.files && A.files[key];
+  if (f) return A.base + '/' + f;
+  return A.packs && A.packs.map && A.packs.map[key] ? 'pack:' + key : null;
+}
+/* Phone copy: the clips are packed into audio/a-NN.mp3 bundles; fetch a bundle the first time one of its clips is needed */
+const packCache = new Map(), clipUrls = new Map();
+function packUrl(key) {
+  if (clipUrls.has(key)) return Promise.resolve(clipUrls.get(key));
+  const P = AUDIO().packs, [s, off, len] = P.map[key], name = P.shards[s];
+  if (!packCache.has(name)) {
+    packCache.set(name, fetch(P.base + '/' + name).then((r) => { if (!r.ok) throw new Error(r.status); return r.arrayBuffer(); }));
+    if (packCache.size > 8) packCache.delete(packCache.keys().next().value);   // keep phone memory small
+  }
+  return packCache.get(name).then((buf) => { const u = URL.createObjectURL(new Blob([buf.slice(off, off + len)], { type: 'audio/mpeg' })); clipUrls.set(key, u); return u; });
+}
 let playing = null;
-function stopAll() { if (playing) { playing.pause(); playing = null; } if (window.speechSynthesis) speechSynthesis.cancel(); }
+function stopAll() { if (playing) { if (playing.pause) playing.pause(); playing = null; } if (window.speechSynthesis) speechSynthesis.cancel(); }
+/* Phones (iPhone above all) only let a page play sound from a touch. A bundle arrives after the touch,
+   so every bundled clip plays through ONE audio element that the first touch on the page unlocks. */
+const shared = typeof Audio !== 'undefined' ? new Audio() : null;
+function silentWav() {
+  const b = new Uint8Array(46), v = new DataView(b.buffer), w = (o, t) => [...t].forEach((c, k) => { b[o + k] = c.charCodeAt(0); });
+  w(0, 'RIFF'); v.setUint32(4, 38, true); w(8, 'WAVE'); w(12, 'fmt '); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true);
+  v.setUint32(24, 8000, true); v.setUint32(28, 16000, true); v.setUint16(32, 2, true); v.setUint16(34, 16, true); w(36, 'data'); v.setUint32(40, 2, true);
+  return 'data:audio/wav;base64,' + btoa(String.fromCharCode(...b));
+}
+if (shared && typeof document !== 'undefined') {
+  const unlock = () => { if (shared.dataset.unlocked) return; shared.dataset.unlocked = '1'; shared.src = silentWav(); shared.play().catch(() => {}); };
+  document.addEventListener('pointerdown', unlock, { capture: true, once: true });
+  document.addEventListener('keydown', unlock, { capture: true, once: true });
+}
 function playClip(src, r, onend) {
+  if (String(src).startsWith('pack:')) {
+    const mine = {}; playing = mine;
+    return packUrl(src.slice(5)).then((u) => {
+      if (playing !== mine) return true;
+      const a = shared; a.src = u; a.defaultPlaybackRate = r; a.playbackRate = r; a.preservesPitch = true; playing = a;
+      a.onended = () => { if (playing === a) playing = null; if (onend) onend(); };
+      return a.play().then(() => true);
+    }).catch(() => false);
+  }
   const a = new Audio(src); a.playbackRate = r; a.preservesPitch = true; playing = a;
   a.onended = () => { if (playing === a) playing = null; if (onend) onend(); };
   return a.play().then(() => true).catch(() => false);
@@ -109,6 +147,8 @@ window.DIWA_SAY_SYLLABLES = function (text, onStep, onend) {
 };
 function voiceStatus(esc) {
   const A = AUDIO(), n = Object.keys(A.files || {}).length;
+  const np = A.packs && A.packs.map ? Object.keys(A.packs.map).length : 0;
+  if (np) return `<span class="ok small">Recorded voice: ${esc(String(A.voice).replace(/^fil-PH-|Neural$/g, ''))} · ${np} clips (each bundle downloads the first time you need it)</span>`;
   if (n) return `<span class="ok small">Recorded voice: ${esc(String(A.voice).replace(/^fil-PH-|Neural$/g, ''))} · ${n} clips, plays offline</span>`;
   const fv = filVoices();
   return `<span class="muted small">${fv.length ? 'Using ' + esc(fv[0].name) + '. ' : 'No Filipino voice in this browser. '}For a real Filipino voice, double-click <b>make_audio.bat</b> once (internet needed while it records), or open the app in Microsoft Edge, which has the natural voices Blessica and Angelo.</span>`;
@@ -276,7 +316,8 @@ R.voice = {
     /* Pronunciation coach: Whisper on this computer (app/coach.bat), nothing leaves the PC */
     const COACH = 'http://127.0.0.1:8766';
     let coachOn = false, heardWords = null, stopRec = null;
-    fetch(COACH + '/ping').then((r) => r.json()).then((p) => { if (!p.ok) return; coachOn = true; const e = $('#vEar'); if (!e) return; e.style.display = ""; e.value = localStorage.getItem('diwa-ear') || 'local'; }).catch(() => {});
+    const onPC = location.protocol === 'file:' || /^(127\.0\.0\.1|localhost)$/.test(location.hostname);   // the phone copy has no coach
+    (onPC ? fetch(COACH + '/ping') : Promise.reject()).then((r) => r.json()).then((p) => { if (!p.ok) return; coachOn = true; const e = $('#vEar'); if (!e) return; e.style.display = ""; e.value = localStorage.getItem('diwa-ear') || 'local'; }).catch(() => {});
     const useCoach = () => coachOn && ($('#vEar') || {}).value !== 'browser';
     const listenLocal = (target) => new Promise((res) => {
       if (!navigator.mediaDevices || !window.MediaRecorder) { $('#vRes').innerHTML = '<span class="bad small">This browser cannot record. Try Chrome, Edge or Firefox.</span>'; res(null); return; }
