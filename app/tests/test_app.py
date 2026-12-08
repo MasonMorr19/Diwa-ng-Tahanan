@@ -150,6 +150,11 @@ class VaultBuild(unittest.TestCase):
         self.assertEqual(len(lad), 8)
         self.assertEqual((lad[0], lad[-1]), ("pakikitungo", "pakikiisa"), "civility at the bottom, oneness at the top")
         self.assertIn("Rose", g["ladder"][-1]["say"])
+        self.assertEqual(len(g["gates"]), 3)
+        for sc in g["scenes"]:
+            self.assertEqual(len(sc["pass"]), 3)
+            if not all(sc["pass"]):
+                self.assertTrue(sc["why"], "a scene that stops at a gate says why: " + sc["tl"])
         keys = [r["key"] for r in g["relations"]]
         self.assertEqual(keys[0], "kasalungat")
         for r in g["relations"]:

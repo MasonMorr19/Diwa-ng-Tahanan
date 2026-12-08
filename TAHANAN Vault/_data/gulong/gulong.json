@@ -289,6 +289,132 @@
   "Virgilio G. Enriquez, *Kapwa: A Core Concept in Filipino Social Psychology* (PDF in project files): the eight levels, and Santiago's food-sharing study in Bulacan",
   "Tuttle Publishing, culture notes for *Learning Tagalog* (Barrios & Camagong), lesson 19"
  ],
+ "gates": [
+  {
+   "tl": "Totoo ba?",
+   "en": "Is it true?",
+   "yes": "🪶",
+   "no": "🪨"
+  },
+  {
+   "tl": "Mabuti ba ang hangarin?",
+   "en": "Is it meant well?",
+   "yes": "❤️",
+   "no": "⚡"
+  },
+  {
+   "tl": "Kailangan ba?",
+   "en": "Is it needed?",
+   "yes": "✋",
+   "no": "✖"
+  }
+ ],
+ "scenes": [
+  {
+   "where": "Rose is smiling at something you said.",
+   "tl": "Ang ganda ng ngiti mo, Rose.",
+   "en": "Your smile is beautiful, Rose.",
+   "pass": [
+    true,
+    true,
+    true
+   ],
+   "why": "",
+   "better": "",
+   "source": ""
+  },
+  {
+   "where": "You heard something about a neighbour from someone else.",
+   "tl": "May utang daw ang kapitbahay natin.",
+   "en": "They say our neighbour owes money.",
+   "pass": [
+    false,
+    false,
+    false
+   ],
+   "why": "*Daw* marks hearsay: you only heard it, so you don't know it is true. The first gate stops it.",
+   "better": "",
+   "source": ""
+  },
+  {
+   "where": "A friend cooked for you and it needs salt.",
+   "tl": "Ang pangit ng luto mo.",
+   "en": "Your cooking is bad.",
+   "pass": [
+    true,
+    false,
+    true
+   ],
+   "why": "It may be true, but said like this it only hurts. The second gate stops it.",
+   "better": "Salamat sa luto mo! Kulang lang ng kaunting asin.",
+   "source": ""
+  },
+  {
+   "where": "A friend is about to walk into a meeting with their shirt inside out.",
+   "tl": "Baligtad ang damit mo.",
+   "en": "Your shirt is inside out.",
+   "pass": [
+    true,
+    true,
+    true
+   ],
+   "why": "",
+   "better": "",
+   "source": ""
+  },
+  {
+   "where": "Someone tried again and failed again.",
+   "tl": "Sinabi ko na sa iyo!",
+   "en": "I told you so!",
+   "pass": [
+    true,
+    false,
+    false
+   ],
+   "why": "True, and nobody needs to hear it now. The second gate stops it.",
+   "better": "Ayos lang. Subukan natin ulit.",
+   "source": ""
+  },
+  {
+   "where": "At a lamay, a friend is grieving.",
+   "tl": "Move on ka na. Okay na 'yan.",
+   "en": "Move on. It's fine now.",
+   "pass": [
+    false,
+    false,
+    false
+   ],
+   "why": "It is not true that they are fine, and it pushes the grief away. A Filipino counsellor lists it as a line to avoid at a wake.",
+   "better": "Sige, magkuwento ka lang.",
+   "source": "GMA News, *Ano ang mga dapat gawin at salitang dapat iwasan pag nakikiramay…* (counsellor Ongson)"
+  },
+  {
+   "where": "Rose is leaving and it is raining hard.",
+   "tl": "Ingat ka sa daan, umuulan.",
+   "en": "Take care on the road, it's raining.",
+   "pass": [
+    true,
+    true,
+    true
+   ],
+   "why": "",
+   "better": "",
+   "source": ""
+  },
+  {
+   "where": "You want to say it again, for the fifth time today.",
+   "tl": "Mahal kita, Rose.",
+   "en": "I love you, Rose.",
+   "pass": [
+    true,
+    true,
+    true
+   ],
+   "why": "Some words pass every gate every time.",
+   "better": "",
+   "source": ""
+  }
+ ],
  "rose": {
   "peg": "40",
   "letters": [

@@ -12,7 +12,7 @@ const SIX = 'file://' + path.join(WEB, 'tahanan-app.html');
 const ROUTES = ['', 'drill', 'forge', 'voice', 'study', 'study/S01%20Rose%20and%20the%20markers', 'exercises', 'nest',
   'nest?p=Pilipinas', 'nest?p=USA', 'map', 'pegs', 'baybayin', 'phrases', 'rehiyon', 'kultura', 'grammar', 'words',
   'rose', 'search?q=kain', 'balagtasan', 'puno'];
-const MODULES = ['mod-palace', 'mod-genii', 'mod-walk', 'mod-chain', 'mod-wheels', 'mod-pegs', 'mod-gulong', 'mod-gulong:pihit', 'mod-gulong:hagdan'];
+const MODULES = ['mod-palace', 'mod-genii', 'mod-walk', 'mod-chain', 'mod-wheels', 'mod-pegs', 'mod-gulong', 'mod-gulong:pihit', 'mod-gulong:hagdan', 'mod-gulong:pintuan'];
 const WIDTHS = [1366, 390];
 const SIZES = ['1.15', '1.75'];
 

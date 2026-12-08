@@ -862,6 +862,17 @@ p, li, td, th, h1, h2, h3, h4, .genii-card, .mode-btn { overflow-wrap: anywhere;
 #mod-gulong .hag-ladder li.on { border-color: var(--brass); border-left-color: var(--brass-bright); background: rgba(198,161,91,.1); }
 #mod-gulong .hag-ladder .tl { font-weight: 600; min-width: 0; }
 #mod-gulong .hag-n { flex: none; font-family: 'IBM Plex Mono', monospace; font-size: calc(11px*var(--fz,1)); color: var(--brass); width: 1.6em; }
+#mod-gulong .pin-gates { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 0 auto 14px; max-width: 760px; }
+#mod-gulong .pin-gate { display: grid; justify-items: center; text-align: center; gap: 4px; padding: 12px 8px; border: 1px solid var(--panel-edge); border-radius: 14px 14px 4px 4px; background: var(--panel); overflow-wrap: anywhere; }
+#mod-gulong .pin-gate .tl { font-weight: 600; }
+#mod-gulong .pin-gate.on { border-color: var(--brass); background: rgba(198,161,91,.1); }
+#mod-gulong .pin-gate.passed { border-color: var(--verdigris); }
+#mod-gulong .pin-gate.stop { border-color: var(--ember); background: rgba(182,92,66,.12); }
+#mod-gulong .pin-sign { font-size: calc(26px*var(--fz,1)); line-height: 1.2; }
+#mod-gulong .pin-panel { max-width: 760px; margin: 0 auto; }
+#mod-gulong .pin-ask { font-size: 1.1em; margin: 14px 0 4px; }
+#mod-gulong .pin-own { max-width: 760px; margin: 16px auto 0; }
+#mod-gulong .pin-own button { justify-self: start; }
 </style>
 <link rel="stylesheet" href="fonts/tahanan-fonts.css">
 </head>
@@ -2884,12 +2895,13 @@ p, li, td, th, h1, h2, h3, h4, .genii-card, .mode-btn { overflow-wrap: anywhere;
     <h1 class="title">Gulong ng Loob</h1>
     <p class="sub">The wheel of the inner self. One thing sits in the centre; the Baybayin letters turn around it. In each letter keep one picture about the centre, and walk the ring in order.</p>
   </header>
-<!-- guide:gulong --><details class="chamber-guide" data-guide="gulong"><summary>How to use Gulong ng Loob · 2 minutes</summary><p>A memory wheel is a memory palace bent into a circle: the centre is the subject, the letters are the places.</p><ol><li>Start with <b>🌹 Rose</b> in the centre. The ring stops on ᜀ <i>a</i>.</li><li>Read the word, say the sentence aloud, and see the picture. Then press <b>Turn ›</b> to move one letter on. Don't skip: the order is the point.</li><li>Where a picture doesn't feel true, write your own under <b>Make it yours</b>. It is saved in this browser.</li><li>Put any word from the vault in the centre (type it and press <b>Put in the centre</b>). The app fills the letters with words linked to it on the Tagalog Tree; empty letters are yours to fill.</li><li>Open <b>Pihit · two wheels</b>: turn the letters and the relations until they meet, answer the question (<i>Ano ang kasalungat ng mahal?</i>), or press <b>Spin both</b>.</li><li>Open <b>Hagdan · the ladder</b> and climb Enriquez's eight levels of kapwa, one rung at a time, to Rose on the top rung.</li></ol><p>Rose is 40 in the Major System (r = 4, s = 0), so ᜍ <i>ra</i> and ᜐ <i>sa</i> are her letters on the ring, marked with a rose dot.</p></details><!-- /guide -->
+<!-- guide:gulong --><details class="chamber-guide" data-guide="gulong"><summary>How to use Gulong ng Loob · 2 minutes</summary><p>A memory wheel is a memory palace bent into a circle: the centre is the subject, the letters are the places.</p><ol><li>Start with <b>🌹 Rose</b> in the centre. The ring stops on ᜀ <i>a</i>.</li><li>Read the word, say the sentence aloud, and see the picture. Then press <b>Turn ›</b> to move one letter on. Don't skip: the order is the point.</li><li>Where a picture doesn't feel true, write your own under <b>Make it yours</b>. It is saved in this browser.</li><li>Put any word from the vault in the centre (type it and press <b>Put in the centre</b>). The app fills the letters with words linked to it on the Tagalog Tree; empty letters are yours to fill.</li><li>Open <b>Pihit · two wheels</b>: turn the letters and the relations until they meet, answer the question (<i>Ano ang kasalungat ng mahal?</i>), or press <b>Spin both</b>.</li><li>Open <b>Hagdan · the ladder</b> and climb Enriquez's eight levels of kapwa, one rung at a time, to Rose on the top rung.</li><li>Open <b>Tatlong Pintuan</b>: walk a sentence through three gates (<i>Totoo ba? Mabuti ba ang hangarin? Kailangan ba?</i>) and speak only if it passes all three.</li></ol><p>Rose is 40 in the Major System (r = 4, s = 0), so ᜍ <i>ra</i> and ᜐ <i>sa</i> are her letters on the ring, marked with a rose dot.</p></details><!-- /guide -->
 
   <div class="gul-modes" role="tablist" aria-label="Ways to turn the wheel">
     <button type="button" class="gul-mode active" data-gpane="ikot" role="tab" aria-selected="true">Ikot · one wheel</button>
     <button type="button" class="gul-mode" data-gpane="pihit" role="tab" aria-selected="false">Pihit · two wheels</button>
     <button type="button" class="gul-mode" data-gpane="hagdan" role="tab" aria-selected="false">Hagdan · the ladder</button>
+    <button type="button" class="gul-mode" data-gpane="pintuan" role="tab" aria-selected="false">Tatlong Pintuan · three gates</button>
   </div>
 
   <section class="gul-pane active" id="gul-pane-ikot">
@@ -2933,6 +2945,15 @@ p, li, td, th, h1, h2, h3, h4, .genii-card, .mode-btn { overflow-wrap: anywhere;
       <div class="gul-panel" id="hag-panel" aria-live="polite"></div>
     </div>
     <p class="gul-note" id="hag-src"></p>
+  </section>
+  <section class="gul-pane" id="gul-pane-pintuan">
+    <p class="gul-intro">A habit wheel. In the centre is the wish to speak: <span class="tl">Gusto kong magsalita.</span> Before a sentence leaves your mouth it passes three gates. If any gate stops it, you stay quiet and feel good about the quiet. If it passes all three, you speak.</p>
+    <div class="pin-gates" id="pin-gates"></div>
+    <div class="gul-panel pin-panel" id="pin-panel" aria-live="polite"></div>
+    <div class="gul-own pin-own"><p class="gul-h4">Your own sentence</p>
+      <label>Something you want to say (in Tagalog)<input id="pin-mine" placeholder="e.g. Ang galing mo!" /></label>
+      <button type="button" class="gul-chip" id="pin-mine-go">Walk it through the gates</button></div>
+    <p class="gul-note">⚠️ The Tagalog wording of the gates, the scenes and the better lines are my own unless a source is named. Ten or twenty turns a day make it a habit.</p>
   </section>
 </div>
 </section>
@@ -3196,6 +3217,54 @@ p, li, td, th, h1, h2, h3, h4, .genii-card, .mode-btn { overflow-wrap: anywhere;
   document.getElementById('hag-down').addEventListener('click', () => { hr = Math.max(0, hr - 1); hagRender(); });
   document.getElementById('hag-src').textContent = 'Sources: ' + (G.ladder_sources || []).map((s) => s.replace(/\*/g, '')).join('; ') + '. Santiago sorts five levels into outsider and one of us; the other three she does not place.';
   if (H.length) hagRender();
+
+  // ---------- Tatlong Pintuan: three gates of speech ----------
+  const GT = G.gates || [], SC = G.scenes || [];
+  let sc = 0, gate = 0, done = null, mine = null, notes = [];
+  function pinGates() {
+    document.getElementById('pin-gates').innerHTML = GT.map((g, i) => {
+      const cls = done && done.stop === i ? ' stop' : (i < gate || (done && done.speak)) ? ' passed' : i === gate && !done ? ' on' : '';
+      return `<div class="pin-gate${cls}"><span class="pin-sign">${cls === ' stop' ? g.no : g.yes}</span><span class="tl">${esc(g.tl)}</span><span class="gul-dim">${esc(g.en)}</span></div>`;
+    }).join('');
+  }
+  function pinRender() {
+    pinGates();
+    const s = mine || SC[sc], p = document.getElementById('pin-panel');
+    let h = mine ? `<p class="gul-dim">Your own sentence: no answer key, only your honest answers.</p>`
+      : `<p class="gul-dim">Scene ${sc + 1} of ${SC.length} · ${esc(s.where)}</p>`;
+    h += `<p class="gul-say"><span class="tl">${esc(s.tl)}</span>${s.en ? `<br><span class="gul-dim">${esc(s.en)}</span>` : ''}</p>`;
+    h += notes.map((n) => `<p class="gul-why">${n}</p>`).join('');
+    if (!done) {
+      const g = GT[gate];
+      h += `<p class="pin-ask">Gate ${gate + 1}: <span class="tl">${esc(g.tl)}</span> <span class="gul-dim">${esc(g.en)}</span></p>`
+        + `<div class="gul-answer"><button type="button" class="gul-chip gul-main" data-yn="1">${g.yes} Oo</button><button type="button" class="gul-chip" data-yn="0">${g.no} Hindi</button></div>`;
+    } else if (done.speak) {
+      h += `<p class="gul-end">${GT[2].yes} <b>Magsalita.</b> It passed all three gates: say it aloud.</p>${s.why ? `<p>${esc(s.why)}</p>` : ''}`;
+    } else {
+      h += `<p class="gul-end">${GT[done.stop].no} <b>Manahimik.</b> Stopped at gate ${done.stop + 1}. Stay quiet, and feel good about the quiet.</p>`
+        + (s.why ? `<p>${esc(s.why).replace(/\*(.+?)\*/g, '<i>$1</i>')}</p>` : '')
+        + (s.better ? `<p class="gul-say">Better: <span class="tl">${esc(s.better)}</span></p>` : '');
+    }
+    if (s.source && done) h += `<p class="gul-why">Source: ${esc(s.source.replace(/\*/g, ''))}</p>`;
+    if (done) h += `<div class="gul-turn"><button type="button" class="gul-chip gul-main" id="pin-next">${mine ? 'Back to the scenes' : 'Turn to the next scene ›'}</button></div>`;
+    p.innerHTML = h;
+    p.querySelectorAll('[data-yn]').forEach((b) => b.addEventListener('click', () => {
+      const yes = b.dataset.yn === '1';
+      if (!mine) {
+        const want = s.pass[gate];
+        if (yes !== want) notes.push(`Gate ${gate + 1}: this scene's answer is <b>${want ? 'oo' : 'hindi'}</b>.`);
+        if (!want) { done = { stop: gate }; return pinRender(); }
+      } else if (!yes) { done = { stop: gate }; return pinRender(); }
+      gate++; if (gate === GT.length) done = { speak: true }; pinRender();
+    }));
+    const nx = document.getElementById('pin-next');
+    if (nx) nx.addEventListener('click', () => { if (!mine) sc = (sc + 1) % SC.length; mine = null; gate = 0; done = null; notes = []; pinRender(); });
+  }
+  document.getElementById('pin-mine-go').addEventListener('click', () => {
+    const v = document.getElementById('pin-mine').value.trim(); if (!v) return;
+    mine = { tl: v, en: '', why: '', better: '' }; gate = 0; done = null; notes = []; pinRender();
+  });
+  if (GT.length && SC.length) pinRender();
 
   // mode tabs
   document.querySelectorAll('#mod-gulong .gul-mode').forEach((b) => b.addEventListener('click', () => {
