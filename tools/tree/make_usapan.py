@@ -4,15 +4,16 @@
     python3 tools/tree/make_usapan.py          # write notes
     python3 tools/tree/make_usapan.py --check  # exit 1 if anything would change
 
-Writes three phrase-set notes (type phrases, so the app's Parirala room shows them):
-fillers, quick reactions and short dialogues. Every Tatoeba line is checked against
+Writes six phrase-set notes (type phrases, so the app's Parirala room shows them):
+fillers, quick reactions, short dialogues, short spoken forms, po/opo and Taglish. Every Tatoeba line is checked against
 _data/tatoeba/tags.tsv. Only files carrying `made-by: tree` are overwritten.
 """
 import argparse, csv, sys
 from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE)); sys.path.insert(0, str(HERE.parent.parent / "app"))
-from usapan_data import SRC, FILLERS, REACTIONS, DIALOGUES, NOTES, DIALOGUE_SRC
+from usapan_data import (SRC, FILLERS, REACTIONS, DIALOGUES, NOTES, DIALOGUE_SRC, SHORT_FORMS,
+                         PO_PAIRS, PO_RULES, HO_VIEWS, TAGLISH, TAGLISH_RULES)
 from scheme import TWIGS
 from make_fruit import MARK, all_names, bname, twig_label
 import tahanan_codes as codes
@@ -111,12 +112,93 @@ def dialogues(tt, names):
     return name, "\n".join(L + tail(twig, ["- see:: [[Usapan - Fillers]], [[Usapan - Quick reactions]], [[Greetings]]"]))
 
 
+def check(tt, tl, i, en=None):
+    row = tt.get(str(i), ("", ""))
+    assert tl in row[0], f"Tatoeba {i} does not match: {tl}"
+    assert en is None or en == row[1], f"Tatoeba {i} English differs: {en!r} vs {row[1]!r}"
+
+
+def sname(s):
+    return {"devos": "De Vos", "kaikki": "Wiktionary", "tatoeba": "Tatoeba"}.get(s, SRC[s][0].split(",")[0])
+
+
+def where(src):
+    return f"Tatoeba {src}" if not isinstance(src, str) or src.startswith("laser-") else sname(src)
+
+
+def short_forms(tt, names):
+    name = "Usapan - Short spoken forms"; title, twig, intro = NOTES[name]
+    L = head(name, title, twig, intro, ())
+    L += ["## Phrases", "", "| Tagalog | English | Links |", "|---|---|---|"]
+    for full, short, tl, en, i, srcs, note in SHORT_FORMS:
+        if i:
+            check(tt, tl, i, en)
+            L.append(f"| {tl} | {en} | {'[[' + full.split()[0] + ']]' if full.split()[0] in names else ''} |")
+    L += ["", "## Long and short", "", "| Book form | Said | What it is | Sources |", "|---|---|---|---|"]
+    for full, short, tl, en, i, srcs, note in SHORT_FORMS:
+        L.append(f"| {full} | **{short}** | {note} | {', '.join(sname(s) for s in srcs)} |")
+    L += ["", "## Heard in real lines", ""]
+    L += [f"- *{tl}* · {en} ({where(i)}): **{short}** for *{full}*" for full, short, tl, en, i, *_ in SHORT_FORMS if i]
+    L += ["", "Sources: " + "; ".join(cite(s) for s in sorted({s for r in SHORT_FORMS for s in r[5]})), "",
+          "⚠️ The notes are my summaries. Which short forms sound natural to an elder is not speaker-checked: with *po*, many people keep the long forms.", "",
+          "## Say it in beats", ""] + [f"- {tl} → *{beats(tl)}*" for _, _, tl, _, i, *_ in SHORT_FORMS if i] + ["",
+          "## Rose lines", "", "> 🌹 Rose, ang ganda mo, 'di ba?", "> *Rose, you're beautiful, aren't you?*", ""]
+    links = [f"[[{w}]]" for w in ("ito", "iyan", "iyon", "huwag", "hindi", "bakit", "ayaw") if w in names]
+    return name, "\n".join(L + tail(twig, ["- words:: " + ", ".join(links), "- see:: [[Usapan - Fillers]], [[Usapan - Taglish]]"]))
+
+
+def po_ladder(tt, names):
+    name = "Usapan - Po at opo"; title, twig, intro = NOTES[name]
+    L = head(name, title, twig, intro, ())
+    L += ["## Phrases", "", "| Tagalog | English | Links |", "|---|---|---|"]
+    for plain, ps, polite, qs, en, what in PO_PAIRS:
+        for tl, s in ((plain, ps), (polite, qs)):
+            if not isinstance(s, str) or s.startswith("laser-"):
+                check(tt, tl, s)
+        L.append(f"| {polite} | {en} | [[po]] |")
+    L += ["", "## To a friend, to an elder", "", "| To a friend | To an elder or stranger | English | What changed |", "|---|---|---|---|"]
+    for plain, ps, polite, qs, en, what in PO_PAIRS:
+        L.append(f"| {plain} ({where(ps)}) | **{polite}** ({where(qs)}) | {en} | {what} |")
+    L += ["", "## The rules", ""]
+    L += [f"- {r} ({', '.join(sname(s) for s in srcs)})" for r, srcs in PO_RULES]
+    L += ["", "## Po or ho? The sources disagree", ""]
+    L += [f"- {sname(s)}: {v}" for s, v in HO_VIEWS]
+    L += ["", "So: *po* is the safe default. *Ho* is fine and common, but whether it sounds less formal depends on who you ask ⚠️.", "",
+          "## Loob muna (the inside view)", "",
+          "*Po* is not only grammar. It shows *galang* (respect) and keeps *hiya* (social face) smooth for both people: you place yourself kindly in the order of age, "
+          "and the elder can answer warmly without *po*. My summary, from the sources above and [[Respect ladder]] ⚠️.", "",
+          "Sources: " + "; ".join(cite(s) for s in sorted({s for _, ss in PO_RULES for s in ss} | {"tatoeba"})), "",
+          "## Say it in beats", ""] + [f"- {p[2]} → *{beats(p[2])}*" for p in PO_PAIRS] + ["",
+          "## Rose lines", "", "> 🌹 Kumusta ka, Rose?", "> *How are you, Rose?* No *po* here: partners and friends say *ka*.", ""]
+    links = [f"[[{w}]]" for w in ("po", "opo", "kayo", "ikaw") if w in names]
+    return name, "\n".join(L + tail(twig, ["- words:: " + ", ".join(links), "- see:: [[Respect ladder]], [[Greetings]], [[Usapan - Short dialogues]]"]))
+
+
+def taglish(tt, names):
+    name = "Usapan - Taglish"; title, twig, intro = NOTES[name]
+    L = head(name, title, twig, intro, ())
+    L += ["## Phrases", "", "| Tagalog | English | What to notice |", "|---|---|---|"]
+    for tl, en, i, what in TAGLISH:
+        check(tt, tl, i, en)
+        L.append(f"| {tl} | {en} | {what} |")
+    L += ["", "## How it works", ""]
+    L += [f"- {r} ({', '.join(sname(s) for s in srcs)})" for r, srcs in TAGLISH_RULES]
+    L += ["", "## Spelling: two habits", "",
+          "Some writers keep the English spelling (*nag-enjoy*, *mag-shopping*); others spell by sound (*bisi*, *wik-end*, *magteteyk-awt*, *awt op stak*). "
+          "Both turn up in the Tatoeba lines above. Which one people prefer, and where, is my observation, not a sourced rule ⚠️.", "",
+          "Every line is a Tatoeba sentence (ids: " + ", ".join(str(r[2]) for r in TAGLISH) + ").", "",
+          "Sources: " + "; ".join(cite(s) for s in ("devos", "wikitaglish", "tatoeba")), "",
+          "## Say it in beats", ""] + [f"- {tl} → *{beats(tl)}*" for tl, *_ in TAGLISH] + ["",
+          "## Rose lines", "", "> 🌹 Rose, nag-enjoy ka ba ngayong araw?", "> *Rose, did you have fun today?*", ""]
+    return name, "\n".join(L + tail(twig, ["- see:: [[Loanword roads]], [[Usapan - Short spoken forms]], [[Mix-ups]]"]))
+
+
 def plan():
     names = all_names() | set(NOTES)
-    for must in ("Phrase Bank", "Interjections", "Greetings", "Rose"):
+    for must in ("Phrase Bank", "Interjections", "Greetings", "Rose", "Respect ladder", "Loanword roads", "Mix-ups", "po"):
         assert must in names, f"links to a missing note: {must}"
     tt = tatoeba()
-    files = dict((DIR / f"{n}.md", t) for n, t in (f(tt, names) for f in (fillers, reactions, dialogues)))
+    files = dict((DIR / f"{n}.md", t) for n, t in (f(tt, names) for f in (fillers, reactions, dialogues, short_forms, po_ladder, taglish)))
     for p in files:
         for other in VAULT.rglob(p.name):
             if other != p or MARK not in other.read_text(encoding="utf-8"):

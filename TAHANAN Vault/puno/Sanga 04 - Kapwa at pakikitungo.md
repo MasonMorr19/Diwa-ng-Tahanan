@@ -33,7 +33,7 @@ ocm: "570 Interpersonal relations, 580 Marriage"
 14 of 20 words · growing · 165 Tatoeba sentences touch it
 
 - dahon:: [[ingat]], [[bahala]], [[galang]], [[salamat]], [[paumanhin]], [[mano]], [[kumusta]], [[pasensya]], [[po]], [[opo]], [[oo]], [[hindi]], [[sige]], [[tuloy]]
-- bunga:: [[tao po]], [[Dakilang Asal - Pagkagising mo]], [[Usapan - Short dialogues]]
+- bunga:: [[tao po]], [[Dakilang Asal - Pagkagising mo]], [[Usapan - Short dialogues]], [[Usapan - Po at opo]]
 
 ### 04.3 Ligawan at kasal · Courtship and marriage
 
