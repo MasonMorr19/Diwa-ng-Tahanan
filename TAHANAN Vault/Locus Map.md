@@ -49,6 +49,13 @@ Thirteen loci, seven stations each. Linked loci share a resonance (see each note
 | [[Saint Malo]] | Haven (the Manilamen of Louisiana) |
 | [[Hawaii]] | Labour (the sakadas, 1906–1946) |
 
+## Fifth walk · [[Amerika]]: the two capitals (stations 169–182)
+
+| Locus | Theme |
+|---|---|
+| [[Juneau]] | Family (Filipino and Lingít families, Alaska's capital) |
+| [[Washington DC]] | Exile (the government in exile, 1942–1945) |
+
 ## Planned loci (pins, stations later)
 
 [[Planned loci]]: capitals, former capitals and Indigenous places where the Philippines and America meet. Capital stars (★) on [[Maynila]], [[Cebu]], [[Baguio]], [[Tacloban]], [[Bulacan]] and [[Pampanga]].

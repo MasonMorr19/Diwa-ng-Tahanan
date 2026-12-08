@@ -87,6 +87,8 @@ Written for this vault from words that already have notes, so you can read them 
 | [[M08 Ang larawan sa pader]] | The picture on the wall | most | [[Los Angeles]] |
 | [[M09 Ang nayon sa latian]] | The village in the marsh | most | [[Saint Malo]] |
 | [[M10 Ang sulat ng sakada]] | The sakada's letter | most | [[Hawaii]] |
+| [[M11 Ang bulwagan]] | The hall | most | [[Juneau]] |
+| [[M12 Ang tinig sa radyo]] | The voice on the radio | most | [[Washington DC]] |
 
 ## Threads to follow
 

@@ -16,13 +16,13 @@ verified: "no"
 
 | Place | Kind | Where | Capital |
 |---|---|---|---|
-| [[Washington DC]] | former capital | District of Columbia, USA | Philippine Commonwealth government in exile, 1942–1945 (also the US capital since 1800) |
 | [[Quezon City]] | former capital | Metro Manila, Pilipinas | capital of the Philippines, 1948–1976 |
 | [[Kawit]] | former capital | Cavite, Pilipinas | seat of Aguinaldo's government, June–July 1898; where independence was proclaimed |
 | [[Iloilo]] | former capital | Iloilo (Panay), Pilipinas | second Spanish settlement 1569–1571; the last Spanish capital, 1898 |
 | [[Corregidor]] | former capital | Cavite (Manila Bay), Pilipinas | temporary seat of the Commonwealth government, December 1941–1942 |
 | [[Palanan]] | former capital | Isabela, Pilipinas | Aguinaldo's last headquarters, 1900–1901 |
-| [[Juneau]] | indigenous | Alaska, USA | capital of Alaska |
+
+**Became full loci (2026-12-08, fifth walk, stations 169–182):** [[Juneau]] (☆ Alaska's capital) · [[Washington DC]] (★ the US capital today).
 
 **Capital stars on loci that already exist:** [[Maynila]] · [[Cebu]] · [[Baguio]] · [[Tacloban]] · [[Bulacan]] (Malolos, San Miguel) · [[Pampanga]] (Bacolor).
 
