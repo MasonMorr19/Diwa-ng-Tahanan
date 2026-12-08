@@ -33,7 +33,7 @@ ocm: "250 Food processing, 260 Food consumption, 270 Drink"
 18 of 30 words · growing · 39 Tatoeba sentences touch it
 
 - dahon:: [[ampalaya]], [[buko]], [[dalandan]], [[kalabasa]], [[kamote]], [[malunggay]], [[mangga]], [[niyog]], [[prutas]], [[saging]], [[sitaw]], [[talong]], [[ubas]], [[ube]], [[gulay]], [[sibuyas]], [[bawang]], [[sili]]
-- bunga:: [[Bugtong - Baboy ko sa pulo]], [[Bugtong - Langit sa itaas]], [[Bugtong - Ang anak ay nakaupo na]], [[Bugtong - Nakayuko ang reyna]], [[Bugtong - Nanganak ang aswang]], [[Bugtong - Bahay ni Santa Ana]]
+- bunga:: [[Bugtong - Baboy ko sa pulo]], [[Bugtong - Langit sa itaas]], [[Bugtong - Ang anak ay nakaupo na]], [[Bugtong - Nakayuko ang reyna]], [[Bugtong - Nanganak ang aswang]], [[Bugtong - Bahay ni Santa Ana]], [[Bugtong - Tatlong bundok]], [[Bugtong - Nang munti pa ay may tapis]], [[Bugtong - Isda ko sa Mariveles]]
 
 ### 05.3 Lasa · Flavours
 
@@ -46,12 +46,14 @@ ocm: "250 Food processing, 260 Food consumption, 270 Drink"
 11 of 20 words · growing · 37 Tatoeba sentences touch it
 
 - dahon:: [[luto]], [[prito]], [[ihaw]], [[saing]], [[hain]], [[kalan]], [[asin]], [[asukal]], [[suka]], [[toyo]], [[gata]]
+- bunga:: [[Bugtong - Ang manok kong puti]], [[Bugtong - Bahay ni Milagring]]
 
 ### 05.5 Inumin · Drinks
 
 6 of 12 words · growing · 177 Tatoeba sentences touch it
 
 - dahon:: [[kape]], [[tsaa]], [[gatas]], [[tubig]], [[inom]], [[lasing]]
+- bunga:: [[Bugtong - Bibingka ng hari]]
 
 ### 05.6 Kainan · Meals and eating out
 

@@ -65,6 +65,54 @@
        "tl": "Dalawang batong itim, malayo ang narating."
       },
       {
+       "name": "Bugtong - Dalawang balon",
+       "note": "Bugtong - Dalawang balon",
+       "kind": "bugtong",
+       "tl": "Dalawang balon, hindi malingon."
+      },
+      {
+       "name": "Bugtong - Dalawa kong kahon",
+       "note": "Bugtong - Dalawa kong kahon",
+       "kind": "bugtong",
+       "tl": "Dalawa kong kahon, buksan walang ugong."
+      },
+      {
+       "name": "Bugtong - Dalawang balahibuhin",
+       "note": "Bugtong - Dalawang balahibuhin",
+       "kind": "bugtong",
+       "tl": "Dalawang balahibuhin, nakatutuwang pagdikitin."
+      },
+      {
+       "name": "Bugtong - Isang bayabas",
+       "note": "Bugtong - Isang bayabas",
+       "kind": "bugtong",
+       "tl": "Isang bayabas, pito ang butas."
+      },
+      {
+       "name": "Bugtong - Limang puno ng niyog",
+       "note": "Bugtong - Limang puno ng niyog",
+       "kind": "bugtong",
+       "tl": "Limang puno ng niyog, isa'y matayog."
+      },
+      {
+       "name": "Bugtong - Tubo sa punso",
+       "note": "Bugtong - Tubo sa punso",
+       "kind": "bugtong",
+       "tl": "Tubo sa punso, wala namang buko."
+      },
+      {
+       "name": "Bugtong - Dalawang magkaibigan",
+       "note": "Bugtong - Dalawang magkaibigan",
+       "kind": "bugtong",
+       "tl": "Dalawang magkaibigan, unahan nang unahan."
+      },
+      {
+       "name": "Bugtong - Isang balong malalim",
+       "note": "Bugtong - Isang balong malalim",
+       "kind": "bugtong",
+       "tl": "Isang balong malalim, punong-puno ng patalim."
+      },
+      {
        "name": "Pinsan - Ang lawas",
        "note": "Pinsan - Ang lawas",
        "kind": "pinsan",
@@ -905,6 +953,24 @@
        "note": "Bugtong - Bahay ni Santa Ana",
        "kind": "bugtong",
        "tl": "Bahay ni Santa Ana, punong-puno ng bala."
+      },
+      {
+       "name": "Bugtong - Tatlong bundok",
+       "note": "Bugtong - Tatlong bundok",
+       "kind": "bugtong",
+       "tl": "Tatlong bundok ang tinibag, bago narating ang dagat."
+      },
+      {
+       "name": "Bugtong - Nang munti pa ay may tapis",
+       "note": "Bugtong - Nang munti pa ay may tapis",
+       "kind": "bugtong",
+       "tl": "Nang munti pa ay may tapis, nang lumaki ay nabulislis."
+      },
+      {
+       "name": "Bugtong - Isda ko sa Mariveles",
+       "note": "Bugtong - Isda ko sa Mariveles",
+       "kind": "bugtong",
+       "tl": "Isda ko sa Mariveles, nasa loob ang kaliskis."
       }
      ],
      "seeds": []
@@ -950,7 +1016,20 @@
       "toyo",
       "gata"
      ],
-     "fruit": [],
+     "fruit": [
+      {
+       "name": "Bugtong - Ang manok kong puti",
+       "note": "Bugtong - Ang manok kong puti",
+       "kind": "bugtong",
+       "tl": "Ang manok kong puti, nagtalon sa pusali."
+      },
+      {
+       "name": "Bugtong - Bahay ni Milagring",
+       "note": "Bugtong - Bahay ni Milagring",
+       "kind": "bugtong",
+       "tl": "Bahay ni Milagring, butas-butas ang dingding."
+      }
+     ],
      "seeds": []
     },
     {
@@ -968,7 +1047,14 @@
       "inom",
       "lasing"
      ],
-     "fruit": [],
+     "fruit": [
+      {
+       "name": "Bugtong - Bibingka ng hari",
+       "note": "Bugtong - Bibingka ng hari",
+       "kind": "bugtong",
+       "tl": "Bibingka ng hari, hindi mo mahati."
+      }
+     ],
      "seeds": []
     },
     {
@@ -1071,7 +1157,14 @@
       "banig",
       "bangko"
      ],
-     "fruit": [],
+     "fruit": [
+      {
+       "name": "Bugtong - Sa araw ay bungbong",
+       "note": "Bugtong - Sa araw ay bungbong",
+       "kind": "bugtong",
+       "tl": "Sa araw ay bungbong, sa gabi ay dahon."
+      }
+     ],
      "seeds": [
       [
        "sopa",
@@ -1126,7 +1219,26 @@
       "lampara",
       "orasan"
      ],
-     "fruit": [],
+     "fruit": [
+      {
+       "name": "Bugtong - Isang butil ng palay",
+       "note": "Bugtong - Isang butil ng palay",
+       "kind": "bugtong",
+       "tl": "Isang butil ng palay, sakop ang buong bahay."
+      },
+      {
+       "name": "Bugtong - Hindi madangkal",
+       "note": "Bugtong - Hindi madangkal",
+       "kind": "bugtong",
+       "tl": "Hindi madangkal, hindi madipa, pinagtutulungan ng lima."
+      },
+      {
+       "name": "Bugtong - Nang ibaba ko",
+       "note": "Bugtong - Nang ibaba ko",
+       "kind": "bugtong",
+       "tl": "Nang ibaba ko ay tuyo, nang hilahin ko'y tumutulo."
+      }
+     ],
      "seeds": [
       [
        "kaldero",
@@ -1240,6 +1352,12 @@
        "note": "Bugtong - Maging bumbong",
        "kind": "bugtong",
        "tl": "Maging bumbong kung nakatago, saka maging bubungan."
+      },
+      {
+       "name": "Bugtong - Dala mo, dala ka",
+       "note": "Bugtong - Dala mo, dala ka",
+       "kind": "bugtong",
+       "tl": "Dala mo, dala ka, dala ka pa ng iyong dala."
       }
      ],
      "seeds": [
@@ -1349,7 +1467,14 @@
       "karagatan",
       "talon"
      ],
-     "fruit": [],
+     "fruit": [
+      {
+       "name": "Bugtong - Lumalakad nang walang paa",
+       "note": "Bugtong - Lumalakad nang walang paa",
+       "kind": "bugtong",
+       "tl": "Lumalakad nang walang paa, maingay paglapit niya."
+      }
+     ],
      "seeds": [
       [
        "talon",
@@ -1448,7 +1573,26 @@
       "hamog",
       "kidlat"
      ],
-     "fruit": [],
+     "fruit": [
+      {
+       "name": "Bugtong - Baston ni Adan",
+       "note": "Bugtong - Baston ni Adan",
+       "kind": "bugtong",
+       "tl": "Baston ni Adan, hindi mabilang-bilang."
+      },
+      {
+       "name": "Bugtong - Baka ko sa Bataan",
+       "note": "Bugtong - Baka ko sa Bataan",
+       "kind": "bugtong",
+       "tl": "Baka ko sa Bataan, abot dito ang unga."
+      },
+      {
+       "name": "Bugtong - Heto na, heto na",
+       "note": "Bugtong - Heto na, heto na",
+       "kind": "bugtong",
+       "tl": "Heto na, heto na, hindi mo pa makita."
+      }
+     ],
      "seeds": [
       [
        "kidlat",
@@ -1472,7 +1616,26 @@
       "liwanag",
       "dilim"
      ],
-     "fruit": [],
+     "fruit": [
+      {
+       "name": "Bugtong - Kabiyak na niyog",
+       "note": "Bugtong - Kabiyak na niyog",
+       "kind": "bugtong",
+       "tl": "Kabiyak na niyog, magdamag na kinayod."
+      },
+      {
+       "name": "Bugtong - Nagsabog ako",
+       "note": "Bugtong - Nagsabog ako",
+       "kind": "bugtong",
+       "tl": "Nagsabog ako ng binlid, pagka-umaga ay napalis."
+      },
+      {
+       "name": "Bugtong - Ginto sa kalangitan",
+       "note": "Bugtong - Ginto sa kalangitan",
+       "kind": "bugtong",
+       "tl": "Ginto sa kalangitan, hindi matitigan."
+      }
+     ],
      "seeds": []
     },
     {
@@ -1550,7 +1713,20 @@
       "tuta",
       "hayop"
      ],
-     "fruit": [],
+     "fruit": [
+      {
+       "name": "Bugtong - Kahoy ko sa Marigundong",
+       "note": "Bugtong - Kahoy ko sa Marigundong",
+       "kind": "bugtong",
+       "tl": "Kahoy ko sa Marigundong, sumasanga'y walang dahon."
+      },
+      {
+       "name": "Bugtong - Dalawang patukod-langit",
+       "note": "Bugtong - Dalawang patukod-langit",
+       "kind": "bugtong",
+       "tl": "Dalawang patukod-langit, apat na patukod-lupa, dalawang pagaspas, isang pamaspas."
+      }
+     ],
      "seeds": [
       [
        "kambing",
@@ -1607,7 +1783,32 @@
       "bubuyog",
       "butiki"
      ],
-     "fruit": [],
+     "fruit": [
+      {
+       "name": "Bugtong - Bahay ni Ka Huli",
+       "note": "Bugtong - Bahay ni Ka Huli",
+       "kind": "bugtong",
+       "tl": "Bahay ni Ka Huli, haligi'y bali-bali, ang bubong ay kawali."
+      },
+      {
+       "name": "Bugtong - Aling bagay sa mundo",
+       "note": "Bugtong - Aling bagay sa mundo",
+       "kind": "bugtong",
+       "tl": "Aling bagay sa mundo, ang inilalakad ay ulo?"
+      },
+      {
+       "name": "Bugtong - Pag munti'y may buntot",
+       "note": "Bugtong - Pag munti'y may buntot",
+       "kind": "bugtong",
+       "tl": "Pag munti'y may buntot, paglaki ay punggok."
+      },
+      {
+       "name": "Bugtong - Narito na si Katoto",
+       "note": "Bugtong - Narito na si Katoto",
+       "kind": "bugtong",
+       "tl": "Narito na si Katoto, may dala-dalang kubo."
+      }
+     ],
      "seeds": [
       [
        "ipis",
@@ -1708,6 +1909,12 @@
        "name": "takipsilim",
        "note": "takipsilim",
        "kind": "pahayag"
+      },
+      {
+       "name": "Bugtong - Dumaan si Ulikba",
+       "note": "Bugtong - Dumaan si Ulikba",
+       "kind": "bugtong",
+       "tl": "Dumaan si Ulikba, ang mga tao'y nahiga."
       }
      ],
      "seeds": []
@@ -2060,7 +2267,14 @@
       "motorsiklo",
       "trak"
      ],
-     "fruit": [],
+     "fruit": [
+      {
+       "name": "Bugtong - Naligo ang kapitan",
+       "note": "Bugtong - Naligo ang kapitan",
+       "kind": "bugtong",
+       "tl": "Naligo ang kapitan, hindi nabasa ang tiyan."
+      }
+     ],
      "seeds": [
       [
        "traysikel",
@@ -2439,7 +2653,14 @@
       "mani",
       "trigo"
      ],
-     "fruit": [],
+     "fruit": [
+      {
+       "name": "Bugtong - Tiningnan nang tiningnan",
+       "note": "Bugtong - Tiningnan nang tiningnan",
+       "kind": "bugtong",
+       "tl": "Tiningnan nang tiningnan bago ito nginitian."
+      }
+     ],
      "seeds": [
       [
        "sakahan",
@@ -2850,7 +3071,14 @@
       "templo",
       "kapilya"
      ],
-     "fruit": [],
+     "fruit": [
+      {
+       "name": "Bugtong - Nang hatakin ang baging",
+       "note": "Bugtong - Nang hatakin ang baging",
+       "kind": "bugtong",
+       "tl": "Nang hatakin ang baging, nagkagulo ang matsing."
+      }
+     ],
      "seeds": [
       [
        "misa",

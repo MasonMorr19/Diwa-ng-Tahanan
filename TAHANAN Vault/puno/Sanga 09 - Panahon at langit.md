@@ -27,12 +27,14 @@ ocm: "130 Geography (climate)"
 13 of 25 words · growing · 133 Tatoeba sentences touch it
 
 - dahon:: [[ulan]], [[hangin]], [[ulap]], [[init]], [[lamig]], [[ginaw]], [[maaraw]], [[maulan]], [[maulap]], [[mahangin]], [[mabagyo]], [[hamog]], [[kidlat]]
+- bunga:: [[Bugtong - Baston ni Adan]], [[Bugtong - Baka ko sa Bataan]], [[Bugtong - Heto na, heto na]]
 
 ### 09.2 Langit at bituin · Sky, sun, moon and stars
 
 7 of 12 words · growing · 42 Tatoeba sentences touch it
 
 - dahon:: [[araw]], [[buwan]], [[langit]], [[bahaghari]], [[kislap]], [[liwanag]], [[dilim]]
+- bunga:: [[Bugtong - Kabiyak na niyog]], [[Bugtong - Nagsabog ako]], [[Bugtong - Ginto sa kalangitan]]
 
 ### 09.3 Tag-ulan at tag-araw · Seasons and disasters
 

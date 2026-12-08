@@ -33,6 +33,7 @@ ocm: "130 Geography"
 10 of 20 words · growing · 46 Tatoeba sentences touch it
 
 - dahon:: [[dagat]], [[ilog]], [[lawa]], [[alon]], [[agos]], [[dalampasigan]], [[pampang]], [[bukal]], [[karagatan]], [[talon]]
+- bunga:: [[Bugtong - Lumalakad nang walang paa]]
 
 ### 08.3 Bato, lupa, likas-yaman · Earth and natural resources
 
