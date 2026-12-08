@@ -154,6 +154,63 @@
    "digit": "8"
   }
  ],
+ "relations": [
+  {
+   "key": "kasalungat",
+   "label": "kasalungat",
+   "en": "opposite",
+   "q": "Ano ang kasalungat ng {w}?",
+   "keys": [
+    "kasalungat",
+    "opposite"
+   ]
+  },
+  {
+   "key": "kasingkahulugan",
+   "label": "kasingkahulugan",
+   "en": "same meaning",
+   "q": "Ano ang kasingkahulugan ng {w}?",
+   "keys": [
+    "kasingkahulugan"
+   ]
+  },
+  {
+   "key": "uri-ng",
+   "label": "uri ng",
+   "en": "a kind of",
+   "q": "Ang {w} ay uri ng ___.",
+   "keys": [
+    "uri-ng"
+   ]
+  },
+  {
+   "key": "bahagi-ng",
+   "label": "bahagi ng",
+   "en": "a part of",
+   "q": "Ang {w} ay bahagi ng ___.",
+   "keys": [
+    "bahagi-ng"
+   ]
+  },
+  {
+   "key": "gawa-sa",
+   "label": "gawa sa",
+   "en": "made from",
+   "q": "Ang {w} ay gawa sa ___.",
+   "keys": [
+    "gawa-sa"
+   ]
+  },
+  {
+   "key": "nasa",
+   "label": "nasa",
+   "en": "found at",
+   "q": "Ang {w} ay nasa ___.",
+   "keys": [
+    "nasa"
+   ]
+  }
+ ],
  "rose": {
   "peg": "40",
   "letters": [

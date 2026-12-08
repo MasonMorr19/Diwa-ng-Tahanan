@@ -81,3 +81,14 @@ SOURCES = [
      "https://www.youtube.com/watch?v=i_ZWco1uLDA"),
     ("Baybayin letters and Major digits: [[Baybayin]] and [[Major System]] in this vault", ""),
 ]
+
+# Pihit (two wheels): the inner ring of Net relations (keys on word notes, written by tools/tree/net.py;
+# `opposite` is the older hand-made key and counts with kasalungat). key, label, English, question with {w}
+RELATIONS = [
+    ("kasalungat", "kasalungat", "opposite", "Ano ang kasalungat ng {w}?", ("kasalungat", "opposite")),
+    ("kasingkahulugan", "kasingkahulugan", "same meaning", "Ano ang kasingkahulugan ng {w}?", ("kasingkahulugan",)),
+    ("uri-ng", "uri ng", "a kind of", "Ang {w} ay uri ng ___.", ("uri-ng",)),
+    ("bahagi-ng", "bahagi ng", "a part of", "Ang {w} ay bahagi ng ___.", ("bahagi-ng",)),
+    ("gawa-sa", "gawa sa", "made from", "Ang {w} ay gawa sa ___.", ("gawa-sa",)),
+    ("nasa", "nasa", "found at", "Ang {w} ay nasa ___.", ("nasa",)),
+]

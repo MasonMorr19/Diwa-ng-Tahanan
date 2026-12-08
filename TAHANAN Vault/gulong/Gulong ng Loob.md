@@ -56,7 +56,17 @@ Rose is **40** in both Major Systems (r = 4, s = 0), so ᜍ *ra* and ᜐ *sa* ar
 ## The four ways to turn it
 
 1. **Ikot** (one wheel): a centre and its eighteen letters. The Rose wheel is [[Gulong ni Rose]]; any word in the vault can sit in the centre, and the app fills the letters from its links on the Tagalog Tree.
-2. **Pihit** (two wheels): letters outside, Net relations inside. *(coming next)*
+2. **Pihit** (two wheels): letters outside, Net relations inside. Two things you know (a letter and a relation) give you a third: turn to ᜋ *ma* and *kasalungat* and the wheel asks *Ano ang kasalungat ng mahal?* (answer: [[mura]], cheap, in the price sense). This is Ramon Llull's art of combination with your own words. The six relations:
+
+   | Inner ring | English | The question |
+   |---|---|---|
+   | *kasalungat* | opposite | *Ano ang kasalungat ng …?* |
+   | *kasingkahulugan* | same meaning | *Ano ang kasingkahulugan ng …?* |
+   | *uri ng* | a kind of | *Ang … ay uri ng ___.* |
+   | *bahagi ng* | a part of | *Ang … ay bahagi ng ___.* |
+   | *gawa sa* | made from | *Ang … ay gawa sa ___.* |
+   | *nasa* | found at | *Ang … ay nasa ___.* |
+
 3. **Hagdan** (the ladder): eight levels of kapwa, from civility to oneness. *(coming)*
 4. **Tatlong Pintuan** (three gates): is it true, is it kind, is it needed? *(coming)*
 
