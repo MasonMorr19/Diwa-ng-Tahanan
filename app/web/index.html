@@ -543,10 +543,10 @@ function viewDrill(q) {
   const cards = drillCards()[src] || drillCards().sentences;
   const rules = [...new Set(cards.flatMap((s) => s.rules))].sort();
   const loci = D.loci.map((l) => l.name);
-  const f = { src, rule: q.get('rule') || '', locus: q.get('locus') || '', rose: q.get('rose') === '1', peace: q.get('peace') === '1', mode: q.get('mode') || 'tl', all: q.get('all') === '1', weak: q.get('weak') === '1', word: q.get('word') || '' };
+  const f = { src, rule: q.get('rule') || '', locus: q.get('locus') || '', rose: q.get('rose') === '1', peace: q.get('peace') === '1', mode: q.get('mode') || 'tl', all: q.get('all') === '1', weak: q.get('weak') === '1', word: q.get('word') || '', level: q.get('level') || '' };
   if (f.mode === 'build' && src === 'words') f.mode = 'tl';
   const fw = f.word ? WORDS_BY[f.word] : null;
-  let pool = cards.filter((s) => (!fw || (s.src !== 'words' && usesWord(s, fw))) && (!f.rule || s.rules.includes(f.rule)) && (!f.locus || s.locus === f.locus) && (!f.rose || s.rose) && (!f.peace || s.peace) && s.en);
+  let pool = cards.filter((s) => (!fw || (s.src !== 'words' && usesWord(s, fw))) && (!f.level || String(s.level) === f.level) && (!f.rule || s.rules.includes(f.rule)) && (!f.locus || s.locus === f.locus) && (!f.rose || s.rose) && (!f.peace || s.peace) && s.en);
   const tq = todayQueue(pool);
   let queue;
   if (f.all) {
@@ -566,6 +566,7 @@ function viewDrill(q) {
     <select id="fSrc">${[['sentences', 'Sentences'], ['phrases', 'Phrases'], ['words', 'Words'], ['all', 'Everything']].map(([k, l]) => `<option value="${k}" ${k === f.src ? 'selected' : ''}>${l} (${drillCards()[k].length})</option>`).join('')}</select>
     <select id="fRule"><option value="">${f.src === 'phrases' ? 'All phrase sets' : f.src === 'words' ? 'All word kinds' : 'All rules'}</option>${rules.map((r) => `<option ${r === f.rule ? 'selected' : ''}>${esc(r)}</option>`).join('')}</select>
     <select id="fLocus"><option value="">All loci</option>${loci.map((r) => `<option ${r === f.locus ? 'selected' : ''}>${esc(r)}</option>`).join('')}</select>
+    ${f.src !== 'words' ? `<select id="fLevel" title="Level 1 = short and simple. Bank sentences get a level from their length."><option value="">All levels</option>${[['1', 'Level 1 · short'], ['2', 'Level 2'], ['3', 'Level 3 · long']].map(([k, l]) => `<option value="${k}" ${k === f.level ? 'selected' : ''}>${l}</option>`).join('')}</select>` : ''}
     <select id="fMode"><option value="tl" ${f.mode === 'tl' ? 'selected' : ''}>Tagalog → English</option><option value="en" ${f.mode === 'en' ? 'selected' : ''}>English → Tagalog</option>${f.src !== 'words' ? `<option value="build" ${f.mode === 'build' ? 'selected' : ''}>Build the sentence</option>` : ''}</select>
     <label class="chk"><input type="checkbox" id="fRose" ${f.rose ? 'checked' : ''}> with Rose</label>
     <label class="chk"><input type="checkbox" id="fPeace" ${f.peace ? 'checked' : ''}> peace words</label>
@@ -584,10 +585,11 @@ function viewDrill(q) {
     const v = { src: $('#fSrc').value, rule: $('#fSrc').value === f.src ? $('#fRule').value : '', locus: $('#fLocus').value, mode: $('#fMode').value };
     Object.entries(v).forEach(([k, x]) => { if (x && !(k === 'mode' && x === 'tl') && !(k === 'src' && x === 'sentences')) p.set(k, x); });
     if (f.word) p.set('word', f.word);
+    if ($('#fLevel') && $('#fLevel').value) p.set('level', $('#fLevel').value);
     if ($('#fRose').checked) p.set('rose', '1'); if ($('#fPeace').checked) p.set('peace', '1'); if ($('#fAll').checked) p.set('all', '1'); if ($('#fWeak').checked) p.set('weak', '1');
     location.hash = '#/drill' + (p.toString() ? '?' + p : '');
   };
-  ['#fSrc', '#fRule', '#fLocus', '#fMode', '#fRose', '#fPeace', '#fAll', '#fWeak'].forEach((id) => { $(id).onchange = upd; });
+  ['#fSrc', '#fRule', '#fLocus', '#fMode', '#fRose', '#fPeace', '#fAll', '#fWeak', '#fLevel'].forEach((id) => { if ($(id)) $(id).onchange = upd; });
   if ($('#fWordX')) $('#fWordX').onclick = (e) => { e.preventDefault(); f.word = ''; upd(); };
   $('#fCap').onchange = () => { P.settings = Object.assign({}, P.settings, { newPerDay: +$('#fCap').value }); saveP(); viewDrill(q); };
   showCard(); renderBoxes(pool); renderWeeks();
@@ -607,7 +609,7 @@ function showCard() {
     return;
   }
   const s = drill.queue[drill.i], m = drill.f.mode;
-  const tags = `<div class="meta">${s.rules.map((r) => `<button class="pill" data-note="${esc(r)}">${esc(r)}</button>`).join('')}${s.locus ? `<button class="pill" data-note="${esc(s.locus)}">${esc(s.locus)}</button>` : ''}${s.rose ? '<span class="pill rose">Rose</span>' : ''}${s.peace ? '<span class="pill peace">kapayapaan</span>' : ''}${s.unsure ? '<span class="pill warn">check with a teacher</span>' : ''}</div>`;
+  const tags = `<div class="meta">${s.rules.map((r) => `<button class="pill" data-note="${esc(r)}">${esc(r)}</button>`).join('')}${s.locus ? `<button class="pill" data-note="${esc(s.locus)}"${(s.auto || []).includes('locus') ? ' title="Placed here by its words (a guess, not a vault tag)"' : ''}>${esc(s.locus)}${(s.auto || []).includes('locus') ? ' ·?' : ''}</button>` : ''}${s.rose ? '<span class="pill rose">Rose</span>' : ''}${s.peace ? '<span class="pill peace">kapayapaan</span>' : ''}${s.unsure ? '<span class="pill warn">check with a teacher</span>' : ''}</div>`;
   const counter = `<p class="eyebrow">${drill.i + 1} / ${drill.queue.length} · box ${cardState(s).box || 'new'}</p>`;
   if (m === 'build') {
     const toks = tokens(s); const shuffled = toks.map((t, i) => [t, i]).sort(() => Math.random() - 0.5);

@@ -104,6 +104,10 @@ Nothing here is required; a note without these fields still shows up.
 * Practice tables: any `## Group · [[rule]]` section with a `| # | Tagalog | English |` table.
   A link with an alias inside a cell (`[[maayong buntag (Bis)|maayong buntag]]`) stays one cell. Tables that
   also have a Bisaya, Kapampangan or other language column count last, so a proper sentence note wins a tie.
+* Sentence banks (`type: sentence-bank`) give their rows the rule in `grammar:` and the links in the *Vault words* column.
+  Any sentence without a `level` gets one from its length (up to 4 words = 1, up to 8 = 2, longer = 3), and one without a
+  `locus` is placed at the locus whose seed words or station items it uses most. Both are marked in `auto`, and the drill
+  shows an auto-placed locus as `Pasig ·?`. A short list of crude words keeps a few community-written Tatoeba lines out.
 * Rose's palace order and her image for each place come from the table in `people/Rose.md`.
 
 ## Publishing on GitHub later

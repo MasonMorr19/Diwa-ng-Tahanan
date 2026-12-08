@@ -528,6 +528,9 @@ def build_sentences(notes, locus_names):
             if not title or title.lower() == "relations":
                 continue
             group_rules = links_in(title)
+            if not group_rules and n.meta.get("grammar"):
+                # sentence banks name their rule in the frontmatter (grammar: actor-focus)
+                group_rules = [str(n.meta["grammar"])]
             group = strip_md(title.split("·")[0])
             for table in md_tables(text):
                 hdr = [strip_md(c).lower() for c in table[0]]
@@ -537,6 +540,7 @@ def build_sentences(notes, locus_names):
                 # proper sentence note or phrase bank line wins when the same Tagalog appears twice
                 dest = later if any(h in OTHER_LANGS for h in hdr) else out
                 ti, ei = hdr.index("tagalog"), hdr.index("english")
+                wi = next((k for k, h in enumerate(hdr) if h in ("vault words", "words")), None)
                 for row in table[1:]:
                     if len(row) <= max(ti, ei):
                         continue
@@ -547,14 +551,15 @@ def build_sentences(notes, locus_names):
                     locus = next((l for l in locus_names if re.search(r"\b" + re.escape(l) + r"\b", tl)), "")
                     dest.append({
                         "tl": tl, "en": en, "rules": group_rules, "group": group, "locus": locus,
-                        "words": [], "source": n.rel, "note": n.name, "verified": False,
+                        "words": [{"word": x, "role": "", "links": [x]} for x in links_in(row[wi])] if wi is not None and wi < len(row) else [],
+                        "source": n.rel, "note": n.name, "verified": False,
                         "unsure": "⚠" in raw_tl or "⚠" in row[ei], "level": "",
                         **sentence_flags(tl, en),
                     })
     seen, uniq = set(), []
     for s in out + later:
         key = s["tl"].lower().rstrip(".?!")
-        if key in seen:
+        if key in seen or CRUDE.search(s["tl"]):
             continue
         seen.add(key)
         uniq.append(s)
@@ -562,6 +567,61 @@ def build_sentences(notes, locus_names):
         s["id"] = i
         s["key"] = re.sub(r"[^a-z0-9 -]", "", s["tl"].lower()).strip()
     return uniq
+
+
+# Tatoeba is community-written and a few lines are crude; keep them out of a peace-first drill
+CRUDE = re.compile(r"kantot|kantut|putang|tangina|pakyu|burat|pekpek|jakol|\bputa\b|\bgago\b|\btite\b|\bpuke\b", re.I)
+
+# Seed words that are too common to place a sentence in one locus
+LOCUS_STOP = {"at", "o", "kahit", "para", "kung", "ano", "kaya", "pero", "dahil", "init", "alaala", "dating", "aral", "luto",
+              "uwi", "balik", "tira", "gabi", "alam", "gusto", "ayaw", "isip", "tingin", "galing", "nandito", "kumusta",
+              "kain", "alala", "taga", "nang", "lakad", "alis", "ingat", "subok", "limot", "masaya", "maliit", "tapos"}
+
+
+def level_by_length(tl: str) -> int:
+    """A rough level for untagged sentences: up to 4 words = 1, up to 8 = 2, longer = 3."""
+    n = len(tl.split())
+    return 1 if n <= 4 else 2 if n <= 8 else 3
+
+
+def auto_tag_sentences(sentences, loci, words):
+    """Give untagged sentences (mostly the Tatoeba banks) a level by length and a locus by its seed
+    words, and say so in s["auto"] so the app can show they are guesses, not the vault's own tags."""
+    forms = {}
+    for w in words:
+        f = {str(w.get("tl") or w["name"]).lower()}
+        for row in (w.get("forms") or {}).values():
+            for x in row:
+                f.update(y for y in re.split(r"[\s/,]+", str(x).lower()) if y)
+        forms[w["name"]] = f
+    seed_forms = []
+    for L in loci:
+        fs = set()
+        # seed words, plus station items except the connector (V) and question (VI) stairs
+        items = [st.get("item", "") for k, st in enumerate(L.get("stations") or []) if k not in (4, 5)]
+        for sd in list(L.get("seeds") or []) + [x for x in items if x]:
+            if sd.lower() in LOCUS_STOP:
+                continue
+            fs |= forms.get(sd, {sd.lower()})
+        seed_forms.append((L["name"], fs))
+    for s in sentences:
+        auto = []
+        if not s.get("level"):
+            s["level"] = level_by_length(s["tl"])
+            auto.append("level")
+        if not s.get("locus"):
+            toks = set(re.findall(r"[a-zñ-]+", s["tl"].lower()))
+            linked = {x for w in s.get("words") or [] for x in w.get("links") or []}
+            best, hits = "", 0
+            for name, fs in seed_forms:
+                n = len(toks & fs) + sum(1 for x in linked if x.lower() in fs)
+                if n > hits:
+                    best, hits = name, n
+            if best:
+                s["locus"] = best
+                auto.append("locus")
+        if auto:
+            s["auto"] = auto
 
 
 def build_exercises(notes):
@@ -1043,6 +1103,7 @@ def build(vault: Path):
     exercises = build_exercises(notes)
     grammar = build_grammar(notes)
     words = build_words(notes)
+    auto_tag_sentences(sentences, loci, words)
     people = build_people(notes)
     chains = build_simple(notes, "chain", ["from", "to", "resonance", "kind", "rose"])
     bridges = build_simple(notes, "bridge", ["wing", "tl", "zh", "en", "leads_to"])

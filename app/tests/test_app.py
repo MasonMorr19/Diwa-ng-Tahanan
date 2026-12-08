@@ -158,6 +158,21 @@ class VaultBuild(unittest.TestCase):
         bad = [s["tl"] for s in self.data["sentences"] if "[[" in s["tl"] + s["en"] or "]]" in s["tl"] + s["en"]]
         self.assertEqual(bad, [], "table cells were split inside a [[link|alias]]")
 
+    def test_bank_sentences_are_tagged(self):
+        S = self.data["sentences"]
+        self.assertTrue(all(s["level"] in (1, 2, 3, "1", "2", "3") for s in S), "every sentence has a level")
+        af = [s for s in S if s["source"].endswith("Bank - actor-focus.md")]
+        self.assertTrue(af and all("actor-focus" in s["rules"] for s in af), "bank rows carry the bank's grammar rule")
+        self.assertTrue(any(s["words"] for s in af), "bank rows keep their vault-word links")
+        placed = [s for s in S if "locus" in s.get("auto", [])]
+        self.assertGreater(len(placed), 150)
+        self.assertFalse([s["tl"] for s in S if build_data.CRUDE.search(s["tl"])])
+
+    def test_level_by_length(self):
+        self.assertEqual(build_data.level_by_length("Kumain ako."), 1)
+        self.assertEqual(build_data.level_by_length("Pumunta ako sa palengke kahapon kasama si Rose."), 2)
+        self.assertEqual(build_data.level_by_length("Pumunta ka na ba sa trabaho sa Linggo kasama ang mga kaibigan mo?"), 3)
+
     def test_rose_check_has_no_loose_notes(self):
         rc = self.data["rose_check"]
         self.assertEqual(rc["score"]["tied"], rc["score"]["total"], [e["note"] for e in rc["loose"]])
