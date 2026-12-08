@@ -80,6 +80,17 @@ class VaultBuild(unittest.TestCase):
             self.assertIsNotNone(L["geo"]["lat"], L["name"])
         self.assertEqual(d["rose"]["home"], "Pasig")
 
+    def test_tree_for_the_puno_room(self):
+        t = self.data["tree"]
+        self.assertIsNotNone(t, "TAHANAN Vault/_data/puno/tree.json is missing: run tools/tree/grow.py")
+        self.assertEqual(len(t["branches"]), 34)
+        self.assertEqual(sum(len(b["twigs"]) for b in t["branches"]), 97)
+        names = {w["name"] for w in self.data["words"]}
+        for b in t["branches"]:
+            for tw in b["twigs"]:
+                for w in tw["words"]:
+                    self.assertIn(w, names, f"tree leaf {w} has no word note")
+
     def test_pook_have_three_rooms_inside_a_locus(self):
         d = self.data
         names = {L["name"] for L in d["loci"]}

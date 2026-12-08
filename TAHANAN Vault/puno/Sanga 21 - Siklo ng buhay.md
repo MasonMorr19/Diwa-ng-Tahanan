@@ -17,7 +17,7 @@ ocm: "840 Reproduction, 850 Infancy, 860 Socialisation, 760 Death"
 
 ## Ugat · the root
 
-- *Ipinagdiwang namin ang kaarawan ni Rose.* · We celebrated Rose's birthday.
+- *Ipagdiriwang namin ang kaarawan ni Rose.* · We will celebrate Rose's birthday.
 - person:: [[Rose]]
 
 ## Mga sangay · twigs

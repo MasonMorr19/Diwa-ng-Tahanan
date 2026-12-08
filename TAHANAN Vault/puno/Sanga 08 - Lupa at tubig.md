@@ -17,7 +17,7 @@ ocm: "130 Geography"
 
 ## Ugat · the root
 
-- *Naglakad kami ni Rose sa tabi ng dagat.* · Rose and I walked by the sea.
+- *Maglalakad kami ni Rose sa tabi ng dagat.* · Rose and I will walk by the sea.
 - person:: [[Rose]]
 
 ## Mga sangay · twigs

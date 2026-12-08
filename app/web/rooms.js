@@ -887,5 +887,193 @@ R.balagtasan = {
   },
 };
 
+/* ---------------- Puno: the Tagalog Tree ----------------
+ * Data: D.tree, written into the vault by tools/tree/grow.py (_data/puno/tree.json).
+ * Narra crown (34 boughs, everyday life low, ideas and peace at the top), grammar trunk,
+ * roots to Rose's loci. Leaves = words in the vault; bare stalks = the gap still to fill;
+ * fruit = idioms and expressions; a parol hangs on a bough whose twigs are all full.
+ * Drawn here as SVG, offline, no images. Progress tracking is left out on purpose.
+ */
+const PUNO_HEIGHT = ['01', '06', '05', '07', '31', '03', '10', '08', '17', '09', '26', '28', '12', '11', '13', '14', '16',
+  '15', '32', '25', '19', '04', '02', '21', '34', '22', '18', '29', '27', '33', '30', '24', '20', '23'];
+function punoLayout(branches) {
+  const n = branches.length, pos = new Array(n);
+  const order = PUNO_HEIGHT.filter((c) => branches.some((b) => b.code === c)).concat(branches.map((b) => b.code).filter((c) => !PUNO_HEIGHT.includes(c)));
+  let lo = 0, hi = n - 1;
+  order.forEach((c, i) => { if (i % 2 === 0) pos[lo++] = c; else pos[hi--] = c; });
+  const a0 = 196, a1 = -16, cx = 500, cy = 500;
+  const L = {};
+  pos.forEach((c, i) => {
+    const ang = (a0 + (a1 - a0) * i / (n - 1)) * Math.PI / 180;
+    const R = i % 2 ? 420 : 350;
+    const limb = Math.min(6, Math.floor(i * 7 / n));
+    L[c] = { ang, R, i, limb, x: cx + R * Math.cos(ang), y: cy - R * Math.sin(ang) * 0.95 };
+  });
+  return L;
+}
+function punoSVG(T, loci, sel) {
+  const L = punoLayout(T.branches);
+  const out = [];
+  const f = (v) => v.toFixed(1);
+  // sky glow and ground
+  out.push('<defs><radialGradient id="pGlow" cx="50%" cy="40%" r="60%"><stop offset="0" stop-color="#1d2c4a"/><stop offset="1" stop-color="#0b111c" stop-opacity="0"/></radialGradient></defs>');
+  out.push('<rect x="0" y="0" width="1000" height="1000" fill="url(#pGlow)"/>');
+  out.push('<path d="M40 802 Q500 784 960 802" stroke="#4a3b28" stroke-width="3" fill="none"/>');
+  // roots: one per locus, to Rose's places
+  const roots = loci.length;
+  loci.forEach((l, i) => {
+    const t = roots > 1 ? i / (roots - 1) : 0.5;
+    const ex = 110 + 780 * t, ey = 880 + 60 * Math.sin(Math.PI * t);
+    out.push(`<path class="p-root" data-locus="${escA(l.name)}" d="M${f(470 + 60 * t)} 798 Q${f(500 + (ex - 500) * 0.35)} ${f(830 + 30 * Math.sin(Math.PI * t))} ${f(ex)} ${f(ey)}" stroke="#7a5b3a" stroke-width="${f(5 - 2.5 * Math.abs(t - 0.5))}" fill="none" stroke-linecap="round"><title>${escA(l.name)}${l.theme ? ' · ' + escA(l.theme) : ''}</title></path>`);
+    out.push(`<circle class="p-root" data-locus="${escA(l.name)}" cx="${f(ex)}" cy="${f(ey)}" r="5" fill="#d98a9a"><title>${escA(l.name)}</title></circle>`);
+  });
+  out.push('<text x="500" y="985" text-anchor="middle" class="p-rose">Rose · ang mga ugat</text>');
+  // canopy: soft Narra crown behind the boughs
+  Object.values(L).forEach((p) => { out.push(`<circle cx="${f(500 + (p.x - 500) * 0.93)}" cy="${f(p.y + 8)}" r="${f(p.R > 380 ? 70 : 62)}" fill="#1f3a34" opacity=".35" pointer-events="none"/>`); });
+  // seven main limbs fork from the trunk top; each bough grows from its limb's fork
+  const limbs = {};
+  Object.values(L).forEach((p) => { (limbs[p.limb] = limbs[p.limb] || []).push(p); });
+  const fork = {};
+  Object.entries(limbs).forEach(([k, ps]) => {
+    const a = ps.reduce((s2, p) => s2 + p.ang, 0) / ps.length, r = 150;
+    fork[k] = { x: 500 + r * Math.cos(a), y: 520 - r * Math.sin(a) * 0.9 };
+    out.push(`<path d="M${f(500 + 10 * Math.cos(a))} 540 Q${f(500 + 60 * Math.cos(a))} ${f(500 - 40 * Math.sin(a))} ${f(fork[k].x)} ${f(fork[k].y)}" stroke="#6b4f33" stroke-width="${f(10 + 2.2 * ps.length)}" fill="none" stroke-linecap="round" pointer-events="none"/>`);
+  });
+  T.branches.forEach((b) => {
+    const p = L[b.code], fk = fork[p.limb];
+    const cxp = fk.x + (p.x - fk.x) * 0.5 + (p.y - fk.y) * 0.12, cyp = fk.y + (p.y - fk.y) * 0.5 - 30;
+    const on = sel === b.code;
+    out.push(`<path class="p-bough${on ? ' on' : ''}" data-b="${b.code}" d="M${f(fk.x)} ${f(fk.y)} Q${f(cxp)} ${f(cyp)} ${f(p.x)} ${f(p.y)}" stroke="${on ? '#e6c374' : '#6b4f33'}" stroke-width="${f(3 + 1.6 * b.twigs.length)}" fill="none" stroke-linecap="round"/>`);
+  });
+  // trunk (grammar) over the bough bases
+  out.push('<path class="p-trunk" d="M456 800 C474 700 470 600 482 520 L518 520 C530 600 526 700 544 800 Z" fill="#6b4f33" stroke="#8a6a46" stroke-width="2"><title>Balarila · grammar is the trunk (open the grammar room)</title></path>');
+  for (let k = 0; k < 6; k++) out.push(`<path d="M${476 - k * 2} ${f(580 + k * 36)} q24 -6 ${f(48 + k * 4)} 0" stroke="#8a6a46" stroke-width="1.5" fill="none" pointer-events="none"/>`);
+  // twigs, leaves, bare stalks, fruit, parol, seeds, badges
+  const badges = [];
+  T.branches.forEach((b) => {
+    const p = L[b.code], k = b.twigs.length;
+    const dir = Math.atan2(-(p.y - 500), p.x - 500); // screen angle of the bough, y up
+    let fruit = 0, seeds = 0;
+    const full = b.twigs.every((t) => t.status === 'full');
+    b.twigs.forEach((t, j) => {
+      const da = k > 1 ? (j / (k - 1) - 0.5) * 1.0 : 0;
+      const a = dir + da, len = 46;
+      const ex = p.x + len * Math.cos(a), ey = p.y - len * Math.sin(a);
+      out.push(`<path class="p-twig" data-b="${b.code}" d="M${f(p.x)} ${f(p.y)} L${f(ex)} ${f(ey)}" stroke="#6b4f33" stroke-width="2" stroke-linecap="round"/>`);
+      const slots = 8, grown = Math.round(slots * Math.min(t.have, t.target) / t.target);
+      for (let s = 0; s < slots; s++) {
+        const u = (s + 1) / (slots + 1), side = s % 2 ? 1 : -1;
+        const lx = p.x + (ex - p.x) * u + side * 7 * Math.sin(a), ly = p.y + (ey - p.y) * u + side * 7 * Math.cos(a);
+        if (s < grown) out.push(`<ellipse data-b="${b.code}" cx="${f(lx)}" cy="${f(ly)}" rx="6" ry="3.2" transform="rotate(${f(-a * 180 / Math.PI + side * 35)} ${f(lx)} ${f(ly)})" fill="${s % 3 === 0 ? '#5c8c82' : s % 3 === 1 ? '#6fa48f' : '#4f7f6f'}"/>`);
+        else out.push(`<circle data-b="${b.code}" cx="${f(lx)}" cy="${f(ly)}" r="1.6" fill="#8a6a46"/>`);
+      }
+      fruit += t.fruit.length; seeds += t.seeds.length;
+    });
+    for (let q = 0; q < Math.min(fruit, 5); q++) {
+      const a = dir + (q - 2) * 0.22;
+      out.push(`<circle data-b="${b.code}" cx="${f(p.x + 22 * Math.cos(a))}" cy="${f(p.y - 22 * Math.sin(a) + 10)}" r="4.2" fill="#b65c42"><title>${fruit} idiom${fruit === 1 ? '' : 's'} and expressions</title></circle>`);
+    }
+    if (full) out.push(`<g data-b="${b.code}" transform="translate(${f(p.x)} ${f(p.y + 26)})"><line x1="0" y1="-12" x2="0" y2="-4" stroke="#c6a15b"/><path d="M0 -6 L3 2 L11 2 L5 7 L7 15 L0 10 L-7 15 L-5 7 L-11 2 L-3 2 Z" fill="#e6c374"/><title>Parol: every twig on this bough is full</title></g>`);
+    for (let q = 0; q < Math.min(Math.ceil(seeds / 6), 3); q++) out.push(`<ellipse cx="${f(500 + (p.x - 500) * 0.8 - 6 + q * 7)}" cy="${f(806 + (q % 2) * 3)}" rx="2.2" ry="1.4" fill="#a9a798" opacity=".7" pointer-events="none"/>`);
+    badges.push(`<g class="p-badge${sel === b.code ? ' on' : ''}" data-b="${b.code}"><circle cx="${f(p.x)}" cy="${f(p.y)}" r="14"/><text x="${f(p.x)}" y="${f(p.y + 4.5)}" text-anchor="middle">${b.code}</text><title>${escA(b.tl)} · ${escA(b.en)}</title></g>`);
+  });
+  out.push(...badges);
+  out.push('<text x="500" y="30" text-anchor="middle" class="p-crown">kapayapaan</text>');
+  return `<svg id="punoSvg" viewBox="0 0 1000 1000" role="img" aria-label="The Tagalog Tree: 34 branches, grammar trunk, roots to Rose">${out.join('')}</svg>`;
+}
+function escA(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]); }
+let PUNO_CSS = false;
+function punoCSS() {
+  if (PUNO_CSS) return; PUNO_CSS = true;
+  const s = document.createElement('style');
+  s.textContent = `.puno-wrap{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:18px;align-items:start}
+@media (max-width:880px){.puno-wrap{grid-template-columns:minmax(0,1fr)}}
+.puno-pic{position:relative;padding:8px}
+#punoSvg{width:100%;height:auto;display:block;touch-action:none;cursor:grab;user-select:none}
+#punoSvg .p-bough,#punoSvg .p-twig,#punoSvg [data-b],#punoSvg .p-root,#punoSvg .p-trunk{cursor:pointer}
+#punoSvg .p-bough:hover{stroke:#c6a15b}
+#punoSvg .p-badge circle{fill:#172038;stroke:#c6a15b;stroke-width:1.5}
+#punoSvg .p-badge text{fill:#f1ead9;font:600 12px var(--mono);pointer-events:none}
+#punoSvg .p-badge.on circle{fill:#c6a15b}#punoSvg .p-badge.on text{fill:#0b111c}
+#punoSvg .p-root:hover{stroke:#d98a9a}
+#punoSvg .p-rose{fill:#d98a9a;font:italic 20px var(--serif)}
+#punoSvg .p-crown{fill:#e6c374;font:italic 22px var(--serif);letter-spacing:.08em}
+.puno-zoom{display:flex;gap:6px;justify-content:flex-end;margin-bottom:6px}
+.puno-zoom button{min-width:34px}
+.puno-legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:8px;font-size:calc(12px*var(--fz,1));color:var(--capiz-dim)}
+.puno-legend i{display:inline-block;width:12px;height:8px;border-radius:50%;margin-right:5px;vertical-align:middle}
+.puno-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(190px,100%),1fr));gap:8px;margin-top:14px}
+.puno-list button{text-align:left;background:#131c33;border:1px solid var(--panel-edge);border-radius:12px;padding:8px 10px;color:var(--capiz);cursor:pointer;min-width:0}
+.puno-list button.on{border-color:var(--brass)}
+.puno-list b{font-family:var(--mono);color:var(--brass);margin-right:6px}
+.puno-list small{display:block;color:var(--capiz-dim);font-size:calc(11.5px*var(--fz,1))}
+.puno-bar{height:5px;border-radius:3px;background:#2a3752;margin-top:5px;overflow:hidden}.puno-bar span{display:block;height:100%;background:#5c8c82}
+.puno-twig{border-top:1px solid var(--panel-edge);padding-top:10px;margin-top:10px}
+.puno-twig h4{margin:0 0 6px;font-size:calc(14px*var(--fz,1))}
+.puno-seeds{color:var(--capiz-dim);font-size:calc(12.5px*var(--fz,1))}
+.pill.fruit{border-color:#b65c42;color:#e8a58f}`;
+  document.head.appendChild(s);
+}
+R.puno = {
+  label: 'Puno', tl: 'the Tagalog Tree', primary: true,
+  render(ctx, arg) {
+    const { D, esc, view } = ctx;
+    const T = D.tree;
+    if (!T || !T.branches) { view.innerHTML = '<h1>Puno</h1><p class="sub">No tree data yet. Run tools/tree/grow.py, then build the app again.</p>'; return; }
+    punoCSS();
+    const sel = T.branches.some((b) => b.code === arg) ? arg : '';
+    const loci = (D.loci || []).map((l) => ({ name: l.name, theme: l.theme || '' }));
+    const pct = Math.round(100 * T.have / T.target);
+    const words = T.branches.reduce((s, b) => s + b.twigs.reduce((a, t) => a + t.words.length, 0), 0);
+    const fruitN = T.branches.reduce((s, b) => s + b.twigs.reduce((a, t) => a + t.fruit.length, 0), 0);
+    const fill = (b) => { const h = b.twigs.reduce((a, t) => a + Math.min(t.have, t.target), 0), g = b.twigs.reduce((a, t) => a + t.target, 0); return Math.round(100 * h / g); };
+    const b = T.branches.find((x) => x.code === sel);
+    const chip = (w) => `<span class="pill" data-note="${esc(w)}">${esc(w)}</span>`;
+    const panel = b ? `<p class="eyebrow">Sanga ${b.code} · OCM ${esc(b.ocm)}</p><h2 class="tlh">${esc(b.tl)}</h2><p class="muted">${esc(b.en)} · ${fill(b)}% full</p>
+      ${b.rose ? `<div class="callout"><div class="callout-title">Ugat · the Rose line</div><p><span class="tl-line">${esc(b.rose[0])}</span> ${ctx.spk(b.rose[0])}<br><span class="muted small">${esc(b.rose[1])}</span></p></div>` : ''}
+      ${b.twigs.map((t) => `<div class="puno-twig"><h4>${esc(t.code)} ${esc(t.tl)} <span class="muted">· ${esc(t.en)}</span></h4>
+        <p class="small muted">${t.have} of ${t.target} words · ${esc(t.status)}</p>
+        <div class="puno-bar"><span style="width:${Math.min(100, Math.round(100 * t.have / t.target))}%"></span></div>
+        <div style="margin-top:6px">${t.words.map(chip).join('')}</div>
+        ${t.fruit.length ? `<div style="margin-top:4px">${t.fruit.map((x) => `<span class="pill fruit" data-note="${esc(x.note)}" title="${x.kind === 'idiom' ? 'idiom' : 'expression'}">${esc(x.name)}</span>`).join('')}</div>` : ''}
+        ${t.seeds.length ? `<p class="puno-seeds">Seeds waiting for a second source: ${t.seeds.map((s) => esc(s[0])).join(', ')}</p>` : ''}</div>`).join('')}
+      <p class="small" style="margin-top:12px"><a data-note="${esc(b.note)}">Read the branch note</a> · <a href="#/puno">Whole tree</a></p>`
+      : `<p class="eyebrow">Puno ng Tagalog</p><h2>Tap a branch</h2>
+      <p class="sub">Each of the 34 branches is a part of life. Everyday things grow low and wide; ideas, faith, history and peace grow near the top. Grammar is the trunk, and the roots go down to Rose's places in the palace.</p>
+      <p class="small">Leaves are words already in the vault. Small brown dots are bare stalks: room for words still to come. Orange fruit are idioms and expressions. A parol hangs on a branch when every twig is full. Grey seeds on the ground are words waiting for a second source.</p>`;
+    view.innerHTML = `<p class="eyebrow">Puno · the Tagalog Tree</p><h1>Every word on one tree</h1>
+    <p class="sub">${words} words on 97 twigs, ${pct}% of the tree's estimated size, and ${fruitN} idioms and expressions as fruit.</p>
+    <div class="puno-wrap"><div class="panel puno-pic"><div class="puno-zoom"><button class="btn" data-z="1" title="Zoom in">+</button><button class="btn" data-z="-1" title="Zoom out">−</button><button class="btn" data-z="0" title="Whole tree">⟲</button></div>
+      ${punoSVG(T, loci, sel)}
+      <div class="puno-legend"><span><i style="background:#5c8c82"></i>word (leaf)</span><span><i style="background:#8a6a46;width:5px;height:5px"></i>bare stalk</span><span><i style="background:#b65c42"></i>idiom or expression</span><span><i style="background:#e6c374"></i>parol: branch full</span><span><i style="background:#d98a9a"></i>root: a place of Rose's</span></div></div>
+      <div class="panel" id="punoPanel">${panel}</div></div>
+    <div class="puno-list">${T.branches.map((x) => `<button class="${x.code === sel ? 'on' : ''}" data-b="${x.code}"><b>${x.code}</b>${esc(x.tl)}<small>${esc(x.en)}</small><div class="puno-bar"><span style="width:${fill(x)}%"></span></div></button>`).join('')}</div>`;
+    const go = (c) => { location.hash = '#/puno/' + c; };
+    view.querySelectorAll('[data-b]').forEach((el) => { el.addEventListener('click', (e) => { if (moved) return; e.stopPropagation(); go(el.dataset.b); }); });
+    view.querySelectorAll('.p-root').forEach((el) => { el.addEventListener('click', () => { if (!moved) location.hash = '#/?locus=' + encodeURIComponent(el.dataset.locus); }); });
+    const trunk = view.querySelector('.p-trunk'); if (trunk) trunk.addEventListener('click', () => { if (!moved) location.hash = '#/grammar'; });
+    // zoom and pan by changing the viewBox
+    const svg = document.getElementById('punoSvg');
+    let vb = [0, 0, 1000, 1000], moved = false, drag = null;
+    const setVB = () => svg.setAttribute('viewBox', vb.map((v) => v.toFixed(1)).join(' '));
+    const zoom = (k, cx = vb[0] + vb[2] / 2, cy = vb[1] + vb[3] / 2) => {
+      const w = Math.max(200, Math.min(1000, vb[2] / k));
+      vb = [cx - (cx - vb[0]) * w / vb[2], cy - (cy - vb[1]) * w / vb[3], w, w];
+      vb[0] = Math.max(-200, Math.min(1200 - w, vb[0])); vb[1] = Math.max(-200, Math.min(1200 - w, vb[1])); setVB();
+    };
+    view.querySelectorAll('[data-z]').forEach((bt) => { bt.onclick = () => { const z = +bt.dataset.z; if (z === 0) { vb = [0, 0, 1000, 1000]; setVB(); } else zoom(z > 0 ? 1.4 : 1 / 1.4); }; });
+    if (b) { const p = punoLayout(T.branches)[b.code]; zoom(1.8, p.x, p.y); }
+    svg.addEventListener('pointerdown', (e) => { drag = { x: e.clientX, y: e.clientY, vb: vb.slice() }; moved = false; });
+    svg.addEventListener('pointermove', (e) => {
+      if (!drag || vb[2] >= 1000) return;
+      const r = svg.getBoundingClientRect(), s = vb[2] / r.width, dx = (e.clientX - drag.x) * s, dy = (e.clientY - drag.y) * s;
+      if (Math.abs(dx) + Math.abs(dy) > 4) moved = true;
+      vb[0] = drag.vb[0] - dx; vb[1] = drag.vb[1] - dy; setVB();
+    });
+    const end = () => { drag = null; setTimeout(() => { moved = false; }, 0); };
+    svg.addEventListener('pointerup', end); svg.addEventListener('pointerleave', end); svg.addEventListener('pointercancel', end);
+  },
+};
+
 window.DIWA_ROOMS = R;
 })();

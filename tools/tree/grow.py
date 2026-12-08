@@ -150,9 +150,39 @@ def tag_word(text, branches):
     return text.rstrip("\n") + "\n\n## Relations\n\n" + line
 
 
+def tree_json(rows):
+    """The tree as data for the app's Puno room: _data/puno/tree.json (read by app/build_data.py)."""
+    import json
+    from make_fruit import safe
+    seeds = {}
+    nag = PUNO / "Naghihintay.md"
+    if nag.exists():
+        for m in re.finditer(r"^- \*\*(\d\d\.\d) [^*]+\*\* \(\[\[[^\]]+\]\]\): (.+)$", nag.read_text(encoding="utf-8"), re.M):
+            seeds[m.group(1)] = re.findall(r"([^,()]+?) \(([^)]*)\)", m.group(2))
+    by = {}
+    for r in rows:
+        by.setdefault(r["branch"], []).append(r)
+    out = []
+    for code, (tl, en, ocm, _tw) in BRANCHES.items():
+        twigs = []
+        for r in by[code]:
+            fr = [{"name": f, "note": safe(f), "kind": k} for f, k in fruit_of(r["twig"])]
+            twigs.append({"code": r["twig"], "tl": r["tl"], "en": r["en"], "target": r["target"],
+                          "have": r["have"], "status": r["status"], "words": leaves_of(r["twig"]),
+                          "fruit": fr, "seeds": [[a.strip(), b] for a, b in seeds.get(r["twig"], [])]})
+        rs = ROSE.get(code)
+        out.append({"code": code, "tl": tl, "en": en, "ocm": ocm, "note": bname(code),
+                    "rose": list(rs) if rs else None, "twigs": twigs})
+    have = sum(min(r["have"], r["target"]) for r in rows); tgt = sum(r["target"] for r in rows)
+    netl = {w: [[k, x] for k, x in v] for w, v in sorted(net.table().items())}
+    data = {"made_by": "tools/tree/grow.py", "have": have, "target": tgt, "branches": out, "net": netl}
+    return json.dumps(data, ensure_ascii=False, indent=1, sort_keys=False) + "\n"
+
+
 def plan():
     rows = build()
-    files = {PUNO / "Tagalog Tree.md": hub(rows), PUNO / "Gap report.md": gap(rows)}
+    files = {PUNO / "Tagalog Tree.md": hub(rows), PUNO / "Gap report.md": gap(rows),
+             VAULT / "_data" / "puno" / "tree.json": tree_json(rows)}
     for code in BRANCHES:
         files[PUNO / f"{bname(code)}.md"] = branch_note(code, rows)
     for w, bs in word_branches().items():

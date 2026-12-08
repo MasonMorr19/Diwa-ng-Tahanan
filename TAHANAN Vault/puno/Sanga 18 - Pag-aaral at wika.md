@@ -17,7 +17,7 @@ ocm: "190 Language, 200 Communication, 870 Education"
 
 ## Ugat · the root
 
-- *Tinuturuan ako ni Rose ng Tagalog.* · Rose is teaching me Tagalog.
+- *Mag-aaral ako ng Tagalog para kay Rose.* · I will study Tagalog for Rose.
 - person:: [[Rose]]
 
 ## Mga sangay · twigs

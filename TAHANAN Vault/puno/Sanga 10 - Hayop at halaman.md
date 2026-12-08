@@ -17,7 +17,7 @@ ocm: "130 Geography (fauna, flora), 230 Animal husbandry"
 
 ## Ugat · the root
 
-- *Mahilig si Rose sa bulaklak.* · Rose is fond of flowers.
+- *Bibigyan ko si Rose ng bulaklak.* · I will give Rose flowers.
 - person:: [[Rose]]
 
 ## Mga sangay · twigs

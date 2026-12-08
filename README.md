@@ -349,7 +349,7 @@ Idioms, culture-bound expressions and anthropology words live as data in `tools/
 python3 tools/tree/make_fruit.py    # write idioms, expressions and anthropology words
 python3 tools/tree/make_leaves.py   # write nouns that have Tatoeba evidence
 python3 tools/tree/make_verbs.py    # write verbs whose built forms appear in Tatoeba
-python3 tools/tree/grow.py          # rewrite puno/ and the sanga:: lines on word notes
+python3 tools/tree/grow.py          # rewrite puno/, _data/puno/tree.json (the app's Puno room) and the sanga:: lines
 python3 tools/tree/net.py           # write the Net lines (opposites, kind of, part of...)
 python3 tools/tree/grow.py --check  # exit 1 if the vault is out of date
 python3 tools/tree/report.py        # print the gap table
@@ -372,6 +372,7 @@ Everything is described in detail in **[`app/README.md`](app/README.md)**. In sh
 | **Aral** | The study guides with canvas maps, saved tasks and fold-out questions. |
 | **Parirala** | Every phrase set with audio, beats and an English-first quiz. |
 | **Exercises** | Write your answers (saved), open the answer key, tick *done*. |
+| **Puno** | The Tagalog Tree as one picture, drawn offline from `TAHANAN Vault/_data/puno/tree.json` (written by `tools/tree/grow.py`). A Narra crown of 34 branches: everyday life low and wide, ideas, faith, history and peace at the top, *kapayapaan* over the crown. Grammar is the trunk (tap it for Balarila), and the roots go down to Rose's loci (tap one to open it in the palace). Leaves are words in the vault, brown dots are bare stalks still to fill, orange fruit are idioms and expressions, a parol hangs on a full branch, and grey seeds are waiting words. Tap a branch (or pick it from the list) for its Rose line, twigs, words, fruit and seeds; zoom with + / − and drag to pan. No progress tracking here. |
 | **Pugad** | From the wide world to the hearth: places nested inside places, down to the loci and their pook. |
 | **Mapa** | Interactive offline map of the Philippines (plus all 50 US states and DC), with **Fly to** buttons (one, **Fly to California**, fits the whole third walk in view) and an optional Esri satellite, terrain or grey background. Small gold dots are the 34 **pook**; click one to open its rooms (or link straight to one with `#/map?pook=Kapitolyo`). Zoom in past level 11 and the **real barangay outlines** of every locus town appear (1,382 barangays in 20 towns): hover one for its name, click it to open its locus, and the pook glow gold on their own barangay, joined by PSGC code. **The whole United States** fits every US locus and pin in view. A ★ marks a capital or former capital, and hollow dashed rings are **planned loci** (click one for its sources). Below it, a **history timeline**: slide through the years and click an event to fly to its locus. |
 | **Balagtasan** | The debates side by side, *Panig 1* and *Panig 2*, with audio. Write your synthesis, then open the lakandiwa's and note what each of you kept. Saved in your progress. |

@@ -17,7 +17,7 @@ ocm: "320 Basic materials, 330 Building, 370 Energy, 400 Machines"
 
 ## Ugat · the root
 
-- *Inayos namin ni Rose ang bintana.* · Rose and I fixed the window.
+- *Aayusin namin ni Rose ang bintana.* · Rose and I will fix the window.
 - person:: [[Rose]]
 
 ## Mga sangay · twigs

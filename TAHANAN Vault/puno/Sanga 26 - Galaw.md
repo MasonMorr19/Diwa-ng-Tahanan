@@ -17,7 +17,7 @@ ocm: "(linguistic)"
 
 ## Ugat · the root
 
-- *Tumakbo ako papunta kay Rose.* · I ran toward Rose.
+- *Tatakbo ako papunta kay Rose.* · I will run to Rose.
 - person:: [[Rose]]
 
 ## Mga sangay · twigs

@@ -17,7 +17,7 @@ ocm: "810 Sciences and humanities"
 
 ## Ugat · the root
 
-- *Gustong malaman ni Rose kung bakit umuulan.* · Rose wants to know why it rains.
+- *Rose, alam mo ba kung bakit umuulan?* · Rose, do you know why it rains?
 - person:: [[Rose]]
 
 ## Mga sangay · twigs

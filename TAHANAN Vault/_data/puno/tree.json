@@ -1,0 +1,5589 @@
+{
+ "made_by": "tools/tree/grow.py",
+ "have": 1238,
+ "target": 1818,
+ "branches": [
+  {
+   "code": "01",
+   "tl": "Katawan at kalusugan",
+   "en": "Body and health",
+   "ocm": "140 Human biology, 750 Sickness",
+   "note": "Sanga 01 - Katawan at kalusugan",
+   "rose": [
+    "Gusto kong hawakan ang kamay ni Rose.",
+    "I want to hold Rose's hand."
+   ],
+   "twigs": [
+    {
+     "code": "01.1",
+     "tl": "Bahagi ng katawan",
+     "en": "Body parts",
+     "target": 40,
+     "have": 29,
+     "status": "growing",
+     "words": [
+      "buhok",
+      "dugo",
+      "mukha",
+      "palad",
+      "puso",
+      "tiyan",
+      "ulo",
+      "kamay",
+      "mata",
+      "tenga",
+      "ilong",
+      "bibig",
+      "ngipin",
+      "dila",
+      "leeg",
+      "balikat",
+      "braso",
+      "kuko",
+      "likod",
+      "baywang",
+      "binti",
+      "paa",
+      "tuhod",
+      "balat",
+      "buto",
+      "baga",
+      "pisngi",
+      "katawan",
+      "lalamunan"
+     ],
+     "fruit": [
+      {
+       "name": "buto't balat",
+       "note": "buto't balat",
+       "kind": "idiom"
+      }
+     ],
+     "seeds": [
+      [
+       "tainga",
+       "ear"
+      ],
+      [
+       "labi",
+       "lip"
+      ],
+      [
+       "daliri",
+       "finger"
+      ],
+      [
+       "dibdib",
+       "chest"
+      ],
+      [
+       "utak",
+       "brain"
+      ],
+      [
+       "atay",
+       "liver"
+      ],
+      [
+       "noo",
+       "forehead"
+      ],
+      [
+       "kilay",
+       "eyebrow"
+      ],
+      [
+       "hita",
+       "thigh"
+      ],
+      [
+       "siko",
+       "elbow"
+      ],
+      [
+       "pilik-mata",
+       "eyelash"
+      ]
+     ]
+    },
+    {
+     "code": "01.2",
+     "tl": "Pandama",
+     "en": "The senses",
+     "target": 15,
+     "have": 8,
+     "status": "growing",
+     "words": [
+      "amoy",
+      "tikim",
+      "tingin",
+      "tunog",
+      "bango",
+      "paningin",
+      "lasa",
+      "ingay"
+     ],
+     "fruit": [],
+     "seeds": [
+      [
+       "pandinig",
+       "hearing"
+      ]
+     ]
+    },
+    {
+     "code": "01.3",
+     "tl": "Sakit at lunas",
+     "en": "Illness and cure",
+     "target": 30,
+     "have": 16,
+     "status": "growing",
+     "words": [
+      "gamot",
+      "galing",
+      "lunas",
+      "ospital",
+      "sakit",
+      "sipon",
+      "antok",
+      "pagod",
+      "albularyo",
+      "hilot",
+      "lagnat",
+      "ubo",
+      "sugat",
+      "trangkaso",
+      "pasyente",
+      "botika"
+     ],
+     "fruit": [
+      {
+       "name": "agaw-buhay",
+       "note": "agaw-buhay",
+       "kind": "idiom"
+      },
+      {
+       "name": "bungang-araw",
+       "note": "bungang-araw",
+       "kind": "idiom"
+      }
+     ],
+     "seeds": [
+      [
+       "bakuna",
+       "vaccine"
+      ],
+      [
+       "kirot",
+       "sharp pain"
+      ]
+     ]
+    },
+    {
+     "code": "01.4",
+     "tl": "Linis at ayos",
+     "en": "Hygiene and grooming",
+     "target": 15,
+     "have": 10,
+     "status": "growing",
+     "words": [
+      "ligo",
+      "hugas",
+      "linis",
+      "sabon",
+      "tuwalya",
+      "sipilyo",
+      "banyo",
+      "palikuran",
+      "salamin",
+      "gupit"
+     ],
+     "fruit": [],
+     "seeds": [
+      [
+       "suklay",
+       "comb"
+      ],
+      [
+       "sipilyo",
+       "toothbrush"
+      ],
+      [
+       "shampoo",
+       "shampoo"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "02",
+   "tl": "Damdamin at loob",
+   "en": "Feelings and the inner self",
+   "ocm": "150 Behaviour processes, 820 Ideas about nature and people",
+   "note": "Sanga 02 - Damdamin at loob",
+   "rose": [
+    "Masaya ako kapag kasama ko si Rose.",
+    "I am happy when I am with Rose."
+   ],
+   "twigs": [
+    {
+     "code": "02.1",
+     "tl": "Saya at lungkot",
+     "en": "Joy and sorrow",
+     "target": 25,
+     "have": 17,
+     "status": "growing",
+     "words": [
+      "pag-asa",
+      "panaginip",
+      "galak",
+      "masaya",
+      "malungkot",
+      "tuwa",
+      "iyak",
+      "tawa",
+      "ngiti",
+      "tawanan",
+      "sayang",
+      "inip",
+      "kalungkutan",
+      "kaligayahan",
+      "saya",
+      "luha",
+      "kasiyahan"
+     ],
+     "fruit": [
+      {
+       "name": "mababaw ang luha",
+       "note": "mababaw ang luha",
+       "kind": "idiom"
+      },
+      {
+       "name": "gigil",
+       "note": "gigil",
+       "kind": "pahayag"
+      }
+     ],
+     "seeds": [
+      [
+       "ligaya",
+       "joy"
+      ],
+      [
+       "dalamhati",
+       "grief"
+      ],
+      [
+       "aliw",
+       "comfort, amusement"
+      ]
+     ]
+    },
+    {
+     "code": "02.2",
+     "tl": "Takot, galit, hiya",
+     "en": "Fear, anger, shame",
+     "target": 20,
+     "have": 11,
+     "status": "growing",
+     "words": [
+      "galit",
+      "hiya",
+      "takot",
+      "kilabot",
+      "gulat",
+      "inis",
+      "selos",
+      "alala",
+      "lito",
+      "kahihiyan",
+      "inggit"
+     ],
+     "fruit": [
+      {
+       "name": "daga sa dibdib",
+       "note": "daga sa dibdib",
+       "kind": "idiom"
+      },
+      {
+       "name": "balat-sibuyas",
+       "note": "balat-sibuyas",
+       "kind": "idiom"
+      },
+      {
+       "name": "balat-kalabaw",
+       "note": "balat-kalabaw",
+       "kind": "idiom"
+      },
+      {
+       "name": "kumukulo ang dugo",
+       "note": "kumukulo ang dugo",
+       "kind": "idiom"
+      },
+      {
+       "name": "makapal ang mukha",
+       "note": "makapal ang mukha",
+       "kind": "idiom"
+      },
+      {
+       "name": "mainit ang ulo",
+       "note": "mainit ang ulo",
+       "kind": "idiom"
+      }
+     ],
+     "seeds": [
+      [
+       "kaba",
+       "nervousness"
+      ],
+      [
+       "lungkot",
+       "sadness"
+      ],
+      [
+       "poot",
+       "rage, hatred"
+      ],
+      [
+       "pangamba",
+       "worry, dread"
+      ],
+      [
+       "pag-aalala",
+       "worry, concern"
+      ],
+      [
+       "yamot",
+       "irritation"
+      ],
+      [
+       "nerbiyos",
+       "nerves, nervousness"
+      ]
+     ]
+    },
+    {
+     "code": "02.3",
+     "tl": "Pag-ibig at pananabik",
+     "en": "Love and longing",
+     "target": 20,
+     "have": 10,
+     "status": "growing",
+     "words": [
+      "mahal",
+      "yakap",
+      "kilig",
+      "miss",
+      "sabik",
+      "harana",
+      "pangarap",
+      "halik",
+      "selos",
+      "pagmamahal"
+     ],
+     "fruit": [
+      {
+       "name": "tampo",
+       "note": "tampo",
+       "kind": "pahayag"
+      },
+      {
+       "name": "lambing",
+       "note": "lambing",
+       "kind": "pahayag"
+      }
+     ],
+     "seeds": [
+      [
+       "halik",
+       "kiss"
+      ],
+      [
+       "pananabik",
+       "longing"
+      ],
+      [
+       "irog",
+       "beloved"
+      ],
+      [
+       "lambing",
+       "affection, tenderness"
+      ],
+      [
+       "giliw",
+       "darling"
+      ],
+      [
+       "pangungulila",
+       "missing someone, loneliness"
+      ]
+     ]
+    },
+    {
+     "code": "02.4",
+     "tl": "Loob at pagkatao",
+     "en": "Inner self and character",
+     "target": 20,
+     "have": 11,
+     "status": "growing",
+     "words": [
+      "loob",
+      "sarili",
+      "kaluluwa",
+      "mabait",
+      "tapang",
+      "hinahon",
+      "tiyaga",
+      "pasensya",
+      "dangal",
+      "isip",
+      "kamalayan"
+     ],
+     "fruit": [
+      {
+       "name": "matigas ang ulo",
+       "note": "matigas ang ulo",
+       "kind": "idiom"
+      },
+      {
+       "name": "mahina ang loob",
+       "note": "mahina ang loob",
+       "kind": "idiom"
+      },
+      {
+       "name": "malakas ang loob",
+       "note": "malakas ang loob",
+       "kind": "idiom"
+      },
+      {
+       "name": "ningas-kugon",
+       "note": "ningas-kugon",
+       "kind": "idiom"
+      }
+     ],
+     "seeds": []
+    }
+   ]
+  },
+  {
+   "code": "03",
+   "tl": "Pamilya at kamag-anak",
+   "en": "Family and kin",
+   "ocm": "590 Family, 600 Kinship",
+   "note": "Sanga 03 - Pamilya at kamag-anak",
+   "rose": [
+    "Kumusta ang pamilya mo, Rose?",
+    "How is your family, Rose?"
+   ],
+   "twigs": [
+    {
+     "code": "03.1",
+     "tl": "Magulang at anak",
+     "en": "Parents and children",
+     "target": 15,
+     "have": 12,
+     "status": "full",
+     "words": [
+      "nanay",
+      "tatay",
+      "bunso",
+      "anak",
+      "ina",
+      "ama",
+      "magulang",
+      "sanggol",
+      "bata",
+      "asawa",
+      "pamilya",
+      "tito"
+     ],
+     "fruit": [
+      {
+       "name": "haligi ng tahanan",
+       "note": "haligi ng tahanan",
+       "kind": "idiom"
+      },
+      {
+       "name": "ilaw ng tahanan",
+       "note": "ilaw ng tahanan",
+       "kind": "idiom"
+      }
+     ],
+     "seeds": [
+      [
+       "panganay",
+       "eldest child"
+      ],
+      [
+       "apo",
+       "grandchild"
+      ],
+      [
+       "pamangkin",
+       "niece, nephew"
+      ],
+      [
+       "tita",
+       "aunt"
+      ],
+      [
+       "biyenan",
+       "parent-in-law"
+      ]
+     ]
+    },
+    {
+     "code": "03.2",
+     "tl": "Kapatid at pinsan",
+     "en": "Siblings and cousins",
+     "target": 12,
+     "have": 6,
+     "status": "growing",
+     "words": [
+      "kapatid",
+      "pinsan",
+      "ate",
+      "kuya",
+      "bunso",
+      "kambal"
+     ],
+     "fruit": [],
+     "seeds": []
+    },
+    {
+     "code": "03.3",
+     "tl": "Lolo, lola, angkan",
+     "en": "Elders and the wider clan",
+     "target": 15,
+     "have": 8,
+     "status": "growing",
+     "words": [
+      "lola",
+      "lolo",
+      "matanda",
+      "manong",
+      "angkan",
+      "kamag-anak",
+      "tiyo",
+      "tiya"
+     ],
+     "fruit": [],
+     "seeds": []
+    },
+    {
+     "code": "03.4",
+     "tl": "Ninong, ninang, kumpare",
+     "en": "Godparents and ritual kin",
+     "target": 10,
+     "have": 4,
+     "status": "thin",
+     "words": [
+      "ninong",
+      "ninang",
+      "inaanak",
+      "kumpare"
+     ],
+     "fruit": [],
+     "seeds": [
+      [
+       "kumare",
+       "co-mother, close woman friend"
+      ],
+      [
+       "abay",
+       "wedding attendant"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "04",
+   "tl": "Kapwa at pakikitungo",
+   "en": "Kapwa, manners and social life",
+   "ocm": "570 Interpersonal relations, 580 Marriage",
+   "note": "Sanga 04 - Kapwa at pakikitungo",
+   "rose": [
+    "Magalang ako kapag kasama ko si Rose.",
+    "I am polite when I am with Rose."
+   ],
+   "twigs": [
+    {
+     "code": "04.1",
+     "tl": "Kaibigan at kapitbahay",
+     "en": "Friends and neighbours",
+     "target": 15,
+     "have": 10,
+     "status": "growing",
+     "words": [
+      "kaibigan",
+      "kapitbahay",
+      "kasama",
+      "panauhin",
+      "bisita",
+      "dalaw",
+      "kakilala",
+      "kasamahan",
+      "kalaro",
+      "pagkakaibigan"
+     ],
+     "fruit": [],
+     "seeds": [
+      [
+       "barkada",
+       "group of friends"
+      ],
+      [
+       "kababata",
+       "childhood friend"
+      ]
+     ]
+    },
+    {
+     "code": "04.2",
+     "tl": "Galang at po",
+     "en": "Respect and courtesy",
+     "target": 20,
+     "have": 14,
+     "status": "growing",
+     "words": [
+      "ingat",
+      "bahala",
+      "galang",
+      "salamat",
+      "paumanhin",
+      "mano",
+      "kumusta",
+      "pasensya",
+      "po",
+      "opo",
+      "oo",
+      "hindi",
+      "sige",
+      "tuloy"
+     ],
+     "fruit": [
+      {
+       "name": "tao po",
+       "note": "tao po",
+       "kind": "pahayag"
+      }
+     ],
+     "seeds": []
+    },
+    {
+     "code": "04.3",
+     "tl": "Ligawan at kasal",
+     "en": "Courtship and marriage",
+     "target": 20,
+     "have": 12,
+     "status": "growing",
+     "words": [
+      "harana",
+      "singsing",
+      "kasal",
+      "nobyo",
+      "nobya",
+      "kasintahan",
+      "pag-ibig",
+      "halik",
+      "diborsyo",
+      "mahal",
+      "petsa",
+      "pangako"
+     ],
+     "fruit": [
+      {
+       "name": "kabiyak ng dibdib",
+       "note": "kabiyak ng dibdib",
+       "kind": "idiom"
+      },
+      {
+       "name": "matamis ang dila",
+       "note": "matamis ang dila",
+       "kind": "idiom"
+      },
+      {
+       "name": "namamangka sa dalawang ilog",
+       "note": "namamangka sa dalawang ilog",
+       "kind": "idiom"
+      }
+     ],
+     "seeds": [
+      [
+       "manliligaw",
+       "suitor"
+      ],
+      [
+       "halik",
+       "kiss"
+      ],
+      [
+       "sinta",
+       "beloved (old"
+      ]
+     ]
+    },
+    {
+     "code": "04.4",
+     "tl": "Utang na loob at pakikisama",
+     "en": "Reciprocity and getting along",
+     "target": 15,
+     "have": 12,
+     "status": "full",
+     "words": [
+      "utang",
+      "tiwala",
+      "bayanihan",
+      "kapwa",
+      "malasakit",
+      "alaga",
+      "tulong",
+      "hiram",
+      "pasalubong",
+      "padala",
+      "pangako",
+      "tupad"
+     ],
+     "fruit": [
+      {
+       "name": "bukas ang palad",
+       "note": "bukas ang palad",
+       "kind": "idiom"
+      },
+      {
+       "name": "itaga sa bato",
+       "note": "itaga sa bato",
+       "kind": "idiom"
+      },
+      {
+       "name": "bukal sa loob",
+       "note": "bukal sa loob",
+       "kind": "idiom"
+      }
+     ],
+     "seeds": []
+    }
+   ]
+  },
+  {
+   "code": "05",
+   "tl": "Pagkain at inumin",
+   "en": "Food and drink",
+   "ocm": "250 Food processing, 260 Food consumption, 270 Drink",
+   "note": "Sanga 05 - Pagkain at inumin",
+   "rose": [
+    "Kakain kami ni Rose ng adobo.",
+    "Rose and I will eat adobo."
+   ],
+   "twigs": [
+    {
+     "code": "05.1",
+     "tl": "Ulam at kanin",
+     "en": "Dishes and rice",
+     "target": 40,
+     "have": 21,
+     "status": "growing",
+     "words": [
+      "adobo",
+      "balut",
+      "daing",
+      "isaw",
+      "kare-kare",
+      "lechon",
+      "lugaw",
+      "lumpia",
+      "pansit",
+      "pares",
+      "sabaw",
+      "sinigang",
+      "ulam",
+      "kanin",
+      "tinapay",
+      "itlog",
+      "hipon",
+      "alimango",
+      "manok",
+      "baboy",
+      "isda"
+     ],
+     "fruit": [],
+     "seeds": []
+    },
+    {
+     "code": "05.2",
+     "tl": "Prutas at gulay",
+     "en": "Fruit and vegetables",
+     "target": 30,
+     "have": 18,
+     "status": "growing",
+     "words": [
+      "ampalaya",
+      "buko",
+      "dalandan",
+      "kalabasa",
+      "kamote",
+      "malunggay",
+      "mangga",
+      "niyog",
+      "prutas",
+      "saging",
+      "sitaw",
+      "talong",
+      "ubas",
+      "ube",
+      "gulay",
+      "sibuyas",
+      "bawang",
+      "sili"
+     ],
+     "fruit": [],
+     "seeds": []
+    },
+    {
+     "code": "05.3",
+     "tl": "Lasa",
+     "en": "Flavours",
+     "target": 10,
+     "have": 9,
+     "status": "full",
+     "words": [
+      "alat",
+      "maalat",
+      "maanghang",
+      "maasim",
+      "mapait",
+      "masarap",
+      "matabang",
+      "matamis",
+      "lasa"
+     ],
+     "fruit": [],
+     "seeds": []
+    },
+    {
+     "code": "05.4",
+     "tl": "Pagluluto",
+     "en": "Cooking",
+     "target": 20,
+     "have": 11,
+     "status": "growing",
+     "words": [
+      "luto",
+      "prito",
+      "ihaw",
+      "saing",
+      "hain",
+      "kalan",
+      "asin",
+      "asukal",
+      "suka",
+      "toyo",
+      "gata"
+     ],
+     "fruit": [],
+     "seeds": []
+    },
+    {
+     "code": "05.5",
+     "tl": "Inumin",
+     "en": "Drinks",
+     "target": 12,
+     "have": 6,
+     "status": "growing",
+     "words": [
+      "kape",
+      "tsaa",
+      "gatas",
+      "tubig",
+      "inom",
+      "lasing"
+     ],
+     "fruit": [],
+     "seeds": []
+    },
+    {
+     "code": "05.6",
+     "tl": "Kainan",
+     "en": "Meals and eating out",
+     "target": 15,
+     "have": 22,
+     "status": "full",
+     "words": [
+      "leche flan",
+      "almusal",
+      "tanghalian",
+      "hapunan",
+      "meryenda",
+      "kainan",
+      "kamayan",
+      "salo-salo",
+      "handaan",
+      "kain",
+      "busog",
+      "gutom",
+      "uhaw",
+      "baon",
+      "bibingka",
+      "kakanin",
+      "halaya",
+      "halo-halo",
+      "taho",
+      "pinipig",
+      "hapag",
+      "pagkain"
+     ],
+     "fruit": [
+      {
+       "name": "umay",
+       "note": "umay",
+       "kind": "pahayag"
+      }
+     ],
+     "seeds": []
+    }
+   ]
+  },
+  {
+   "code": "06",
+   "tl": "Bahay at gamit",
+   "en": "Home and household things",
+   "ocm": "340 Structures, 350 Equipment of buildings, 410 Tools",
+   "note": "Sanga 06 - Bahay at gamit",
+   "rose": [
+    "Nasa kusina si Rose.",
+    "Rose is in the kitchen."
+   ],
+   "twigs": [
+    {
+     "code": "06.1",
+     "tl": "Bahagi ng bahay",
+     "en": "Parts of the house",
+     "target": 20,
+     "have": 10,
+     "status": "growing",
+     "words": [
+      "bahay",
+      "bintana",
+      "pader",
+      "pintuan",
+      "hagdan",
+      "sala",
+      "silid",
+      "kusina",
+      "kubo",
+      "tahanan"
+     ],
+     "fruit": [],
+     "seeds": []
+    },
+    {
+     "code": "06.2",
+     "tl": "Kasangkapan",
+     "en": "Furniture",
+     "target": 15,
+     "have": 9,
+     "status": "growing",
+     "words": [
+      "mesa",
+      "upuan",
+      "kama",
+      "silya",
+      "aparador",
+      "kumot",
+      "kurtina",
+      "banig",
+      "bangko"
+     ],
+     "fruit": [],
+     "seeds": [
+      [
+       "sopa",
+       "sofa"
+      ],
+      [
+       "istante",
+       "shelf"
+      ],
+      [
+       "unan",
+       "pillow"
+      ],
+      [
+       "lamesa",
+       "table"
+      ],
+      [
+       "duyan",
+       "hammock, cradle"
+      ],
+      [
+       "kutson",
+       "mattress"
+      ]
+     ]
+    },
+    {
+     "code": "06.3",
+     "tl": "Gamit sa bahay",
+     "en": "Household objects",
+     "target": 30,
+     "have": 18,
+     "status": "growing",
+     "words": [
+      "baso",
+      "kutsara",
+      "tinidor",
+      "pinggan",
+      "plato",
+      "susi",
+      "ilaw",
+      "tela",
+      "baraha",
+      "larawan",
+      "tasa",
+      "kutsilyo",
+      "kahon",
+      "bote",
+      "mangkok",
+      "gunting",
+      "lampara",
+      "orasan"
+     ],
+     "fruit": [],
+     "seeds": [
+      [
+       "kaldero",
+       "cooking pot"
+      ],
+      [
+       "kawali",
+       "frying pan"
+      ],
+      [
+       "timba",
+       "bucket"
+      ],
+      [
+       "pitsel",
+       "pitcher, jug"
+      ]
+     ]
+    },
+    {
+     "code": "06.4",
+     "tl": "Gawaing bahay",
+     "en": "Housework",
+     "target": 15,
+     "have": 9,
+     "status": "growing",
+     "words": [
+      "linis",
+      "hugas",
+      "tiklop",
+      "igib",
+      "walis",
+      "labada",
+      "basura",
+      "alikabok",
+      "sampayan"
+     ],
+     "fruit": [],
+     "seeds": [
+      [
+       "plantsa",
+       "clothes iron"
+      ],
+      [
+       "lampaso",
+       "mop"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "07",
+   "tl": "Damit at palamuti",
+   "en": "Clothing and adornment",
+   "ocm": "290 Clothing, 300 Adornment",
+   "note": "Sanga 07 - Damit at palamuti",
+   "rose": [
+    "Maganda ang damit ni Rose.",
+    "Rose's dress is beautiful."
+   ],
+   "twigs": [
+    {
+     "code": "07.1",
+     "tl": "Kasuotan",
+     "en": "Clothes",
+     "target": 25,
+     "have": 17,
+     "status": "growing",
+     "words": [
+      "tela",
+      "damit",
+      "sapatos",
+      "tsinelas",
+      "pantalon",
+      "palda",
+      "kamiseta",
+      "sumbrero",
+      "medyas",
+      "dyaket",
+      "bestida",
+      "payong",
+      "bulsa",
+      "butones",
+      "uniporme",
+      "kurbata",
+      "bag"
+     ],
+     "fruit": [],
+     "seeds": [
+      [
+       "polo",
+       "shirt"
+      ],
+      [
+       "barong",
+       "barong (formal shirt"
+      ],
+      [
+       "baro",
+       "blouse, clothes"
+      ],
+      [
+       "sinturon",
+       "belt"
+      ],
+      [
+       "salawal",
+       "underpants, trousers"
+      ]
+     ]
+    },
+    {
+     "code": "07.2",
+     "tl": "Palamuti",
+     "en": "Jewellery and adornment",
+     "target": 10,
+     "have": 7,
+     "status": "growing",
+     "words": [
+      "singsing",
+      "hikaw",
+      "relo",
+      "alahas",
+      "pabango",
+      "perlas",
+      "korona"
+     ],
+     "fruit": [],
+     "seeds": [
+      [
+       "kuwintas",
+       "necklace"
+      ],
+      [
+       "pulseras",
+       "bracelet"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "08",
+   "tl": "Lupa at tubig",
+   "en": "Land, water and landscape",
+   "ocm": "130 Geography",
+   "note": "Sanga 08 - Lupa at tubig",
+   "rose": [
+    "Maglalakad kami ni Rose sa tabi ng dagat.",
+    "Rose and I will walk by the sea."
+   ],
+   "twigs": [
+    {
+     "code": "08.1",
+     "tl": "Anyong lupa",
+     "en": "Landforms",
+     "target": 20,
+     "have": 12,
+     "status": "growing",
+     "words": [
+      "bundok",
+      "burol",
+      "bulkan",
+      "bangin",
+      "isla",
+      "bukid",
+      "latian",
+      "pulo",
+      "kuweba",
+      "lambak",
+      "kapatagan",
+      "disyerto"
+     ],
+     "fruit": [],
+     "seeds": []
+    },
+    {
+     "code": "08.2",
+     "tl": "Anyong tubig",
+     "en": "Bodies of water",
+     "target": 20,
+     "have": 10,
+     "status": "growing",
+     "words": [
+      "dagat",
+      "ilog",
+      "lawa",
+      "alon",
+      "agos",
+      "dalampasigan",
+      "pampang",
+      "bukal",
+      "karagatan",
+      "talon"
+     ],
+     "fruit": [],
+     "seeds": [
+      [
+       "talon",
+       "waterfall"
+      ],
+      [
+       "sapa",
+       "stream, creek"
+      ],
+      [
+       "batis",
+       "spring, brook"
+      ]
+     ]
+    },
+    {
+     "code": "08.3",
+     "tl": "Bato, lupa, likas-yaman",
+     "en": "Earth and natural resources",
+     "target": 15,
+     "have": 7,
+     "status": "thin",
+     "words": [
+      "bato",
+      "buhangin",
+      "lupa",
+      "ginto",
+      "kahoy",
+      "apoy",
+      "putik"
+     ],
+     "fruit": [],
+     "seeds": [
+      [
+       "pilak",
+       "silver"
+      ],
+      [
+       "tanso",
+       "copper, bronze"
+      ],
+      [
+       "diyamante",
+       "diamond"
+      ],
+      [
+       "luwad",
+       "clay"
+      ],
+      [
+       "lupain",
+       "land, territory"
+      ],
+      [
+       "minahan",
+       "mine (for ore"
+      ],
+      [
+       "mineral",
+       "mineral"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "09",
+   "tl": "Panahon at langit",
+   "en": "Weather, sky and seasons",
+   "ocm": "130 Geography (climate)",
+   "note": "Sanga 09 - Panahon at langit",
+   "rose": [
+    "Umuulan, kaya magdadala ako ng payong para kay Rose.",
+    "It is raining, so I will bring an umbrella for Rose."
+   ],
+   "twigs": [
+    {
+     "code": "09.1",
+     "tl": "Panahon",
+     "en": "Weather",
+     "target": 25,
+     "have": 13,
+     "status": "growing",
+     "words": [
+      "ulan",
+      "hangin",
+      "ulap",
+      "init",
+      "lamig",
+      "ginaw",
+      "maaraw",
+      "maulan",
+      "maulap",
+      "mahangin",
+      "mabagyo",
+      "hamog",
+      "kidlat"
+     ],
+     "fruit": [],
+     "seeds": [
+      [
+       "kidlat",
+       "lightning"
+      ]
+     ]
+    },
+    {
+     "code": "09.2",
+     "tl": "Langit at bituin",
+     "en": "Sky, sun, moon and stars",
+     "target": 12,
+     "have": 7,
+     "status": "growing",
+     "words": [
+      "araw",
+      "buwan",
+      "langit",
+      "bahaghari",
+      "kislap",
+      "liwanag",
+      "dilim"
+     ],
+     "fruit": [],
+     "seeds": []
+    },
+    {
+     "code": "09.3",
+     "tl": "Tag-ulan at tag-araw",
+     "en": "Seasons and disasters",
+     "target": 15,
+     "have": 10,
+     "status": "growing",
+     "words": [
+      "bagyo",
+      "baha",
+      "tag-araw",
+      "tag-init",
+      "lindol",
+      "sunog",
+      "taglamig",
+      "niyebe",
+      "kidlat",
+      "panahon"
+     ],
+     "fruit": [],
+     "seeds": [
+      [
+       "tag-ulan",
+       "rainy season"
+      ],
+      [
+       "tagtuyot",
+       "drought"
+      ],
+      [
+       "kidlat",
+       "lightning"
+      ],
+      [
+       "kulog",
+       "thunder"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "10",
+   "tl": "Hayop at halaman",
+   "en": "Animals and plants",
+   "ocm": "130 Geography (fauna, flora), 230 Animal husbandry",
+   "note": "Sanga 10 - Hayop at halaman",
+   "rose": [
+    "Bibigyan ko si Rose ng bulaklak.",
+    "I will give Rose flowers."
+   ],
+   "twigs": [
+    {
+     "code": "10.1",
+     "tl": "Alagang hayop",
+     "en": "Farm animals and pets",
+     "target": 20,
+     "have": 14,
+     "status": "growing",
+     "words": [
+      "kalabaw",
+      "manok",
+      "baboy",
+      "aso",
+      "pusa",
+      "kabayo",
+      "baka",
+      "pato",
+      "kuneho",
+      "daga",
+      "tandang",
+      "inahin",
+      "tuta",
+      "hayop"
+     ],
+     "fruit": [],
+     "seeds": [
+      [
+       "kambing",
+       "goat"
+      ],
+      [
+       "tupa",
+       "sheep"
+      ],
+      [
+       "itik",
+       "duck"
+      ],
+      [
+       "sisiw",
+       "chick"
+      ],
+      [
+       "baboy-ramo",
+       "wild boar"
+      ]
+     ]
+    },
+    {
+     "code": "10.2",
+     "tl": "Hayop sa gubat at dagat",
+     "en": "Wild and sea creatures",
+     "target": 25,
+     "have": 24,
+     "status": "full",
+     "words": [
+      "ibon",
+      "isda",
+      "palaka",
+      "paruparo",
+      "paniki",
+      "dikya",
+      "alimango",
+      "hipon",
+      "alulong",
+      "ahas",
+      "unggoy",
+      "buwaya",
+      "lamok",
+      "langaw",
+      "langgam",
+      "pating",
+      "pagong",
+      "tigre",
+      "elepante",
+      "oso",
+      "lobo",
+      "uwak",
+      "bubuyog",
+      "butiki"
+     ],
+     "fruit": [],
+     "seeds": [
+      [
+       "ipis",
+       "cockroach"
+      ],
+      [
+       "gagamba",
+       "spider"
+      ],
+      [
+       "leon",
+       "lion"
+      ],
+      [
+       "agila",
+       "eagle"
+      ],
+      [
+       "pukyutan",
+       "bee"
+      ],
+      [
+       "insekto",
+       "insect"
+      ]
+     ]
+    },
+    {
+     "code": "10.3",
+     "tl": "Halaman at puno",
+     "en": "Plants, trees and flowers",
+     "target": 25,
+     "have": 18,
+     "status": "growing",
+     "words": [
+      "bulaklak",
+      "puno",
+      "rosas",
+      "pino",
+      "bunga",
+      "palay",
+      "halaman",
+      "dahon",
+      "binhi",
+      "buto",
+      "damo",
+      "gubat",
+      "kagubatan",
+      "sampaguita",
+      "kawayan",
+      "niyog",
+      "tinik",
+      "kahoy"
+     ],
+     "fruit": [],
+     "seeds": [
+      [
+       "ugat",
+       "root; root, vein"
+      ],
+      [
+       "sanga",
+       "branch"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "11",
+   "tl": "Oras at kalendaryo",
+   "en": "Time and the calendar",
+   "ocm": "800 Numbers and measures (calendar)",
+   "note": "Sanga 11 - Oras at kalendaryo",
+   "rose": [
+    "Sa Sabado, dadalaw ako kay Rose.",
+    "On Saturday I will visit Rose."
+   ],
+   "twigs": [
+    {
+     "code": "11.1",
+     "tl": "Bahagi ng araw",
+     "en": "Parts of the day",
+     "target": 12,
+     "have": 7,
+     "status": "growing",
+     "words": [
+      "madaling araw",
+      "umaga",
+      "tanghali",
+      "hapon",
+      "gabi",
+      "hatinggabi",
+      "bukang-liwayway"
+     ],
+     "fruit": [
+      {
+       "name": "takipsilim",
+       "note": "takipsilim",
+       "kind": "pahayag"
+      }
+     ],
+     "seeds": []
+    },
+    {
+     "code": "11.2",
+     "tl": "Araw, linggo, buwan",
+     "en": "Days, weeks and months",
+     "target": 25,
+     "have": 19,
+     "status": "growing",
+     "words": [
+      "Lunes",
+      "Martes",
+      "Miyerkules",
+      "Huwebes",
+      "Biyernes",
+      "Sabado",
+      "Linggo",
+      "Oktubre",
+      "Nobyembre",
+      "buwan",
+      "oras",
+      "Marso",
+      "Abril",
+      "Mayo",
+      "Hunyo",
+      "Hulyo",
+      "Agosto",
+      "taon",
+      "siglo"
+     ],
+     "fruit": [],
+     "seeds": [
+      [
+       "Enero",
+       "January"
+      ],
+      [
+       "Pebrero",
+       "February"
+      ],
+      [
+       "Setyembre",
+       "September"
+      ],
+      [
+       "Disyembre",
+       "December"
+      ],
+      [
+       "kalendaryo",
+       "calendar"
+      ],
+      [
+       "dekada",
+       "decade"
+      ]
+     ]
+    },
+    {
+     "code": "11.3",
+     "tl": "Noon at mamaya",
+     "en": "Before, now and later",
+     "target": 20,
+     "have": 10,
+     "status": "growing",
+     "words": [
+      "balang araw",
+      "simula",
+      "kahapon",
+      "ngayon",
+      "bukas",
+      "mamaya",
+      "kanina",
+      "dati",
+      "kaagad",
+      "susunod"
+     ],
+     "fruit": [
+      {
+       "name": "Filipino time",
+       "note": "Filipino time",
+       "kind": "pahayag"
+      }
+     ],
+     "seeds": []
+    },
+    {
+     "code": "11.4",
+     "tl": "Gaano kadalas",
+     "en": "How often",
+     "target": 10,
+     "have": 5,
+     "status": "growing",
+     "words": [
+      "palagi",
+      "madalas",
+      "minsan",
+      "bihira",
+      "kailanman"
+     ],
+     "fruit": [],
+     "seeds": []
+    }
+   ]
+  },
+  {
+   "code": "12",
+   "tl": "Bilang at sukat",
+   "en": "Numbers and measures",
+   "ocm": "800 Numbers and measures",
+   "note": "Sanga 12 - Bilang at sukat",
+   "rose": [
+    "Isang rosas para kay Rose.",
+    "One rose for Rose."
+   ],
+   "twigs": [
+    {
+     "code": "12.1",
+     "tl": "Bilang",
+     "en": "Counting",
+     "target": 25,
+     "have": 18,
+     "status": "growing",
+     "words": [
+      "isa",
+      "dalawa",
+      "tatlo",
+      "apat",
+      "lima",
+      "anim",
+      "pito",
+      "walo",
+      "siyam",
+      "sampu",
+      "dalawampu",
+      "tatlumpu",
+      "libo",
+      "milyon",
+      "una",
+      "ikalawa",
+      "numero",
+      "labing-isa"
+     ],
+     "fruit": [],
+     "seeds": [
+      [
+       "sandaan",
+       "one hundred"
+      ],
+      [
+       "isandaan",
+       "one hundred"
+      ],
+      [
+       "sanlibo",
+       "one thousand"
+      ],
+      [
+       "ikatlo",
+       "third"
+      ],
+      [
+       "labindalawa",
+       "twelve"
+      ]
+     ]
+    },
+    {
+     "code": "12.2",
+     "tl": "Sukat at dami",
+     "en": "Size, amount and measures",
+     "target": 20,
+     "have": 14,
+     "status": "growing",
+     "words": [
+      "laki",
+      "maliit",
+      "buo",
+      "halaga",
+      "ilan",
+      "dami",
+      "kalahati",
+      "kilo",
+      "metro",
+      "bigat",
+      "haba",
+      "piraso",
+      "dosena",
+      "bahagi"
+     ],
+     "fruit": [],
+     "seeds": [
+      [
+       "taas",
+       "height"
+      ],
+      [
+       "lalim",
+       "depth"
+      ],
+      [
+       "sukat",
+       "measurement, size"
+      ],
+      [
+       "litro",
+       "litre"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "13",
+   "tl": "Lugar at direksyon",
+   "en": "Places and directions",
+   "ocm": "360 Settlements, 130 Geography",
+   "note": "Sanga 13 - Lugar at direksyon",
+   "rose": [
+    "Malapit ba ang bahay mo sa simbahan, Rose?",
+    "Is your house near the church, Rose?"
+   ],
+   "twigs": [
+    {
+     "code": "13.1",
+     "tl": "Direksyon at posisyon",
+     "en": "Directions and position",
+     "target": 20,
+     "have": 15,
+     "status": "growing",
+     "words": [
+      "kaliwa",
+      "kanan",
+      "malapit",
+      "malayo",
+      "diretso",
+      "akyat",
+      "baba",
+      "loob",
+      "labas",
+      "harap",
+      "gitna",
+      "tabi",
+      "hilaga",
+      "silangan",
+      "kanluran"
+     ],
+     "fruit": [],
+     "seeds": [
+      [
+       "timog",
+       "south"
+      ]
+     ]
+    },
+    {
+     "code": "13.2",
+     "tl": "Bayan at lungsod",
+     "en": "Town, city and village",
+     "target": 20,
+     "have": 10,
+     "status": "growing",
+     "words": [
+      "bayan",
+      "lungsod",
+      "nayon",
+      "barangay",
+      "purok",
+      "sitio",
+      "lalawigan",
+      "pook",
+      "bansa",
+      "kanayunan"
+     ],
+     "fruit": [],
+     "seeds": []
+    },
+    {
+     "code": "13.3",
+     "tl": "Mga gusali",
+     "en": "Public buildings and places",
+     "target": 25,
+     "have": 20,
+     "status": "full",
+     "words": [
+      "simbahan",
+      "ospital",
+      "palengke",
+      "tindahan",
+      "opisina",
+      "gusali",
+      "pabrika",
+      "hardin",
+      "sementeryo",
+      "kainan",
+      "estasyon",
+      "istasyon",
+      "parke",
+      "museo",
+      "munisipyo",
+      "paliparan",
+      "daungan",
+      "otel",
+      "restawran",
+      "silid-aklatan"
+     ],
+     "fruit": [],
+     "seeds": []
+    }
+   ]
+  },
+  {
+   "code": "14",
+   "tl": "Sasakyan at paglalakbay",
+   "en": "Transport and travel",
+   "ocm": "480 Travel and transportation, 490 Land transport, 500 Water and air transport",
+   "note": "Sanga 14 - Sasakyan at paglalakbay",
+   "rose": [
+    "Sasakay kami ni Rose ng dyip.",
+    "Rose and I will ride a jeepney."
+   ],
+   "twigs": [
+    {
+     "code": "14.1",
+     "tl": "Sasakyan",
+     "en": "Vehicles",
+     "target": 20,
+     "have": 13,
+     "status": "growing",
+     "words": [
+      "dyip",
+      "tren",
+      "barko",
+      "bangka",
+      "paraw",
+      "kotse",
+      "sasakyan",
+      "bus",
+      "bisikleta",
+      "taksi",
+      "eroplano",
+      "motorsiklo",
+      "trak"
+     ],
+     "fruit": [],
+     "seeds": [
+      [
+       "traysikel",
+       "tricycle"
+      ]
+     ]
+    },
+    {
+     "code": "14.2",
+     "tl": "Pagbiyahe",
+     "en": "Travelling",
+     "target": 20,
+     "have": 10,
+     "status": "growing",
+     "words": [
+      "biyahe",
+      "sakay",
+      "balikbayan",
+      "pag-uwi",
+      "uwi",
+      "alis",
+      "dating",
+      "punta",
+      "lakbay",
+      "maneho"
+     ],
+     "fruit": [
+      {
+       "name": "makati ang paa",
+       "note": "makati ang paa",
+       "kind": "idiom"
+      }
+     ],
+     "seeds": []
+    },
+    {
+     "code": "14.3",
+     "tl": "Daan at tulay",
+     "en": "Roads and routes",
+     "target": 12,
+     "have": 7,
+     "status": "growing",
+     "words": [
+      "daan",
+      "tulay",
+      "daungan",
+      "pila",
+      "kalye",
+      "kanto",
+      "landas"
+     ],
+     "fruit": [],
+     "seeds": [
+      [
+       "eskinita",
+       "alley"
+      ],
+      [
+       "bangketa",
+       "pavement"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "15",
+   "tl": "Trabaho at hanapbuhay",
+   "en": "Work and livelihood",
+   "ocm": "460 Labour, 470 Business, (occupations)",
+   "note": "Sanga 15 - Trabaho at hanapbuhay",
+   "rose": [
+    "Ano ang trabaho ni Rose?",
+    "What is Rose's work?"
+   ],
+   "twigs": [
+    {
+     "code": "15.1",
+     "tl": "Mga hanapbuhay",
+     "en": "Occupations",
+     "target": 30,
+     "have": 27,
+     "status": "full",
+     "words": [
+      "guro",
+      "magsasaka",
+      "magbubukid",
+      "manggagawa",
+      "panadero",
+      "sakada",
+      "doktor",
+      "nars",
+      "pulis",
+      "abogado",
+      "drayber",
+      "tsuper",
+      "mangingisda",
+      "estudyante",
+      "mag-aaral",
+      "kusinero",
+      "karpintero",
+      "sundalo",
+      "artista",
+      "mang-aawit",
+      "manunulat",
+      "pari",
+      "dentista",
+      "bumbero",
+      "katulong",
+      "empleyado",
+      "amo"
+     ],
+     "fruit": [],
+     "seeds": [
+      [
+       "inhinyero",
+       "engineer"
+      ],
+      [
+       "tindera",
+       "vendor (woman"
+      ],
+      [
+       "tindero",
+       "vendor (man"
+      ],
+      [
+       "kartero",
+       "postman"
+      ],
+      [
+       "negosyante",
+       "businessperson"
+      ],
+      [
+       "hukom",
+       "judge"
+      ]
+     ]
+    },
+    {
+     "code": "15.2",
+     "tl": "Sa trabaho",
+     "en": "At work",
+     "target": 20,
+     "have": 11,
+     "status": "growing",
+     "words": [
+      "lingkod",
+      "trabaho",
+      "hanapbuhay",
+      "abala",
+      "opisina",
+      "sahod",
+      "gawa",
+      "pulong",
+      "miting",
+      "negosyo",
+      "gawain"
+     ],
+     "fruit": [
+      {
+       "name": "mabigat ang kamay",
+       "note": "mabigat ang kamay",
+       "kind": "idiom"
+      },
+      {
+       "name": "matigas ang katawan",
+       "note": "matigas ang katawan",
+       "kind": "idiom"
+      },
+      {
+       "name": "nagbibilang ng poste",
+       "note": "nagbibilang ng poste",
+       "kind": "idiom"
+      }
+     ],
+     "seeds": [
+      [
+       "suweldo",
+       "salary"
+      ],
+      [
+       "kompanya",
+       "company"
+      ],
+      [
+       "katrabaho",
+       "co-worker"
+      ]
+     ]
+    },
+    {
+     "code": "15.3",
+     "tl": "Paggawa at unyon",
+     "en": "Labour and unions",
+     "target": 15,
+     "have": 8,
+     "status": "growing",
+     "words": [
+      "unyon",
+      "welga",
+      "paggawa",
+      "anakpawis",
+      "manggagawa",
+      "sahod",
+      "pabrika",
+      "kontrata"
+     ],
+     "fruit": [],
+     "seeds": [
+      [
+       "obrero",
+       "labourer"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "16",
+   "tl": "Pera at kalakalan",
+   "en": "Money, market and trade",
+   "ocm": "430 Exchange, 440 Marketing, 450 Finance",
+   "note": "Sanga 16 - Pera at kalakalan",
+   "rose": [
+    "Bibili ako ng mangga para kay Rose sa palengke.",
+    "I will buy mangoes for Rose at the market."
+   ],
+   "twigs": [
+    {
+     "code": "16.1",
+     "tl": "Pera",
+     "en": "Money",
+     "target": 15,
+     "have": 11,
+     "status": "growing",
+     "words": [
+      "magkano",
+      "mahal",
+      "halaga",
+      "utang",
+      "bayad",
+      "ipon",
+      "gastos",
+      "pera",
+      "dolyar",
+      "barya",
+      "mura"
+     ],
+     "fruit": [
+      {
+       "name": "butas ang bulsa",
+       "note": "butas ang bulsa",
+       "kind": "idiom"
+      }
+     ],
+     "seeds": [
+      [
+       "piso",
+       "peso"
+      ],
+      [
+       "bayad",
+       "payment, fare"
+      ],
+      [
+       "bayad",
+       "payment, fare"
+      ],
+      [
+       "ipon",
+       "savings"
+      ],
+      [
+       "ipon",
+       "savings"
+      ]
+     ]
+    },
+    {
+     "code": "16.2",
+     "tl": "Pamimili",
+     "en": "Shopping and the market",
+     "target": 20,
+     "have": 11,
+     "status": "growing",
+     "words": [
+      "bili",
+      "tinda",
+      "tindahan",
+      "palengke",
+      "tiangge",
+      "kalakal",
+      "benta",
+      "pamilihan",
+      "presyo",
+      "sukli",
+      "mamimili"
+     ],
+     "fruit": [],
+     "seeds": [
+      [
+       "tawad",
+       "haggle, discount"
+      ],
+      [
+       "resibo",
+       "receipt"
+      ],
+      [
+       "paninda",
+       "goods for sale"
+      ]
+     ]
+    },
+    {
+     "code": "16.3",
+     "tl": "Ekonomiya",
+     "en": "Economy",
+     "target": 12,
+     "have": 8,
+     "status": "growing",
+     "words": [
+      "kapital",
+      "puhunan",
+      "tubo",
+      "kayamanan",
+      "mayaman",
+      "kahirapan",
+      "mahirap",
+      "produksyon"
+     ],
+     "fruit": [
+      {
+       "name": "isang kahig, isang tuka",
+       "note": "isang kahig, isang tuka",
+       "kind": "idiom"
+      }
+     ],
+     "seeds": []
+    }
+   ]
+  },
+  {
+   "code": "17",
+   "tl": "Bukid at dagat",
+   "en": "Farm and sea",
+   "ocm": "240 Agriculture, 220 Food quest (fishing)",
+   "note": "Sanga 17 - Bukid at dagat",
+   "rose": [
+    "Galing sa bukid ang bigas na lulutuin namin ni Rose.",
+    "The rice Rose and I will cook comes from the farm."
+   ],
+   "twigs": [
+    {
+     "code": "17.1",
+     "tl": "Pagsasaka",
+     "en": "Farming",
+     "target": 25,
+     "have": 14,
+     "status": "growing",
+     "words": [
+      "ani",
+      "bungkal",
+      "tanim",
+      "pitas",
+      "palay",
+      "bigas",
+      "bukid",
+      "kalabaw",
+      "magsasaka",
+      "mais",
+      "gulay",
+      "patatas",
+      "mani",
+      "trigo"
+     ],
+     "fruit": [],
+     "seeds": [
+      [
+       "sakahan",
+       "farm"
+      ],
+      [
+       "araro",
+       "plough"
+      ],
+      [
+       "pataba",
+       "fertiliser"
+      ],
+      [
+       "taniman",
+       "plantation, garden plot"
+      ],
+      [
+       "kamatis",
+       "tomato"
+      ],
+      [
+       "asarol",
+       "hoe"
+      ]
+     ]
+    },
+    {
+     "code": "17.2",
+     "tl": "Pangingisda",
+     "en": "Fishing",
+     "target": 15,
+     "have": 9,
+     "status": "growing",
+     "words": [
+      "isda",
+      "bangka",
+      "paraw",
+      "mangingisda",
+      "pangingisda",
+      "pusit",
+      "talaba",
+      "bangus",
+      "tuna"
+     ],
+     "fruit": [],
+     "seeds": [
+      [
+       "lambat",
+       "fishing net"
+      ],
+      [
+       "bingwit",
+       "fishing rod, hook"
+      ],
+      [
+       "pain",
+       "bait"
+      ],
+      [
+       "huli",
+       "catch; late"
+      ],
+      [
+       "huli",
+       "catch; late"
+      ],
+      [
+       "baklad",
+       "fish corral"
+      ],
+      [
+       "tahong",
+       "mussel"
+      ],
+      [
+       "tilapia",
+       "tilapia"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "18",
+   "tl": "Pag-aaral at wika",
+   "en": "Learning, language and writing",
+   "ocm": "190 Language, 200 Communication, 870 Education",
+   "note": "Sanga 18 - Pag-aaral at wika",
+   "rose": [
+    "Mag-aaral ako ng Tagalog para kay Rose.",
+    "I will study Tagalog for Rose."
+   ],
+   "twigs": [
+    {
+     "code": "18.1",
+     "tl": "Paaralan",
+     "en": "School",
+     "target": 20,
+     "have": 18,
+     "status": "full",
+     "words": [
+      "guro",
+      "aral",
+      "turo",
+      "bilang",
+      "paaralan",
+      "eskuwela",
+      "klase",
+      "pagsusulit",
+      "takdang-aralin",
+      "lapis",
+      "papel",
+      "silid-aralan",
+      "unibersidad",
+      "diksiyonaryo",
+      "tanong",
+      "sagot",
+      "aklat",
+      "marka"
+     ],
+     "fruit": [
+      {
+       "name": "nagsusunog ng kilay",
+       "note": "nagsusunog ng kilay",
+       "kind": "idiom"
+      }
+     ],
+     "seeds": [
+      [
+       "aralin",
+       "lesson"
+      ],
+      [
+       "kuwaderno",
+       "notebook"
+      ],
+      [
+       "pisara",
+       "blackboard"
+      ],
+      [
+       "kolehiyo",
+       "college"
+      ],
+      [
+       "kaklase",
+       "classmate"
+      ]
+     ]
+    },
+    {
+     "code": "18.2",
+     "tl": "Wika at salita",
+     "en": "Language and words",
+     "target": 20,
+     "have": 13,
+     "status": "growing",
+     "words": [
+      "Chinese loanwords",
+      "Spanish loanwords",
+      "Tagalog",
+      "wika",
+      "salita",
+      "balarila",
+      "salin",
+      "Ingles",
+      "pangungusap",
+      "kahulugan",
+      "titik",
+      "tunog",
+      "boses"
+     ],
+     "fruit": [],
+     "seeds": [
+      [
+       "bigkas",
+       "pronunciation"
+      ]
+     ]
+    },
+    {
+     "code": "18.3",
+     "tl": "Pagbasa at pagsulat",
+     "en": "Reading and writing",
+     "target": 15,
+     "have": 10,
+     "status": "growing",
+     "words": [
+      "basa",
+      "sulat",
+      "libro",
+      "liham",
+      "panulat",
+      "guhit",
+      "bolpen",
+      "tula",
+      "pahina",
+      "nobela"
+     ],
+     "fruit": [],
+     "seeds": [
+      [
+       "guhit",
+       "drawing, line"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "19",
+   "tl": "Sining at libangan",
+   "en": "Arts, play and sport",
+   "ocm": "520 Recreation, 530 Arts, 540 Entertainment",
+   "note": "Sanga 19 - Sining at libangan",
+   "rose": [
+    "Sasayaw kami ni Rose sa pista.",
+    "Rose and I will dance at the fiesta."
+   ],
+   "twigs": [
+    {
+     "code": "19.1",
+     "tl": "Musika at sayaw",
+     "en": "Music and dance",
+     "target": 15,
+     "have": 11,
+     "status": "growing",
+     "words": [
+      "awit",
+      "kanta",
+      "sayaw",
+      "tambol",
+      "sipol",
+      "harana",
+      "tugtog",
+      "gitara",
+      "piyano",
+      "banda",
+      "musika"
+     ],
+     "fruit": [],
+     "seeds": [
+      [
+       "biyolin",
+       "violin"
+      ],
+      [
+       "konsiyerto",
+       "concert"
+      ],
+      [
+       "himig",
+       "melody, tune"
+      ],
+      [
+       "koro",
+       "choir"
+      ]
+     ]
+    },
+    {
+     "code": "19.2",
+     "tl": "Laro at palakasan",
+     "en": "Games and sport",
+     "target": 15,
+     "have": 11,
+     "status": "growing",
+     "words": [
+      "laro",
+      "basketbol",
+      "langoy",
+      "baraha",
+      "bola",
+      "panalo",
+      "sayaw",
+      "ahedres",
+      "tenis",
+      "beysbol",
+      "talo"
+     ],
+     "fruit": [],
+     "seeds": [
+      [
+       "koponan",
+       "team"
+      ],
+      [
+       "manlalaro",
+       "player"
+      ],
+      [
+       "palakasan",
+       "sport"
+      ],
+      [
+       "putbol",
+       "football"
+      ],
+      [
+       "puntos",
+       "points, score"
+      ],
+      [
+       "paligsahan",
+       "contest"
+      ]
+     ]
+    },
+    {
+     "code": "19.3",
+     "tl": "Pista at handaan",
+     "en": "Fiestas and parties",
+     "target": 15,
+     "have": 11,
+     "status": "growing",
+     "words": [
+      "pista",
+      "handaan",
+      "parol",
+      "diwang",
+      "lechon",
+      "pagdiriwang",
+      "kaarawan",
+      "regalo",
+      "kanta",
+      "awit",
+      "musika"
+     ],
+     "fruit": [],
+     "seeds": [
+      [
+       "salu-salo",
+       "get-together, feast"
+      ]
+     ]
+    },
+    {
+     "code": "19.4",
+     "tl": "Kuwento at sining",
+     "en": "Stories, film and art",
+     "target": 15,
+     "have": 9,
+     "status": "growing",
+     "words": [
+      "kwento",
+      "kuwentuhan",
+      "larawan",
+      "balatkayo",
+      "alamat",
+      "pinta",
+      "kuwento",
+      "sining",
+      "guhit"
+     ],
+     "fruit": [],
+     "seeds": [
+      [
+       "pinta",
+       "painting"
+      ],
+      [
+       "pinta",
+       "painting"
+      ],
+      [
+       "guhit",
+       "drawing, line"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "20",
+   "tl": "Pananampalataya at paniniwala",
+   "en": "Faith, ritual and belief",
+   "ocm": "770 Religious beliefs, 780 Religious practices",
+   "note": "Sanga 20 - Pananampalataya at paniniwala",
+   "rose": [
+    "Ipagdarasal ko si Rose.",
+    "I will pray for Rose."
+   ],
+   "twigs": [
+    {
+     "code": "20.1",
+     "tl": "Simbahan at dasal",
+     "en": "Church and prayer",
+     "target": 20,
+     "have": 17,
+     "status": "full",
+     "words": [
+      "simbahan",
+      "panalangin",
+      "langit",
+      "kaluluwa",
+      "prusisyon",
+      "dasal",
+      "simba",
+      "Diyos",
+      "Bibliya",
+      "Hesus",
+      "Kristo",
+      "relihiyon",
+      "pananampalataya",
+      "Kristiyano",
+      "Muslim",
+      "templo",
+      "kapilya"
+     ],
+     "fruit": [],
+     "seeds": [
+      [
+       "misa",
+       "Mass"
+      ],
+      [
+       "anghel",
+       "angel"
+      ],
+      [
+       "krus",
+       "cross"
+      ],
+      [
+       "santo",
+       "saint"
+      ],
+      [
+       "madre",
+       "nun"
+      ],
+      [
+       "Panginoon",
+       "Lord"
+      ],
+      [
+       "paniniwala",
+       "belief"
+      ],
+      [
+       "rosaryo",
+       "rosary"
+      ],
+      [
+       "altar",
+       "altar"
+      ],
+      [
+       "pagsamba",
+       "worship"
+      ]
+     ]
+    },
+    {
+     "code": "20.2",
+     "tl": "Espiritu at pamahiin",
+     "en": "Spirits and superstitions",
+     "target": 15,
+     "have": 9,
+     "status": "growing",
+     "words": [
+      "multo",
+      "tikbalang",
+      "pamahiin",
+      "malas",
+      "babaylan",
+      "anito",
+      "diwata",
+      "aswang",
+      "kapre"
+     ],
+     "fruit": [
+      {
+       "name": "usog",
+       "note": "usog",
+       "kind": "pahayag"
+      },
+      {
+       "name": "bangungot",
+       "note": "bangungot",
+       "kind": "pahayag"
+      }
+     ],
+     "seeds": []
+    }
+   ]
+  },
+  {
+   "code": "21",
+   "tl": "Siklo ng buhay",
+   "en": "Life cycle",
+   "ocm": "840 Reproduction, 850 Infancy, 860 Socialisation, 760 Death",
+   "note": "Sanga 21 - Siklo ng buhay",
+   "rose": [
+    "Ipagdiriwang namin ang kaarawan ni Rose.",
+    "We will celebrate Rose's birthday."
+   ],
+   "twigs": [
+    {
+     "code": "21.1",
+     "tl": "Pagsilang at paglaki",
+     "en": "Birth and growing up",
+     "target": 15,
+     "have": 12,
+     "status": "full",
+     "words": [
+      "isinilang",
+      "kabataan",
+      "matanda",
+      "buhay",
+      "binyag",
+      "laki",
+      "tanda",
+      "binata",
+      "dalaga",
+      "edad",
+      "gulang",
+      "buntis"
+     ],
+     "fruit": [
+      {
+       "name": "may magandang hinaharap",
+       "note": "may magandang hinaharap",
+       "kind": "idiom"
+      },
+      {
+       "name": "lihi",
+       "note": "lihi",
+       "kind": "pahayag"
+      }
+     ],
+     "seeds": [
+      [
+       "kapanganakan",
+       "birth"
+      ]
+     ]
+    },
+    {
+     "code": "21.2",
+     "tl": "Kamatayan at pag-alala",
+     "en": "Death and remembrance",
+     "target": 15,
+     "have": 9,
+     "status": "growing",
+     "words": [
+      "kabaong",
+      "nitso",
+      "sementeryo",
+      "yumao",
+      "alaala",
+      "limot",
+      "lamay",
+      "libing",
+      "pakikiramay"
+     ],
+     "fruit": [
+      {
+       "name": "pagpag",
+       "note": "pagpag",
+       "kind": "pahayag"
+      }
+     ],
+     "seeds": []
+    }
+   ]
+  },
+  {
+   "code": "22",
+   "tl": "Pamahalaan at batas",
+   "en": "Government and law",
+   "ocm": "640 State, 650 Government, 660 Political behaviour, 670 Law, 680 Offences",
+   "note": "Sanga 22 - Pamahalaan at batas",
+   "rose": [
+    "May karapatan si Rose na bumoto.",
+    "Rose has the right to vote."
+   ],
+   "twigs": [
+    {
+     "code": "22.1",
+     "tl": "Pamahalaan",
+     "en": "Government",
+     "target": 20,
+     "have": 15,
+     "status": "growing",
+     "words": [
+      "batas",
+      "bansa",
+      "madla",
+      "pamahalaan",
+      "pangulo",
+      "presidente",
+      "halalan",
+      "mamamayan",
+      "buwis",
+      "karapatan",
+      "kalayaan",
+      "watawat",
+      "politika",
+      "hari",
+      "reyna"
+     ],
+     "fruit": [],
+     "seeds": [
+      [
+       "gobyerno",
+       "government"
+      ],
+      [
+       "boto",
+       "vote"
+      ],
+      [
+       "kongreso",
+       "congress"
+      ],
+      [
+       "senador",
+       "senator"
+      ],
+      [
+       "alkalde",
+       "mayor"
+      ],
+      [
+       "pulitiko",
+       "politician"
+      ]
+     ]
+    },
+    {
+     "code": "22.2",
+     "tl": "Batas at krimen",
+     "en": "Law, crime and police",
+     "target": 15,
+     "have": 12,
+     "status": "full",
+     "words": [
+      "husga",
+      "katarungan",
+      "pulis",
+      "magnanakaw",
+      "krimen",
+      "kulungan",
+      "batas",
+      "abogado",
+      "ebidensiya",
+      "kasalanan",
+      "biktima",
+      "parusa"
+     ],
+     "fruit": [
+      {
+       "name": "halang ang bituka",
+       "note": "halang ang bituka",
+       "kind": "idiom"
+      }
+     ],
+     "seeds": [
+      [
+       "korte",
+       "court"
+      ],
+      [
+       "hukuman",
+       "court"
+      ],
+      [
+       "bilangguan",
+       "prison"
+      ],
+      [
+       "hustisya",
+       "justice"
+      ],
+      [
+       "multa",
+       "fine (penalty"
+      ],
+      [
+       "saksi",
+       "witness"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "23",
+   "tl": "Digmaan at kapayapaan",
+   "en": "War and peace",
+   "ocm": "700 Armed forces, 720 War, 660 Political behaviour",
+   "note": "Sanga 23 - Digmaan at kapayapaan",
+   "rose": [
+    "Kapayapaan ang hiling ko para kay Rose.",
+    "Peace is my wish for Rose."
+   ],
+   "twigs": [
+    {
+     "code": "23.1",
+     "tl": "Digmaan",
+     "en": "War and conflict",
+     "target": 15,
+     "have": 9,
+     "status": "growing",
+     "words": [
+      "digmaan",
+      "laban",
+      "sandata",
+      "pana",
+      "tunggalian",
+      "taliba",
+      "beterano",
+      "away",
+      "suko"
+     ],
+     "fruit": [],
+     "seeds": []
+    },
+    {
+     "code": "23.2",
+     "tl": "Kapayapaan at pagkakasundo",
+     "en": "Peace and reconciliation",
+     "target": 15,
+     "have": 9,
+     "status": "growing",
+     "words": [
+      "kapayapaan",
+      "payapa",
+      "patawad",
+      "kasunduan",
+      "pagkakaisa",
+      "sugo",
+      "hinahon",
+      "kanlungan",
+      "kasundo"
+     ],
+     "fruit": [
+      {
+       "name": "isulat sa tubig",
+       "note": "isulat sa tubig",
+       "kind": "idiom"
+      }
+     ],
+     "seeds": []
+    }
+   ]
+  },
+  {
+   "code": "24",
+   "tl": "Kasaysayan at lipunan",
+   "en": "History and society",
+   "ocm": "170 History and culture change, 560 Social stratification",
+   "note": "Sanga 24 - Kasaysayan at lipunan",
+   "rose": [
+    "Gusto kong matuto ng kasaysayan kasama si Rose.",
+    "I want to learn history with Rose."
+   ],
+   "twigs": [
+    {
+     "code": "24.1",
+     "tl": "Kasaysayan",
+     "en": "History",
+     "target": 15,
+     "have": 8,
+     "status": "growing",
+     "words": [
+      "kasaysayan",
+      "himagsikan",
+      "rebolusyon",
+      "kalayaan",
+      "paglaya",
+      "hari",
+      "datu",
+      "bayani"
+     ],
+     "fruit": [],
+     "seeds": []
+    },
+    {
+     "code": "24.2",
+     "tl": "Uri at kilusan",
+     "en": "Class and movements",
+     "target": 15,
+     "have": 16,
+     "status": "full",
+     "words": [
+      "panginoong maylupa",
+      "lipunan",
+      "uri",
+      "masa",
+      "sambayanan",
+      "kilusan",
+      "pakikibaka",
+      "burgesya",
+      "proletaryado",
+      "imperyalismo",
+      "kapitalismo",
+      "sosyalismo",
+      "pagsasamantala",
+      "reporma",
+      "pag-unlad",
+      "makabayan"
+     ],
+     "fruit": [],
+     "seeds": []
+    }
+   ]
+  },
+  {
+   "code": "25",
+   "tl": "Teknolohiya at balita",
+   "en": "Technology and media",
+   "ocm": "200 Communication, 410 Tools",
+   "note": "Sanga 25 - Teknolohiya at balita",
+   "rose": [
+    "Tatawagan ko si Rose mamaya.",
+    "I will call Rose later."
+   ],
+   "twigs": [
+    {
+     "code": "25.1",
+     "tl": "Teknolohiya",
+     "en": "Phones, computers and machines",
+     "target": 15,
+     "have": 12,
+     "status": "full",
+     "words": [
+      "telepono",
+      "selpon",
+      "kompyuter",
+      "internet",
+      "telebisyon",
+      "radyo",
+      "kamera",
+      "makina",
+      "larawan",
+      "litrato",
+      "mensahe",
+      "email"
+     ],
+     "fruit": [],
+     "seeds": [
+      [
+       "baterya",
+       "battery"
+      ],
+      [
+       "teknolohiya",
+       "technology"
+      ],
+      [
+       "robot",
+       "robot"
+      ]
+     ]
+    },
+    {
+     "code": "25.2",
+     "tl": "Balita at media",
+     "en": "News and media",
+     "target": 10,
+     "have": 7,
+     "status": "growing",
+     "words": [
+      "balita",
+      "pahayagan",
+      "dyaryo",
+      "magasin",
+      "pelikula",
+      "palabas",
+      "ulat"
+     ],
+     "fruit": [],
+     "seeds": [
+      [
+       "anunsiyo",
+       "announcement, ad"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "26",
+   "tl": "Galaw",
+   "en": "Movement and action verbs",
+   "ocm": "(linguistic)",
+   "note": "Sanga 26 - Galaw",
+   "rose": [
+    "Tatakbo ako papunta kay Rose.",
+    "I will run to Rose."
+   ],
+   "twigs": [
+    {
+     "code": "26.1",
+     "tl": "Galaw ng katawan",
+     "en": "Moving the body",
+     "target": 30,
+     "have": 29,
+     "status": "full",
+     "words": [
+      "lakad",
+      "takbo",
+      "akyat",
+      "baba",
+      "pasok",
+      "labas",
+      "alis",
+      "balik",
+      "punta",
+      "dating",
+      "sakay",
+      "sunod",
+      "hinto",
+      "langoy",
+      "kapit",
+      "sama",
+      "salubong",
+      "upo",
+      "talon",
+      "lipad",
+      "lapit",
+      "layo",
+      "ikot",
+      "tawid",
+      "lipat",
+      "higa",
+      "bangon",
+      "luhod",
+      "lingon"
+     ],
+     "fruit": [],
+     "seeds": [
+      [
+       "talon",
+       "waterfall"
+      ]
+     ]
+    },
+    {
+     "code": "26.2",
+     "tl": "Hawak at bigay",
+     "en": "Handling things",
+     "target": 30,
+     "have": 22,
+     "status": "growing",
+     "words": [
+      "bukas",
+      "bigay",
+      "kuha",
+      "dala",
+      "buhat",
+      "iwan",
+      "hanap",
+      "hintay",
+      "subok",
+      "giba",
+      "tatag",
+      "tira",
+      "tulog",
+      "gising",
+      "sara",
+      "patay",
+      "hiram",
+      "tulak",
+      "hawak",
+      "lagay",
+      "abot",
+      "gamit"
+     ],
+     "fruit": [],
+     "seeds": []
+    }
+   ]
+  },
+  {
+   "code": "27",
+   "tl": "Isip at pananalita",
+   "en": "Thinking and speaking verbs",
+   "ocm": "150 Behaviour processes, 200 Communication",
+   "note": "Sanga 27 - Isip at pananalita",
+   "rose": [
+    "Naiintindihan ako ni Rose.",
+    "Rose understands me."
+   ],
+   "twigs": [
+    {
+     "code": "27.1",
+     "tl": "Pag-iisip",
+     "en": "Thinking",
+     "target": 20,
+     "have": 18,
+     "status": "full",
+     "words": [
+      "alam",
+      "isip",
+      "intindi",
+      "unawa",
+      "tanda",
+      "limot",
+      "akala",
+      "pasya",
+      "paniwala",
+      "husga",
+      "kilala",
+      "gusto",
+      "ayaw",
+      "asa",
+      "balak",
+      "pili",
+      "plano",
+      "aral"
+     ],
+     "fruit": [
+      {
+       "name": "matalas ang ulo",
+       "note": "matalas ang ulo",
+       "kind": "idiom"
+      }
+     ],
+     "seeds": []
+    },
+    {
+     "code": "27.2",
+     "tl": "Pananalita",
+     "en": "Saying and asking",
+     "target": 20,
+     "have": 15,
+     "status": "growing",
+     "words": [
+      "usap",
+      "tawag",
+      "sigaw",
+      "sulat",
+      "sagot",
+      "tanong",
+      "salita",
+      "sabi",
+      "kuwento",
+      "bulong",
+      "biro",
+      "reklamo",
+      "bati",
+      "paalam",
+      "sinungaling"
+     ],
+     "fruit": [
+      {
+       "name": "makati ang dila",
+       "note": "makati ang dila",
+       "kind": "idiom"
+      }
+     ],
+     "seeds": []
+    }
+   ]
+  },
+  {
+   "code": "28",
+   "tl": "Katangian",
+   "en": "Qualities and descriptions",
+   "ocm": "(linguistic)",
+   "note": "Sanga 28 - Katangian",
+   "rose": [
+    "Mabait at matapang si Rose.",
+    "Rose is kind and brave."
+   ],
+   "twigs": [
+    {
+     "code": "28.1",
+     "tl": "Kulay at hugis",
+     "en": "Colour and shape",
+     "target": 15,
+     "have": 13,
+     "status": "full",
+     "words": [
+      "kulay",
+      "pula",
+      "kahel",
+      "ginto",
+      "asul",
+      "berde",
+      "puti",
+      "itim",
+      "dilaw",
+      "lila",
+      "kayumanggi",
+      "bilog",
+      "hugis"
+     ],
+     "fruit": [],
+     "seeds": [
+      [
+       "abo",
+       "grey; ash"
+      ],
+      [
+       "parisukat",
+       "square"
+      ]
+     ]
+    },
+    {
+     "code": "28.2",
+     "tl": "Ugali ng bagay",
+     "en": "Qualities of things",
+     "target": 40,
+     "have": 37,
+     "status": "full",
+     "words": [
+      "maganda",
+      "mabilis",
+      "dahan-dahan",
+      "madali",
+      "mahirap",
+      "mataas",
+      "matangkad",
+      "mahaba",
+      "maliit",
+      "malakas",
+      "tahimik",
+      "ingay",
+      "maayos",
+      "tunay",
+      "totoo",
+      "bigla",
+      "bagay",
+      "mabigat",
+      "magaan",
+      "malinis",
+      "marumi",
+      "bago",
+      "luma",
+      "mainit",
+      "malamig",
+      "matigas",
+      "malaki",
+      "maikli",
+      "mababa",
+      "makapal",
+      "tuyo",
+      "mabagal",
+      "pangit",
+      "mabaho",
+      "maingay",
+      "malalim",
+      "malapad"
+     ],
+     "fruit": [
+      {
+       "name": "makalaglag-matsing",
+       "note": "makalaglag-matsing",
+       "kind": "idiom"
+      }
+     ],
+     "seeds": [
+      [
+       "madumi",
+       "dirty"
+      ],
+      [
+       "malambot",
+       "soft"
+      ],
+      [
+       "manipis",
+       "thin"
+      ],
+      [
+       "masikip",
+       "tight, crowded"
+      ],
+      [
+       "maluwag",
+       "loose, roomy"
+      ],
+      [
+       "matalas",
+       "sharp"
+      ],
+      [
+       "mabango",
+       "fragrant"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "29",
+   "tl": "Mga salitang pandugtong",
+   "en": "Function words",
+   "ocm": "(linguistic)",
+   "note": "Sanga 29 - Mga salitang pandugtong",
+   "rose": [
+    "Sino si Rose? Siya ang tahanan ko.",
+    "Who is Rose? She is my home."
+   ],
+   "twigs": [
+    {
+     "code": "29.1",
+     "tl": "Tanong",
+     "en": "Question words",
+     "target": 12,
+     "have": 13,
+     "status": "full",
+     "words": [
+      "ano",
+      "sino",
+      "saan",
+      "nasaan",
+      "kailan",
+      "bakit",
+      "paano",
+      "alin",
+      "gaano",
+      "ilan",
+      "kanino",
+      "magkano",
+      "kumusta"
+     ],
+     "fruit": [],
+     "seeds": []
+    },
+    {
+     "code": "29.2",
+     "tl": "Panghalip",
+     "en": "Pronouns",
+     "target": 25,
+     "have": 28,
+     "status": "full",
+     "words": [
+      "anuman",
+      "ikaw",
+      "ako",
+      "ko",
+      "akin",
+      "ka",
+      "mo",
+      "iyo",
+      "siya",
+      "niya",
+      "kanya",
+      "kami",
+      "namin",
+      "amin",
+      "natin",
+      "atin",
+      "kayo",
+      "ninyo",
+      "inyo",
+      "sila",
+      "nila",
+      "kanila",
+      "ito",
+      "iyan",
+      "iyon",
+      "dito",
+      "diyan",
+      "doon"
+     ],
+     "fruit": [],
+     "seeds": []
+    },
+    {
+     "code": "29.3",
+     "tl": "Pang-ugnay at partikula",
+     "en": "Linkers and particles",
+     "target": 30,
+     "have": 29,
+     "status": "full",
+     "words": [
+      "at",
+      "o",
+      "pero",
+      "kasi",
+      "dahil",
+      "kaya",
+      "kung",
+      "habang",
+      "para",
+      "tapos",
+      "mula",
+      "ngunit",
+      "kapag",
+      "pagkatapos",
+      "upang",
+      "sapagkat",
+      "saka",
+      "pati",
+      "kundi",
+      "lamang",
+      "rin",
+      "daw",
+      "raw",
+      "yata",
+      "siguro",
+      "talaga",
+      "muna",
+      "agad",
+      "nga"
+     ],
+     "fruit": [
+      {
+       "name": "basta",
+       "note": "basta",
+       "kind": "pahayag"
+      }
+     ],
+     "seeds": [
+      [
+       "subalit",
+       "but, however"
+      ],
+      [
+       "samantala",
+       "meanwhile, while"
+      ],
+      [
+       "bagaman",
+       "although"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "30",
+   "tl": "Agham-tao",
+   "en": "Anthropology: studying people",
+   "ocm": "100-120 Orientation and methods, 180 Total culture, 550 Individuation",
+   "note": "Sanga 30 - Agham-tao",
+   "rose": [
+    "Kapwa ko si Rose.",
+    "Rose is my kapwa, part of my shared self."
+   ],
+   "twigs": [
+    {
+     "code": "30.1",
+     "tl": "Kultura at kaugalian",
+     "en": "Culture and custom",
+     "target": 20,
+     "have": 12,
+     "status": "growing",
+     "words": [
+      "katutubo",
+      "pamana",
+      "pamahiin",
+      "mano",
+      "kamayan",
+      "bayanihan",
+      "pasalubong",
+      "kultura",
+      "tradisyon",
+      "ritwal",
+      "antropolohiya",
+      "agham-tao"
+     ],
+     "fruit": [],
+     "seeds": []
+    },
+    {
+     "code": "30.2",
+     "tl": "Pagkakakilanlan",
+     "en": "Identity and belonging",
+     "target": 15,
+     "have": 11,
+     "status": "growing",
+     "words": [
+      "pangalan",
+      "tao",
+      "bayan",
+      "bansa",
+      "pinagmulan",
+      "balikbayan",
+      "katutubo",
+      "tribu",
+      "lahi",
+      "ninuno",
+      "dayuhan"
+     ],
+     "fruit": [],
+     "seeds": []
+    },
+    {
+     "code": "30.3",
+     "tl": "Mga konseptong Pilipino",
+     "en": "Filipino value concepts",
+     "target": 20,
+     "have": 10,
+     "status": "growing",
+     "words": [
+      "kapwa",
+      "loob",
+      "hiya",
+      "utang",
+      "malasakit",
+      "dangal",
+      "tiwala",
+      "pakikibaka",
+      "pananaw",
+      "kanlungan"
+     ],
+     "fruit": [
+      {
+       "name": "bahala na",
+       "note": "bahala na",
+       "kind": "pahayag"
+      },
+      {
+       "name": "utang na loob",
+       "note": "utang na loob",
+       "kind": "pahayag"
+      },
+      {
+       "name": "pakikisama",
+       "note": "pakikisama",
+       "kind": "pahayag"
+      },
+      {
+       "name": "lakas ng loob",
+       "note": "lakas ng loob",
+       "kind": "pahayag"
+      },
+      {
+       "name": "pakiramdam",
+       "note": "pakiramdam",
+       "kind": "pahayag"
+      },
+      {
+       "name": "kagandahang-loob",
+       "note": "kagandahang-loob",
+       "kind": "pahayag"
+      }
+     ],
+     "seeds": []
+    }
+   ]
+  },
+  {
+   "code": "31",
+   "tl": "Araw-araw",
+   "en": "Daily routines",
+   "ocm": "510 Living standards and routines",
+   "note": "Sanga 31 - Araw-araw",
+   "rose": [
+    "Pagkagising ko, si Rose ang una kong naiisip.",
+    "When I wake up, Rose is the first one I think of."
+   ],
+   "twigs": [
+    {
+     "code": "31.1",
+     "tl": "Gising hanggang tulog",
+     "en": "From waking to sleeping",
+     "target": 20,
+     "have": 12,
+     "status": "growing",
+     "words": [
+      "gising",
+      "tulog",
+      "ligo",
+      "almusal",
+      "antok",
+      "pagod",
+      "suot",
+      "pahinga",
+      "sipilyo",
+      "tanghalian",
+      "hapunan",
+      "panaginip"
+     ],
+     "fruit": [],
+     "seeds": [
+      [
+       "sipilyo",
+       "toothbrush"
+      ],
+      [
+       "alarma",
+       "alarm"
+      ]
+     ]
+    },
+    {
+     "code": "31.2",
+     "tl": "Lakad at bilin",
+     "en": "Errands and plans",
+     "target": 15,
+     "have": 8,
+     "status": "growing",
+     "words": [
+      "balak",
+      "lakad",
+      "plano",
+      "bakasyon",
+      "pahinga",
+      "utos",
+      "listahan",
+      "libre"
+     ],
+     "fruit": [],
+     "seeds": [
+      [
+       "tipanan",
+       "appointment, meeting place"
+      ],
+      [
+       "iskedyul",
+       "schedule"
+      ],
+      [
+       "trapiko",
+       "traffic"
+      ],
+      [
+       "usapan",
+       "agreement; conversation"
+      ],
+      [
+       "okasyon",
+       "occasion"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "32",
+   "tl": "Gawaan at enerhiya",
+   "en": "Making, building and power",
+   "ocm": "320 Basic materials, 330 Building, 370 Energy, 400 Machines",
+   "note": "Sanga 32 - Gawaan at enerhiya",
+   "rose": [
+    "Aayusin namin ni Rose ang bintana.",
+    "Rose and I will fix the window."
+   ],
+   "twigs": [
+    {
+     "code": "32.1",
+     "tl": "Paggawa ng bahay",
+     "en": "Building and repair",
+     "target": 15,
+     "have": 14,
+     "status": "full",
+     "words": [
+      "gawa",
+      "giba",
+      "tatag",
+      "kahoy",
+      "pader",
+      "tayo",
+      "pako",
+      "bubong",
+      "pinto",
+      "pintuan",
+      "bintana",
+      "hagdan",
+      "pintura",
+      "tabla"
+     ],
+     "fruit": [],
+     "seeds": [
+      [
+       "martilyo",
+       "hammer"
+      ],
+      [
+       "semento",
+       "cement"
+      ],
+      [
+       "lagari",
+       "saw"
+      ]
+     ]
+    },
+    {
+     "code": "32.2",
+     "tl": "Kuryente at makina",
+     "en": "Electricity, fuel and machines",
+     "target": 12,
+     "have": 7,
+     "status": "growing",
+     "words": [
+      "ilaw",
+      "apoy",
+      "kuryente",
+      "gasolina",
+      "makina",
+      "enerhiya",
+      "kandila"
+     ],
+     "fruit": [],
+     "seeds": [
+      [
+       "baterya",
+       "battery"
+      ],
+      [
+       "langis",
+       "oil"
+      ],
+      [
+       "bombilya",
+       "light bulb"
+      ],
+      [
+       "uling",
+       "charcoal"
+      ],
+      [
+       "gaas",
+       "kerosene"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "33",
+   "tl": "Agham at kaalaman",
+   "en": "Science and knowledge",
+   "ocm": "810 Sciences and humanities",
+   "note": "Sanga 33 - Agham at kaalaman",
+   "rose": [
+    "Rose, alam mo ba kung bakit umuulan?",
+    "Rose, do you know why it rains?"
+   ],
+   "twigs": [
+    {
+     "code": "33.1",
+     "tl": "Agham",
+     "en": "Science and nature study",
+     "target": 15,
+     "have": 14,
+     "status": "full",
+     "words": [
+      "agham",
+      "siyensiya",
+      "planeta",
+      "mundo",
+      "daigdig",
+      "bituin",
+      "araw",
+      "buwan",
+      "hangin",
+      "tubig",
+      "kalikasan",
+      "matematika",
+      "kalawakan",
+      "sansinukob"
+     ],
+     "fruit": [],
+     "seeds": [
+      [
+       "bakal",
+       "iron"
+      ],
+      [
+       "eksperimento",
+       "experiment"
+      ]
+     ]
+    },
+    {
+     "code": "33.2",
+     "tl": "Kaalaman",
+     "en": "Knowledge and ideas",
+     "target": 12,
+     "have": 10,
+     "status": "full",
+     "words": [
+      "isip",
+      "pananaw",
+      "kamalayan",
+      "totoo",
+      "ideya",
+      "kaalaman",
+      "katotohanan",
+      "dahilan",
+      "karunungan",
+      "aral"
+     ],
+     "fruit": [],
+     "seeds": []
+    }
+   ]
+  },
+  {
+   "code": "34",
+   "tl": "Pamayanan at kapakanan",
+   "en": "Community, welfare and migration",
+   "ocm": "160 Demography, 620 Community, 730 Social problems, 740 Health and welfare",
+   "note": "Sanga 34 - Pamayanan at kapakanan",
+   "rose": [
+    "Tutulong kami ni Rose sa mga kapitbahay pagkatapos ng bagyo.",
+    "Rose and I will help the neighbours after the typhoon."
+   ],
+   "twigs": [
+    {
+     "code": "34.1",
+     "tl": "Barangay at pamayanan",
+     "en": "Community life",
+     "target": 15,
+     "have": 8,
+     "status": "growing",
+     "words": [
+      "barangay",
+      "purok",
+      "sitio",
+      "bayanihan",
+      "kapitbahay",
+      "ugnayan",
+      "nayon",
+      "bayan"
+     ],
+     "fruit": [],
+     "seeds": [
+      [
+       "komunidad",
+       "community"
+      ],
+      [
+       "pamayanan",
+       "community"
+      ],
+      [
+       "boluntaryo",
+       "volunteer"
+      ]
+     ]
+    },
+    {
+     "code": "34.2",
+     "tl": "Tulong at sakuna",
+     "en": "Welfare and disaster aid",
+     "target": 15,
+     "have": 8,
+     "status": "growing",
+     "words": [
+      "tulong",
+      "kahirapan",
+      "baha",
+      "bagyo",
+      "kanlungan",
+      "saklolo",
+      "ligtas",
+      "panganib"
+     ],
+     "fruit": [],
+     "seeds": [
+      [
+       "sakuna",
+       "disaster, accident"
+      ],
+      [
+       "donasyon",
+       "donation"
+      ],
+      [
+       "kawanggawa",
+       "charity"
+      ]
+     ]
+    },
+    {
+     "code": "34.3",
+     "tl": "Pandarayuhan at OFW",
+     "en": "Migration and work abroad",
+     "target": 15,
+     "have": 5,
+     "status": "thin",
+     "words": [
+      "balikbayan",
+      "padala",
+      "pasalubong",
+      "sakada",
+      "pasaporte"
+     ],
+     "fruit": [],
+     "seeds": [
+      [
+       "bisa",
+       "visa"
+      ],
+      [
+       "embahada",
+       "embassy"
+      ],
+      [
+       "migrante",
+       "migrant"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "net": {
+  "Biyernes": [
+   [
+    "uri-ng",
+    "araw"
+   ]
+  ],
+  "Huwebes": [
+   [
+    "uri-ng",
+    "araw"
+   ]
+  ],
+  "Linggo": [
+   [
+    "uri-ng",
+    "araw"
+   ]
+  ],
+  "Lunes": [
+   [
+    "uri-ng",
+    "araw"
+   ]
+  ],
+  "Martes": [
+   [
+    "uri-ng",
+    "araw"
+   ]
+  ],
+  "Miyerkules": [
+   [
+    "uri-ng",
+    "araw"
+   ]
+  ],
+  "Nobyembre": [
+   [
+    "uri-ng",
+    "buwan"
+   ]
+  ],
+  "Oktubre": [
+   [
+    "uri-ng",
+    "buwan"
+   ]
+  ],
+  "Sabado": [
+   [
+    "uri-ng",
+    "araw"
+   ]
+  ],
+  "adobo": [
+   [
+    "uri-ng",
+    "ulam"
+   ]
+  ],
+  "agham": [
+   [
+    "kasingkahulugan",
+    "siyensiya"
+   ]
+  ],
+  "ahas": [
+   [
+    "uri-ng",
+    "hayop"
+   ]
+  ],
+  "aklat": [
+   [
+    "kasingkahulugan",
+    "libro"
+   ]
+  ],
+  "alimango": [
+   [
+    "uri-ng",
+    "hayop"
+   ]
+  ],
+  "alon": [
+   [
+    "nasa",
+    "dagat"
+   ]
+  ],
+  "ama": [
+   [
+    "kasingkahulugan",
+    "tatay"
+   ]
+  ],
+  "ampalaya": [
+   [
+    "uri-ng",
+    "gulay"
+   ]
+  ],
+  "araw": [
+   [
+    "kasalungat",
+    "gabi"
+   ]
+  ],
+  "aso": [
+   [
+    "uri-ng",
+    "hayop"
+   ]
+  ],
+  "asul": [
+   [
+    "uri-ng",
+    "kulay"
+   ]
+  ],
+  "awit": [
+   [
+    "kasingkahulugan",
+    "kanta"
+   ]
+  ],
+  "baboy": [
+   [
+    "uri-ng",
+    "hayop"
+   ]
+  ],
+  "baga": [
+   [
+    "bahagi-ng",
+    "katawan"
+   ]
+  ],
+  "baka": [
+   [
+    "uri-ng",
+    "hayop"
+   ]
+  ],
+  "balat": [
+   [
+    "bahagi-ng",
+    "katawan"
+   ]
+  ],
+  "balikat": [
+   [
+    "bahagi-ng",
+    "katawan"
+   ]
+  ],
+  "bangka": [
+   [
+    "uri-ng",
+    "sasakyan"
+   ]
+  ],
+  "barangay": [
+   [
+    "bahagi-ng",
+    "bayan"
+   ]
+  ],
+  "barko": [
+   [
+    "uri-ng",
+    "sasakyan"
+   ]
+  ],
+  "bata": [
+   [
+    "kasalungat",
+    "matanda"
+   ]
+  ],
+  "bayan": [
+   [
+    "bahagi-ng",
+    "lalawigan"
+   ]
+  ],
+  "baywang": [
+   [
+    "bahagi-ng",
+    "katawan"
+   ]
+  ],
+  "berde": [
+   [
+    "uri-ng",
+    "kulay"
+   ]
+  ],
+  "bibig": [
+   [
+    "bahagi-ng",
+    "mukha"
+   ]
+  ],
+  "bibingka": [
+   [
+    "uri-ng",
+    "kakanin"
+   ],
+   [
+    "gawa-sa",
+    "bigas"
+   ]
+  ],
+  "bigas": [
+   [
+    "gawa-sa",
+    "palay"
+   ]
+  ],
+  "bili": [
+   [
+    "kasalungat",
+    "tinda"
+   ]
+  ],
+  "bilog": [
+   [
+    "uri-ng",
+    "hugis"
+   ]
+  ],
+  "bintana": [
+   [
+    "bahagi-ng",
+    "bahay"
+   ]
+  ],
+  "binti": [
+   [
+    "bahagi-ng",
+    "katawan"
+   ]
+  ],
+  "bisikleta": [
+   [
+    "uri-ng",
+    "sasakyan"
+   ]
+  ],
+  "bisita": [
+   [
+    "kasingkahulugan",
+    "panauhin"
+   ]
+  ],
+  "bituin": [
+   [
+    "nasa",
+    "langit"
+   ]
+  ],
+  "braso": [
+   [
+    "bahagi-ng",
+    "katawan"
+   ]
+  ],
+  "bubong": [
+   [
+    "bahagi-ng",
+    "bahay"
+   ]
+  ],
+  "bubuyog": [
+   [
+    "uri-ng",
+    "hayop"
+   ]
+  ],
+  "buhay": [
+   [
+    "kasalungat",
+    "patay"
+   ]
+  ],
+  "buhok": [
+   [
+    "bahagi-ng",
+    "katawan"
+   ]
+  ],
+  "bukas": [
+   [
+    "kasalungat",
+    "sara"
+   ]
+  ],
+  "bulaklak": [
+   [
+    "uri-ng",
+    "halaman"
+   ]
+  ],
+  "bunga": [
+   [
+    "bahagi-ng",
+    "puno"
+   ]
+  ],
+  "bus": [
+   [
+    "uri-ng",
+    "sasakyan"
+   ]
+  ],
+  "busog": [
+   [
+    "kasalungat",
+    "gutom"
+   ]
+  ],
+  "butiki": [
+   [
+    "uri-ng",
+    "hayop"
+   ]
+  ],
+  "buwaya": [
+   [
+    "uri-ng",
+    "hayop"
+   ]
+  ],
+  "daga": [
+   [
+    "uri-ng",
+    "hayop"
+   ]
+  ],
+  "dahon": [
+   [
+    "bahagi-ng",
+    "puno"
+   ]
+  ],
+  "daigdig": [
+   [
+    "kasingkahulugan",
+    "mundo"
+   ]
+  ],
+  "dalandan": [
+   [
+    "uri-ng",
+    "prutas"
+   ]
+  ],
+  "damo": [
+   [
+    "uri-ng",
+    "halaman"
+   ]
+  ],
+  "dasal": [
+   [
+    "kasingkahulugan",
+    "panalangin"
+   ]
+  ],
+  "dikya": [
+   [
+    "uri-ng",
+    "hayop"
+   ],
+   [
+    "nasa",
+    "dagat"
+   ]
+  ],
+  "dila": [
+   [
+    "bahagi-ng",
+    "bibig"
+   ]
+  ],
+  "dilaw": [
+   [
+    "uri-ng",
+    "kulay"
+   ]
+  ],
+  "doktor": [
+   [
+    "nasa",
+    "ospital"
+   ]
+  ],
+  "drayber": [
+   [
+    "kasingkahulugan",
+    "tsuper"
+   ]
+  ],
+  "dyaryo": [
+   [
+    "kasingkahulugan",
+    "pahayagan"
+   ]
+  ],
+  "dyip": [
+   [
+    "uri-ng",
+    "sasakyan"
+   ]
+  ],
+  "elepante": [
+   [
+    "uri-ng",
+    "hayop"
+   ]
+  ],
+  "eroplano": [
+   [
+    "uri-ng",
+    "sasakyan"
+   ]
+  ],
+  "eskuwela": [
+   [
+    "kasingkahulugan",
+    "paaralan"
+   ]
+  ],
+  "estasyon": [
+   [
+    "kasingkahulugan",
+    "istasyon"
+   ]
+  ],
+  "estudyante": [
+   [
+    "nasa",
+    "paaralan"
+   ]
+  ],
+  "gabi": [
+   [
+    "kasalungat",
+    "araw"
+   ]
+  ],
+  "gata": [
+   [
+    "gawa-sa",
+    "niyog"
+   ]
+  ],
+  "gubat": [
+   [
+    "kasingkahulugan",
+    "kagubatan"
+   ]
+  ],
+  "guro": [
+   [
+    "nasa",
+    "paaralan"
+   ]
+  ],
+  "gutom": [
+   [
+    "kasalungat",
+    "busog"
+   ]
+  ],
+  "hagdan": [
+   [
+    "bahagi-ng",
+    "bahay"
+   ]
+  ],
+  "hapon": [
+   [
+    "bahagi-ng",
+    "araw"
+   ]
+  ],
+  "harap": [
+   [
+    "kasalungat",
+    "likod"
+   ]
+  ],
+  "hipon": [
+   [
+    "uri-ng",
+    "hayop"
+   ]
+  ],
+  "ibon": [
+   [
+    "uri-ng",
+    "hayop"
+   ]
+  ],
+  "ilong": [
+   [
+    "bahagi-ng",
+    "mukha"
+   ]
+  ],
+  "ina": [
+   [
+    "kasingkahulugan",
+    "nanay"
+   ]
+  ],
+  "init": [
+   [
+    "kasalungat",
+    "lamig"
+   ]
+  ],
+  "isda": [
+   [
+    "uri-ng",
+    "hayop"
+   ],
+   [
+    "nasa",
+    "dagat"
+   ]
+  ],
+  "isla": [
+   [
+    "kasingkahulugan",
+    "pulo"
+   ]
+  ],
+  "istasyon": [
+   [
+    "kasingkahulugan",
+    "estasyon"
+   ]
+  ],
+  "itim": [
+   [
+    "kasalungat",
+    "puti"
+   ],
+   [
+    "uri-ng",
+    "kulay"
+   ]
+  ],
+  "kabayo": [
+   [
+    "uri-ng",
+    "hayop"
+   ]
+  ],
+  "kagubatan": [
+   [
+    "kasingkahulugan",
+    "gubat"
+   ]
+  ],
+  "kahel": [
+   [
+    "uri-ng",
+    "kulay"
+   ]
+  ],
+  "kalabasa": [
+   [
+    "uri-ng",
+    "gulay"
+   ]
+  ],
+  "kalabaw": [
+   [
+    "uri-ng",
+    "hayop"
+   ],
+   [
+    "nasa",
+    "bukid"
+   ]
+  ],
+  "kalan": [
+   [
+    "nasa",
+    "kusina"
+   ]
+  ],
+  "kama": [
+   [
+    "nasa",
+    "silid"
+   ]
+  ],
+  "kamay": [
+   [
+    "bahagi-ng",
+    "katawan"
+   ]
+  ],
+  "kamote": [
+   [
+    "uri-ng",
+    "gulay"
+   ]
+  ],
+  "kanin": [
+   [
+    "gawa-sa",
+    "bigas"
+   ]
+  ],
+  "kanluran": [
+   [
+    "kasalungat",
+    "silangan"
+   ]
+  ],
+  "kanta": [
+   [
+    "kasingkahulugan",
+    "awit"
+   ]
+  ],
+  "kapre": [
+   [
+    "nasa",
+    "puno"
+   ]
+  ],
+  "kare-kare": [
+   [
+    "uri-ng",
+    "ulam"
+   ]
+  ],
+  "kawayan": [
+   [
+    "uri-ng",
+    "halaman"
+   ]
+  ],
+  "kayumanggi": [
+   [
+    "uri-ng",
+    "kulay"
+   ]
+  ],
+  "kotse": [
+   [
+    "uri-ng",
+    "sasakyan"
+   ]
+  ],
+  "kubo": [
+   [
+    "gawa-sa",
+    "kawayan"
+   ]
+  ],
+  "kuko": [
+   [
+    "bahagi-ng",
+    "kamay"
+   ]
+  ],
+  "kuneho": [
+   [
+    "uri-ng",
+    "hayop"
+   ]
+  ],
+  "kusina": [
+   [
+    "bahagi-ng",
+    "bahay"
+   ]
+  ],
+  "kusinero": [
+   [
+    "nasa",
+    "kusina"
+   ]
+  ],
+  "kuwento": [
+   [
+    "kasingkahulugan",
+    "kwento"
+   ]
+  ],
+  "kwento": [
+   [
+    "kasingkahulugan",
+    "kuwento"
+   ]
+  ],
+  "labas": [
+   [
+    "kasalungat",
+    "loob"
+   ]
+  ],
+  "lalamunan": [
+   [
+    "bahagi-ng",
+    "katawan"
+   ]
+  ],
+  "lalawigan": [
+   [
+    "bahagi-ng",
+    "bansa"
+   ]
+  ],
+  "lamig": [
+   [
+    "kasalungat",
+    "init"
+   ]
+  ],
+  "lamok": [
+   [
+    "uri-ng",
+    "hayop"
+   ]
+  ],
+  "langaw": [
+   [
+    "uri-ng",
+    "hayop"
+   ]
+  ],
+  "langgam": [
+   [
+    "uri-ng",
+    "hayop"
+   ]
+  ],
+  "lapit": [
+   [
+    "kasalungat",
+    "layo"
+   ]
+  ],
+  "larawan": [
+   [
+    "kasingkahulugan",
+    "litrato"
+   ]
+  ],
+  "layo": [
+   [
+    "kasalungat",
+    "lapit"
+   ]
+  ],
+  "leche flan": [
+   [
+    "gawa-sa",
+    "gatas"
+   ],
+   [
+    "gawa-sa",
+    "itlog"
+   ]
+  ],
+  "leeg": [
+   [
+    "bahagi-ng",
+    "katawan"
+   ]
+  ],
+  "libro": [
+   [
+    "kasingkahulugan",
+    "aklat"
+   ],
+   [
+    "nasa",
+    "silid-aklatan"
+   ]
+  ],
+  "liham": [
+   [
+    "kasingkahulugan",
+    "sulat"
+   ]
+  ],
+  "likod": [
+   [
+    "kasalungat",
+    "harap"
+   ],
+   [
+    "bahagi-ng",
+    "katawan"
+   ]
+  ],
+  "lila": [
+   [
+    "uri-ng",
+    "kulay"
+   ]
+  ],
+  "litrato": [
+   [
+    "kasingkahulugan",
+    "larawan"
+   ]
+  ],
+  "lobo": [
+   [
+    "uri-ng",
+    "hayop"
+   ]
+  ],
+  "loob": [
+   [
+    "kasalungat",
+    "labas"
+   ]
+  ],
+  "lugaw": [
+   [
+    "gawa-sa",
+    "bigas"
+   ]
+  ],
+  "magsasaka": [
+   [
+    "nasa",
+    "bukid"
+   ]
+  ],
+  "mahal": [
+   [
+    "kasalungat",
+    "mura"
+   ]
+  ],
+  "mahirap": [
+   [
+    "kasalungat",
+    "mayaman"
+   ]
+  ],
+  "malunggay": [
+   [
+    "uri-ng",
+    "gulay"
+   ]
+  ],
+  "mangga": [
+   [
+    "uri-ng",
+    "prutas"
+   ]
+  ],
+  "mangingisda": [
+   [
+    "nasa",
+    "dagat"
+   ]
+  ],
+  "manok": [
+   [
+    "uri-ng",
+    "hayop"
+   ]
+  ],
+  "mata": [
+   [
+    "bahagi-ng",
+    "mukha"
+   ]
+  ],
+  "matanda": [
+   [
+    "kasalungat",
+    "bata"
+   ]
+  ],
+  "mayaman": [
+   [
+    "kasalungat",
+    "mahirap"
+   ]
+  ],
+  "miting": [
+   [
+    "kasingkahulugan",
+    "pulong"
+   ]
+  ],
+  "motorsiklo": [
+   [
+    "uri-ng",
+    "sasakyan"
+   ]
+  ],
+  "mukha": [
+   [
+    "bahagi-ng",
+    "katawan"
+   ]
+  ],
+  "mundo": [
+   [
+    "kasingkahulugan",
+    "daigdig"
+   ]
+  ],
+  "mura": [
+   [
+    "kasalungat",
+    "mahal"
+   ]
+  ],
+  "nanay": [
+   [
+    "kasingkahulugan",
+    "ina"
+   ]
+  ],
+  "nars": [
+   [
+    "nasa",
+    "ospital"
+   ]
+  ],
+  "ngipin": [
+   [
+    "bahagi-ng",
+    "bibig"
+   ]
+  ],
+  "oso": [
+   [
+    "uri-ng",
+    "hayop"
+   ]
+  ],
+  "paa": [
+   [
+    "bahagi-ng",
+    "katawan"
+   ]
+  ],
+  "paaralan": [
+   [
+    "kasingkahulugan",
+    "eskuwela"
+   ]
+  ],
+  "pader": [
+   [
+    "bahagi-ng",
+    "bahay"
+   ]
+  ],
+  "pagong": [
+   [
+    "uri-ng",
+    "hayop"
+   ]
+  ],
+  "pahayagan": [
+   [
+    "kasingkahulugan",
+    "dyaryo"
+   ]
+  ],
+  "palad": [
+   [
+    "bahagi-ng",
+    "kamay"
+   ]
+  ],
+  "palaka": [
+   [
+    "uri-ng",
+    "hayop"
+   ]
+  ],
+  "palay": [
+   [
+    "nasa",
+    "bukid"
+   ]
+  ],
+  "palengke": [
+   [
+    "kasingkahulugan",
+    "pamilihan"
+   ]
+  ],
+  "pamilihan": [
+   [
+    "kasingkahulugan",
+    "palengke"
+   ]
+  ],
+  "panalangin": [
+   [
+    "kasingkahulugan",
+    "dasal"
+   ]
+  ],
+  "panauhin": [
+   [
+    "kasingkahulugan",
+    "bisita"
+   ]
+  ],
+  "pangulo": [
+   [
+    "kasingkahulugan",
+    "presidente"
+   ]
+  ],
+  "paniki": [
+   [
+    "uri-ng",
+    "hayop"
+   ]
+  ],
+  "papel": [
+   [
+    "gawa-sa",
+    "kahoy"
+   ]
+  ],
+  "pari": [
+   [
+    "nasa",
+    "simbahan"
+   ]
+  ],
+  "paruparo": [
+   [
+    "uri-ng",
+    "hayop"
+   ]
+  ],
+  "pasyente": [
+   [
+    "nasa",
+    "ospital"
+   ]
+  ],
+  "patay": [
+   [
+    "kasalungat",
+    "buhay"
+   ]
+  ],
+  "pating": [
+   [
+    "uri-ng",
+    "isda"
+   ],
+   [
+    "nasa",
+    "dagat"
+   ]
+  ],
+  "pinggan": [
+   [
+    "kasingkahulugan",
+    "plato"
+   ]
+  ],
+  "pinipig": [
+   [
+    "gawa-sa",
+    "palay"
+   ]
+  ],
+  "pinto": [
+   [
+    "bahagi-ng",
+    "bahay"
+   ]
+  ],
+  "pintuan": [
+   [
+    "bahagi-ng",
+    "bahay"
+   ]
+  ],
+  "pisngi": [
+   [
+    "bahagi-ng",
+    "mukha"
+   ]
+  ],
+  "plato": [
+   [
+    "kasingkahulugan",
+    "pinggan"
+   ]
+  ],
+  "presidente": [
+   [
+    "kasingkahulugan",
+    "pangulo"
+   ]
+  ],
+  "pula": [
+   [
+    "uri-ng",
+    "kulay"
+   ]
+  ],
+  "pulo": [
+   [
+    "kasingkahulugan",
+    "isla"
+   ]
+  ],
+  "pulong": [
+   [
+    "kasingkahulugan",
+    "miting"
+   ]
+  ],
+  "puno": [
+   [
+    "uri-ng",
+    "halaman"
+   ]
+  ],
+  "purok": [
+   [
+    "bahagi-ng",
+    "barangay"
+   ]
+  ],
+  "pusa": [
+   [
+    "uri-ng",
+    "hayop"
+   ]
+  ],
+  "puso": [
+   [
+    "bahagi-ng",
+    "katawan"
+   ]
+  ],
+  "puti": [
+   [
+    "kasalungat",
+    "itim"
+   ],
+   [
+    "uri-ng",
+    "kulay"
+   ]
+  ],
+  "rosas": [
+   [
+    "uri-ng",
+    "bulaklak"
+   ]
+  ],
+  "saging": [
+   [
+    "uri-ng",
+    "prutas"
+   ]
+  ],
+  "sagot": [
+   [
+    "kasalungat",
+    "tanong"
+   ]
+  ],
+  "sala": [
+   [
+    "bahagi-ng",
+    "bahay"
+   ]
+  ],
+  "sampaguita": [
+   [
+    "uri-ng",
+    "bulaklak"
+   ]
+  ],
+  "sara": [
+   [
+    "kasalungat",
+    "bukas"
+   ]
+  ],
+  "sibuyas": [
+   [
+    "uri-ng",
+    "gulay"
+   ]
+  ],
+  "silangan": [
+   [
+    "kasalungat",
+    "kanluran"
+   ]
+  ],
+  "silid": [
+   [
+    "bahagi-ng",
+    "bahay"
+   ]
+  ],
+  "simula": [
+   [
+    "kasalungat",
+    "tapos"
+   ]
+  ],
+  "singsing": [
+   [
+    "gawa-sa",
+    "ginto"
+   ]
+  ],
+  "sinigang": [
+   [
+    "uri-ng",
+    "ulam"
+   ]
+  ],
+  "sitaw": [
+   [
+    "uri-ng",
+    "gulay"
+   ]
+  ],
+  "sitio": [
+   [
+    "bahagi-ng",
+    "barangay"
+   ]
+  ],
+  "siyensiya": [
+   [
+    "kasingkahulugan",
+    "agham"
+   ]
+  ],
+  "sulat": [
+   [
+    "kasingkahulugan",
+    "liham"
+   ]
+  ],
+  "tabla": [
+   [
+    "gawa-sa",
+    "kahoy"
+   ]
+  ],
+  "tag-araw": [
+   [
+    "kasingkahulugan",
+    "tag-init"
+   ]
+  ],
+  "tag-init": [
+   [
+    "kasalungat",
+    "taglamig"
+   ],
+   [
+    "kasingkahulugan",
+    "tag-araw"
+   ]
+  ],
+  "taglamig": [
+   [
+    "kasalungat",
+    "tag-init"
+   ]
+  ],
+  "taksi": [
+   [
+    "uri-ng",
+    "sasakyan"
+   ]
+  ],
+  "talong": [
+   [
+    "uri-ng",
+    "gulay"
+   ]
+  ],
+  "tanghali": [
+   [
+    "bahagi-ng",
+    "araw"
+   ]
+  ],
+  "tanong": [
+   [
+    "kasalungat",
+    "sagot"
+   ]
+  ],
+  "tapos": [
+   [
+    "kasalungat",
+    "simula"
+   ]
+  ],
+  "tatay": [
+   [
+    "kasingkahulugan",
+    "ama"
+   ]
+  ],
+  "tigre": [
+   [
+    "uri-ng",
+    "hayop"
+   ],
+   [
+    "nasa",
+    "gubat"
+   ]
+  ],
+  "tinda": [
+   [
+    "kasalungat",
+    "bili"
+   ]
+  ],
+  "tinik": [
+   [
+    "bahagi-ng",
+    "rosas"
+   ]
+  ],
+  "tito": [
+   [
+    "kasingkahulugan",
+    "tiyo"
+   ]
+  ],
+  "tiyan": [
+   [
+    "bahagi-ng",
+    "katawan"
+   ]
+  ],
+  "tiyo": [
+   [
+    "kasingkahulugan",
+    "tito"
+   ]
+  ],
+  "totoo": [
+   [
+    "kasingkahulugan",
+    "tunay"
+   ]
+  ],
+  "trak": [
+   [
+    "uri-ng",
+    "sasakyan"
+   ]
+  ],
+  "tren": [
+   [
+    "uri-ng",
+    "sasakyan"
+   ]
+  ],
+  "tsuper": [
+   [
+    "kasingkahulugan",
+    "drayber"
+   ]
+  ],
+  "tuhod": [
+   [
+    "bahagi-ng",
+    "katawan"
+   ]
+  ],
+  "tunay": [
+   [
+    "kasingkahulugan",
+    "totoo"
+   ]
+  ],
+  "tuta": [
+   [
+    "uri-ng",
+    "aso"
+   ]
+  ],
+  "ubas": [
+   [
+    "uri-ng",
+    "prutas"
+   ]
+  ],
+  "ulap": [
+   [
+    "nasa",
+    "langit"
+   ]
+  ],
+  "ulo": [
+   [
+    "bahagi-ng",
+    "katawan"
+   ]
+  ],
+  "umaga": [
+   [
+    "bahagi-ng",
+    "araw"
+   ]
+  ],
+  "unggoy": [
+   [
+    "uri-ng",
+    "hayop"
+   ],
+   [
+    "nasa",
+    "gubat"
+   ]
+  ],
+  "uwak": [
+   [
+    "uri-ng",
+    "ibon"
+   ]
+  ]
+ }
+}

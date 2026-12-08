@@ -17,7 +17,7 @@ ocm: "100-120 Orientation and methods, 180 Total culture, 550 Individuation"
 
 ## Ugat · the root
 
-- *Itinuro sa akin ni Rose ang kahulugan ng kapwa.* · Rose taught me what kapwa means.
+- *Kapwa ko si Rose.* · Rose is my kapwa, part of my shared self.
 - person:: [[Rose]]
 
 ## Mga sangay · twigs

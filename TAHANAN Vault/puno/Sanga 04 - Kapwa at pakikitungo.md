@@ -17,7 +17,7 @@ ocm: "570 Interpersonal relations, 580 Marriage"
 
 ## Ugat · the root
 
-- *Nagmano ako sa lola ni Rose.* · I did the mano to Rose's grandmother.
+- *Magalang ako kapag kasama ko si Rose.* · I am polite when I am with Rose.
 - person:: [[Rose]]
 
 ## Mga sangay · twigs

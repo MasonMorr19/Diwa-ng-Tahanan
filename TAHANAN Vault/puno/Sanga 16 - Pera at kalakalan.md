@@ -17,7 +17,7 @@ ocm: "430 Exchange, 440 Marketing, 450 Finance"
 
 ## Ugat · the root
 
-- *Bumili si Rose ng mangga sa palengke.* · Rose bought mangoes at the market.
+- *Bibili ako ng mangga para kay Rose sa palengke.* · I will buy mangoes for Rose at the market.
 - person:: [[Rose]]
 
 ## Mga sangay · twigs

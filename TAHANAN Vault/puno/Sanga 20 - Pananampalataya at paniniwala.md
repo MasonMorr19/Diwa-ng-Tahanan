@@ -17,7 +17,7 @@ ocm: "770 Religious beliefs, 780 Religious practices"
 
 ## Ugat · the root
 
-- *Nagdasal si Rose sa simbahan.* · Rose prayed at church.
+- *Ipagdarasal ko si Rose.* · I will pray for Rose.
 - person:: [[Rose]]
 
 ## Mga sangay · twigs
