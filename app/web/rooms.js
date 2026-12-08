@@ -275,20 +275,16 @@ R.nest = {
       groups = Object.entries(by).sort((a, b) => b[1].length - a[1].length);
     }
     const ringOf = (list) => list.some((l) => l.name === D.rose.home);
-    // nested circles: each group a circle sized by its loci, Rose's home circle marked
+    // nested circles: each group a circle sized by its loci, Rose's home circle marked.
+    // They sit side by side in a wrapping row (HTML, not one fixed SVG), so they never overlap or clip on any screen.
     let svg = '';
     if (groups) {
-      const n = groups.length, W = 760, H = 420, cx = W / 2, cy = H / 2;
-      svg = `<svg viewBox="0 0 ${W} ${H}" style="width:100%">` + `<circle cx="${cx}" cy="${cy}" r="196" fill="none" stroke="#2a3752"/>`;
-      groups.forEach(([name, list], k) => {
-        const a = -Math.PI / 2 + (k * 2 * Math.PI) / n, rr = n === 1 ? 0 : 118;
-        const x = cx + rr * Math.cos(a), y = cy + rr * Math.sin(a), r = Math.min(150, 34 + 14 * list.length) * (n === 1 ? 1.2 : 1);
-        const mine = ringOf(list);
-        svg += `<g class="locus-dot" data-p="${esc(path.concat([name]).join('|'))}" style="cursor:pointer"><circle cx="${x}" cy="${y}" r="${r}" fill="${mine ? 'rgba(217,138,154,.14)' : 'rgba(92,140,130,.10)'}" stroke="${mine ? '#d98a9a' : '#5c8c82'}" stroke-width="2"/>`
-          + `<text x="${x}" y="${y - 4}" text-anchor="middle" font-family="Tahanan PH Scripts, Cormorant Garamond" font-size="22" font-style="italic" fill="#f1ead9">${esc(name)}</text>`
-          + `<text x="${x}" y="${y + 16}" text-anchor="middle" font-size="11.5" fill="#a9a798" font-family="Tahanan PH Scripts, Inter">${list.length} ${list.length === 1 ? 'locus' : 'loci'}${mine ? ' · Rose’s home' : ''}</text></g>`;
-      });
-      svg += '</svg>';
+      const most = Math.max(...groups.map(([, list]) => list.length));
+      svg = `<div class="nest-row">` + groups.map(([name, list]) => {
+        const mine = ringOf(list), d = Math.round(130 + 110 * Math.sqrt(list.length / most));
+        return `<a class="nest-ring locus-dot${mine ? ' mine' : ''}" data-p="${esc(path.concat([name]).join('|'))}" href="#/nest?p=${encodeURIComponent(path.concat([name]).join('|'))}" style="--d:${d}px">`
+          + `<span class="nest-name">${esc(name)}</span><span class="nest-sub">${list.length} ${list.length === 1 ? 'locus' : 'loci'}${mine ? ' · Rose’s home' : ''}</span></a>`;
+      }).join('') + `</div>`;
     }
     view.innerHTML = `<p class="eyebrow">Pugad · the nested hearth</p><h1>From the wide world to the hearth</h1>
     <p class="sub">Places sit inside places, like nesting bowls: the world holds the islands, the islands hold the provinces, the provinces hold your loci, and each locus holds its <i>pook</i>: real barangays and villages, each with three rooms. Click a circle to go in. ${home ? `Rose’s home, ${esc(home.name)}, sits in ${esc(home.geo.region)}, ${esc(home.geo.island)}.` : ''}</p>
@@ -472,8 +468,29 @@ R.map = {
         const p = pooks.find((x) => x.name === wantPook);
         if (p) { showLocus(p.locus, p.name); map.setView([p.geo.lat, p.geo.lon], 12); }
       }
-      const crowd = () => box.classList.toggle('far', map.getZoom() < 7.5);
-      map.on('zoomend', crowd); crowd();
+      // Keep the permanent name labels from piling up: Baybayin hides when zoomed out, and a
+      // label that would sit on top of one already shown waits until you zoom in (home first,
+      // then capitals, then the rest; hovering a dot still shows its name).
+      const tips = pts.map((l) => ({ l, m: null }));
+      map.eachLayer((ly) => { const t = ly.getTooltip && ly.getTooltip(); if (t && t.options.permanent) { const it = tips.find((x) => ly.getLatLng && x.l.geo.lat === ly.getLatLng().lat && x.l.geo.lon === ly.getLatLng().lng); if (it) it.m = ly; } });
+      const rank = (l) => (l.name === D.rose.home ? 0 : l.capital ? 1 : 2);
+      tips.sort((p, q) => rank(p.l) - rank(q.l));
+      const declutter = () => {
+        box.classList.toggle('far', map.getZoom() < 7.5);
+        const shown = [], frame = box.getBoundingClientRect();
+        tips.forEach(({ m }) => {
+          const el = m && m.getTooltip() && m.getTooltip().getElement();
+          if (!el) return;
+          el.style.visibility = '';
+          if (getComputedStyle(el).display === 'none') return;
+          const r = el.getBoundingClientRect();
+          const clash = shown.some((q) => r.left < q.right + 2 && r.right > q.left - 2 && r.top < q.bottom + 1 && r.bottom > q.top - 1);
+          const off = r.right > frame.right + 1 || r.left < frame.left - 1;
+          if (clash || off) el.style.visibility = 'hidden'; else shown.push(r);
+        });
+      };
+      tips.forEach(({ m }) => { if (!m) return; m.on('mouseover', () => { const el = m.getTooltip().getElement(); if (el) { el.style.visibility = ''; el.style.zIndex = 900; } }); m.on('mouseout', () => { const el = m.getTooltip().getElement(); if (el) el.style.zIndex = ''; declutter(); }); });
+      map.on('zoomend moveend', declutter); declutter();
       view.querySelectorAll('[data-fly]').forEach((btn) => { btn.onclick = () => {
         const l = pts.find((x) => x.name === btn.dataset.fly);
         if (l) { map.flyTo([l.geo.lat, l.geo.lon], 8, { duration: 1.2 }); showLocus(l.name); } else map.flyToBounds(islands, { duration: 1.2 });
@@ -617,13 +634,29 @@ function canvasSVG(cv, esc) {
   const minX = Math.min(...xs) - 40, minY = Math.min(...ys) - 40, W = Math.max(...xs) - minX + 40, H = Math.max(...ys) - minY + 40;
   const byId = Object.fromEntries(cv.nodes.map((n) => [n.id, n]));
   const c = (n) => [n.x + n.width / 2, n.y + n.height / 2];
+  // Edge labels go on top of the cards, at the first spot along their line that covers no card and no other label.
+  const placed = [], hits = (r, q) => r.x < q.x + q.w && r.x + r.w > q.x && r.y < q.y + q.h && r.y + r.h > q.y;
+  const cards = cv.nodes.map((n) => ({ x: n.x, y: n.y, w: n.width, h: n.height }));
+  let labels = '';
   const edges = cv.edges.map((e) => { const a = byId[e.fromNode], b = byId[e.toNode]; if (!a || !b) return ''; const [x1, y1] = c(a), [x2, y2] = c(b);
-    return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#c6a15b" stroke-opacity=".55" stroke-width="3"/>${e.label ? `<text x="${(x1 + x2) / 2}" y="${(y1 + y2) / 2 - 6}" text-anchor="middle" font-size="22" fill="#e6c98a" font-family="Tahanan PH Scripts, Inter" paint-order="stroke" stroke="#0b1424" stroke-width="6">${esc(e.label)}</text>` : ''}`; }).join('');
+    if (e.label) {
+      const w = String(e.label).length * 12 + 12, h = 28;
+      const at = (t) => { const x = x1 + (x2 - x1) * t, y = y1 + (y2 - y1) * t; return { x: x - w / 2, y: y - h / 2, w, h, cx: x, cy: y }; };
+      const tries = [0.5, 0.4, 0.6, 0.3, 0.7, 0.2, 0.8].map(at);
+      const mid = at(0.5), nudge = [];
+      for (let i = -6; i <= 6; i++) for (let j = -6; j <= 6; j++) nudge.push({ ...mid, x: mid.x + i * 30, cx: mid.cx + i * 30, y: mid.y + j * 16, cy: mid.cy + j * 16, d: i * i * 900 + j * j * 256 });
+      nudge.sort((p, q) => p.d - q.d);
+      const free = (r) => !cards.some((q) => hits(r, q)) && !placed.some((q) => hits(r, q));
+      const box = tries.find(free) || nudge.find(free) || tries.find((r) => !placed.some((q) => hits(r, q))) || tries[0];
+      placed.push(box);
+      labels += `<text x="${box.cx}" y="${box.cy + 8}" text-anchor="middle" font-size="22" fill="#e6c98a" font-family="Tahanan PH Scripts, Inter" paint-order="stroke" stroke="#0b1424" stroke-width="6">${esc(e.label)}</text>`;
+    }
+    return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#c6a15b" stroke-opacity=".55" stroke-width="3"/>`; }).join('');
   const nodes = cv.nodes.map((n) => { const col = CANVAS_COLORS[n.color] || '#3d5a6c';
     const body = n.type === 'text' ? (n.html || esc(n.label)) : `<b style="font-size:30px">${esc(n.label)}</b>`;
     return `<g ${n.note ? `data-note="${esc(n.note)}" style="cursor:pointer"` : ''}><rect x="${n.x}" y="${n.y}" width="${n.width}" height="${n.height}" rx="18" fill="#132036" stroke="${col}" stroke-width="${n.note ? 4 : 2}"/>
-      <foreignObject x="${n.x + 12}" y="${n.y + 10}" width="${n.width - 24}" height="${n.height - 20}"><div xmlns="http://www.w3.org/1999/xhtml" class="cv-node" style="display:flex;align-items:center;justify-content:center;height:100%;text-align:center;color:#f1ead9;font:22px/1.3 'Tahanan PH Scripts',Inter,sans-serif;overflow:hidden">${body}</div></foreignObject></g>`; }).join('');
-  return `<svg class="canvas-map" viewBox="${minX} ${minY} ${W} ${H}" data-vb="${minX} ${minY} ${W} ${H}" style="width:100%;height:520px;background:#0b1424;border-radius:14px;touch-action:none">${edges}${nodes}</svg>`;
+      <foreignObject x="${n.x + 12}" y="${n.y + 10}" width="${n.width - 24}" height="${n.height - 20}"><div xmlns="http://www.w3.org/1999/xhtml" class="cv-node" style="display:flex;align-items:center;justify-content:center;height:100%;text-align:center;color:#f1ead9;font:22px/1.3 'Tahanan PH Scripts',Inter,sans-serif;overflow:hidden"><div>${body}</div></div></foreignObject></g>`; }).join('');
+  return `<svg class="canvas-map" viewBox="${minX} ${minY} ${W} ${H}" data-vb="${minX} ${minY} ${W} ${H}" style="width:100%;height:520px;background:#0b1424;border-radius:14px;touch-action:none">${edges}${nodes}${labels}</svg>`;
 }
 function panZoom(svg) {
   if (!svg) return;

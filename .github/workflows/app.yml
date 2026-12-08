@@ -33,3 +33,6 @@ jobs:
 
       - name: Check every room fits phone and tablet screens
         run: node app/tests/fit.js
+
+      - name: Check no text overlaps other text (desktop and phone, normal and A+)
+        run: node app/tests/overlap.js

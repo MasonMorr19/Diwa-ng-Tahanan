@@ -705,7 +705,7 @@ body{font-size:calc(1rem - var(--en-down))}
 #mod-wheels .whl-spin-grid { display: grid; grid-template-columns: 360px 1fr; gap: 22px; align-items: start; }
 #mod-wheels .whl-wheel-card { text-align: center; }
 #mod-wheels .whl-wheel-hint { font-size: calc(11.5px*var(--fz,1)); color: #7c8499; line-height: 1.5; margin: 6px 0 0; }
-#mod-wheels svg.whl-svg { width: 100%; max-width: 320px; height: auto; }
+#mod-wheels svg.whl-svg { width: 100%; max-width: 440px; height: auto; }
 #mod-wheels .whl-arc { fill: var(--night-2); stroke: var(--panel-edge); stroke-width: 1; cursor: pointer; transition: fill 0.2s; }
 #mod-wheels .whl-arc:hover { fill: #1d2a47; }
 #mod-wheels .whl-arc.on-aspect { fill: var(--brass); }
@@ -715,9 +715,11 @@ body{font-size:calc(1rem - var(--en-down))}
 #mod-wheels .whl-arc-label { fill: var(--capiz-dim); font-family: 'Inter', sans-serif; font-size: calc(10.5px*var(--fz,1)); pointer-events: none; }
 #mod-wheels .whl-arc-label.on { fill: var(--night); font-weight: 600; }
 #mod-wheels .whl-arc-label.off { opacity: 0.4; }
+#mod-wheels .whl-arc-label.outer { fill: var(--capiz-dim); font-size: calc(13px*var(--fz,1)); }
+#mod-wheels .whl-arc-label.outer.on { fill: #e6c374; }
 #mod-wheels .whl-hub { fill: var(--night); stroke: var(--panel-edge); }
-#mod-wheels .whl-hub-root { fill: var(--capiz); font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 600; font-size: calc(26px*var(--fz,1)); text-anchor: middle; }
-#mod-wheels .whl-hub-en { fill: var(--capiz-dim); font-family: 'Inter', sans-serif; font-size: calc(9.5px*var(--fz,1)); text-anchor: middle; }
+#mod-wheels .whl-hub-root { fill: var(--capiz); font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 600; font-size: min(calc(26px*var(--fz,1)), 34px); text-anchor: middle; }
+#mod-wheels .whl-hub-en { fill: var(--capiz-dim); font-family: 'Inter', sans-serif; font-size: min(calc(9.5px*var(--fz,1)), 13px); text-anchor: middle; }
 #mod-wheels .whl-controls { display: flex; flex-direction: column; gap: 14px; }
 #mod-wheels .whl-row { display: flex; gap: 8px; }
 #mod-wheels .whl-row .sel { flex: 1; }
@@ -1649,7 +1651,7 @@ p, li, td, th, h1, h2, h3, h4, .genii-card, .mode-btn { overflow-wrap: anywhere;
     <h1 class="title">Palace Builder</h1>
     <p class="sub"><span id="pal-count-loci">Thirteen</span> loci, seven stations each. Every station starts with the seal from your vault (item, meaning, image, statue, action, peg and sentence). Change anything to make it yours, and the Contraction Walk becomes your review route.</p>
   </header>
-<!-- guide:palace --><details class="chamber-guide" data-guide="palace"><summary>How to use Palace Builder · 2 minutes</summary><p>All 13 loci and 91 stations, already filled with the seals from your vault. Make each station your own.</p><ol><li>Choose a locus, then open a station. The seal (statue, action, peg, sentence) is shown under it.</li><li>Picture the statue doing the action at that spot. Say the station sentence aloud twice.</li><li>Change the item, meaning, sound or image if a better one comes to you. What you type wins over the vault version.</li><li>Tick <b>Watered today</b> when you have walked a station, and use <b>Walk this locus</b> to hear all seven in order.</li></ol><p><b>Sync with the spreadsheet</b> copies your stations out or pastes them back in.</p></details><!-- /guide -->
+<!-- guide:palace --><details class="chamber-guide" data-guide="palace"><summary>How to use Palace Builder · 2 minutes</summary><p>Every locus and station in your vault, already filled with its seals. Make each station your own.</p><ol><li>Choose a locus, then open a station. The seal (statue, action, peg, sentence) is shown under it.</li><li>Picture the statue doing the action at that spot. Say the station sentence aloud twice.</li><li>Change the item, meaning, sound or image if a better one comes to you. What you type wins over the vault version.</li><li>Tick <b>Watered today</b> when you have walked a station, and use <b>Walk this locus</b> to hear all seven in order.</li></ol><p><b>Sync with the spreadsheet</b> copies your stations out or pastes them back in.</p></details><!-- /guide -->
 
   <div class="pal-layout">
     <nav class="pal-list" id="pal-list" aria-label="Loci"></nav>
@@ -2274,13 +2276,15 @@ p, li, td, th, h1, h2, h3, h4, .genii-card, .mode-btn { overflow-wrap: anywhere;
 
   function wheelSVG(v) {
     const cx = 160, cy = 160;
-    let out = '<svg class="whl-svg" viewBox="0 0 320 320" role="img" aria-label="Aspect and focus wheels">';
+    let out = '<svg class="whl-svg" viewBox="-90 -4 500 344" role="img" aria-label="Aspect and focus wheels">';
     ASPECTS.forEach((a, k) => {
       const a0 = -90 + 120 * k + 2, a1 = -90 + 120 * (k + 1) - 2;
       const on = spin.aspect === k;
       const m = (a0 + a1) / 2 * Math.PI / 180;
       out += '<path class="whl-arc ' + (on ? 'on-aspect' : '') + '" data-aspect="' + k + '" d="' + arc(cx, cy, 108, 152, a0, a1) + '"></path>';
-      out += '<text class="whl-arc-label ' + (on ? 'on' : '') + '" x="' + (cx + 130 * Math.cos(m)).toFixed(1) + '" y="' + (cy + 130 * Math.sin(m) + 4).toFixed(1) + '" text-anchor="middle">' + a.name + '</text>';
+      // aspect names sit just outside the ring, so long names (Contemplated) never run across the coloured arcs
+      const ca = Math.cos(m), anc = ca > 0.3 ? 'start' : ca < -0.3 ? 'end' : 'middle';
+      out += '<text class="whl-arc-label outer ' + (on ? 'on' : '') + '" x="' + (cx + 160 * ca).toFixed(1) + '" y="' + (cy + 160 * Math.sin(m) + (anc === 'middle' ? 16 : 4)).toFixed(1) + '" text-anchor="' + anc + '">' + a.name + '</text>';
     });
     FOCUS_ORDER.forEach((f, k) => {
       const a0 = -90 + 120 * k + 2, a1 = -90 + 120 * (k + 1) - 2;
@@ -2292,7 +2296,7 @@ p, li, td, th, h1, h2, h3, h4, .genii-card, .mode-btn { overflow-wrap: anywhere;
     });
     out += '<circle class="whl-hub" cx="160" cy="160" r="54"></circle>';
     out += '<text class="whl-hub-root" x="160" y="163">' + esc(v.root) + '</text>';
-    out += '<text class="whl-hub-en" x="160" y="182">' + esc(v.en) + '</text>';
+    out += '<text class="whl-hub-en" x="160" y="186">' + esc(v.en) + '</text>';
     out += '</svg>';
     return out;
   }

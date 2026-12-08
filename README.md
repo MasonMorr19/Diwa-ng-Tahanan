@@ -86,7 +86,7 @@ Diwa-ng-Tahanan/
 │   ├── make_audio.bat/.sh    record Filipino neural-voice audio for every word and sentence
 │   ├── requirements.txt      streamlit (only needed for the Streamlit app)
 │   ├── tools/                make_audio.py, patch_classic.py
-│   ├── tests/                test_app.py (unit), smoke.js (Playwright, offline) and fit.js (screen fit)
+│   ├── tests/                test_app.py (unit), smoke.js (Playwright, offline), fit.js (screen fit) and overlap.js (no text on text)
 │   └── web/
 │       ├── index.html        the browser app (palace, drill, exercises, grammar, words, Rose check)
 │       ├── rooms.js          the extra rooms (forge, voice, nest, map, pegs, Baybayin, Rehiyon …)
@@ -487,6 +487,7 @@ Answers are saved in the browser with your other progress (`teach` in `progress.
 - **Clicking keeps your place.** Choosing a word, a note, a station or an answer inside a room no longer jumps to the top of the page; only moving to a different room starts at the top. `app/tests/smoke.js` checks both.
 - **A− / A+** in the top bar of both the main app and the six modules makes all text smaller or bigger (five steps, starting one step above normal). The choice is remembered in that browser and shared by both pages.
 - **Fits any screen at any text size.** On a phone the menus become one row you swipe sideways, side-by-side panels stack, wide tables scroll inside their own box, and long words break instead of pushing the page wider. `app/tests/fit.js` checks every room and all six modules at 320, 375, 412 and 768 px wide, at the normal text size and at the largest A+ size, and fails if anything sticks out.
+- **Nothing sits on top of anything else.** `app/tests/overlap.js` reads every visible line of text in every room and all six modules (map name labels and drawings included) on a desktop (1366 px) and a phone (390 px), at normal and A+ text, and fails if two lines cross. What it led to: the palace wheel gives each half of the circle its own column of names, pushed apart so Hawaii and Pinellas Park (and any loci added later) never collide, and on a phone it shows bigger names without the theme line; the Mapa hides Baybayin when zoomed out and holds back a name that would land on another one until you zoom in (Rose's home first, then capitals; hovering a dot still shows it); Pugad draws its places as separate circles side by side; table headers wrap only between words; the Aral maps put link labels where no card covers them; the Wheels module writes the aspect names outside the ring; the six modules' "Diwa ng Tahanan" button sits at the top instead of floating over the text.
 - **On the phone** the app lives as two claude.ai artifacts, republished together after every PR with the same version (`tools/phone/VERSION`: V_2 → V_2.1 → V_2.2 …):
   - **private** (only you): the full app, built with `python3 tools/build_phone.py` into `/home/user/diwa-phone`.
   - **public** (anyone with the link): `python3 tools/build_phone.py --same --public --out /home/user/diwa-phone-public`. Rose stays; every other person note is left out, and the second person in the examples is renamed *Bea*. The build stops if the old name is still anywhere.
@@ -553,7 +554,7 @@ Hermes writes **only** to `TAHANAN Vault/_drafts/hermes/`; drafts are merged by 
 | Workflow | Runs | Fails when |
 |---|---|---|
 | **Health check** (`health.yml`) | `tools/vault_health.py`, `app/build_data.py`, `py_compile` on all Python, `node --check` on all JS. Posts the report on the PR. | front matter is left unclosed, two notes share a name, a note shape the app reads is broken, or the build or compile fails. Broken links and weak notes are reported, not failed. |
-| **App** (`app.yml`) | `python -m unittest discover app/tests` and `tools/monthsary`, a full build, then `node app/tests/smoke.js`: headless Chromium opens every room offline; then `node app/tests/fit.js`: every room fits phone and tablet screens. | any test or room fails |
+| **App** (`app.yml`) | `python -m unittest discover app/tests` and `tools/monthsary`, a full build, then `node app/tests/smoke.js`: headless Chromium opens every room offline; then `node app/tests/fit.js`: every room fits phone and tablet screens; then `node app/tests/overlap.js`: no text overlaps other text. | any test or room fails |
 
 The health report covers:
 
@@ -573,6 +574,7 @@ python3 -m unittest discover app/tests        # unit tests
 python3 app/build_data.py                     # build + Rose check
 node app/tests/smoke.js                       # needs `npm i playwright` and Chromium
 node app/tests/fit.js                         # every room fits 320–768 px screens
+node app/tests/overlap.js                     # no text on top of other text, desktop and phone
 ```
 
 ---
