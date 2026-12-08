@@ -34,6 +34,13 @@ const ROUTES = ['', 'drill', 'forge', 'voice', 'study', 'exercises', 'nest', 'ma
   const dlg = await page.locator('#noteDlg').innerText();
   if (!/Learn more/i.test(dlg) || /not in the app yet/.test(dlg)) errors.push('pook note: no page or no learn-more links');
   await page.locator('#noteClose').click();
+  // Puno: Balete vines light up for the chosen branch and the toggle hides them
+  await page.goto(INDEX + '#/puno/05'); await page.waitForTimeout(400);
+  const lit = await page.locator('.p-vine.lit').count(), rows = await page.locator('.puno-net [data-pair]').count();
+  if (!lit || !rows) errors.push(`#/puno/05: Balete vines lit ${lit}, net rows ${rows}`);
+  await page.locator('#punoVines').click(); await page.waitForTimeout(300);
+  if (await page.locator('.p-vine').count()) errors.push('#/puno: Balete toggle did not hide the vines');
+  await page.locator('#punoVines').click(); await page.waitForTimeout(300);
   // progress survives a reload
   await page.goto(INDEX + '#/study'); await page.waitForTimeout(400);
   const box = page.locator('[data-t]').first();
