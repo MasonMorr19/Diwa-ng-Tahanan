@@ -70,6 +70,12 @@ const ROUTES = ['', 'drill', 'forge', 'voice', 'study', 'exercises', 'nest', 'ma
   if (!/10 of 10 new cards/.test(await page.textContent('#todayLine'))) errors.push('#/drill: today line did not count 10 new cards');
   const wk = await page.textContent('#weeks');
   if (!/This week you met [1-9]\d* new Tagalog word/.test(wk)) errors.push('#/drill: weekly tracker did not count this week\'s words');
+  // Tinig: short lines first, and heard words line up under the sentence
+  await page.goto(INDEX + '#/voice'); await page.waitForTimeout(300);
+  const vtl = (await page.textContent('#vTl')).trim().split(/\s+/).length;
+  if (vtl > 4) errors.push(`#/voice: first line should be short (level 1), got ${vtl} words`);
+  const al = await page.evaluate(() => JSON.stringify(window.DIWA_ALIGN(['kumain', 'na', 'ako'], ['kumain', 'ako', 'po'])));
+  if (al !== '[["kumain","kumain"],["na",""],["ako","ako"],["","po"]]') errors.push('#/voice: word alignment wrong: ' + al);
   // rooms point to each other: a word lists its sentences, a rule its drill and exercises, a verb its drill
   await page.goto(INDEX + '#/words/kain'); await page.waitForTimeout(300);
   if (!/Used in \d+ sentences/.test(await page.textContent('.links-box'))) errors.push('#/words/kain: no "used in N sentences"');
