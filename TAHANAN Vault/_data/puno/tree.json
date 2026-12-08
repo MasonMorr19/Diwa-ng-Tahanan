@@ -753,6 +753,12 @@
        "note": "Usapan - Short dialogues",
        "kind": "usapan",
        "tl": "Short dialogues"
+      },
+      {
+       "name": "Usapan - Po at opo",
+       "note": "Usapan - Po at opo",
+       "kind": "usapan",
+       "tl": "Po and opo, the respect ladder"
       }
      ],
      "seeds": []
@@ -2858,6 +2864,12 @@
        "note": "Usapan - Fillers",
        "kind": "usapan",
        "tl": "Fillers and talk words"
+      },
+      {
+       "name": "Usapan - Short spoken forms",
+       "note": "Usapan - Short spoken forms",
+       "kind": "usapan",
+       "tl": "Short spoken forms"
       }
      ],
      "seeds": [
@@ -3758,6 +3770,12 @@
        "note": "Usapan - Quick reactions",
        "kind": "usapan",
        "tl": "Quick reactions"
+      },
+      {
+       "name": "Usapan - Taglish",
+       "note": "Usapan - Taglish",
+       "kind": "usapan",
+       "tl": "Taglish, English inside Tagalog"
       }
      ],
      "seeds": []

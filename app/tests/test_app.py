@@ -121,7 +121,7 @@ class VaultBuild(unittest.TestCase):
         verses = [f for b in t["branches"] for tw in b["twigs"] for f in tw["fruit"] if f["kind"] == "tula"]
         self.assertGreaterEqual(len(verses), 9)
         talk = [f for b in t["branches"] for tw in b["twigs"] for f in tw["fruit"] if f["kind"] == "usapan"]
-        self.assertEqual(len(talk), 3, "three usapan sets hang on the tree")
+        self.assertEqual(len(talk), 6, "six usapan sets hang on the tree")
         cousins = [f for b in t["branches"] for tw in b["twigs"] for f in tw["fruit"] if f["kind"] == "pinsan"]
         self.assertGreaterEqual(len(cousins), 1)
         self.assertTrue(all(f.get("tl") for f in cousins))

@@ -351,7 +351,7 @@ Every riddle note has a **Why it works** section that explains the picture when 
 
 **Tula (short verse)** live in `tools/tree/verse_data.py`, written by `make_verse.py` into `tula/`. They come from public-domain Tagalog books on Project Gutenberg; the first is Aurelio Tolentino's *Dakilang Asal* (1907), a rhymed handbook of manners. Each note keeps the lines exactly as printed (old spelling such as *n~g*) next to my modern spelling and English, marked ⚠️, with any doubtful reading named. They hang on the tree as 📜 fruit.
 
-**Usapan (conversational Tagalog)** lives in `tools/tree/usapan_data.py`, written by `make_usapan.py` as three phrase sets in `phrases/`, so they also show in the Parirala room: *Usapan - Fillers* (*ano, kuwan, kasi, parang, basta, di ba, alam mo, pala, eh, naku, ayun*, each with what it does, who says it to whom and two sources), *Usapan - Quick reactions* (*Talaga?*, *Hindi nga?*, *Sabi ko na nga ba.*) and *Usapan - Short dialogues* (four tiny conversations). Every example line is a Tatoeba sentence checked against the vault bank, or quoted from a named source. They hang on the tree as 💬 fruit.
+**Usapan (conversational Tagalog)** lives in `tools/tree/usapan_data.py`, written by `make_usapan.py` as six phrase sets in `phrases/`, so they also show in the Parirala room: *Usapan - Fillers* (*ano, kuwan, kasi, parang, basta, di ba, alam mo, pala, eh, naku, ayun*, each with what it does, who says it to whom and two sources), *Usapan - Quick reactions* (*Talaga?*, *Hindi nga?*, *Sabi ko na nga ba.*) and *Usapan - Short dialogues* (four tiny conversations), *Usapan - Short spoken forms* (*'to, 'yan, 'yung, 'wag, 'di, ba't, ayoko, nung, meron* next to their book forms), *Usapan - Po at opo* (the same line said to a friend and to an elder, the rules, and where the sources disagree about *ho*) and *Usapan - Taglish* (*nag-enjoy, mag-shopping, magteteyk-awt* and the doubled-syllable rule). The De Vos *Learning Tagalog* course is one of the sources, summarised in my own words; no book text is copied. Every example line is a Tatoeba sentence checked against the vault bank, or quoted from a named source. They hang on the tree as 💬 fruit.
 
 **Old spelling is hidden by default.** Old printed forms (Starr 1909, Tolentino 1907, Santiago Vela 1905) sit in a closed `> [!old]- Old spelling` fold in every note, so Obsidian shows them only when you click. In the app, a note with such a fold gets a 📜 *Old spelling: hidden · show* switch at the top; it opens or closes every old-spelling fold and is remembered (`diwa-old-spelling`).
 
@@ -362,7 +362,7 @@ python3 tools/tree/make_fruit.py    # write idioms, expressions and anthropology
 python3 tools/tree/make_riddles.py  # write bugtong/ (riddles with two sources) and the Mga Bugtong hub
 python3 tools/tree/make_verse.py    # write tula/ (short verse from public-domain Tagalog books) and a hub per book
 python3 tools/tree/make_cousins.py  # write pinsan/ (Bisaya cousin words beside their Tagalog leaves)
-python3 tools/tree/make_usapan.py   # write the Usapan phrase sets (fillers, quick reactions, short dialogues)
+python3 tools/tree/make_usapan.py   # write the Usapan phrase sets (fillers, reactions, dialogues, short forms, po/opo, Taglish)
 python3 tools/tree/make_leaves.py   # write nouns that have Tatoeba evidence
 python3 tools/tree/make_verbs.py    # write verbs whose built forms appear in Tatoeba
 python3 tools/tree/grow.py          # rewrite puno/, _data/puno/tree.json (the app's Puno room) and the sanga:: lines

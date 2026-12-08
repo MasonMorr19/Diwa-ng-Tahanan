@@ -29,7 +29,7 @@ verified: "no"
 | 03.4 | Ninong, ninang, kumpare | Godparents and ritual kin | 4 | 10 | thin | 4 / 0 / 0 | 0 | 1 |
 | **04** | **[[Sanga 04 - Kapwa at pakikitungo\|Kapwa at pakikitungo]]** | **Kapwa, manners and social life** · OCM 570 Interpersonal relations, 580 Marriage | | | | | | |
 | 04.1 | Kaibigan at kapitbahay | Friends and neighbours | 10 | 15 | growing | 8 / 2 / 0 | 0 | 36 |
-| 04.2 | Galang at po | Respect and courtesy | 14 | 20 | growing | 6 / 1 / 0 | 3 | 165 |
+| 04.2 | Galang at po | Respect and courtesy | 14 | 20 | growing | 6 / 1 / 0 | 4 | 165 |
 | 04.3 | Ligawan at kasal | Courtship and marriage | 12 | 20 | growing | 10 / 1 / 1 | 3 | 68 |
 | 04.4 | Utang na loob at pakikisama | Reciprocity and getting along | 12 | 15 | full | 9 / 3 / 0 | 4 | 92 |
 | **05** | **[[Sanga 05 - Pagkain at inumin\|Pagkain at inumin]]** | **Food and drink** · OCM 250 Food processing, 260 Food consumption, 270 Drink | | | | | | |
@@ -88,7 +88,7 @@ verified: "no"
 | 17.2 | Pangingisda | Fishing | 9 | 15 | growing | 9 / 0 / 0 | 0 | 41 |
 | **18** | **[[Sanga 18 - Pag-aaral at wika\|Pag-aaral at wika]]** | **Learning, language and writing** · OCM 190 Language, 200 Communication, 870 Education | | | | | | |
 | 18.1 | Paaralan | School | 18 | 20 | full | 15 / 3 / 0 | 1 | 133 |
-| 18.2 | Wika at salita | Language and words | 13 | 20 | growing | 12 / 1 / 0 | 1 | 161 |
+| 18.2 | Wika at salita | Language and words | 13 | 20 | growing | 12 / 1 / 0 | 2 | 161 |
 | 18.3 | Pagbasa at pagsulat | Reading and writing | 10 | 15 | growing | 7 / 3 / 0 | 0 | 190 |
 | **19** | **[[Sanga 19 - Sining at libangan\|Sining at libangan]]** | **Arts, play and sport** · OCM 520 Recreation, 530 Arts, 540 Entertainment | | | | | | |
 | 19.1 | Musika at sayaw | Music and dance | 11 | 15 | growing | 7 / 4 / 0 | 0 | 64 |
@@ -118,7 +118,7 @@ verified: "no"
 | 26.2 | Hawak at bigay | Handling things | 22 | 30 | growing | 1 / 21 / 0 | 0 | 247 |
 | **27** | **[[Sanga 27 - Isip at pananalita\|Isip at pananalita]]** | **Thinking and speaking verbs** · OCM 150 Behaviour processes, 200 Communication | | | | | | |
 | 27.1 | Pag-iisip | Thinking | 18 | 20 | full | 5 / 13 / 0 | 1 | 535 |
-| 27.2 | Pananalita | Saying and asking | 15 | 20 | growing | 4 / 11 / 0 | 3 | 298 |
+| 27.2 | Pananalita | Saying and asking | 15 | 20 | growing | 4 / 11 / 0 | 4 | 298 |
 | **28** | **[[Sanga 28 - Katangian\|Katangian]]** | **Qualities and descriptions** · OCM (linguistic) | | | | | | |
 | 28.1 | Kulay at hugis | Colour and shape | 13 | 15 | full | 5 / 0 / 8 | 0 | 133 |
 | 28.2 | Ugali ng bagay | Qualities of things | 37 | 40 | full | 2 / 0 / 35 | 1 | 420 |
@@ -144,7 +144,7 @@ verified: "no"
 | 34.2 | Tulong at sakuna | Welfare and disaster aid | 8 | 15 | growing | 6 / 1 / 1 | 0 | 81 |
 | 34.3 | Pandarayuhan at OFW | Migration and work abroad | 5 | 15 | thin | 5 / 0 / 0 | 0 | 114 |
 
-Filled: 1238 of 1818 target slots (68 %). Idioms and expressions: 114.
+Filled: 1238 of 1818 target slots (68 %). Idioms and expressions: 117.
 
 Status: bare under 25 %, thin under 50 %, growing under 80 %, full from 80 %.
 
