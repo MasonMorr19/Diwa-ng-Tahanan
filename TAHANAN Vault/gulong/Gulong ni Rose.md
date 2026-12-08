@@ -36,6 +36,8 @@ made-by: "gulong"
 | ᜐ sa 🌹 | 0 | [[salamat]] | *Salamat sa lahat, Rose.* | Thank you for everything, Rose. | a thank-you note so long it rolls out of the door and down the street |
 | ᜑ ha | 8 | [[hawak]] | *Hawak ko ang kamay mo, Rose.* | I am holding your hand, Rose. | two hands holding each other across a river |
 
+![[Gulong ni Rose.svg]]
+
 🌹 ᜍ *ra* and ᜐ *sa* are Rose's own letters: r = 4, s = 0, her peg 40.
 
 ⚠️ The sentences are my own and not yet checked by a native speaker. They praise, plan or ask; none states a fact about Rose's life.

@@ -321,6 +321,7 @@
    ],
    "why": "",
    "better": "",
+   "better_en": "",
    "source": ""
   },
   {
@@ -334,6 +335,7 @@
    ],
    "why": "*Daw* marks hearsay: you only heard it, so you don't know it is true. The first gate stops it.",
    "better": "",
+   "better_en": "",
    "source": ""
   },
   {
@@ -347,6 +349,7 @@
    ],
    "why": "It may be true, but said like this it only hurts. The second gate stops it.",
    "better": "Salamat sa luto mo! Kulang lang ng kaunting asin.",
+   "better_en": "Thanks for cooking! It just needs a little salt.",
    "source": ""
   },
   {
@@ -360,6 +363,7 @@
    ],
    "why": "",
    "better": "",
+   "better_en": "",
    "source": ""
   },
   {
@@ -373,6 +377,7 @@
    ],
    "why": "True, and nobody needs to hear it now. The second gate stops it.",
    "better": "Ayos lang. Subukan natin ulit.",
+   "better_en": "It's okay. Let's try again.",
    "source": ""
   },
   {
@@ -386,6 +391,7 @@
    ],
    "why": "It is not true that they are fine, and it pushes the grief away. A Filipino counsellor lists it as a line to avoid at a wake.",
    "better": "Sige, magkuwento ka lang.",
+   "better_en": "Go ahead, just tell me about it.",
    "source": "GMA News, *Ano ang mga dapat gawin at salitang dapat iwasan pag nakikiramay…* (counsellor Ongson)"
   },
   {
@@ -399,6 +405,7 @@
    ],
    "why": "",
    "better": "",
+   "better_en": "",
    "source": ""
   },
   {
@@ -412,6 +419,7 @@
    ],
    "why": "Some words pass every gate every time.",
    "better": "",
+   "better_en": "",
    "source": ""
   }
  ],

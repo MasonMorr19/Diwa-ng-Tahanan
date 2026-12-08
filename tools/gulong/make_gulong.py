@@ -14,7 +14,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from gulong_data import LETTERS, ROSE_WHEEL, ROSE_PEG, ROSE_LETTERS, SOURCES, RELATIONS, LADDER, LADDER_SOURCES, GATES, SCENES, SCENE_SOURCES
+from gulong_data import LETTERS, ROSE_WHEEL, ROSE_PEG, ROSE_LETTERS, SOURCES, RELATIONS, LADDER, LADDER_SOURCES, GATES, SCENES, SCENE_SOURCES, BETTER_EN
 
 VAULT = HERE.parent.parent / "TAHANAN Vault"
 DIR = VAULT / "gulong"
@@ -131,6 +131,8 @@ def rose_note(have):
         mark = " 🌹" if s in ROSE_LETTERS else ""
         L.append(f"| {g} {s}{mark} | {d or '–'} | [[{w}]] | *{tl}* | {en} | {img} |")
     L += ["",
+          "![[Gulong ni Rose.svg]]",
+          "",
           "🌹 ᜍ *ra* and ᜐ *sa* are Rose's own letters: r = 4, s = 0, her peg 40.",
           "",
           "⚠️ The sentences are my own and not yet checked by a native speaker. They praise, plan or ask; none "
@@ -259,6 +261,33 @@ def gates_note():
     return "\n".join(L)
 
 
+def poster():
+    """The Rose wheel as one picture (gulong/Gulong ni Rose.svg) for Obsidian and printing."""
+    import math
+    W = 900
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {W}" width="{W}" height="{W}" font-family="Inter, Arial, sans-serif">',
+           f'<rect width="{W}" height="{W}" fill="#0b111c"/>',
+           '<text x="450" y="52" text-anchor="middle" fill="#e6c374" font-size="30" font-style="italic" font-family="Georgia, serif">Gulong ni Rose</text>',
+           '<text x="450" y="80" text-anchor="middle" fill="#a9a798" font-size="14">the wheel of the inner self · walk it from ᜀ a to ᜑ ha</text>',
+           '<circle cx="450" cy="470" r="300" fill="#101830" stroke="#2a3752" stroke-width="2"/>',
+           '<circle cx="450" cy="470" r="150" fill="#0d1526" stroke="#c6a15b" stroke-width="2"/>',
+           '<text x="450" y="472" text-anchor="middle" fill="#f1ead9" font-size="46" font-style="italic" font-family="Georgia, serif">Rose</text>',
+           '<text x="450" y="506" text-anchor="middle" fill="#c6a15b" font-size="18">40 · ang gitna</text>']
+    n = len(LETTERS)
+    for i, (g, syl, _o, d) in enumerate(LETTERS):
+        a = math.radians(i * 360 / n - 90)
+        gx, gy = 450 + 250 * math.cos(a), 470 + 250 * math.sin(a)
+        wx, wy = 450 + 195 * math.cos(a), 470 + 195 * math.sin(a)
+        rose = syl in ROSE_LETTERS
+        out.append(f'<circle cx="{gx:.1f}" cy="{gy:.1f}" r="34" fill="{"#3a1c26" if rose else "#172038"}" stroke="{"#d0546e" if rose else "#2a3752"}" stroke-width="2"/>')
+        out.append(f'<text x="{gx:.1f}" y="{gy + 11:.1f}" text-anchor="middle" fill="#f1ead9" font-size="32" font-family="Tahanan PH Scripts, Noto Sans Tagalog, Segoe UI Historic, serif">{g}</text>')
+        out.append(f'<text x="{wx:.1f}" y="{wy - 2:.1f}" text-anchor="middle" fill="#e6c374" font-size="14" font-weight="600">{ROSE_WHEEL[syl][0]}</text>')
+        out.append(f'<text x="{wx:.1f}" y="{wy + 14:.1f}" text-anchor="middle" fill="#a9a798" font-size="11">{syl}{" · " + d if d else ""}</text>')
+    out.append('<text x="450" y="860" text-anchor="middle" fill="#a9a798" font-size="13">ᜍ ra and ᜐ sa, ringed in rose, are Rose\'s letters: r = 4, s = 0. Made by tools/gulong/make_gulong.py</text>')
+    out.append('</svg>')
+    return "\n".join(out) + "\n"
+
+
 def data():
     return {
         "made_by": "tools/gulong/make_gulong.py",
@@ -268,7 +297,7 @@ def data():
                    for t, g, p, gr, sy, e, w in LADDER],
         "ladder_sources": [t for t, _ in LADDER_SOURCES],
         "gates": [{"tl": t, "en": e, "yes": y, "no": n} for t, e, y, n in GATES],
-        "scenes": [{"where": w, "tl": t, "en": e, "pass": list(p), "why": why, "better": b,
+        "scenes": [{"where": w, "tl": t, "en": e, "pass": list(p), "why": why, "better": b, "better_en": BETTER_EN.get(b, ""),
                     "source": SCENE_SOURCES[src][0] if src else ""} for w, t, e, p, why, b, src in SCENES],
         "rose": {"peg": ROSE_PEG, "letters": list(ROSE_LETTERS),
                  "wheel": [{"syl": s, "word": ROSE_WHEEL[s][0], "tl": ROSE_WHEEL[s][1], "en": ROSE_WHEEL[s][2],
@@ -281,10 +310,12 @@ def main():
     ap.add_argument("--check", action="store_true")
     a = ap.parse_args()
     have = words()
+    assert all(b in BETTER_EN for *_x, b, _s in SCENES if b), 'every better line needs its English'
     assert len({s for _, s, _, _ in LETTERS}) == len(LETTERS) == len(ROSE_WHEEL)
     out = {DIR / "Gulong ng Loob.md": hub(), DIR / "Gulong ni Rose.md": rose_note(have),
            DIR / "Hagdan ng Kapwa.md": ladder_note(),
            DIR / "Tatlong Pintuan.md": gates_note(),
+           DIR / "Gulong ni Rose.svg": poster(),
            JSON: json.dumps(data(), ensure_ascii=False, indent=1) + "\n"}
     changed = []
     for p, text in out.items():
