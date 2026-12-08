@@ -60,6 +60,14 @@ class Inline(unittest.TestCase):
         self.assertIn("<code>code</code>", h)
 
 
+class Tables(unittest.TestCase):
+    def test_pipe_inside_a_link_does_not_split_the_cell(self):
+        row = "| [[maayong buntag (Bis)|maayong buntag]] | *magandang umaga* | good morning |"
+        self.assertEqual(build_data.split_row(row), ["[[maayong buntag (Bis)|maayong buntag]]", "*magandang umaga*", "good morning"])
+        self.assertEqual(build_data.split_row(r"| [[a\|b]] | x |"), ["[[a|b]]", "x"])
+        self.assertEqual(build_data.split_row("| a | b |"), ["a", "b"])
+
+
 @unittest.skipUnless(VAULT.is_dir(), "vault not present")
 class VaultBuild(unittest.TestCase):
     @classmethod
@@ -128,6 +136,10 @@ class VaultBuild(unittest.TestCase):
         found = [c for c in codes if '"p":"%s"' % c in js]
         self.assertGreaterEqual(len(found), len(codes) - 2, set(codes) - set(found))
         self.assertIn('class="ext"', build_data.inline_html("see [KWF](https://kwfdiksiyonaryo.ph/)"))
+
+    def test_drill_cards_have_no_link_brackets(self):
+        bad = [s["tl"] for s in self.data["sentences"] if "[[" in s["tl"] + s["en"] or "]]" in s["tl"] + s["en"]]
+        self.assertEqual(bad, [], "table cells were split inside a [[link|alias]]")
 
     def test_rose_check_has_no_loose_notes(self):
         rc = self.data["rose_check"]
