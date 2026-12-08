@@ -5585,5 +5585,222 @@
     "ibon"
    ]
   ]
- }
+ },
+ "seasons": [
+  {
+   "key": "amihan",
+   "tl": "Amihan",
+   "en": "cool northeast wind, dry and breezy",
+   "months": [
+    12,
+    1,
+    2
+   ]
+  },
+  {
+   "key": "tag-init",
+   "tl": "Tag-init",
+   "en": "hot dry season",
+   "months": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "key": "habagat",
+   "tl": "Habagat",
+   "en": "southwest monsoon, the rains",
+   "months": [
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "key": "pagitan",
+   "tl": "Tag-ulan, pa-amihan",
+   "en": "rains easing, typhoons, the cool wind returns",
+   "months": [
+    10,
+    11
+   ]
+  }
+ ],
+ "year": [
+  {
+   "m": [
+    1
+   ],
+   "d": 1,
+   "when": "1",
+   "tl": "Bagong Taon",
+   "en": "New Year's Day"
+  },
+  {
+   "m": [
+    1
+   ],
+   "d": null,
+   "when": "all month",
+   "tl": "Buwan ng Santo Niño",
+   "en": "month of the Holy Child; Sinulog in Cebu"
+  },
+  {
+   "m": [
+    2
+   ],
+   "d": 14,
+   "when": "14",
+   "tl": "Araw ng mga Puso",
+   "en": "Valentine's Day (puso = heart)"
+  },
+  {
+   "m": [
+    2
+   ],
+   "d": 25,
+   "when": "25",
+   "tl": "Anibersaryo ng EDSA",
+   "en": "People Power, 1986"
+  },
+  {
+   "m": [
+    3,
+    4
+   ],
+   "d": null,
+   "when": "moves",
+   "tl": "Semana Santa",
+   "en": "Holy Week: Huwebes Santo, Biyernes Santo"
+  },
+  {
+   "m": [
+    4
+   ],
+   "d": 9,
+   "when": "9",
+   "tl": "Araw ng Kagitingan",
+   "en": "Day of Valor"
+  },
+  {
+   "m": [
+    5
+   ],
+   "d": 1,
+   "when": "1",
+   "tl": "Araw ng Paggawa",
+   "en": "Labour Day (Mayo Uno 1903)"
+  },
+  {
+   "m": [
+    6
+   ],
+   "d": null,
+   "when": "moves",
+   "tl": "Sagradong Puso",
+   "en": "feast of the Sacred Heart; June is its month"
+  },
+  {
+   "m": [
+    6
+   ],
+   "d": 12,
+   "when": "12",
+   "tl": "Araw ng Kalayaan",
+   "en": "Independence Day"
+  },
+  {
+   "m": [
+    7
+   ],
+   "d": null,
+   "when": "all month",
+   "tl": "Buwan ng Nutrisyon",
+   "en": "Nutrition Month (PD 491, 1974)"
+  },
+  {
+   "m": [
+    8
+   ],
+   "d": null,
+   "when": "all month",
+   "tl": "Buwan ng Wika",
+   "en": "Language Month (Proclamation 1041, 1997)"
+  },
+  {
+   "m": [
+    8
+   ],
+   "d": null,
+   "when": "last Monday",
+   "tl": "Araw ng mga Bayani",
+   "en": "National Heroes Day"
+  },
+  {
+   "m": [
+    9
+   ],
+   "d": 1,
+   "when": "1",
+   "tl": "ber months begin",
+   "en": "Christmas songs start"
+  },
+  {
+   "m": [
+    10
+   ],
+   "d": null,
+   "when": "all month",
+   "tl": "Buwan ng Santo Rosaryo",
+   "en": "month of the Holy Rosary"
+  },
+  {
+   "m": [
+    11
+   ],
+   "d": 1,
+   "when": "1–2",
+   "tl": "Undas",
+   "en": "All Saints and All Souls: families visit graves"
+  },
+  {
+   "m": [
+    11
+   ],
+   "d": 30,
+   "when": "30",
+   "tl": "Araw ni Bonifacio",
+   "en": "born 1863; Katipunan"
+  },
+  {
+   "m": [
+    12
+   ],
+   "d": 16,
+   "when": "16–24",
+   "tl": "Simbang Gabi",
+   "en": "nine dawn Masses"
+  },
+  {
+   "m": [
+    12
+   ],
+   "d": 25,
+   "when": "25",
+   "tl": "Pasko",
+   "en": "Christmas"
+  },
+  {
+   "m": [
+    12
+   ],
+   "d": 30,
+   "when": "30",
+   "tl": "Araw ni Rizal",
+   "en": "Jose Rizal, executed 1896"
+  }
+ ],
+ "rose_day": 1
 }

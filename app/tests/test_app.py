@@ -90,6 +90,18 @@ class VaultBuild(unittest.TestCase):
             for tw in b["twigs"]:
                 for w in tw["words"]:
                     self.assertIn(w, names, f"tree leaf {w} has no word note")
+        months = sorted(m for x in t["seasons"] for m in x["months"])
+        self.assertEqual(months, list(range(1, 13)), "every month has exactly one season")
+        self.assertGreaterEqual(len(t["year"]), 15)
+
+    def test_public_phone_copy_drops_our_own_day(self):
+        sys.path.insert(0, str(APP.parent / "tools"))
+        import build_phone
+        t = ("Our own rhythm sits on top: a monthsary on the 1st of every month, counted from **Agosto 1**.\n"
+             "| Agosto | 1 | **Araw natin** | the day |\n- monthsary:: generator\n")
+        out = build_phone.scrub_private(t)
+        for bad in ("Araw natin", "monthsary", "Agosto 1"):
+            self.assertNotIn(bad, out)
 
     def test_pook_have_three_rooms_inside_a_locus(self):
         d = self.data
