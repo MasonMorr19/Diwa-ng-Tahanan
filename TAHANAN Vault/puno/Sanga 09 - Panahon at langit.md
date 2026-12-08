@@ -17,7 +17,7 @@ ocm: "130 Geography (climate)"
 
 ## Ugat · the root
 
-- *Umuulan, kaya nagdala si Rose ng payong.* · It is raining, so Rose brought an umbrella.
+- *Umuulan, kaya magdadala ako ng payong para kay Rose.* · It is raining, so I will bring an umbrella for Rose.
 - person:: [[Rose]]
 
 ## Mga sangay · twigs

@@ -17,7 +17,7 @@ ocm: "250 Food processing, 260 Food consumption, 270 Drink"
 
 ## Ugat · the root
 
-- *Kumain kami ni Rose ng adobo.* · Rose and I ate adobo.
+- *Kakain kami ni Rose ng adobo.* · Rose and I will eat adobo.
 - person:: [[Rose]]
 
 ## Mga sangay · twigs

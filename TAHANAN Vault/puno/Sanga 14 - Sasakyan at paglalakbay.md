@@ -17,7 +17,7 @@ ocm: "480 Travel and transportation, 490 Land transport, 500 Water and air trans
 
 ## Ugat · the root
 
-- *Sumakay kami ni Rose ng dyip.* · Rose and I rode a jeepney.
+- *Sasakay kami ni Rose ng dyip.* · Rose and I will ride a jeepney.
 - person:: [[Rose]]
 
 ## Mga sangay · twigs

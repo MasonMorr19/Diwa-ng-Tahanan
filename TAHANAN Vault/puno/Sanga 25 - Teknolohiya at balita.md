@@ -17,7 +17,7 @@ ocm: "200 Communication, 410 Tools"
 
 ## Ugat · the root
 
-- *Tinawagan ko si Rose sa telepono.* · I called Rose on the phone.
+- *Tatawagan ko si Rose mamaya.* · I will call Rose later.
 - person:: [[Rose]]
 
 ## Mga sangay · twigs

@@ -17,7 +17,7 @@ ocm: "590 Family, 600 Kinship"
 
 ## Ugat · the root
 
-- *Ipinakilala ako ni Rose sa kanyang lola.* · Rose introduced me to her grandmother.
+- *Kumusta ang pamilya mo, Rose?* · How is your family, Rose?
 - person:: [[Rose]]
 
 ## Mga sangay · twigs

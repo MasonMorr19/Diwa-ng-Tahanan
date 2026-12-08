@@ -17,7 +17,7 @@ ocm: "520 Recreation, 530 Arts, 540 Entertainment"
 
 ## Ugat · the root
 
-- *Sumayaw kami ni Rose sa pista.* · Rose and I danced at the fiesta.
+- *Sasayaw kami ni Rose sa pista.* · Rose and I will dance at the fiesta.
 - person:: [[Rose]]
 
 ## Mga sangay · twigs

@@ -17,7 +17,7 @@ ocm: "140 Human biology, 750 Sickness"
 
 ## Ugat · the root
 
-- *Hinawakan ko ang kamay ni Rose.* · I held Rose's hand.
+- *Gusto kong hawakan ang kamay ni Rose.* · I want to hold Rose's hand.
 - person:: [[Rose]]
 
 ## Mga sangay · twigs

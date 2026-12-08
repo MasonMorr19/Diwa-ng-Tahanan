@@ -17,7 +17,7 @@ ocm: "170 History and culture change, 560 Social stratification"
 
 ## Ugat · the root
 
-- *Natuto ako ng kasaysayan mula kay Rose.* · I learned history from Rose.
+- *Gusto kong matuto ng kasaysayan kasama si Rose.* · I want to learn history with Rose.
 - person:: [[Rose]]
 
 ## Mga sangay · twigs

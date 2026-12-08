@@ -17,7 +17,7 @@ ocm: "160 Demography, 620 Community, 730 Social problems, 740 Health and welfare
 
 ## Ugat · the root
 
-- *Tumulong si Rose sa mga kapitbahay pagkatapos ng bagyo.* · Rose helped the neighbours after the typhoon.
+- *Tutulong kami ni Rose sa mga kapitbahay pagkatapos ng bagyo.* · Rose and I will help the neighbours after the typhoon.
 - person:: [[Rose]]
 
 ## Mga sangay · twigs

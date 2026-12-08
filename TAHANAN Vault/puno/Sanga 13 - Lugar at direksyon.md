@@ -17,7 +17,7 @@ ocm: "360 Settlements, 130 Geography"
 
 ## Ugat · the root
 
-- *Malapit ang bahay ni Rose sa simbahan.* · Rose's house is near the church.
+- *Malapit ba ang bahay mo sa simbahan, Rose?* · Is your house near the church, Rose?
 - person:: [[Rose]]
 
 ## Mga sangay · twigs

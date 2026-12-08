@@ -17,7 +17,7 @@ ocm: "700 Armed forces, 720 War, 660 Political behaviour"
 
 ## Ugat · the root
 
-- *Kapayapaan ang hiling ni Rose.* · Peace is Rose's wish.
+- *Kapayapaan ang hiling ko para kay Rose.* · Peace is my wish for Rose.
 - person:: [[Rose]]
 
 ## Mga sangay · twigs

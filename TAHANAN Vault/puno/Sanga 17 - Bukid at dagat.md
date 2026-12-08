@@ -17,7 +17,7 @@ ocm: "240 Agriculture, 220 Food quest (fishing)"
 
 ## Ugat · the root
 
-- *Galing sa bukid ang bigas na niluto ni Rose.* · The rice Rose cooked comes from the farm.
+- *Galing sa bukid ang bigas na lulutuin namin ni Rose.* · The rice Rose and I will cook comes from the farm.
 - person:: [[Rose]]
 
 ## Mga sangay · twigs
