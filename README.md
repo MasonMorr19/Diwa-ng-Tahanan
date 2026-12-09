@@ -78,6 +78,7 @@ Diwa-ng-Tahanan/
 │   ├── larawan/              make_prompts.py (vault → _data/larawan/prompts.json), generate.py + larawan.bat (all pictures, made once), serve.py + larawan_live.bat (on the spot)
 │   ├── build_phone.py        builds the phone copies (private, and public with --public), bumps tools/phone/VERSION
 │   └── monthsary/            makes the monthly Instagram carousel for Rose (tiles, caption, check list)
+├── Share/                   for other people: Obsidian guide + starter vault, Hermes guide + starter skills, side-by-side routine (no private notes)
 ├── Planning/                 the project record: timeline, what is built, decisions, open items, where things live
 ├── docs/plans/               step-by-step build plans (lab runbook)
 ├── TAHANAN Vault/            the Obsidian vault (open this folder as a vault)
@@ -606,6 +607,8 @@ Output goes to `monthsary/<yyyy-mm>/` (ignored by git): `tiles.html` (open it in
 ---
 
 ## Hermes agent skills
+
+For people who want to use Obsidian and Hermes themselves, with no private notes and no Tagalog content, see **[`Share/`](Share/README.md)**.
 
 `hermes/` teaches [Hermes Agent](https://hermes-agent.nousresearch.com) how this vault works:
 
