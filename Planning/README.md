@@ -9,6 +9,7 @@ A record of the whole Diwa ng Tahanan project so far: what was done, what exists
 | [03-decisions.md](03-decisions.md) | Decisions with their dates and reasons |
 | [04-open-items-and-next-steps.md](04-open-items-and-next-steps.md) | What waits on the user, the next build steps, known gaps and ideas kept for later |
 | [05-where-things-live.md](05-where-things-live.md) | Links and paths: repo, phone copies, Notion, the PC, plans |
+| [06-after-you-use-the-app.md](06-after-you-use-the-app.md) | How to bring edits back after a few days of using the app |
 
 **How to keep it current.** Add a line to the timeline with each PR, move items between *open* and *built* as they land, and add a row to the decisions table whenever the user chooses something. The vault stays the master; this folder only describes it.
 
