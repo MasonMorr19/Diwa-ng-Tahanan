@@ -38,17 +38,17 @@ Diplomacy makes the most connections, but Rose binds everything.
 
 | | |
 |---|---|
-| Notes in the vault | **1,715** Markdown notes, about **24,400** links between them |
+| Notes in the vault | **2,431** Markdown notes, about **30,600** links between them |
 | Memory palace | **26** loci × **7** stairs = **182** stations, all filled (first walk 1–91, second walk 92–119, third walk 120–154, fourth walk 155–168, fifth walk 169–182) |
-| Grammar | **92** grammar notes, each with a colour, examples and a sentence bank |
-| Words | **555** word notes, plus **140** regional words (Kapampangan, Bisaya) in the Rehiyon wing |
-| Sentences | **315** colour-coded sentence notes and **9,381** tagged Tatoeba sentences in **94** banks (86 by grammar, 8 by theme) |
-| Practice | **49** exercises with folded answer keys, **33** phrase sets, **10** interactive study guides |
-| Reading | **39** story companions (Joi Barrios) + 10 own stories, **17** culture notes, **10** diplomacy notes |
+| Grammar | **93** grammar notes, each with a colour, examples and a sentence bank |
+| Words | **1,086** word notes, plus **140** regional words (Kapampangan, Bisaya) in the Rehiyon wing |
+| Sentences | **329** colour-coded sentence notes and **9,381** tagged Tatoeba sentences in **94** banks (86 by grammar, 8 by theme) |
+| Practice | **51** exercises with folded answer keys, **39** phrase sets, **75** drills, **10** interactive study guides |
+| Reading | **39** story companions (Joi Barrios) + 12 own stories, **17** culture notes, **10** diplomacy notes, **29** history notes |
 | Ties to Rose | every note is at most **3 steps** from Rose; **0** broken links |
 | App | browser app (16 rooms) + seven classic modules + private Streamlit app, fully offline |
 
-The numbers come from `python tools/vault_health.py` on 2026-12-07; the health check reports the live figures on every pull request.
+The numbers come from `python tools/vault_health.py` on 2026-12-09; the health check reports the live figures on every pull request.
 
 ---
 
@@ -78,6 +78,8 @@ Diwa-ng-Tahanan/
 │   ├── larawan/              make_prompts.py (vault → _data/larawan/prompts.json), generate.py + larawan.bat (all pictures, made once), serve.py + larawan_live.bat (on the spot)
 │   ├── build_phone.py        builds the phone copies (private, and public with --public), bumps tools/phone/VERSION
 │   └── monthsary/            makes the monthly Instagram carousel for Rose (tiles, caption, check list)
+├── Planning/                 the project record: timeline, what is built, decisions, open items, where things live
+├── docs/plans/               step-by-step build plans (lab runbook)
 ├── TAHANAN Vault/            the Obsidian vault (open this folder as a vault)
 ├── app/                      the study apps, built from the vault (details in app/README.md)
 │   ├── build_data.py         vault → app/data/app_data.json + app_data.js, runs the Rose check
@@ -700,6 +702,8 @@ None of the Tagalog has been checked by a teacher yet.
 ---
 
 ## Roadmap
+
+The full project record (timeline, what is built, decisions with reasons, open items and links) is in **[`Planning/`](Planning/README.md)**.
 
 - ~~**Drill generator**~~ done: `tools/make_drills.py` writes `drills/`. Next: an app room that reads the drill notes.
 - **More regional wings**: ~~Bisaya~~ done (76 words, `rehiyon/bisaya/`); Ilocano next.
