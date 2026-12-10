@@ -1159,10 +1159,10 @@ def page_study():
      else:
      msg = "Nothing due here. Tick 'include not-yet-due' to practise anyway."
            st.success(msg)
-        if keys and st.button("Go again"):
-        st.session_state.drill_sig = None
-        st.rerun()
-        return
+  if keys and st.button("Go again"):
+      st.session_state.drill_sig = None
+      st.rerun()
+            return
 
 # --- PAGE ROUTING ---
 {
