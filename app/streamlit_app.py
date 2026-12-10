@@ -85,6 +85,65 @@ button[data-baseweb="tab"][aria-selected="true"] {
     background: #2a1e14; color: #fff; border-bottom: 2px solid #c0607a; 
 }
 
+/* --- INTERACTIVE CONTROLS: Easier to click --- */
+/* Selectboxes / Dropdowns */
+div[data-testid="stSelectbox"] div[data-baseweb="select"] {
+    border-radius: 10px !important;
+    border: 1px solid #3d2e24 !important;
+    background: rgba(20, 16, 12, 0.85) !important;
+    padding: 12px 16px !important; /* Larger padding = larger hit area */
+    cursor: pointer !important;
+    transition: all 0.2s ease !important;
+}
+div[data-testid="stSelectbox"] div[data-baseweb="select"]:hover {
+    border-color: #c0607a !important;
+    background: rgba(42, 30, 20, 0.95) !important;
+    box-shadow: 0 0 15px rgba(192, 96, 122, 0.15);
+}
+div[data-testid="stSelectbox"] div[data-baseweb="select"] span {
+    font-size: 1.05rem !important;
+    color: #f1ead9 !important;
+}
+
+/* Radio buttons (like the Drill deck selector) */
+div[data-testid="stRadio"] > div { gap: 10px; }
+div[data-testid="stRadio"] label {
+    padding: 10px 18px !important;
+    border-radius: 8px !important;
+    background: rgba(20, 16, 12, 0.85) !important;
+    border: 1px solid #3d2e24 !important;
+    cursor: pointer !important;
+    transition: all 0.2s ease !important;
+}
+div[data-testid="stRadio"] label:hover {
+    border-color: #c0607a !important;
+    background: rgba(42, 30, 20, 0.95) !important;
+}
+
+/* Checkboxes */
+div[data-testid="stCheckbox"] label {
+    padding: 6px 12px !important;
+    border-radius: 6px;
+    cursor: pointer !important;
+    transition: background 0.2s ease;
+}
+div[data-testid="stCheckbox"] label:hover {
+    background: rgba(255,255,255,0.05);
+}
+
+/* Buttons */
+button[kind="primary"], button[kind="secondary"] {
+    padding: 10px 20px !important;
+    border-radius: 8px !important;
+    font-size: 1rem !important;
+    cursor: pointer !important;
+    transition: all 0.2s ease !important;
+}
+button[kind="primary"]:hover, button[kind="secondary"]:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
 /* Readable text on the dark hearth */
 p,li,td,th,label,.stMarkdown{font-size:calc(1.06rem - 1pt);line-height:1.65;color:#f1ead9}
 p strong,li strong,td strong,p b,li b{font-size:calc(1em + 2pt);color:#fff}
@@ -549,7 +608,7 @@ def page_rose():
     a.metric("Direct",len(r["direct"])); b.metric("Via notes",len(r["via"])); c2.metric("Loose",len(r["loose"]))
     st.write("\n".join(f"- {e['note']} ({e['type']})" for e in r["loose"]) or "None. Everything leads home.")
 
-# ---------------------------------------------------------------- TOP NAVIGATION (FIXED)
+# ---------------------------------------------------------------- TOP NAVIGATION
 tab_names = [
     "🏮 Dashboard", "🏰 Palace", "📚 Drill", "⚙️ Forge", "🎧 Listen",
     "🗺️ Map", "📖 Culture", "🌾 Regional", "🔤 Baybayin", "🔢 Pegs",
