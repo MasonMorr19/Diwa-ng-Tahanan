@@ -1,8 +1,16 @@
-@echo off
-REM Diwa ng Tahanan: open the Streamlit app (installs Streamlit the first time).
-cd /d "%~dp0"
-set PY=python
-where py >nul 2>&1 && set PY=py
-%PY% -m streamlit --version >nul 2>&1 || %PY% -m pip install -r requirements.txt
-%PY% -m streamlit run streamlit_app.py
-pause
+    if i >= len(keys):
+        # --- BULLETPROOF SUCCESS MESSAGE ---
+        if keys:
+            msg = f"Tapos na! {st.session_state.right} right. Rose would be proud."
+        elif waiting and not everything:
+            msg = ("Tapos na for today: today's new cards are started and nothing else is due. "
+                   "Come back tomorrow, or raise 'New cards a day'.")
+        else:
+            msg = "Nothing due here. Tick 'include not-yet-due' to practise anyway."
+        
+        st.success(msg)
+        
+        if keys and st.button("Go again"):
+            st.session_state.drill_sig = None
+            st.rerun()
+        return
