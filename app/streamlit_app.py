@@ -51,10 +51,30 @@ section[data-testid="stSidebar"] { display: none; }
 
 .block-container{padding-top:2rem;max-width:1120px;margin-left:auto;margin-right:auto}
 html{font-size:18px}
-body{background:#0e0b09}
+
+/* STABLE BACKGROUND: No flashing, perfect contrast */
+body {
+    background-color: #0e0b09;
+    background-image: url('https://images.unsplash.com/photo-1518509562904-e7a1f85593c8?w=1920&q=80');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+.ph-scrim { 
+    position: fixed; inset: 0; z-index: -1; 
+    background: rgba(10, 8, 6, 0.88); 
+    backdrop-filter: blur(2px);
+}
 
 /* Top Navigation Bar (styled tabs) */
-[data-testid="stTabs"] { background: #14100c; padding: 8px 12px; border-radius: 12px; border: 1px solid #3d2e24; margin-bottom: 24px; }
+[data-testid="stTabs"] { 
+    background: rgba(20, 16, 12, 0.95); 
+    padding: 8px 12px; 
+    border-radius: 12px; 
+    border: 1px solid #3d2e24; 
+    margin-bottom: 24px; 
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
 button[data-baseweb="tab"] { 
     background: transparent; color: #a89a8c; border: none; 
     font-family: 'Cormorant Garamond', serif; font-size: 1.1rem; font-weight: 600;
@@ -80,15 +100,9 @@ h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif}
 .prompt{font-family:Georgia,serif;font-size:2.1rem;text-align:center;padding:1.2rem 0;color:#fff}
 .answer{font-size:1.25rem;text-align:center;color:#f0c96a;font-weight:600}
 
-/* Background images with smooth fade-in on rerun */
-.ph-bg { position: fixed; inset: 0; z-index: -1; background: #0e0b09; overflow: hidden; }
-.ph-bg img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; animation: phFadeIn 3s ease-in forwards; }
-@keyframes phFadeIn { 0% { opacity: 0; } 100% { opacity: 0.35; } }
-.ph-scrim { position: fixed; inset: 0; z-index: -1; background: radial-gradient(ellipse at center, rgba(14,11,9,0.2) 0%, rgba(14,11,9,0.95) 100%); }
-
 /* Centered translucent modal card */
 .modal-card{max-width:800px;margin:14px auto;padding:28px 30px;border-radius:20px;
-  background:rgba(20,15,11,.85);backdrop-filter:blur(10px);
+  background:rgba(20,15,11,.9);backdrop-filter:blur(10px);
   border:1px solid #b08a3e;box-shadow:0 0 0 1px rgba(192,96,122,.4),0 18px 50px rgba(0,0,0,.6)}
 .modal-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;
   border-bottom:1px solid #5a4535;padding-bottom:14px;margin-bottom:16px}
@@ -101,17 +115,7 @@ h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif}
 .stn .sent{font-family:'Cormorant Garamond',serif;font-size:1.25rem;color:#fff;margin-top:4px}
 """
 st.markdown("<style>" + FONT_CSS + THEME_CSS + "</style>", unsafe_allow_html=True)
-
-# Background images (Philippines scenery)
-PH_IMAGES = [
-    "https://images.unsplash.com/photo-1518509562904-e7a1f85593c8?w=1920&q=80", # Coast
-    "https://images.unsplash.com/photo-1568636788212-2c0a71611710?w=1920&q=80", # Rice
-    "https://images.unsplash.com/photo-1512100356356-de1b84283e18?w=1920&q=80", # Mountain
-    "https://images.unsplash.com/photo-1508963493647-51d39a5e4f78?w=1920&q=80", # City
-]
-st.markdown(
-    '<div class="ph-bg">' + "".join(f'<img src="{u}" alt="">' for u in PH_IMAGES) +
-    '</div><div class="ph-scrim"></div>', unsafe_allow_html=True)
+st.markdown('<div class="ph-scrim"></div>', unsafe_allow_html=True)
 
 # ---------------------------------------------------------------- data
 def vault_mtime(vault: Path) -> float:
@@ -198,37 +202,6 @@ def _syllable_row(text):
     sylls = [sy for w in text.split() for sy in codes.syllables(w.strip(".,!?;:“”()"))]
     st.markdown(" · ".join(f"**{sy}**" for sy in sylls))
 
-# ---------------------------------------------------------------- TOP NAVIGATION
-NAV_PAGES = {
-    "🏮 Dashboard": "page_dashboard",
-    "🏰 Palace": "page_palace",
-    "📚 Drill": "page_drill",
-    "⚙️ Forge": "page_forge",
-    "🎧 Listen": "page_listen",
-    "🗺️ Map": "page_nest",
-    "📖 Culture": "page_culture",
-    "🌾 Regional": "page_regional",
-    "🔤 Baybayin": "page_baybayin",
-    "🔢 Pegs": "page_pegs",
-    "🗣️ Phrases": "page_phrases",
-    "✍️ Study": "page_study",
-    "📝 Exercises": "page_exercises",
-    "📐 Grammar": "page_library_grammar",
-    "🔠 Words": "page_library_words",
-    "🌹 Rose": "page_rose",
-}
-
-# Initialize session state for navigation
-if "current_page" not in st.session_state:
-    st.session_state.current_page = "🏮 Dashboard"
-
-# Create top navigation tabs
-tabs = st.tabs(list(NAV_PAGES.keys()))
-for tab, page_name in zip(tabs, NAV_PAGES.keys()):
-    with tab:
-        if st.session_state.current_page == page_name:
-            st.session_state.current_page = page_name  # Keep it active
-
 # ---------------------------------------------------------------- color-coded sentence
 COLORS = {"noun":"#d98a5b","verb":"#6fb3e8","descriptor":"#c9c2b6","linker":"#e8a24a",
           "pronoun":"#6fd9a0","marker":"#f0d24a","affix":"#c89ae8","particle":"#f08a8a",
@@ -294,7 +267,6 @@ def page_dashboard():
     names = [L["name"] for L in loci]
     home = D["rose"]["home"]
     
-    # Locus selector
     pick = st.selectbox("Choose a locus to explore", names, index=names.index(home) if home in names else 0)
     render_locus_modal(pick)
 
@@ -577,27 +549,27 @@ def page_rose():
     a.metric("Direct",len(r["direct"])); b.metric("Via notes",len(r["via"])); c2.metric("Loose",len(r["loose"]))
     st.write("\n".join(f"- {e['note']} ({e['type']})" for e in r["loose"]) or "None. Everything leads home.")
 
-# ---------------------------------------------------------------- route
-page_funcs = {
-    "🏮 Dashboard": page_dashboard,
-    "🏰 Palace": page_palace,
-    "📚 Drill": page_drill,
-    "⚙️ Forge": page_forge,
-    "🎧 Listen": page_listen,
-    "🗺️ Map": page_nest,
-    "📖 Culture": page_culture,
-    "🌾 Regional": page_regional,
-    "🔤 Baybayin": page_baybayin,
-    "🔢 Pegs": page_pegs,
-    "🗣️ Phrases": page_phrases,
-    "✍️ Study": page_study,
-    "📝 Exercises": page_exercises,
-    "📐 Grammar": lambda: page_library("grammar"),
-    "🔠 Words": lambda: page_library("words"),
-    "🌹 Rose": page_rose,
-}
+# ---------------------------------------------------------------- TOP NAVIGATION (FIXED)
+tab_names = [
+    "🏮 Dashboard", "🏰 Palace", "📚 Drill", "⚙️ Forge", "🎧 Listen",
+    "🗺️ Map", "📖 Culture", "🌾 Regional", "🔤 Baybayin", "🔢 Pegs",
+    "🗣️ Phrases", "✍️ Study", "📝 Exercises", "📐 Grammar", "🔠 Words", "🌹 Rose"
+]
+tabs = st.tabs(tab_names)
 
-# Execute the current page
-current_page = st.session_state.get("current_page", "🏮 Dashboard")
-if current_page in page_funcs:
-    page_funcs[current_page]()
+with tabs[0]: page_dashboard()
+with tabs[1]: page_palace()
+with tabs[2]: page_drill()
+with tabs[3]: page_forge()
+with tabs[4]: page_listen()
+with tabs[5]: page_nest()
+with tabs[6]: page_culture()
+with tabs[7]: page_regional()
+with tabs[8]: page_baybayin()
+with tabs[9]: page_pegs()
+with tabs[10]: page_phrases()
+with tabs[11]: page_study()
+with tabs[12]: page_exercises()
+with tabs[13]: page_library("grammar")
+with tabs[14]: page_library("words")
+with tabs[15]: page_rose()
