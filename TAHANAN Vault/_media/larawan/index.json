@@ -1,0 +1,1999 @@
+{
+ "st-001-pinellas-park-to-be": {
+  "key": "98386549a145",
+  "model": "stabilityai/sd-turbo",
+  "seed": 866148491,
+  "steps": 1,
+  "size": 512,
+  "seconds": 34.5,
+  "reroll": 5
+ },
+ "st-002-pinellas-park-to-live": {
+  "key": "d1b79876c62c",
+  "model": "online:black-forest-labs/FLUX.1-schnell",
+  "seed": 976192266,
+  "steps": 4,
+  "size": 768,
+  "seconds": 5.2,
+  "reroll": 3
+ },
+ "st-003-pinellas-park-to-think": {
+  "key": "99d6dba06b32",
+  "model": "online:black-forest-labs/FLUX.1-schnell",
+  "seed": 188419835,
+  "steps": 4,
+  "size": 768,
+  "seconds": 4.9,
+  "reroll": 1
+ },
+ "st-004-pinellas-park-to-imagine": {
+  "key": "c116de26e6cd",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1315908022,
+  "steps": 1,
+  "size": 512,
+  "seconds": 47.0,
+  "reroll": 2
+ },
+ "st-005-pinellas-park-to-reason": {
+  "key": "83ab03c15f6e",
+  "model": "online:black-forest-labs/FLUX.1-schnell",
+  "seed": 1432294685,
+  "steps": 4,
+  "size": 768,
+  "seconds": 5.1,
+  "reroll": 1
+ },
+ "st-006-pinellas-park-to-understand": {
+  "key": "0dbe27d6456d",
+  "model": "online:black-forest-labs/FLUX.1-schnell",
+  "seed": 1480740859,
+  "steps": 4,
+  "size": 768,
+  "seconds": 6.1,
+  "reroll": 1
+ },
+ "st-007-pinellas-park-to-intend": {
+  "key": "b10a39cbab8a",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1566199865,
+  "steps": 1,
+  "size": 512,
+  "seconds": 28.0,
+  "reroll": 1
+ },
+ "st-008-bulacan-to-be": {
+  "key": "7069c91bd9c0",
+  "model": "stabilityai/sd-turbo",
+  "seed": 2072509326,
+  "steps": 1,
+  "size": 512,
+  "seconds": 32.1
+ },
+ "st-009-bulacan-to-live": {
+  "key": "26a61964a3f2",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1684601242,
+  "steps": 1,
+  "size": 512,
+  "seconds": 32.7
+ },
+ "st-010-bulacan-to-think": {
+  "key": "15bc58cb24a2",
+  "model": "stabilityai/sd-turbo",
+  "seed": 723475435,
+  "steps": 1,
+  "size": 512,
+  "seconds": 39.9
+ },
+ "st-011-bulacan-to-imagine": {
+  "key": "14bb24ac888a",
+  "model": "stabilityai/sd-turbo",
+  "seed": 991154077,
+  "steps": 1,
+  "size": 512,
+  "seconds": 43.8,
+  "reroll": 2
+ },
+ "st-012-bulacan-to-reason": {
+  "key": "066dedfe11e8",
+  "model": "stabilityai/sd-turbo",
+  "seed": 547388396,
+  "steps": 1,
+  "size": 512,
+  "seconds": 39.7
+ },
+ "st-013-bulacan-to-understand": {
+  "key": "6282606057b7",
+  "model": "stabilityai/sd-turbo",
+  "seed": 291325454,
+  "steps": 1,
+  "size": 512,
+  "seconds": 43.3
+ },
+ "st-014-bulacan-to-intend": {
+  "key": "7c7a3f9ab8ac",
+  "model": "stabilityai/sd-turbo",
+  "seed": 622793606,
+  "steps": 1,
+  "size": 512,
+  "seconds": 43.9
+ },
+ "st-015-marilao-to-be": {
+  "key": "a55b3ba46399",
+  "model": "stabilityai/sd-turbo",
+  "seed": 387346681,
+  "steps": 1,
+  "size": 512,
+  "seconds": 52.7
+ },
+ "st-016-marilao-to-live": {
+  "key": "86b0afdf0582",
+  "model": "stabilityai/sd-turbo",
+  "seed": 708849749,
+  "steps": 1,
+  "size": 512,
+  "seconds": 44.6
+ },
+ "st-017-marilao-to-think": {
+  "key": "11de02906d91",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1622770263,
+  "steps": 1,
+  "size": 512,
+  "seconds": 42.4
+ },
+ "st-018-marilao-to-imagine": {
+  "key": "f8e9c269518e",
+  "model": "stabilityai/sd-turbo",
+  "seed": 362071198,
+  "steps": 1,
+  "size": 512,
+  "seconds": 44.2
+ },
+ "st-019-marilao-to-reason": {
+  "key": "8e6bc1e1ac0d",
+  "model": "stabilityai/sd-turbo",
+  "seed": 41235189,
+  "steps": 1,
+  "size": 512,
+  "seconds": 46.8
+ },
+ "st-020-marilao-to-understand": {
+  "key": "5a8962177581",
+  "model": "stabilityai/sd-turbo",
+  "seed": 848261860,
+  "steps": 1,
+  "size": 512,
+  "seconds": 41.0
+ },
+ "st-021-marilao-to-intend": {
+  "key": "e7fad749117a",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1008599491,
+  "steps": 1,
+  "size": 512,
+  "seconds": 43.8
+ },
+ "st-022-caloocan-to-be": {
+  "key": "691f8494aae6",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1607203121,
+  "steps": 1,
+  "size": 512,
+  "seconds": 36.6
+ },
+ "st-023-caloocan-to-live": {
+  "key": "83699e45c3e0",
+  "model": "stabilityai/sd-turbo",
+  "seed": 30405423,
+  "steps": 1,
+  "size": 512,
+  "seconds": 44.6
+ },
+ "st-024-caloocan-to-think": {
+  "key": "c82900511c0c",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1965991964,
+  "steps": 1,
+  "size": 512,
+  "seconds": 46.9
+ },
+ "st-025-caloocan-to-imagine": {
+  "key": "5ae8ddea16bd",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1055358382,
+  "steps": 1,
+  "size": 512,
+  "seconds": 49.0
+ },
+ "st-026-caloocan-to-reason": {
+  "key": "4b017ed30f77",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1037917661,
+  "steps": 1,
+  "size": 512,
+  "seconds": 51.4
+ },
+ "st-027-caloocan-to-understand": {
+  "key": "89e342ee1439",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1802732585,
+  "steps": 1,
+  "size": 512,
+  "seconds": 39.9
+ },
+ "st-028-caloocan-to-intend": {
+  "key": "a98be60a5e38",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1011250627,
+  "steps": 1,
+  "size": 512,
+  "seconds": 43.7
+ },
+ "st-029-pasig-to-be": {
+  "key": "48043d09f77b",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1265549123,
+  "steps": 1,
+  "size": 512,
+  "seconds": 47.7
+ },
+ "st-030-pasig-to-live": {
+  "key": "8f39e13de4ca",
+  "model": "stabilityai/sd-turbo",
+  "seed": 875636804,
+  "steps": 1,
+  "size": 512,
+  "seconds": 45.9
+ },
+ "st-031-pasig-to-think": {
+  "key": "c8ce712a2f7f",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1269691597,
+  "steps": 1,
+  "size": 512,
+  "seconds": 46.6
+ },
+ "st-032-pasig-to-imagine": {
+  "key": "17cbf2491045",
+  "model": "stabilityai/sd-turbo",
+  "seed": 826668112,
+  "steps": 1,
+  "size": 512,
+  "seconds": 43.3
+ },
+ "st-033-pasig-to-reason": {
+  "key": "dca5b0cda652",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1388698248,
+  "steps": 1,
+  "size": 512,
+  "seconds": 52.5
+ },
+ "st-034-pasig-to-understand": {
+  "key": "d9c4bf07647f",
+  "model": "stabilityai/sd-turbo",
+  "seed": 699855475,
+  "steps": 1,
+  "size": 512,
+  "seconds": 49.5
+ },
+ "st-035-pasig-to-intend": {
+  "key": "37cff678d408",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1838288633,
+  "steps": 1,
+  "size": 512,
+  "seconds": 50.9
+ },
+ "st-036-baguio-to-be": {
+  "key": "30de66d97d79",
+  "model": "stabilityai/sd-turbo",
+  "seed": 336383239,
+  "steps": 1,
+  "size": 512,
+  "seconds": 56.4
+ },
+ "st-037-baguio-to-live": {
+  "key": "0f3e09dae11c",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1750989400,
+  "steps": 1,
+  "size": 512,
+  "seconds": 46.1
+ },
+ "st-038-baguio-to-think": {
+  "key": "fe5db10cb241",
+  "model": "stabilityai/sd-turbo",
+  "seed": 924476948,
+  "steps": 1,
+  "size": 512,
+  "seconds": 48.0
+ },
+ "st-039-baguio-to-imagine": {
+  "key": "aa935a30e667",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1121606115,
+  "steps": 1,
+  "size": 512,
+  "seconds": 47.0
+ },
+ "st-040-baguio-to-reason": {
+  "key": "b2871b218f99",
+  "model": "stabilityai/sd-turbo",
+  "seed": 619033322,
+  "steps": 1,
+  "size": 512,
+  "seconds": 55.4
+ },
+ "st-041-baguio-to-understand": {
+  "key": "54f6c908d4dd",
+  "model": "stabilityai/sd-turbo",
+  "seed": 745555280,
+  "steps": 1,
+  "size": 512,
+  "seconds": 46.8
+ },
+ "st-042-baguio-to-intend": {
+  "key": "8d8fbac31f10",
+  "model": "stabilityai/sd-turbo",
+  "seed": 961722896,
+  "steps": 1,
+  "size": 512,
+  "seconds": 50.1
+ },
+ "st-043-zambales-to-be": {
+  "key": "cdee9b955386",
+  "model": "stabilityai/sd-turbo",
+  "seed": 225513850,
+  "steps": 1,
+  "size": 512,
+  "seconds": 49.9
+ },
+ "st-044-zambales-to-live": {
+  "key": "8becb5c7949f",
+  "model": "stabilityai/sd-turbo",
+  "seed": 854548884,
+  "steps": 1,
+  "size": 512,
+  "seconds": 41.5
+ },
+ "st-045-zambales-to-think": {
+  "key": "1eef846a0fe0",
+  "model": "stabilityai/sd-turbo",
+  "seed": 888334745,
+  "steps": 1,
+  "size": 512,
+  "seconds": 41.2
+ },
+ "st-046-zambales-to-imagine": {
+  "key": "c619276ec26b",
+  "model": "stabilityai/sd-turbo",
+  "seed": 487366663,
+  "steps": 1,
+  "size": 512,
+  "seconds": 57.7
+ },
+ "st-047-zambales-to-reason": {
+  "key": "e2844336104d",
+  "model": "stabilityai/sd-turbo",
+  "seed": 550434355,
+  "steps": 1,
+  "size": 512,
+  "seconds": 51.6
+ },
+ "st-048-zambales-to-understand": {
+  "key": "54f1653d4526",
+  "model": "stabilityai/sd-turbo",
+  "seed": 94355494,
+  "steps": 1,
+  "size": 512,
+  "seconds": 53.7
+ },
+ "st-049-zambales-to-intend": {
+  "key": "1d5d6e3d9a0c",
+  "model": "stabilityai/sd-turbo",
+  "seed": 559275565,
+  "steps": 1,
+  "size": 512,
+  "seconds": 46.1
+ },
+ "st-050-boracay-to-be": {
+  "key": "8a394dd47c8c",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1988207119,
+  "steps": 1,
+  "size": 512,
+  "seconds": 44.4
+ },
+ "st-051-boracay-to-live": {
+  "key": "81831cb89f61",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1413985478,
+  "steps": 1,
+  "size": 512,
+  "seconds": 42.3
+ },
+ "st-052-boracay-to-think": {
+  "key": "9e50e86f96c0",
+  "model": "stabilityai/sd-turbo",
+  "seed": 211102894,
+  "steps": 1,
+  "size": 512,
+  "seconds": 45.1
+ },
+ "st-053-boracay-to-imagine": {
+  "key": "417c308de12f",
+  "model": "stabilityai/sd-turbo",
+  "seed": 2021406670,
+  "steps": 1,
+  "size": 512,
+  "seconds": 41.9
+ },
+ "st-054-boracay-to-reason": {
+  "key": "09c396d5dd1e",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1339640166,
+  "steps": 1,
+  "size": 512,
+  "seconds": 35.9
+ },
+ "st-055-boracay-to-understand": {
+  "key": "e513a6c2895d",
+  "model": "stabilityai/sd-turbo",
+  "seed": 2048793849,
+  "steps": 1,
+  "size": 512,
+  "seconds": 33.2
+ },
+ "st-056-boracay-to-intend": {
+  "key": "0758722601ed",
+  "model": "stabilityai/sd-turbo",
+  "seed": 588131567,
+  "steps": 1,
+  "size": 512,
+  "seconds": 28.6,
+  "reroll": 1
+ },
+ "st-057-bohol-to-be": {
+  "key": "df0bd1f06f6e",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1458296155,
+  "steps": 1,
+  "size": 512,
+  "seconds": 43.7
+ },
+ "st-058-bohol-to-live": {
+  "key": "a88860283bc6",
+  "model": "stabilityai/sd-turbo",
+  "seed": 400548030,
+  "steps": 1,
+  "size": 512,
+  "seconds": 28.2,
+  "reroll": 1
+ },
+ "st-059-bohol-to-think": {
+  "key": "5e56f6783fdf",
+  "model": "stabilityai/sd-turbo",
+  "seed": 258953406,
+  "steps": 1,
+  "size": 512,
+  "seconds": 30.5,
+  "reroll": 1
+ },
+ "st-060-bohol-to-imagine": {
+  "key": "e5aa861d7f22",
+  "model": "stabilityai/sd-turbo",
+  "seed": 2115136948,
+  "steps": 1,
+  "size": 512,
+  "seconds": 31.2,
+  "reroll": 1
+ },
+ "st-061-bohol-to-reason": {
+  "key": "70fd1626181f",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1521380139,
+  "steps": 1,
+  "size": 512,
+  "seconds": 43.9
+ },
+ "st-062-bohol-to-understand": {
+  "key": "4e188f14203e",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1164406138,
+  "steps": 1,
+  "size": 512,
+  "seconds": 36.3
+ },
+ "st-063-bohol-to-intend": {
+  "key": "d8f5111a573b",
+  "model": "stabilityai/sd-turbo",
+  "seed": 384931989,
+  "steps": 1,
+  "size": 512,
+  "seconds": 33.8
+ },
+ "st-064-cabagan-to-be": {
+  "key": "7018789574ce",
+  "model": "stabilityai/sd-turbo",
+  "seed": 821120642,
+  "steps": 1,
+  "size": 512,
+  "seconds": 33.5
+ },
+ "st-065-cabagan-to-live": {
+  "key": "e990c053755f",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1943419619,
+  "steps": 1,
+  "size": 512,
+  "seconds": 33.2
+ },
+ "st-066-cabagan-to-think": {
+  "key": "e6bc6433332c",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1203136871,
+  "steps": 1,
+  "size": 512,
+  "seconds": 34.4
+ },
+ "st-067-cabagan-to-imagine": {
+  "key": "7f3dfeedcc5b",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1693623797,
+  "steps": 1,
+  "size": 512,
+  "seconds": 33.9
+ },
+ "st-068-cabagan-to-reason": {
+  "key": "70cda61d1166",
+  "model": "stabilityai/sd-turbo",
+  "seed": 613092786,
+  "steps": 1,
+  "size": 512,
+  "seconds": 33.0
+ },
+ "st-069-cabagan-to-understand": {
+  "key": "1c6ae1c3229e",
+  "model": "stabilityai/sd-turbo",
+  "seed": 468587277,
+  "steps": 1,
+  "size": 512,
+  "seconds": 31.3
+ },
+ "st-070-cabagan-to-intend": {
+  "key": "46bbcef408af",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1345210376,
+  "steps": 1,
+  "size": 512,
+  "seconds": 30.8
+ },
+ "st-071-palawan-to-be": {
+  "key": "a9b6c12b740f",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1516618492,
+  "steps": 1,
+  "size": 512,
+  "seconds": 28.4,
+  "reroll": 1
+ },
+ "st-072-palawan-to-live": {
+  "key": "55e85dfcc013",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1025101060,
+  "steps": 1,
+  "size": 512,
+  "seconds": 34.4
+ },
+ "st-073-palawan-to-think": {
+  "key": "01fb9c896c36",
+  "model": "stabilityai/sd-turbo",
+  "seed": 2093136584,
+  "steps": 1,
+  "size": 512,
+  "seconds": 34.0
+ },
+ "st-074-palawan-to-imagine": {
+  "key": "1138446c385d",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1452548124,
+  "steps": 1,
+  "size": 512,
+  "seconds": 34.1
+ },
+ "st-075-palawan-to-reason": {
+  "key": "e3890315ea46",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1803082397,
+  "steps": 1,
+  "size": 512,
+  "seconds": 33.3
+ },
+ "st-076-palawan-to-understand": {
+  "key": "be30840f109d",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1595781702,
+  "steps": 1,
+  "size": 512,
+  "seconds": 34.4
+ },
+ "st-094-laguna-to-think": {
+  "key": "075e74bf25bc",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1778841231,
+  "steps": 1,
+  "size": 512,
+  "seconds": 47.2
+ },
+ "st-077-palawan-to-intend": {
+  "key": "7ada1f88e875",
+  "model": "stabilityai/sd-turbo",
+  "seed": 128958229,
+  "steps": 1,
+  "size": 512,
+  "seconds": 29.9
+ },
+ "st-078-siargao-to-be": {
+  "key": "fb15917b97c8",
+  "model": "stabilityai/sd-turbo",
+  "seed": 443281805,
+  "steps": 1,
+  "size": 512,
+  "seconds": 28.3
+ },
+ "st-079-siargao-to-live": {
+  "key": "8b50a1c8e499",
+  "model": "stabilityai/sd-turbo",
+  "seed": 797975211,
+  "steps": 1,
+  "size": 512,
+  "seconds": 28.3
+ },
+ "st-080-siargao-to-think": {
+  "key": "1bcd8f54c402",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1853339036,
+  "steps": 1,
+  "size": 512,
+  "seconds": 30.5
+ },
+ "st-081-siargao-to-imagine": {
+  "key": "0338671eac67",
+  "model": "stabilityai/sd-turbo",
+  "seed": 484387517,
+  "steps": 1,
+  "size": 512,
+  "seconds": 29.5
+ },
+ "st-082-siargao-to-reason": {
+  "key": "2c3413f7b79c",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1845819293,
+  "steps": 1,
+  "size": 512,
+  "seconds": 33.8
+ },
+ "st-083-siargao-to-understand": {
+  "key": "32c50a27615c",
+  "model": "stabilityai/sd-turbo",
+  "seed": 474412361,
+  "steps": 1,
+  "size": 512,
+  "seconds": 38.9
+ },
+ "st-084-siargao-to-intend": {
+  "key": "f32cb61aa0fe",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1807458295,
+  "steps": 1,
+  "size": 512,
+  "seconds": 37.7
+ },
+ "st-085-tacloban-to-be": {
+  "key": "f16c49114856",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1869391234,
+  "steps": 1,
+  "size": 512,
+  "seconds": 43.5
+ },
+ "st-086-tacloban-to-live": {
+  "key": "175b1ddfb316",
+  "model": "stabilityai/sd-turbo",
+  "seed": 690899119,
+  "steps": 1,
+  "size": 512,
+  "seconds": 32.9
+ },
+ "st-087-tacloban-to-think": {
+  "key": "994a31309a0a",
+  "model": "stabilityai/sd-turbo",
+  "seed": 98746772,
+  "steps": 1,
+  "size": 512,
+  "seconds": 38.5
+ },
+ "st-088-tacloban-to-imagine": {
+  "key": "46fd841dfa9a",
+  "model": "stabilityai/sd-turbo",
+  "seed": 706529901,
+  "steps": 1,
+  "size": 512,
+  "seconds": 36.4
+ },
+ "st-089-tacloban-to-reason": {
+  "key": "617475db6737",
+  "model": "stabilityai/sd-turbo",
+  "seed": 234399565,
+  "steps": 1,
+  "size": 512,
+  "seconds": 38.3
+ },
+ "st-090-tacloban-to-understand": {
+  "key": "11dc45e83d9f",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1473044336,
+  "steps": 1,
+  "size": 512,
+  "seconds": 32.6
+ },
+ "st-091-tacloban-to-intend": {
+  "key": "ebb7321bb82a",
+  "model": "stabilityai/sd-turbo",
+  "seed": 396005656,
+  "steps": 1,
+  "size": 512,
+  "seconds": 28.4
+ },
+ "st-092-laguna-to-be": {
+  "key": "6ad1b062acd4",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1499766352,
+  "steps": 1,
+  "size": 512,
+  "seconds": 33.2
+ },
+ "st-093-laguna-to-live": {
+  "key": "e798249afad2",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1875246317,
+  "steps": 1,
+  "size": 512,
+  "seconds": 34.2
+ },
+ "st-095-laguna-to-imagine": {
+  "key": "fd6c3a08a5df",
+  "model": "stabilityai/sd-turbo",
+  "seed": 543212650,
+  "steps": 1,
+  "size": 512,
+  "seconds": 36.7
+ },
+ "st-096-laguna-to-reason": {
+  "key": "f03f6244b8b9",
+  "model": "stabilityai/sd-turbo",
+  "seed": 467577458,
+  "steps": 1,
+  "size": 512,
+  "seconds": 34.1
+ },
+ "st-097-laguna-to-understand": {
+  "key": "924d295faa39",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1281735894,
+  "steps": 1,
+  "size": 512,
+  "seconds": 34.9
+ },
+ "st-098-laguna-to-intend": {
+  "key": "31b6128dc1aa",
+  "model": "stabilityai/sd-turbo",
+  "seed": 445700994,
+  "steps": 1,
+  "size": 512,
+  "seconds": 30.6
+ },
+ "st-099-maynila-to-be": {
+  "key": "c19c60bcd82d",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1637937580,
+  "steps": 1,
+  "size": 512,
+  "seconds": 28.2
+ },
+ "st-100-maynila-to-live": {
+  "key": "92e07b821849",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1795038120,
+  "steps": 1,
+  "size": 512,
+  "seconds": 27.1
+ },
+ "st-101-maynila-to-think": {
+  "key": "002a2d928753",
+  "model": "stabilityai/sd-turbo",
+  "seed": 603304669,
+  "steps": 1,
+  "size": 512,
+  "seconds": 27.3
+ },
+ "st-102-maynila-to-imagine": {
+  "key": "cf5f56dc6515",
+  "model": "stabilityai/sd-turbo",
+  "seed": 555186772,
+  "steps": 1,
+  "size": 512,
+  "seconds": 27.3
+ },
+ "st-103-maynila-to-reason": {
+  "key": "8f7c1a65bb4a",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1863451804,
+  "steps": 1,
+  "size": 512,
+  "seconds": 27.5
+ },
+ "st-104-maynila-to-understand": {
+  "key": "65c51233d5b9",
+  "model": "stabilityai/sd-turbo",
+  "seed": 355313822,
+  "steps": 1,
+  "size": 512,
+  "seconds": 27.1
+ },
+ "st-105-maynila-to-intend": {
+  "key": "31593caeba47",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1789750518,
+  "steps": 1,
+  "size": 512,
+  "seconds": 27.2
+ },
+ "st-106-pampanga-to-be": {
+  "key": "bf110de969ed",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1397577935,
+  "steps": 1,
+  "size": 512,
+  "seconds": 27.7
+ },
+ "st-107-pampanga-to-live": {
+  "key": "f801e12e19fa",
+  "model": "stabilityai/sd-turbo",
+  "seed": 706814180,
+  "steps": 1,
+  "size": 512,
+  "seconds": 27.6
+ },
+ "st-108-pampanga-to-think": {
+  "key": "08ae700d2a03",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1880244338,
+  "steps": 1,
+  "size": 512,
+  "seconds": 28.1
+ },
+ "st-109-pampanga-to-imagine": {
+  "key": "6381dfa20674",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1799902449,
+  "steps": 1,
+  "size": 512,
+  "seconds": 26.6
+ },
+ "st-110-pampanga-to-reason": {
+  "key": "e95fcd5450de",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1595739850,
+  "steps": 1,
+  "size": 512,
+  "seconds": 25.7
+ },
+ "st-111-pampanga-to-understand": {
+  "key": "adfe620933e4",
+  "model": "stabilityai/sd-turbo",
+  "seed": 536980700,
+  "steps": 1,
+  "size": 512,
+  "seconds": 26.1
+ },
+ "st-112-pampanga-to-intend": {
+  "key": "2278725131a7",
+  "model": "stabilityai/sd-turbo",
+  "seed": 229645119,
+  "steps": 1,
+  "size": 512,
+  "seconds": 26.2
+ },
+ "st-113-cebu-to-be": {
+  "key": "d5f6f5c2b194",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1305328939,
+  "steps": 1,
+  "size": 512,
+  "seconds": 26.4
+ },
+ "st-114-cebu-to-live": {
+  "key": "78a63ab0dd25",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1254916698,
+  "steps": 1,
+  "size": 512,
+  "seconds": 27.8
+ },
+ "st-115-cebu-to-think": {
+  "key": "c0c2dd85d058",
+  "model": "stabilityai/sd-turbo",
+  "seed": 651132541,
+  "steps": 1,
+  "size": 512,
+  "seconds": 26.9
+ },
+ "st-116-cebu-to-imagine": {
+  "key": "04941838f740",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1643207506,
+  "steps": 1,
+  "size": 512,
+  "seconds": 25.9
+ },
+ "st-117-cebu-to-reason": {
+  "key": "94eb4f26e7de",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1255521834,
+  "steps": 1,
+  "size": 512,
+  "seconds": 25.7
+ },
+ "st-118-cebu-to-understand": {
+  "key": "23994f0434c6",
+  "model": "stabilityai/sd-turbo",
+  "seed": 543473503,
+  "steps": 1,
+  "size": 512,
+  "seconds": 25.8
+ },
+ "st-119-cebu-to-intend": {
+  "key": "5946c22f4894",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1916021752,
+  "steps": 1,
+  "size": 512,
+  "seconds": 26.3
+ },
+ "st-120-morro-bay-to-be": {
+  "key": "daf3eace0d86",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1238650229,
+  "steps": 1,
+  "size": 512,
+  "seconds": 27.4
+ },
+ "st-121-morro-bay-to-live": {
+  "key": "1a9f5db10588",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1634086429,
+  "steps": 1,
+  "size": 512,
+  "seconds": 26.1
+ },
+ "st-122-morro-bay-to-think": {
+  "key": "6262e5a530e8",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1477351104,
+  "steps": 1,
+  "size": 512,
+  "seconds": 26.5
+ },
+ "st-123-morro-bay-to-imagine": {
+  "key": "431ad52fabb6",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1526276200,
+  "steps": 1,
+  "size": 512,
+  "seconds": 26.0
+ },
+ "st-124-morro-bay-to-reason": {
+  "key": "e687f3ab4950",
+  "model": "stabilityai/sd-turbo",
+  "seed": 241602646,
+  "steps": 1,
+  "size": 512,
+  "seconds": 27.5
+ },
+ "st-125-morro-bay-to-understand": {
+  "key": "dde864b582ae",
+  "model": "stabilityai/sd-turbo",
+  "seed": 967561324,
+  "steps": 1,
+  "size": 512,
+  "seconds": 26.5
+ },
+ "st-126-morro-bay-to-intend": {
+  "key": "cbe622a86660",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1925313106,
+  "steps": 1,
+  "size": 512,
+  "seconds": 26.0
+ },
+ "st-127-stockton-to-be": {
+  "key": "068e542dbe6c",
+  "model": "stabilityai/sd-turbo",
+  "seed": 740189860,
+  "steps": 1,
+  "size": 512,
+  "seconds": 26.1
+ },
+ "st-128-stockton-to-live": {
+  "key": "0dffb1212877",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1952768761,
+  "steps": 1,
+  "size": 512,
+  "seconds": 26.1
+ },
+ "st-129-stockton-to-think": {
+  "key": "836ce1cdffca",
+  "model": "stabilityai/sd-turbo",
+  "seed": 121077759,
+  "steps": 1,
+  "size": 512,
+  "seconds": 26.1
+ },
+ "st-130-stockton-to-imagine": {
+  "key": "6b6631c9ad7a",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1641612633,
+  "steps": 1,
+  "size": 512,
+  "seconds": 26.8
+ },
+ "st-131-stockton-to-reason": {
+  "key": "356cc5f4852b",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1289999464,
+  "steps": 1,
+  "size": 512,
+  "seconds": 25.8
+ },
+ "st-132-stockton-to-understand": {
+  "key": "f74c6447b23d",
+  "model": "stabilityai/sd-turbo",
+  "seed": 2105479030,
+  "steps": 1,
+  "size": 512,
+  "seconds": 26.8
+ },
+ "st-133-stockton-to-intend": {
+  "key": "fa585e75f400",
+  "model": "stabilityai/sd-turbo",
+  "seed": 508477853,
+  "steps": 1,
+  "size": 512,
+  "seconds": 26.1
+ },
+ "st-134-san-francisco-to-be": {
+  "key": "db0277e1d337",
+  "model": "stabilityai/sd-turbo",
+  "seed": 882835029,
+  "steps": 1,
+  "size": 512,
+  "seconds": 26.1
+ },
+ "st-135-san-francisco-to-live": {
+  "key": "37e3ee76d455",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1780186959,
+  "steps": 1,
+  "size": 512,
+  "seconds": 26.9
+ },
+ "st-136-san-francisco-to-think": {
+  "key": "07c0bf58805d",
+  "model": "stabilityai/sd-turbo",
+  "seed": 710361003,
+  "steps": 1,
+  "size": 512,
+  "seconds": 26.0
+ },
+ "st-137-san-francisco-to-imagine": {
+  "key": "d12993d3c0c0",
+  "model": "stabilityai/sd-turbo",
+  "seed": 63912262,
+  "steps": 1,
+  "size": 512,
+  "seconds": 25.8
+ },
+ "st-138-san-francisco-to-reason": {
+  "key": "a7e695d152a4",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1704561656,
+  "steps": 1,
+  "size": 512,
+  "seconds": 26.6
+ },
+ "st-139-san-francisco-to-understand": {
+  "key": "54057ff51ab4",
+  "model": "stabilityai/sd-turbo",
+  "seed": 195362371,
+  "steps": 1,
+  "size": 512,
+  "seconds": 26.3
+ },
+ "st-140-san-francisco-to-intend": {
+  "key": "ef39c5e29019",
+  "model": "stabilityai/sd-turbo",
+  "seed": 154271760,
+  "steps": 1,
+  "size": 512,
+  "seconds": 26.6
+ },
+ "st-141-delano-to-be": {
+  "key": "223f933c7eeb",
+  "model": "stabilityai/sd-turbo",
+  "seed": 407228093,
+  "steps": 1,
+  "size": 512,
+  "seconds": 26.2
+ },
+ "st-142-delano-to-live": {
+  "key": "8b3caf428ab2",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1759429882,
+  "steps": 1,
+  "size": 512,
+  "seconds": 29.5
+ },
+ "st-143-delano-to-think": {
+  "key": "2c98efe67f9b",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1323753336,
+  "steps": 1,
+  "size": 512,
+  "seconds": 30.6
+ },
+ "st-144-delano-to-imagine": {
+  "key": "6a8e9fa8db25",
+  "model": "stabilityai/sd-turbo",
+  "seed": 619906191,
+  "steps": 1,
+  "size": 512,
+  "seconds": 26.0
+ },
+ "st-145-delano-to-reason": {
+  "key": "91cd4effe9df",
+  "model": "stabilityai/sd-turbo",
+  "seed": 864811746,
+  "steps": 1,
+  "size": 512,
+  "seconds": 25.8
+ },
+ "st-146-delano-to-understand": {
+  "key": "45fbdaa6a20d",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1102101417,
+  "steps": 1,
+  "size": 512,
+  "seconds": 27.3
+ },
+ "st-147-delano-to-intend": {
+  "key": "eb0fa9e78ea1",
+  "model": "stabilityai/sd-turbo",
+  "seed": 775746072,
+  "steps": 1,
+  "size": 512,
+  "seconds": 26.1
+ },
+ "st-148-los-angeles-to-be": {
+  "key": "5a566e883e4a",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1425055695,
+  "steps": 1,
+  "size": 512,
+  "seconds": 27.0
+ },
+ "st-149-los-angeles-to-live": {
+  "key": "5af38e2acf70",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1604928821,
+  "steps": 1,
+  "size": 512,
+  "seconds": 25.7
+ },
+ "st-150-los-angeles-to-think": {
+  "key": "a7975bbb6e33",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1999901839,
+  "steps": 1,
+  "size": 512,
+  "seconds": 26.1
+ },
+ "st-151-los-angeles-to-imagine": {
+  "key": "bcab750d8249",
+  "model": "stabilityai/sd-turbo",
+  "seed": 950222707,
+  "steps": 1,
+  "size": 512,
+  "seconds": 26.1
+ },
+ "st-152-los-angeles-to-reason": {
+  "key": "ae7b27d3ee0c",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1929453818,
+  "steps": 1,
+  "size": 512,
+  "seconds": 26.6
+ },
+ "st-153-los-angeles-to-understand": {
+  "key": "9a3261991f39",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1509912655,
+  "steps": 1,
+  "size": 512,
+  "seconds": 25.9
+ },
+ "st-154-los-angeles-to-intend": {
+  "key": "9e18d7dfd535",
+  "model": "stabilityai/sd-turbo",
+  "seed": 111686137,
+  "steps": 1,
+  "size": 512,
+  "seconds": 25.8
+ },
+ "st-155-saint-malo-to-be": {
+  "key": "9cf4cc9a2ae4",
+  "model": "stabilityai/sd-turbo",
+  "seed": 524055464,
+  "steps": 1,
+  "size": 512,
+  "seconds": 26.1
+ },
+ "st-156-saint-malo-to-live": {
+  "key": "f3417c609012",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1826263966,
+  "steps": 1,
+  "size": 512,
+  "seconds": 26.8
+ },
+ "st-157-saint-malo-to-think": {
+  "key": "3798c66bd0d6",
+  "model": "stabilityai/sd-turbo",
+  "seed": 474035891,
+  "steps": 1,
+  "size": 512,
+  "seconds": 26.1
+ },
+ "st-158-saint-malo-to-imagine": {
+  "key": "4ec2ea093185",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1763005106,
+  "steps": 1,
+  "size": 512,
+  "seconds": 26.1
+ },
+ "st-159-saint-malo-to-reason": {
+  "key": "e04964438aac",
+  "model": "stabilityai/sd-turbo",
+  "seed": 2057406006,
+  "steps": 1,
+  "size": 512,
+  "seconds": 25.7
+ },
+ "st-160-saint-malo-to-understand": {
+  "key": "c6ef00cbe1ff",
+  "model": "stabilityai/sd-turbo",
+  "seed": 6732231,
+  "steps": 1,
+  "size": 512,
+  "seconds": 26.7
+ },
+ "st-161-saint-malo-to-intend": {
+  "key": "0ae460b1c746",
+  "model": "stabilityai/sd-turbo",
+  "seed": 761592434,
+  "steps": 1,
+  "size": 512,
+  "seconds": 25.9
+ },
+ "st-162-hawaii-to-be": {
+  "key": "f582194d2652",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1328161480,
+  "steps": 1,
+  "size": 512,
+  "seconds": 27.5
+ },
+ "st-163-hawaii-to-live": {
+  "key": "120163cd61fc",
+  "model": "stabilityai/sd-turbo",
+  "seed": 344593686,
+  "steps": 1,
+  "size": 512,
+  "seconds": 27.4
+ },
+ "st-164-hawaii-to-think": {
+  "key": "d6439380b545",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1074959090,
+  "steps": 1,
+  "size": 512,
+  "seconds": 26.1
+ },
+ "st-165-hawaii-to-imagine": {
+  "key": "340bd8380462",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1882082436,
+  "steps": 1,
+  "size": 512,
+  "seconds": 26.8
+ },
+ "st-166-hawaii-to-reason": {
+  "key": "c27b3eb7c473",
+  "model": "stabilityai/sd-turbo",
+  "seed": 893432727,
+  "steps": 1,
+  "size": 512,
+  "seconds": 27.8
+ },
+ "st-167-hawaii-to-understand": {
+  "key": "463974490343",
+  "model": "stabilityai/sd-turbo",
+  "seed": 220675960,
+  "steps": 1,
+  "size": 512,
+  "seconds": 38.7
+ },
+ "st-168-hawaii-to-intend": {
+  "key": "02740c98d8f2",
+  "model": "stabilityai/sd-turbo",
+  "seed": 873382503,
+  "steps": 1,
+  "size": 512,
+  "seconds": 34.7
+ },
+ "st-169-juneau-to-be": {
+  "key": "04aad83a0fc1",
+  "model": "stabilityai/sd-turbo",
+  "seed": 130688722,
+  "steps": 1,
+  "size": 512,
+  "seconds": 32.3
+ },
+ "st-170-juneau-to-live": {
+  "key": "091cea0332bb",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1467955000,
+  "steps": 1,
+  "size": 512,
+  "seconds": 31.2
+ },
+ "st-171-juneau-to-think": {
+  "key": "293bdd9c06a7",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1001643287,
+  "steps": 1,
+  "size": 512,
+  "seconds": 32.0
+ },
+ "st-172-juneau-to-imagine": {
+  "key": "667c1aef6f96",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1106274940,
+  "steps": 1,
+  "size": 512,
+  "seconds": 31.3
+ },
+ "st-173-juneau-to-reason": {
+  "key": "ee5209e9471f",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1700463663,
+  "steps": 1,
+  "size": 512,
+  "seconds": 31.4
+ },
+ "st-174-juneau-to-understand": {
+  "key": "ecaacca8f7f3",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1222963798,
+  "steps": 1,
+  "size": 512,
+  "seconds": 31.3
+ },
+ "st-175-juneau-to-intend": {
+  "key": "125bd4c0996a",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1933892563,
+  "steps": 1,
+  "size": 512,
+  "seconds": 31.6
+ },
+ "st-176-washington-dc-to-be": {
+  "key": "60a0f2713482",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1970124002,
+  "steps": 1,
+  "size": 512,
+  "seconds": 31.3
+ },
+ "st-177-washington-dc-to-live": {
+  "key": "b85521720a0a",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1469460045,
+  "steps": 1,
+  "size": 512,
+  "seconds": 31.1
+ },
+ "st-178-washington-dc-to-think": {
+  "key": "3e4e0102304e",
+  "model": "stabilityai/sd-turbo",
+  "seed": 2138009911,
+  "steps": 1,
+  "size": 512,
+  "seconds": 31.3
+ },
+ "st-179-washington-dc-to-imagine": {
+  "key": "07a387ef94c8",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1331676671,
+  "steps": 1,
+  "size": 512,
+  "seconds": 31.1
+ },
+ "st-180-washington-dc-to-reason": {
+  "key": "943055b947ff",
+  "model": "stabilityai/sd-turbo",
+  "seed": 2051299045,
+  "steps": 1,
+  "size": 512,
+  "seconds": 34.4
+ },
+ "st-181-washington-dc-to-understand": {
+  "key": "78fe48b3b2d6",
+  "model": "stabilityai/sd-turbo",
+  "seed": 353919429,
+  "steps": 1,
+  "size": 512,
+  "seconds": 32.0
+ },
+ "st-182-washington-dc-to-intend": {
+  "key": "21a6cbc593c8",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1916867521,
+  "steps": 1,
+  "size": 512,
+  "seconds": 31.4
+ },
+ "ch-baguio-to-pinellas-park": {
+  "key": "c285bbb33875",
+  "model": "stabilityai/sd-turbo",
+  "seed": 546236416,
+  "steps": 1,
+  "size": 512,
+  "seconds": 31.4
+ },
+ "ch-bohol-to-cabagan": {
+  "key": "6556622ff7d7",
+  "model": "stabilityai/sd-turbo",
+  "seed": 481597497,
+  "steps": 1,
+  "size": 512,
+  "seconds": 32.4
+ },
+ "ch-boracay-to-bohol": {
+  "key": "0aedb941ce92",
+  "model": "stabilityai/sd-turbo",
+  "seed": 399962676,
+  "steps": 1,
+  "size": 512,
+  "seconds": 31.4
+ },
+ "ch-bulacan-to-marilao": {
+  "key": "3a44f3d99bce",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1351256261,
+  "steps": 1,
+  "size": 512,
+  "seconds": 31.3
+ },
+ "ch-bulacan-to-pasig": {
+  "key": "16268db5ba1b",
+  "model": "stabilityai/sd-turbo",
+  "seed": 2011456094,
+  "steps": 1,
+  "size": 512,
+  "seconds": 31.7
+ },
+ "ch-cabagan-to-palawan": {
+  "key": "bf69b0404b7e",
+  "model": "stabilityai/sd-turbo",
+  "seed": 431388963,
+  "steps": 1,
+  "size": 512,
+  "seconds": 33.3
+ },
+ "ch-delano-to-hawaii": {
+  "key": "1579d303ebd3",
+  "model": "stabilityai/sd-turbo",
+  "seed": 2055916297,
+  "steps": 1,
+  "size": 512,
+  "seconds": 36.0
+ },
+ "ch-caloocan-to-baguio": {
+  "key": "fc7c12e05847",
+  "model": "stabilityai/sd-turbo",
+  "seed": 526870501,
+  "steps": 1,
+  "size": 512,
+  "seconds": 34.6
+ },
+ "ch-caloocan-to-pasig": {
+  "key": "57601d28125e",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1462341403,
+  "steps": 1,
+  "size": 512,
+  "seconds": 36.5
+ },
+ "ch-cebu-to-bohol": {
+  "key": "b973eef92db9",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1836182763,
+  "steps": 1,
+  "size": 512,
+  "seconds": 26.0
+ },
+ "ch-cebu-to-pasig": {
+  "key": "65cbb903867a",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1182100901,
+  "steps": 1,
+  "size": 512,
+  "seconds": 25.8
+ },
+ "ch-hawaii-to-pasig": {
+  "key": "2b587b887921",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1507234691,
+  "steps": 1,
+  "size": 512,
+  "seconds": 26.2
+ },
+ "ch-juneau-to-washington-dc": {
+  "key": "49638af23fd8",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1589280790,
+  "steps": 1,
+  "size": 512,
+  "seconds": 26.1
+ },
+ "ch-laguna-to-maynila": {
+  "key": "fc7203061571",
+  "model": "stabilityai/sd-turbo",
+  "seed": 595016823,
+  "steps": 1,
+  "size": 512,
+  "seconds": 26.1
+ },
+ "ch-laguna-to-pasig": {
+  "key": "d00c1d281bd5",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1382011854,
+  "steps": 1,
+  "size": 512,
+  "seconds": 26.5
+ },
+ "ch-los-angeles-to-pasig": {
+  "key": "e4f9715a4070",
+  "model": "stabilityai/sd-turbo",
+  "seed": 155211547,
+  "steps": 1,
+  "size": 512,
+  "seconds": 29.2
+ },
+ "ch-marilao-to-bulacan": {
+  "key": "b17cf03dec31",
+  "model": "stabilityai/sd-turbo",
+  "seed": 243345655,
+  "steps": 1,
+  "size": 512,
+  "seconds": 27.6
+ },
+ "ch-maynila-to-caloocan": {
+  "key": "bf6c696374e6",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1140202097,
+  "steps": 1,
+  "size": 512,
+  "seconds": 33.8
+ },
+ "ch-maynila-to-morro-bay": {
+  "key": "78e90eb306bf",
+  "model": "stabilityai/sd-turbo",
+  "seed": 2003706699,
+  "steps": 1,
+  "size": 512,
+  "seconds": 32.4
+ },
+ "ch-morro-bay-to-saint-malo": {
+  "key": "8175a9e93f77",
+  "model": "stabilityai/sd-turbo",
+  "seed": 272305767,
+  "steps": 1,
+  "size": 512,
+  "seconds": 31.8
+ },
+ "ch-palawan-to-siargao": {
+  "key": "a05db3c739d0",
+  "model": "stabilityai/sd-turbo",
+  "seed": 386205000,
+  "steps": 1,
+  "size": 512,
+  "seconds": 26.7
+ },
+ "ch-pampanga-to-bulacan": {
+  "key": "63c8ff769074",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1552469128,
+  "steps": 1,
+  "size": 512,
+  "seconds": 27.0
+ },
+ "ch-pasig-to-bulacan": {
+  "key": "24398ad9af96",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1857337959,
+  "steps": 1,
+  "size": 512,
+  "seconds": 26.5
+ },
+ "ch-pasig-to-zambales": {
+  "key": "247e17c2192f",
+  "model": "stabilityai/sd-turbo",
+  "seed": 958412399,
+  "steps": 1,
+  "size": 512,
+  "seconds": 31.1
+ },
+ "ch-saint-malo-to-maynila": {
+  "key": "8783ba941b72",
+  "model": "stabilityai/sd-turbo",
+  "seed": 86060453,
+  "steps": 1,
+  "size": 512,
+  "seconds": 26.5
+ },
+ "ch-san-francisco-to-los-angeles": {
+  "key": "a13c3dd8e785",
+  "model": "stabilityai/sd-turbo",
+  "seed": 413956911,
+  "steps": 1,
+  "size": 512,
+  "seconds": 33.0
+ },
+ "ch-siargao-to-tacloban": {
+  "key": "3d6fa8c127c8",
+  "model": "stabilityai/sd-turbo",
+  "seed": 49896650,
+  "steps": 1,
+  "size": 512,
+  "seconds": 41.5
+ },
+ "ch-stockton-to-delano": {
+  "key": "7294c0742e9b",
+  "model": "stabilityai/sd-turbo",
+  "seed": 660205610,
+  "steps": 1,
+  "size": 512,
+  "seconds": 29.0
+ },
+ "ch-stockton-to-juneau": {
+  "key": "987533444612",
+  "model": "stabilityai/sd-turbo",
+  "seed": 709460794,
+  "steps": 1,
+  "size": 512,
+  "seconds": 36.7
+ },
+ "ch-tacloban-to-pasig": {
+  "key": "718ce23564da",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1403437060,
+  "steps": 1,
+  "size": 512,
+  "seconds": 32.4
+ },
+ "ch-washington-dc-to-pasig": {
+  "key": "18ad8eb5c5c0",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1978623153,
+  "steps": 1,
+  "size": 512,
+  "seconds": 43.5
+ },
+ "ch-zambales-to-boracay": {
+  "key": "a1d5a314f86d",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1598374749,
+  "steps": 1,
+  "size": 512,
+  "seconds": 36.8
+ },
+ "op-masaya-malungkot": {
+  "key": "fe0922ff497d",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1278861951,
+  "steps": 1,
+  "size": 512,
+  "seconds": 26.2
+ },
+ "op-galit-tuwa": {
+  "key": "9252d877f6f5",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1806875404,
+  "steps": 1,
+  "size": 512,
+  "seconds": 31.5
+ },
+ "op-takot-payapa": {
+  "key": "d91bbf3d4736",
+  "model": "stabilityai/sd-turbo",
+  "seed": 540782053,
+  "steps": 1,
+  "size": 512,
+  "seconds": 35.2
+ },
+ "op-digmaan-kapayapaan": {
+  "key": "313486d5b161",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1694935074,
+  "steps": 1,
+  "size": 512,
+  "seconds": 35.7
+ },
+ "op-mabilis-dahan-dahan": {
+  "key": "e2fd40a3219b",
+  "model": "stabilityai/sd-turbo",
+  "seed": 995538720,
+  "steps": 1,
+  "size": 512,
+  "seconds": 33.2
+ },
+ "op-malakas-tahimik": {
+  "key": "9361495e388c",
+  "model": "stabilityai/sd-turbo",
+  "seed": 2014061690,
+  "steps": 1,
+  "size": 512,
+  "seconds": 37.3
+ },
+ "op-malayo-malapit": {
+  "key": "5097366e988a",
+  "model": "stabilityai/sd-turbo",
+  "seed": 698851326,
+  "steps": 1,
+  "size": 512,
+  "seconds": 33.8
+ },
+ "op-kaliwa-kanan": {
+  "key": "571d49a9d926",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1700962353,
+  "steps": 1,
+  "size": 512,
+  "seconds": 36.3
+ },
+ "op-init-ginaw": {
+  "key": "ed80b8af7690",
+  "model": "stabilityai/sd-turbo",
+  "seed": 128281990,
+  "steps": 1,
+  "size": 512,
+  "seconds": 34.8
+ },
+ "op-madali-mahirap": {
+  "key": "776c5d55e239",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1630719606,
+  "steps": 1,
+  "size": 512,
+  "seconds": 37.0
+ },
+ "op-kahapon-bukas": {
+  "key": "43c044129aa4",
+  "model": "stabilityai/sd-turbo",
+  "seed": 2122667230,
+  "steps": 1,
+  "size": 512,
+  "seconds": 31.5
+ },
+ "op-kanina-mamaya": {
+  "key": "03a8d936b9b0",
+  "model": "stabilityai/sd-turbo",
+  "seed": 552360279,
+  "steps": 1,
+  "size": 512,
+  "seconds": 34.7
+ },
+ "op-umaga-gabi": {
+  "key": "f18b50a31204",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1443985810,
+  "steps": 1,
+  "size": 512,
+  "seconds": 37.1
+ },
+ "op-tulog-gising": {
+  "key": "1b66d931faf3",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1557358025,
+  "steps": 1,
+  "size": 512,
+  "seconds": 36.7
+ },
+ "op-tawa-iyak": {
+  "key": "83513c224564",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1008864758,
+  "steps": 1,
+  "size": 512,
+  "seconds": 33.9
+ },
+ "op-alis-uwi": {
+  "key": "67b4f44c2526",
+  "model": "stabilityai/sd-turbo",
+  "seed": 955292370,
+  "steps": 1,
+  "size": 512,
+  "seconds": 36.0
+ },
+ "op-pasok-labas": {
+  "key": "3dd5a636a6ac",
+  "model": "stabilityai/sd-turbo",
+  "seed": 605615555,
+  "steps": 1,
+  "size": 512,
+  "seconds": 36.6
+ },
+ "op-bigay-kuha": {
+  "key": "b61c51f3afc7",
+  "model": "stabilityai/sd-turbo",
+  "seed": 561568488,
+  "steps": 1,
+  "size": 512,
+  "seconds": 41.2
+ },
+ "op-gusto-ayaw": {
+  "key": "9888eb883d7c",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1452071663,
+  "steps": 1,
+  "size": 512,
+  "seconds": 47.8
+ },
+ "op-kaibigan-war---kaaway": {
+  "key": "77b84cc5c781",
+  "model": "stabilityai/sd-turbo",
+  "seed": 393458364,
+  "steps": 1,
+  "size": 512,
+  "seconds": 43.2
+ },
+ "op-nanay-tatay": {
+  "key": "13cde6737845",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1211288162,
+  "steps": 1,
+  "size": 512,
+  "seconds": 43.5
+ },
+ "op-lola-lolo": {
+  "key": "30d90744326f",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1189061181,
+  "steps": 1,
+  "size": 512,
+  "seconds": 45.8
+ },
+ "op-ate-kuya": {
+  "key": "e172b0a1264c",
+  "model": "stabilityai/sd-turbo",
+  "seed": 839343095,
+  "steps": 1,
+  "size": 512,
+  "seconds": 49.2
+ },
+ "op-palagi-kailanman": {
+  "key": "d68d9bc94554",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1364704486,
+  "steps": 1,
+  "size": 512,
+  "seconds": 50.9
+ },
+ "op-mapait-matamis": {
+  "key": "c127e3828af3",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1938037508,
+  "steps": 1,
+  "size": 512,
+  "seconds": 46.3
+ },
+ "op-simula-pinagmulan": {
+  "key": "21ac524d4591",
+  "model": "stabilityai/sd-turbo",
+  "seed": 847843285,
+  "steps": 1,
+  "size": 512,
+  "seconds": 40.7
+ },
+ "op-ilog-dagat": {
+  "key": "73e9328401d8",
+  "model": "stabilityai/sd-turbo",
+  "seed": 768013022,
+  "steps": 1,
+  "size": 512,
+  "seconds": 50.1
+ },
+ "op-salita-gawa": {
+  "key": "d3e9e47d1d56",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1283417398,
+  "steps": 1,
+  "size": 512,
+  "seconds": 45.9
+ },
+ "op-sarili-kapwa": {
+  "key": "bf3672074d95",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1588645710,
+  "steps": 1,
+  "size": 512,
+  "seconds": 42.1
+ },
+ "op-tinapay-rosas": {
+  "key": "bfdfb6669a78",
+  "model": "stabilityai/sd-turbo",
+  "seed": 2043279695,
+  "steps": 1,
+  "size": 512,
+  "seconds": 44.0
+ },
+ "op-mayaman-mahirap": {
+  "key": "daf970972f07",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1134436450,
+  "steps": 1,
+  "size": 512,
+  "seconds": 52.8
+ },
+ "op-paggawa-puhunan": {
+  "key": "1601a7b9c272",
+  "model": "stabilityai/sd-turbo",
+  "seed": 1318018241,
+  "steps": 1,
+  "size": 512,
+  "seconds": 42.1
+ },
+ "op-burgesya-proletaryado": {
+  "key": "91d5e05826bc",
+  "model": "stabilityai/sd-turbo",
+  "seed": 842025064,
+  "steps": 1,
+  "size": 512,
+  "seconds": 44.2
+ },
+ "op-reporma-rebolusyon": {
+  "key": "0629fec94417",
+  "model": "stabilityai/sd-turbo",
+  "seed": 568986702,
+  "steps": 1,
+  "size": 512,
+  "seconds": 50.0
+ }
+}
