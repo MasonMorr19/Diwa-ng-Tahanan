@@ -1557,6 +1557,7 @@ R.larawan = {
         <div class="lw-ans" hidden><div class="lw-word tl-line">${esc(i.word || i.title)}</div><div class="small">${esc(i.meaning || '')}</div><div class="muted small">${esc(i.title)}</div></div>
         <div class="lw-row">${i.pic ? '' : `<button class="btn lw-live lw-make" hidden>🖼️ Make this picture</button>`}
           <button class="btn lw-live lw-again" ${i.pic ? '' : 'hidden'} hidden>🎲 Try again</button>
+          ${i.pic && (i.alts || []).length ? `<button class="btn lw-alt" title="Show another painter's version">🔁 Other version (1 of ${i.alts.length + 1})</button>` : ''}
           <button class="btn lw-save" ${i.pic ? '' : 'hidden'}>💾 Save a copy</button>
           ${i.locus ? `<button class="btn" data-note="${esc(i.locus)}">${esc(i.locus)}</button>` : ''}</div>
       </div></div>`;
@@ -1595,7 +1596,13 @@ R.larawan = {
       if (mk) mk.onclick = () => paint('/make?id=' + encodeURIComponent(i.id) + wh(), mk, got);
       ag.onclick = () => paint('/make?again=1&id=' + encodeURIComponent(i.id) + wh(), ag, got);
       if (i.pic) ag.dataset.ok = '1';
-      sv.onclick = () => save(src, i.file);
+      sv.onclick = () => save(src, src.split('/').pop().split('?')[0] || i.file);
+      const alt = c.querySelector('.lw-alt');
+      if (alt) {
+        const all = [i.pic, ...i.alts]; let k = 0;
+        alt.onclick = () => { k = (k + 1) % all.length; src = all[k]; c.querySelector('.lw-pic').innerHTML = `<img src="${esc(src)}" alt="">`;
+          alt.textContent = `🔁 Other version (${k + 1} of ${all.length})`; };
+      }
     });
     larawanPing().then((p) => {
       const s = view.querySelector('#lwStatus'); if (!s) return;
