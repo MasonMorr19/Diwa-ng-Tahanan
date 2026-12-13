@@ -23,21 +23,39 @@ function pickVoice() {
 function rate() { return Number(localStorage.getItem('diwa-rate') || 0.9); }
 const AUDIO = () => (window.TAHANAN_DATA && window.TAHANAN_DATA.audio) || { files: {} };
 const audioKey = (t) => String(t).normalize('NFC').trim().toLowerCase().replace(/\s+/g, ' ');
+/* Recorded voices: Blessica is the default; a second voice (Meta MMS) is chosen in Tinig and kept in
+   localStorage. A clip the chosen voice lacks falls back to the default voice. */
+const CLIP_VOICE_KEY = 'diwa-clip-voice';
+const SEP = '\u0001';
+function clipVoice() {
+  const A = AUDIO(), v = localStorage.getItem(CLIP_VOICE_KEY);
+  return v && v !== A.voice && ((A.all && A.all[v]) || (A.voicePacks && A.voicePacks[v])) ? v : A.voice;
+}
+const voiceLabel = (v) => /mms-tts/.test(v) ? 'MMS (Meta)' : String(v).replace(/^fil-PH-|Neural$/g, '');
 function clipFor(key) {
-  const A = AUDIO(); const f = A.files && A.files[key];
+  const A = AUDIO(), v = clipVoice();
+  if (v !== A.voice) {
+    const f = A.all && A.all[v] && A.all[v][key];
+    if (f) return A.base + '/' + f;
+    const P = A.voicePacks && A.voicePacks[v];
+    if (P && P.map[key]) return 'pack:' + v + SEP + key;
+  }
+  const f = A.files && A.files[key];
   if (f) return A.base + '/' + f;
   return A.packs && A.packs.map && A.packs.map[key] ? 'pack:' + key : null;
 }
 /* Phone copy: the clips are packed into audio/a-NN.mp3 bundles; fetch a bundle the first time one of its clips is needed */
 const packCache = new Map(), clipUrls = new Map();
-function packUrl(key) {
-  if (clipUrls.has(key)) return Promise.resolve(clipUrls.get(key));
-  const P = AUDIO().packs, [s, off, len] = P.map[key], name = P.shards[s];
+function packUrl(ref) {
+  if (clipUrls.has(ref)) return Promise.resolve(clipUrls.get(ref));
+  const cut = ref.indexOf(SEP), A = AUDIO();
+  const P = cut < 0 ? A.packs : A.voicePacks[ref.slice(0, cut)], key = cut < 0 ? ref : ref.slice(cut + 1);
+  const [s, off, len] = P.map[key], name = P.shards[s];
   if (!packCache.has(name)) {
     packCache.set(name, fetch(P.base + '/' + name).then((r) => { if (!r.ok) throw new Error(r.status); return r.arrayBuffer(); }));
     if (packCache.size > 8) packCache.delete(packCache.keys().next().value);   // keep phone memory small
   }
-  return packCache.get(name).then((buf) => { const u = URL.createObjectURL(new Blob([buf.slice(off, off + len)], { type: 'audio/mpeg' })); clipUrls.set(key, u); return u; });
+  return packCache.get(name).then((buf) => { const u = URL.createObjectURL(new Blob([buf.slice(off, off + len)], { type: 'audio/mpeg' })); clipUrls.set(ref, u); return u; });
 }
 let playing = null;
 function stopAll() { if (playing) { if (playing.pause) playing.pause(); playing = null; } if (window.speechSynthesis) speechSynthesis.cancel(); }
@@ -145,11 +163,20 @@ window.DIWA_SAY_SYLLABLES = function (text, onStep, onend) {
   next();
   return () => { cancelled = true; stopAll(); };
 };
+function clipVoices() {
+  const A = AUDIO(), out = [];
+  if (A.voice) out.push([A.voice, Object.keys(A.files || {}).length || (A.packs && A.packs.map ? Object.keys(A.packs.map).length : 0)]);
+  Object.entries(A.all || {}).forEach(([v, f]) => { if (v !== A.voice) out.push([v, Object.keys(f).length]); });
+  Object.entries(A.voicePacks || {}).forEach(([v, P]) => { if (v !== A.voice && !(A.all && A.all[v])) out.push([v, Object.keys(P.map).length]); });
+  return out.filter(([, n]) => n);
+}
 function voiceStatus(esc) {
   const A = AUDIO(), n = Object.keys(A.files || {}).length;
   const np = A.packs && A.packs.map ? Object.keys(A.packs.map).length : 0;
-  if (np) return `<span class="ok small">Recorded voice: ${esc(String(A.voice).replace(/^fil-PH-|Neural$/g, ''))} · ${np} clips (each bundle downloads the first time you need it)</span>`;
-  if (n) return `<span class="ok small">Recorded voice: ${esc(String(A.voice).replace(/^fil-PH-|Neural$/g, ''))} · ${n} clips, plays offline</span>`;
+  const cv = clipVoices();
+  if (cv.length > 1) return `<label class="ok small">Recorded voice <select id="vClip">${cv.map(([v, k]) => `<option value="${esc(v)}" ${v === clipVoice() ? 'selected' : ''}>${esc(voiceLabel(v))} · ${k} clips</option>`).join('')}</select></label>`;
+  if (np) return `<span class="ok small">Recorded voice: ${esc(voiceLabel(A.voice))} · ${np} clips (each bundle downloads the first time you need it)</span>`;
+  if (n) return `<span class="ok small">Recorded voice: ${esc(voiceLabel(A.voice))} · ${n} clips, plays offline</span>`;
   const fv = filVoices();
   return `<span class="muted small">${fv.length ? 'Using ' + esc(fv[0].name) + '. ' : 'No Filipino voice in this browser. '}For a real Filipino voice, double-click <b>make_audio.bat</b> once (internet needed while it records), or open the app in Microsoft Edge, which has the natural voices Blessica and Angelo.</span>`;
 }
@@ -384,6 +411,7 @@ R.voice = {
     const go = () => { const p = new URLSearchParams(); if ($('#vLocus').value) p.set('locus', $('#vLocus').value); if ($('#vLevel').value) p.set('level', $('#vLevel').value); location.hash = '#/voice' + (p.toString() ? '?' + p : ''); };
     $('#vLocus').onchange = go; $('#vLevel').onchange = go;
     $('#vVoice').onchange = () => localStorage.setItem(VOICE_KEY, $('#vVoice').value);
+    if ($('#vClip')) $('#vClip').onchange = () => { localStorage.setItem(CLIP_VOICE_KEY, $('#vClip').value); stopAll(); };
     $('#vRate').oninput = () => localStorage.setItem('diwa-rate', $('#vRate').value);
     show();
   },

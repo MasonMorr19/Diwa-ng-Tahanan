@@ -92,7 +92,7 @@ Diwa-ng-Tahanan/
 │   ├── coach.bat             pronunciation coach: Whisper listens in Tinig, on this computer only
 │   ├── voice_test.bat        ear contest: compare Tagalog voices blind (Edge, Piper, MMS)
 │   ├── requirements.txt      streamlit (only needed for the Streamlit app)
-│   ├── tools/                make_audio.py, voice_test.py, patch_classic.py
+│   ├── tools/                make_audio.py (Blessica, or `--voice mms`), voice_test.py, patch_classic.py
 │   ├── tests/                test_app.py (unit), smoke.js (Playwright, offline), fit.js (screen fit) and overlap.js (no text on text)
 │   └── web/
 │       ├── index.html        the browser app (palace, drill, exercises, grammar, words, Rose check)
@@ -558,6 +558,8 @@ It has the same rooms (no microphone scoring) and saves progress to `app/progres
 ### Audio
 
 `make_audio` uses Microsoft's free Filipino neural voices (Blessica, or Angelo with `--voice angelo`) through `edge-tts`. It saves clips to `TAHANAN Vault/_audio/` with an `index.json`. **Blessica everywhere:** it records every text the app can say behind a 🔈 button, in every room (riddles, idioms, verse, the wheel, the tree, place rooms, the palace walk), not only Tinig, and each sentence of a long text on its own. When a long text has no single clip, the app plays it sentence by sentence from the recorded pieces. Only text with no recording at all falls back to the browser voice, and then it picks the browser's own Blessica when there is one (Microsoft Edge has her). Re-run `make_audio.bat` after adding notes: it records only what is new.
+
+**A second Tagalog voice (Meta MMS).** `py app/tools/make_audio.py --voice mms --limit 500` records Meta's MMS Tagalog voice (`facebook/mms-tts-tgl`, a small model that runs on the laptop, about 2-3 s a clip; CC BY-NC 4.0, fine for personal study). `--limit` makes one chunk at a time; run it again for the next chunk. Blessica stays the first voice unless you add `--default`. MMS reads only plain letters, so the recorder drops accents and puts a hyphen between two identical vowels: **kapayapaan** is given as *kapayapa-an*, so all five syllables (ka·pa·ya·pa·an) are said and not four. In **Tinig**, a "Recorded voice" menu switches between Blessica and MMS (remembered on that device); a line MMS has not recorded yet still plays in Blessica. The phone copies carry the second voice in their own bundles (`audio/b-NN.mp3`) with the same public-copy filter.
 
 The app plays those clips first and falls back to the browser voice. Syllables are kept apart, so *a·a·la* never blurs into *ala*.
 
