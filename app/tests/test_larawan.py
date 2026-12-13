@@ -155,3 +155,26 @@ class Larawan(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Alternates(unittest.TestCase):
+    """A second painter's version (<id>.png, '<id> - Copy.jpg') shows as 'Other version', never as a new picture."""
+
+    def test_other_versions_are_found(self):
+        sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+        import build_data as bd
+        with tempfile.TemporaryDirectory() as d:
+            v = Path(d)
+            (v / "_data" / "larawan").mkdir(parents=True)
+            (v / "_media" / "larawan").mkdir(parents=True)
+            items = [{"id": "st-001-a", "kind": "station", "station": 1, "file": "st-001-a.jpg", "prompt": "p", "title": "t"},
+                     {"id": "st-001-ab", "kind": "station", "station": 2, "file": "st-001-ab.jpg", "prompt": "p", "title": "t"}]
+            (v / "_data" / "larawan" / "prompts.json").write_text(json.dumps({"items": items}), encoding="utf-8")
+            for n in ("st-001-a.jpg", "st-001-a.png", "st-001-a - Copy.jpg", "st-001-ab.jpg"):
+                (v / "_media" / "larawan" / n).write_bytes(b"x")
+            loci = [{"stations": [{}, {}]}]
+            out = bd.add_larawan(loci, v)
+            a, ab = out["items"]
+            self.assertEqual(out["made"], 2)
+            self.assertEqual(sorted(Path(x).name for x in a["alts"]), ["st-001-a - Copy.jpg", "st-001-a.png"])
+            self.assertNotIn("alts", ab)  # st-001-ab is its own picture, not a version of st-001-a

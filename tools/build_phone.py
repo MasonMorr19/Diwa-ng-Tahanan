@@ -169,10 +169,19 @@ def ship_pictures(out, d):
         if not f.is_file():
             return ""
         (out / "larawan").mkdir(exist_ok=True)
-        if f.name not in ok:
-            shutil.copy(f, out / "larawan" / f.name)
-            ok.add(f.name)
-        return "larawan/" + f.name
+        name = f.name
+        if f.suffix.lower() == ".png" or f.stat().st_size > 400_000:
+            name = re.sub(r"[^\w.-]+", "-", f.stem) + "-v.jpg"   # big versions shrink to 768 px for the phone
+        if name not in ok:
+            if name == f.name:
+                shutil.copy(f, out / "larawan" / name)
+            else:
+                from PIL import Image
+                im = Image.open(f).convert("RGB")
+                im.thumbnail((768, 768))
+                im.save(out / "larawan" / name, "JPEG", quality=82, optimize=True)
+            ok.add(name)
+        return "larawan/" + name
     for L in d.get("loci", []):
         for st in L.get("stations", []):
             if "pic" in st:
@@ -182,6 +191,10 @@ def ship_pictures(out, d):
     if isinstance(d.get("larawan"), dict):
         for e in d["larawan"].get("items", []):
             e["pic"] = move(e.get("pic"))
+            if e.get("alts"):
+                e["alts"] = [a for a in map(move, e["alts"]) if a]
+                if not e["alts"]:
+                    e.pop("alts")
         d["larawan"]["made"] = sum(1 for e in d["larawan"].get("items", []) if e["pic"])
     return len(ok)
 

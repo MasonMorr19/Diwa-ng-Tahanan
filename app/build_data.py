@@ -22,6 +22,7 @@ from __future__ import annotations
 import argparse
 import datetime as _dt
 import html
+import glob
 import json
 import os
 import re
@@ -1220,6 +1221,13 @@ def add_larawan(loci, vault: Path):
         e = {k: i[k] for k in keep if k in i}
         f = media / i["file"]
         e["pic"] = os.path.relpath(f, web).replace(os.sep, "/") if f.exists() else ""
+        # other versions of the same picture, e.g. <id>.png from another painter or "<id> - Copy.jpg"
+        stem = Path(i["file"]).stem
+        alts = sorted(a for a in media.glob(glob.escape(stem) + "*")
+                      if a.name != i["file"] and a.suffix.lower() in (".jpg", ".jpeg", ".png", ".webp")
+                      and (a.stem == stem or a.stem.startswith(stem + " ")))
+        if alts:
+            e["alts"] = [os.path.relpath(a, web).replace(os.sep, "/") for a in alts]
         items.append(e)
     by_station = {e["station"]: e["pic"] for e in items if e.get("kind") == "station"}
     n = 0
