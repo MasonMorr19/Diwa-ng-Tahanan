@@ -169,7 +169,7 @@ def ship_pictures(out, d):
         if not f.is_file():
             return ""
         (out / "larawan").mkdir(exist_ok=True)
-        name = f.name
+        name = re.sub(r"[^\w.-]+", "-", f.stem) + f.suffix.lower()   # no spaces in phone file names
         if f.suffix.lower() == ".png" or f.stat().st_size > 400_000:
             name = re.sub(r"[^\w.-]+", "-", f.stem) + "-v.jpg"   # big versions shrink to 768 px for the phone
         if name not in ok:
