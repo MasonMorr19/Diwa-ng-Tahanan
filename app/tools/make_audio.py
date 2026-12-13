@@ -26,7 +26,70 @@ sys.path.insert(0, str(HERE))
 import build_data  # noqa: E402
 import tahanan_codes as codes  # noqa: E402
 
-VOICES = {"blessica": "fil-PH-BlessicaNeural", "angelo": "fil-PH-AngeloNeural"}
+VOICES = {"blessica": "fil-PH-BlessicaNeural", "angelo": "fil-PH-AngeloNeural",
+          "mms": "facebook/mms-tts-tgl"}   # Meta's MMS Tagalog voice: runs on this computer, CC BY-NC 4.0
+MMS_VOWELS = "aeiou"
+
+
+def mms_text(text: str, vocab=None) -> str:
+    """What the MMS voice is given. It knows only plain lower-case letters, ñ, - and '.
+    Accents are dropped (á -> a), and a hyphen goes between two identical vowels
+    (kapayapaan -> kapayapa-an, maaga -> ma-aga) so both syllables are said:
+    without it MMS runs them together and "kapayapaan" loses a syllable."""
+    import unicodedata
+    t = unicodedata.normalize("NFC", str(text)).lower().replace("ñ", "\0")
+    t = "".join(c for c in unicodedata.normalize("NFD", t) if unicodedata.category(c) != "Mn").replace("\0", "ñ")
+    t = re.sub(r"([aeiou])(?=\1)", r"\1-", t)
+    if vocab:
+        t = "".join(c if c in vocab else " " for c in t)
+    return " ".join(t.split())
+
+
+def record_mms(items, folder: Path, voice: str, index: dict, limit: int = 0):
+    """Same job as record(), with Meta's MMS Tagalog voice on this computer (no internet after
+    the first download, about 2-3 s a clip on a laptop). A clip already made is kept."""
+    import av
+    import numpy as np
+    import torch
+    from transformers import AutoTokenizer, VitsModel
+    tok = AutoTokenizer.from_pretrained(voice)
+    model = VitsModel.from_pretrained(voice).eval()
+    vocab, rate = set(tok.get_vocab()), model.config.sampling_rate
+    done = {"n": 0, "fail": 0, "made": 0}
+    for kind, text, key in items:
+        name = codes.audio_file(voice + "|" + key)
+        path = folder / name
+        if not path.exists():
+            if limit and done["made"] >= limit:
+                continue   # this chunk is full; clips made before are still listed below
+            say = mms_text(text, vocab)
+            if not say:
+                continue
+            try:
+                torch.manual_seed(0)   # same text, same clip
+                with torch.no_grad():
+                    wav = model(**tok(say, return_tensors="pt")).waveform[0].numpy()
+                pcm = (np.clip(wav, -1, 1) * 32767).astype(np.int16)
+                with av.open(str(path), "w", format="mp3") as c:
+                    st = c.add_stream("mp3", rate=rate)
+                    st.layout = "mono"
+                    fr = av.AudioFrame.from_ndarray(pcm[None, :], format="s16", layout="mono")
+                    fr.sample_rate = rate
+                    for pk in st.encode(fr):
+                        c.mux(pk)
+                    for pk in st.encode(None):
+                        c.mux(pk)
+                done["made"] += 1
+            except Exception as e:
+                done["fail"] += 1
+                print(f"  could not record {text!r}: {e.__class__.__name__}")
+                path.unlink(missing_ok=True)
+                continue
+        index[key] = name
+        done["n"] += 1
+        if done["n"] % 100 == 0:
+            print(f"  {done['n']} / {len(items)}")
+    return done
 
 
 SAY_KEYS = {"tl", "po", "nasa_tl", "rose_image"}      # every field the app puts behind a 🔈 button
@@ -146,11 +209,17 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description="Record the vault in a Filipino neural voice.")
     ap.add_argument("--vault", default=str(build_data.DEFAULT_VAULT))
     ap.add_argument("--voice", default="blessica", choices=sorted(VOICES))
+    ap.add_argument("--limit", type=int, default=0, help="MMS only: make at most this many new clips (a chunk)")
+    ap.add_argument("--default", action="store_true", help="make this voice the app's first voice")
     a = ap.parse_args(argv)
     try:
-        import edge_tts  # noqa: F401
+        if a.voice == "mms":
+            import transformers, torch, av  # noqa: F401,E401
+        else:
+            import edge_tts  # noqa: F401
     except ImportError:
-        sys.exit("Please install the voice package first:   py -m pip install -U edge-tts")
+        sys.exit("Please install the voice package first:   py -m pip install -U "
+                 + ("transformers torch av" if a.voice == "mms" else "edge-tts"))
     vault = Path(a.vault).resolve()
     voice = VOICES[a.voice]
     data = build_data.build(vault)
@@ -161,8 +230,12 @@ def main(argv=None):
     index = idx.setdefault(voice, {})
     items = texts(data)
     print(f"Recording {len(items)} words, sentences and syllables with {voice} into {folder}")
-    done = asyncio.run(record(items, folder, voice, index))
-    idx["default"] = voice
+    if a.voice == "mms":
+        done = record_mms(items, folder, voice, index, a.limit)
+    else:
+        done = asyncio.run(record(items, folder, voice, index))
+    if a.default or not idx.get("default"):
+        idx["default"] = voice   # a second voice never replaces the first one unless asked
     idx_path.write_text(json.dumps(idx, ensure_ascii=False, indent=0), encoding="utf-8")
     print(f"Done: {done['n']} ready" + (f", {done['fail']} failed (run again to retry)" if done["fail"] else "") + ".")
     print("Now rebuild (run_browser.bat does it) and the app speaks with this voice, even offline.")

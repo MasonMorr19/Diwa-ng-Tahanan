@@ -14,7 +14,8 @@ Differences from the PC app, all on purpose:
 - Leaflet comes from cdnjs (the artifact page may load it from there)
 - the Philippine script fonts come from Google Fonts (tools/phone/tahanan-fonts.css)
 - no Kapampangan pictures (someone else's art) and the Larawan pictures that exist in the vault are copied to larawan/ (about 72 KB each)
-- the Blessica recordings are packed into audio/a-NN.mp3 bundles that the phone fetches only
+- the Blessica recordings are packed into audio/a-NN.mp3 bundles (a second recorded voice,
+  such as MMS, into audio/b-NN.mp3) that the phone fetches only
   when a 🔈 needs one; the public copy carries only clips for text that is in the public data
 - the version (tools/phone/VERSION) is shown under the title of both pages
 """
@@ -90,7 +91,8 @@ def main():
     ship_pictures(out, d)
     d["audio"] = pack_audio(out, d)
     if a.public:  # the kapwa rule for sound: no recording of a private name or line in the public copy
-        keys = " ".join(d["audio"].get("packs", {}).get("map", {}))
+        packs = [d["audio"].get("packs", {}), *d["audio"].get("voicePacks", {}).values()]
+        keys = " ".join(k for P in packs for k in P.get("map", {}))
         for bad in (PUBLIC_NAME[0], *PRIVATE_WORDS):
             assert bad.lower().strip('"') not in keys, f"{bad!r} is in a public recording"
     data = data[:i] + json.dumps(d, ensure_ascii=False, separators=(",", ":")) + data[j + 1:]
@@ -117,11 +119,11 @@ PRIVATE_RES = [
 PACK_BYTES = 1_500_000   # about 1.5 MB a bundle: one bundle is fetched the first time a 🔈 needs it
 
 
-def pack_audio(out, d):
+def pack_audio(out, d, folder=None):
     """Pack the recordings this copy can say into a few dozen bundles (one file per clip would be
     thousands of files). Only clips for text in THIS copy's data go in, so the public copy never
     carries a recording of a private line. Returns data.audio for the phone."""
-    folder = ROOT / "TAHANAN Vault" / "_audio"
+    folder = Path(folder) if folder else ROOT / "TAHANAN Vault" / "_audio"
     empty = {"base": "", "voice": "", "voices": [], "files": {}}
     idx_path = folder / "index.json"
     if not idx_path.is_file():
@@ -132,15 +134,33 @@ def pack_audio(out, d):
     sys.path.insert(0, str(ROOT / "app"))
     sys.path.insert(0, str(ROOT / "app" / "tools"))
     import make_audio
-    want = sorted({k for _, _, k in make_audio.texts(d)} & set(files))
-    want = [k for k in want if (folder / files[k]).is_file()]
+    say = {k for _, _, k in make_audio.texts(d)}
     (out / "audio").mkdir(exist_ok=True)
-    shards, cur, size, m = [], bytearray(), 0, {}
+    out_audio = {"base": "", "voice": voice, "voices": [voice], "files": {},
+                 "packs": _pack(out, folder, files, say, "a")}
+    # Other recorded voices (the MMS second voice): their own b-, c-... bundles, same public filter
+    others = [v for v in idx if v not in ("default", voice)]
+    vp = {}
+    for n, v in enumerate(others):
+        packs = _pack(out, folder, idx[v], say, "bcdefgh"[n])
+        if packs["map"]:
+            vp[v] = packs
+            out_audio["voices"].append(v)
+    if vp:
+        out_audio["voicePacks"] = vp
+    return out_audio
+
+
+def _pack(out, folder, files, say, prefix):
+    """Concatenate the wanted clips into <prefix>-NN.mp3 bundles of about PACK_BYTES each."""
+    want = sorted(say & set(files))
+    want = [k for k in want if (folder / files[k]).is_file()]
+    shards, cur, m = [], bytearray(), {}
 
     def flush():
         nonlocal cur
         if cur:
-            name = f"a-{len(shards):02d}.mp3"
+            name = f"{prefix}-{len(shards):02d}.mp3"
             (out / "audio" / name).write_bytes(bytes(cur))
             shards.append(name)
             cur = bytearray()
@@ -152,8 +172,7 @@ def pack_audio(out, d):
         cur += b
     flush()
     assert all(m[k][0] < len(shards) for k in m)
-    return {"base": "", "voice": voice, "voices": [voice], "files": {},
-            "packs": {"base": "audio", "shards": shards, "map": m}}
+    return {"base": "audio", "shards": shards, "map": m}
 
 
 def ship_pictures(out, d):
