@@ -36,7 +36,7 @@ route::
 ## Stations
 
 > [!tip] Seals from your own memories, 2026-12-06
-> These seven stations come from the home you grew up in: Dad at the door, Mom's kitchen, your futon, Broderick Park, the 51st St. crossroads, the flea markets and the bridges out of town. Rose's image here is where you first said her name. See also [[Two Coasts]].
+> These seven stations come from the home you grew up in: Dad at the door, Mom's kitchen, your futon, Broderick Park, the 51st St. crossroads, the flea markets and the bridges out of town. Rose's image here is where her first message arrived from across the sea. See also [[Two Coasts]].
 
 ### I · To Be
 slot:: Existence & identity

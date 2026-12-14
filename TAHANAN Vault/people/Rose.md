@@ -48,7 +48,7 @@ And the pronoun that replaces her: **siya / niya / kanya** ([[ang-pronouns]], [[
 
 | Locus | Theme | Rose image (suggestion) | Exercise that lives here |
 |---|---|---|---|
-| [[Pinellas Park]] | Origin | where you first said her name | [[ex-01 Markers and Rose]] |
+| [[Pinellas Park]] | Origin | where her first message arrived from across the sea | [[ex-01 Markers and Rose]] |
 | [[Bulacan]] | Hearth | Rose at the *kalan*, stirring pansit | [[ex-04 Actor focus]] |
 | [[Marilao]] | Hospital | Rose’s *malasakit*: a hand that cares and heals ⚠️ your image goes here | — |
 | [[Caloocan]] | Inner light | a lamp Rose leaves on | — |

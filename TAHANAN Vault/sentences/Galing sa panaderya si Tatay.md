@@ -31,5 +31,5 @@ verified: "no"
 
 - uses:: [[sa]], [[si-ni-kay]]
 - locus:: [[Pinellas Park]]
-- person:: [[Rose]] (Pinellas Park is where you first said her name)
+- person:: [[Rose]] (Pinellas Park is where her first message arrived from across the sea)
 - source:: my own memory
