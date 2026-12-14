@@ -82,6 +82,7 @@ The project began on **2026-12-06** with one ask: build an Obsidian second brain
 | 96 | Pronunciation coach: Whisper listens on the PC, the recording is deleted before the answer |
 | 97–99 | 5,430 Blessica recordings and 76 pictures in GitHub and on both phone copies (V_2.47) |
 | 100 | Lab runbook for the downloaded models (RoBERTa-Tagalog, Whisper, LaBSE, Qwen) and BashTat |
+| 108 | **StoryMap**: the palace as a scrolling map story centred on Rose (7 chapters, 41 cards, offline maps); private artifact copy (2026-12-14) |
 
 Also on 2026-12-08, outside the repo: RoBERTa-Tagalog and Ollama + Qwen 4B installed on the PC and tested; the next-week plan written (`/mnt/project-files/plans/next-week-2026-12-14.md`).
 
