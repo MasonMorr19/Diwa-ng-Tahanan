@@ -35,7 +35,7 @@ LOCI = [  # (name, theme, Rose image from people/Rose.md)
     ("Bulacan", "Hearth", "Rose at the kalan, stirring pansit"),
     ("Marilao", "Hospital", "Rose’s malasakit: a hand that cares and heals"),
     ("Caloocan", "Inner light", "a lamp Rose leaves on"),
-    ("Pinellas Park", "Origin", "where you first said her name"),
+    ("Pinellas Park", "Origin", "where her first message arrived from across the sea"),
     ("Baguio", "Pines, cold", "warm tsaa in Rose’s hands in the fog"),
     ("Zambales", "Coves", "Rose asking questions at the water’s edge"),
     ("Boracay", "Fellowship", "Rose at the salo-salo, everyone fed"),
@@ -318,7 +318,7 @@ CHAPTERS = [
    {"title": "Pinellas Park", "tl_title": "Tinapay at rosas", "places": ["Pinellas Park", "Ontario", "Pasig"],
     "body": "This is the origin locus. Its station is the front door at the end of the day, with Dad home from the bakery, covered in dough. The vault’s <i>Two Coasts</i> map ties it to Ontario, California. <i>Bread and Roses</i> (from Helen Todd and James Oppenheim, and made famous by Rose Schneiderman in 1912) says workers need bread to live and roses to live well.",
     "say": [("Kailangan ng manggagawa ang tinapay at rosas.", "Workers need bread and roses.", False)],
-    "rose": "Where you first said her name. The rose of the slogan is one of the roses Rose binds together.",
+    "rose": "Where her first message arrived from across the sea. The rose of the slogan is one of the roses Rose binds together.",
     "vault": "loci/Pinellas Park, places/Two Coasts, kasaysayan/Tinapay at rosas", "src": "Vault notes."},
   ]},
 ]

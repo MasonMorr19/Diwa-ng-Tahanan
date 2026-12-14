@@ -41,4 +41,4 @@ The third walk of the palace, [[Amerika]], runs through California: [[Morro Bay]
 
 - hub:: [[Connections]]
 - origin:: [[Pinellas Park]]
-- person:: [[Rose]] (Pinellas Park is where you first said her name)
+- person:: [[Rose]] (Pinellas Park is where her first message arrived from across the sea)
