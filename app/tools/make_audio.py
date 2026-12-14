@@ -2,6 +2,7 @@
 
     py tools/make_audio.py                 (or double-click make_audio.bat)
     py tools/make_audio.py --voice angelo  (the male voice)
+    py tools/make_audio.py --voice angelo --only balagtasan   (Angelo reads the debates: the second poet)
 
 Uses Microsoft's free neural Filipino voices (fil-PH Blessica / Angelo) through the
 edge-tts package. It needs the internet only while it runs. Every word, word form,
@@ -94,6 +95,27 @@ def record_mms(items, folder: Path, voice: str, index: dict, limit: int = 0):
 
 SAY_KEYS = {"tl", "po", "nasa_tl", "rose_image"}      # every field the app puts behind a 🔈 button
 SAY_LISTS = {"rose_line", "rose", "lines"}
+# Verse in collection notes is written "- *Tagalog line* · English", one line per bullet
+# (balagtasan, bugtong, sawikain, tula, pahayag...). The app reads these lines straight from the
+# note's markdown, so they are not in any field the sweep sees: collect them here.
+VERSE = re.compile(r"^\s*[-*]\s+\*(.+?)\*\s+·\s+\S")
+NOT_TAGALOG = {"pinsan", "rehiyon"}   # cousin languages: a Tagalog voice would say them wrong
+
+
+def verse(data, only=None):
+    """Tagalog verse lines from collection notes, e.g. every line of every Balagtasan."""
+    out = []
+    for name, notes in (data.get("collections") or {}).items():
+        if name in NOT_TAGALOG or (only and name not in only):
+            continue
+        for n in notes:
+            for ln in (n.get("md") or "").split("\n"):
+                m = VERSE.match(ln)
+                if m:
+                    t = m.group(1).replace("🌹", "").strip()
+                    if any(ch.isalpha() for ch in t):
+                        out.append(t)
+    return out
 
 
 def sweep(data):
@@ -130,8 +152,11 @@ def sweep(data):
     return found
 
 
-def texts(data):
-    """(kind, text) for everything the app can say."""
+def texts(data, only=None):
+    """(kind, text) for everything the app can say. only = a set of collection names
+    (e.g. {"balagtasan"}): just the verse of those notes, no words or syllables."""
+    if only:
+        return _uniq([("sentence", t) for t in verse(data, only)])
     out = []
     for w in data["words"]:
         out.append(("word", w["tl"]))
@@ -155,6 +180,7 @@ def texts(data):
             if st.get("sentence"):
                 out.append(("sentence", st["sentence"]))
     out += [("sentence", t) for t in sweep(data)]
+    out += [("sentence", t) for t in verse(data)]
     sylls = set()
     given = {w["tl"].lower(): w["syllables"] for w in data["words"] if w.get("syllables")}
     for kind, t in list(out):
@@ -163,6 +189,10 @@ def texts(data):
             if word:
                 sylls.update(s.lower() for s in (given.get(word.lower()) or codes.syllables(word)))
     out += [("syllable", s) for s in sorted(sylls) if any(ch in codes.VOWELS for ch in s)]
+    return _uniq(out)
+
+
+def _uniq(out):
     seen, uniq = set(), []
     for kind, t in out:
         k = ("syl:" if kind == "syllable" else "") + codes.audio_key(t)
@@ -211,6 +241,7 @@ def main(argv=None):
     ap.add_argument("--voice", default="blessica", choices=sorted(VOICES))
     ap.add_argument("--limit", type=int, default=0, help="MMS only: make at most this many new clips (a chunk)")
     ap.add_argument("--default", action="store_true", help="make this voice the app's first voice")
+    ap.add_argument("--only", default="", help="record only the verse of these collections, comma separated (e.g. balagtasan)")
     a = ap.parse_args(argv)
     try:
         if a.voice == "mms":
@@ -228,7 +259,8 @@ def main(argv=None):
     idx_path = folder / "index.json"
     idx = json.loads(idx_path.read_text(encoding="utf-8")) if idx_path.exists() else {}
     index = idx.setdefault(voice, {})
-    items = texts(data)
+    only = {x.strip() for x in a.only.split(",") if x.strip()} or None
+    items = texts(data, only)
     print(f"Recording {len(items)} words, sentences and syllables with {voice} into {folder}")
     if a.voice == "mms":
         done = record_mms(items, folder, voice, index, a.limit)

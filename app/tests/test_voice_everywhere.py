@@ -49,6 +49,21 @@ class VoiceEverywhere(unittest.TestCase):
                 if isinstance(x, dict) and x.get("tl"):
                     self.assertTrue(self.said(x["tl"]), x["tl"])
 
+    def test_balagtasan_verse_is_recorded(self):
+        """Every line of every debate (both poets and the lakandiwa) is on the list, and
+        --only balagtasan gives exactly those lines (Angelo's duet part)."""
+        notes = [n for n in self.data["collections"].get("balagtasan", []) if n.get("type") == "balagtasan"]
+        self.assertTrue(notes)
+        lines = [m.group(1) for n in notes for ln in n["md"].split("\n") if (m := make_audio.VERSE.match(ln))]
+        self.assertGreaterEqual(len(lines), 100)
+        for t in lines:
+            self.assertTrue(self.said(t), t)
+        only = {k for _, _, k in make_audio.texts(self.data, {"balagtasan"})}
+        self.assertEqual(only, {codes.audio_key(t.replace("🌹", "").strip()) for t in lines})
+
+    def test_cousin_languages_stay_out_of_the_tagalog_voice(self):
+        self.assertFalse(make_audio.verse({"collections": {"pinsan": [{"md": "- *Maayong buntag* · good morning"}]}}))
+
     def test_long_text_splits_into_recorded_pieces(self):
         found = make_audio.sweep({"x": [{"tl": "Magandang umaga. Kumain ka na ba? Oo — salamat."}]})
         for piece in ("Magandang umaga.", "Kumain ka na ba?", "Oo", "salamat."):

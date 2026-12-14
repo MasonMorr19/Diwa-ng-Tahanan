@@ -292,9 +292,9 @@ function renderTabs(cur) {
     + '<a href="tahanan-app.html">Seven modules</a><a href="storymap.html" title="A scrolling story map of the palace, centred on Rose">StoryMap</a><a href="#/search" class="' + (cur === 'search' ? 'on' : '') + '" title="Search (press /)">🔎 Hanap</a>';
 }
 const H = (s, k) => (s.html && s.html[k]) || esc(s[k] || '');
-const speak = (t) => (window.DIWA_SPEAK ? window.DIWA_SPEAK(t) : null);
-const spk = (t) => `<button class="speak" title="Listen" data-say="${esc(t)}">&#128264;</button>`;
-document.addEventListener('click', (ev) => { const b = ev.target.closest('[data-say]'); if (b) { ev.preventDefault(); speak(b.dataset.say); } });
+const speak = (t, v) => (window.DIWA_SPEAK ? window.DIWA_SPEAK(t, null, null, v) : null);
+const spk = (t, v) => `<button class="speak" title="Listen" data-say="${esc(t)}"${v ? ` data-voice="${esc(v)}"` : ''}>&#128264;</button>`;
+document.addEventListener('click', (ev) => { const b = ev.target.closest('[data-say]'); if (b) { ev.preventDefault(); speak(b.dataset.say, b.dataset.voice); } });
 const c = D.meta.counts;
 $('#foot').innerHTML = `Built ${esc(D.meta.built)} from <b>${esc(D.meta.vault)}</b> · ${c.notes} notes · edit in Obsidian, run the build, reload · <a href="#" data-note="Pinagmulan">sources and credits</a> · <a href="#" id="exp">export progress</a> · <a href="#" id="imp">import progress</a><input type="file" id="impFile" accept=".json" hidden>`;
 $('#exp').onclick = (e) => { e.preventDefault(); const b = new Blob([JSON.stringify(P, null, 1)], { type: 'application/json' }); const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'progress.json'; a.click(); };
