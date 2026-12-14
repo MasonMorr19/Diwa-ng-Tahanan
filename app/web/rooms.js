@@ -32,8 +32,8 @@ function clipVoice() {
   return v && v !== A.voice && ((A.all && A.all[v]) || (A.voicePacks && A.voicePacks[v])) ? v : A.voice;
 }
 const voiceLabel = (v) => /mms-tts/.test(v) ? 'MMS (Meta)' : String(v).replace(/^fil-PH-|Neural$/g, '');
-function clipFor(key) {
-  const A = AUDIO(), v = clipVoice();
+function clipFor(key, want) {
+  const A = AUDIO(), v = want && ((A.all && A.all[want]) || (A.voicePacks && A.voicePacks[want])) ? want : clipVoice();
   if (v !== A.voice) {
     const f = A.all && A.all[v] && A.all[v][key];
     if (f) return A.base + '/' + f;
@@ -100,10 +100,12 @@ function synth(text, r, onend) {
 /* Same split as make_audio.sweep(): sentences, and parts around a dash or a middle dot */
 const pieces = (t) => String(t).replace(/🌹/g, '').split(/(?<=[.!?…])\s+|\s+[—·]\s+/).map((x) => x.trim()).filter(Boolean);
 let speakToken = 0;
-window.DIWA_SPEAK = function (text, onend, r) {
+/* voice (optional): a recorded voice to try first for this text, e.g. Angelo for the second poet
+   in a Balagtasan; any clip that voice lacks comes from the usual voice. */
+window.DIWA_SPEAK = function (text, onend, r, voice) {
   if (!text) return false;
   stopAll();
-  const my = ++speakToken, sp = r || rate(), whole = clipFor(audioKey(String(text).replace(/🌹/g, '')));
+  const my = ++speakToken, sp = r || rate(), whole = clipFor(audioKey(String(text).replace(/🌹/g, '')), voice);
   if (whole) { playClip(whole, sp, onend).then((ok) => { if (!ok) synth(text, sp, onend); }); return true; }
   /* No single recording: play it piece by piece, the recorded voice for every piece that has one */
   const ps = pieces(text);
@@ -112,7 +114,7 @@ window.DIWA_SPEAK = function (text, onend, r) {
   const next = () => {
     if (my !== speakToken) return;
     if (k >= ps.length) { if (onend) onend(); return; }
-    const t = ps[k++], src = clipFor(audioKey(t));
+    const t = ps[k++], src = clipFor(audioKey(t), voice);
     if (src) playClip(src, sp, next).then((ok) => { if (!ok) synth(t, sp, next); });
     else synth(t, sp, next);
   };
@@ -120,7 +122,13 @@ window.DIWA_SPEAK = function (text, onend, r) {
   return true;
 };
 window.DIWA_STOP = () => { speakToken++; stopAll(); };
-window.DIWA_HAS_CLIP = (text) => !!clipFor(audioKey(text));
+window.DIWA_HAS_CLIP = (text, voice) => !!clipFor(audioKey(text), voice);
+const ANGELO = 'fil-PH-AngeloNeural';
+/* Does this recorded voice itself hold a clip for the text (no fall-back)? */
+function voiceHas(v, text) {
+  const A = AUDIO(), k = audioKey(text);
+  return !!((A.all && A.all[v] && A.all[v][k]) || (A.voicePacks && A.voicePacks[v] && A.voicePacks[v].map[k]));
+}
 
 /* Syllables: the same rules as tahanan_codes.syllables(). 'aala' -> a · a · la, a hyphen is a glottal stop. */
 const SYL_V = 'aeiouáàâéèêíìîóòôúùû';
@@ -1153,7 +1161,7 @@ R.balagtasan = {
     const key = 'b:' + cur.name;
     const mine = ((P.teach || {})[key] || {});
     const m = cur.meta || {};
-    const verse = (s, side) => `<div class="verse">${s.lines.map((l, i) => `<p data-line="${side}-${i}"><span class="tl-line">${esc(l.tl)}</span> ${spk(l.tl)}<br><span class="muted small">${esc(l.en)}</span></p>`).join('')}</div>`;
+    const verse = (s, side) => `<div class="verse">${s.lines.map((l, i) => `<p data-line="${side}-${i}"><span class="tl-line">${esc(l.tl)}</span> ${spk(l.tl, side === 2 ? ANGELO : '')}<br><span class="muted small">${esc(l.en)}</span></p>`).join('')}</div>`;
     view.innerHTML = `<p class="eyebrow">Balagtasan · debate in verse</p><h1>Opposites, and the word that holds both</h1>
     <p class="sub">Two poets argue opposite sides. Before the <b>lakandiwa</b> (the judge) speaks, write your own synthesis: keep what is true in both sides, then compare. Every debate ends on a peace word.</p>
     <div class="grid" style="grid-template-columns:minmax(220px,280px) minmax(0,1fr)">
@@ -1166,7 +1174,7 @@ R.balagtasan = {
           <div class="callout"><div class="callout-title">Panig 1 · thesis · ${esc(p1.title)}</div>${verse(p1, 1)}</div>
           <div class="callout" style="border-left-color:#5cc0a8"><div class="callout-title">Panig 2 · antithesis · ${esc(p2.title)}</div>${verse(p2, 2)}</div>
         </div>
-        <div class="row" style="margin-top:10px"><button class="btn primary" id="bPlay">▶ Play the debate</button><span class="small muted">Panig 1, then Panig 2; the lakandiwa waits until you have written yours.</span></div>
+        <div class="row" style="margin-top:10px"><button class="btn primary" id="bPlay">▶ Play the debate</button><span class="small muted">Panig 1 (Blessica), then Panig 2 (${p2.lines[0] && voiceHas(ANGELO, p2.lines[0].tl) ? 'Angelo' : 'Blessica'}); the lakandiwa waits until you have written yours.</span></div>
         <label class="small" style="display:block;margin-top:12px"><b>Your synthesis</b> <span class="muted">one sentence, in Tagalog if you can. What is true on both sides?</span>
           <textarea id="bMine" rows="2" style="width:100%;margin-top:4px">${esc(mine.mine || '')}</textarea></label>
         <details class="callout" id="bLk"><summary>Lakandiwa · synthesis${m.synthesis ? ' · <b>' + esc(m.synthesis) + '</b>' : ''}</summary>${verse(lk, 3)}
@@ -1198,7 +1206,8 @@ R.balagtasan = {
         const [side, i, tl] = seq[k], el = view.querySelector(`[data-line="${side}-${i}"]`);
         if (el) { el.classList.add('lit'); el.scrollIntoView({ block: 'nearest' }); }
         let done = false; const next = () => { if (done) return; done = true; setTimeout(() => step(k + 1), 350); };
-        window.DIWA_SPEAK(tl, next);
+        // A duet: Panig 2 is the second poet (Angelo, when his clips are recorded); Panig 1 and the lakandiwa are Blessica
+        window.DIWA_SPEAK(tl, next, null, side === 2 ? ANGELO : null);
         setTimeout(next, 1800 + tl.length * 110); // carry on even if the voice never reports the end
       };
       step(0);
