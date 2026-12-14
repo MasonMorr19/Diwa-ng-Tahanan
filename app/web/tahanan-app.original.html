@@ -916,13 +916,16 @@ p, li, td, th, h1, h2, h3, h4, .genii-card, .mode-btn { overflow-wrap: anywhere;
         <span class="privacy-vow">🔒 Privacy vow — codenames only, always</span>
       </div>
     </header>
-<!-- guide:genii --><details class="chamber-guide" data-guide="genii"><summary>How to use Genii Loci · 2 minutes</summary><p>Six guardians watch over the palace. Each one is a helper you invent, so the people in your life can stay private.</p><ol><li>Pick a guardian card (Tala, Dakila, Ilog, Lakan, Kova, Balik). Read its virtue and the Tagalog line under it out loud.</li><li>Give it a codename, a locus from the dropdown, and a ring of closeness: kaibigan, kapatid, tagapayo, kasama or kapwa.</li><li>Fill <b>Role</b> (what it does in the palace) and <b>Notes</b> (what keeps its story alive). One sentence each is enough.</li><li>Say the ring's saying, like <i>Mano po</i> for tagapayo, and open the <b>Ugali</b> panel to read the value the guardian keeps.</li></ol><p>Everything saves to this browser by itself. <b>Reset all to defaults</b> starts over.</p></details><!-- /guide -->
+<!-- guide:genii --><details class="chamber-guide" data-guide="genii"><summary>How to use Genii Loci · 2 minutes</summary><p>Six guardians watch over the palace. Each one is a helper you invent, so the people in your life can stay private.</p><ol><li>Pick a guardian card (Tala, Dakila, Ilog, Lakan, Kova, Balik). Read its virtue and the Tagalog line under it out loud.</li><li>Give it a codename, a locus from the dropdown, and a ring of closeness: kaibigan, kapatid, tagapayo, kasama or kapwa.</li><li>Fill <b>Role</b> (what it does in the palace) and <b>Notes</b> (what keeps its story alive). One sentence each is enough.</li><li>Say the ring's saying, like <i>Mano po</i> for tagapayo, and open the <b>Ugali</b> panel to read the value the guardian keeps.</li><li>Make one of your own: <b>＋ Your own guardian</b> adds a card where you also choose its virtue and its Tagalog line, e.g. <i>malasakit · May malasakit siya sa lahat.</i> (She cares for everyone.)</li></ol><p>Everything saves to this browser by itself, with no internet. To keep your guardians safe or move them to another computer, press <b>💾 Save to a file</b> (put <code>genii-loci.json</code> in your vault folder) and <b>📂 Load a file</b> to bring them back. <b>Reset all to defaults</b> starts over.</p></details><!-- /guide -->
 
     <div class="toolbar">
       <h2>The Six Chambers</h2>
       <div class="meta">
         <span id="save-dot"></span>
         <span id="save-text">changes save automatically to this browser</span>
+        <button class="reset-btn" id="genii-add-btn" type="button">＋ Your own guardian</button>
+        <button class="reset-btn" id="genii-save-btn" type="button" title="Keep your guardians in a file, e.g. in the vault folder">💾 Save to a file</button>
+        <label class="reset-btn" style="cursor:pointer" title="Bring back guardians saved earlier">📂 Load a file<input type="file" id="genii-load" accept=".json,application/json" hidden></label>
         <button class="reset-btn" id="genii-reset-btn" type="button">Reset all to defaults</button>
       </div>
     </div>
@@ -1024,8 +1027,14 @@ p, li, td, th, h1, h2, h3, h4, .genii-card, .mode-btn { overflow-wrap: anywhere;
     `).join('');
   }
 
+  /* Guardians you make yourself: kept in state.custom, same fields plus their own virtue and line */
+  function customGenii() {
+    return (state.custom || []).map((c, k) => ({ id: c.id, numeral: '✦' + (k + 1), chamberDesc: 'your own guardian', defaultFn: 'A guardian you made', own: true }));
+  }
+  function stateOf(id) { return state[id] || (state.custom || []).find(c => c.id === id); }
+
   function cardHTML(g) {
-    const s = state[g.id];
+    const s = stateOf(g.id);
     const ring = RINGS[s.ring - 1];
     return `
       <article class="genii-card" data-id="${g.id}">
@@ -1036,6 +1045,12 @@ p, li, td, th, h1, h2, h3, h4, .genii-card, .mode-btn { overflow-wrap: anywhere;
         </div>
         <div class="default-function">${g.defaultFn}</div>
         ${g.virtue ? `<div class="genii-virtue"><span class="term">${g.virtue}</span> · ${g.virtueEn}<br><em>${g.line}</em> <span class="dim">${g.lineEn}</span></div>` : ''}
+        ${g.own ? `<div><label class="field-label">Virtue · in Tagalog, then English</label>
+          <input class="text-input tl" data-field="virtue" placeholder="e.g. malasakit" value="${escapeAttr(s.virtue)}" />
+          <input class="text-input" data-field="virtueEn" placeholder="e.g. caring as if it were your own" value="${escapeAttr(s.virtueEn)}" /></div>
+        <div><label class="field-label">Its Tagalog line, then English</label>
+          <input class="text-input tl" data-field="line" placeholder="e.g. May malasakit siya sa lahat." value="${escapeAttr(s.line)}" />
+          <input class="text-input" data-field="lineEn" placeholder="e.g. She cares for everyone." value="${escapeAttr(s.lineEn)}" /></div>` : ''}
 
         <div class="ring-block">
           ${ringDialSVG(g.id, s.ring)}
@@ -1059,6 +1074,7 @@ p, li, td, th, h1, h2, h3, h4, .genii-card, .mode-btn { overflow-wrap: anywhere;
           <label class="field-label">Notes — perpetuation</label>
           <textarea class="text-input" data-field="notes" placeholder="What keeps this guardian's story alive?">${escapeHTML(s.notes)}</textarea>
         </div>
+        ${g.own ? `<button type="button" class="reset-btn" data-remove="${g.id}">Remove this guardian</button>` : ''}
       </article>
     `;
   }
@@ -1072,7 +1088,7 @@ p, li, td, th, h1, h2, h3, h4, .genii-card, .mode-btn { overflow-wrap: anywhere;
 
   function render() {
     const grid = document.getElementById('genii-grid');
-    grid.innerHTML = GENII.map(cardHTML).join('');
+    grid.innerHTML = GENII.concat(customGenii()).map(cardHTML).join('');
     attachHandlers();
   }
 
@@ -1082,15 +1098,21 @@ p, li, td, th, h1, h2, h3, h4, .genii-card, .mode-btn { overflow-wrap: anywhere;
 
       card.querySelectorAll('[data-field]').forEach(el => {
         el.addEventListener('input', () => {
-          state[id][el.dataset.field] = el.value;
+          stateOf(id)[el.dataset.field] = el.value;
           scheduleSave();
         });
+      });
+      const rm = card.querySelector('[data-remove]');
+      if (rm) rm.addEventListener('click', () => {
+        if (!confirm('Remove this guardian? (Save to a file first if you want to keep it.)')) return;
+        state.custom = (state.custom || []).filter(c => c.id !== id);
+        render(); scheduleSave();
       });
 
       card.querySelectorAll('[data-ring]').forEach(el => {
         el.addEventListener('click', () => {
           const lvl = parseInt(el.dataset.ring, 10);
-          state[id].ring = lvl;
+          stateOf(id).ring = lvl;
           scheduleSave();
           updateCardRingUI(card, id, lvl);
         });
@@ -1114,12 +1136,35 @@ p, li, td, th, h1, h2, h3, h4, .genii-card, .mode-btn { overflow-wrap: anywhere;
     card.querySelectorAll('[data-ring]').forEach(el => {
       el.addEventListener('click', () => {
         const lvl = parseInt(el.dataset.ring, 10);
-        state[id].ring = lvl;
+        stateOf(id).ring = lvl;
         scheduleSave();
         updateCardRingUI(card, id, lvl);
       });
     });
   }
+
+  document.getElementById('genii-add-btn').addEventListener('click', () => {
+    state.custom = state.custom || [];
+    const id = 'own-' + Date.now().toString(36);
+    state.custom.push({ id, codename: 'BAGO', ring: 1, locus: '', role: '', notes: '', virtue: '', virtueEn: '', line: '', lineEn: '' });
+    render(); scheduleSave();
+    const card = document.querySelector(`.genii-card[data-id="${id}"]`);
+    if (card) { card.scrollIntoView({ block: 'center' }); const inp = card.querySelector('.codename-input'); if (inp) inp.select(); }
+  });
+  document.getElementById('genii-save-btn').addEventListener('click', () => {
+    const blob = new Blob([JSON.stringify({ kind: 'genii-loci', saved: new Date().toISOString().slice(0, 10), state }, null, 2)], { type: 'application/json' });
+    const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'genii-loci.json';
+    document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+  });
+  document.getElementById('genii-load').addEventListener('change', (e) => {
+    const f = e.target.files && e.target.files[0]; if (!f) return;
+    f.text().then((t) => {
+      const j = JSON.parse(t); const st = j && j.kind === 'genii-loci' ? j.state : j;
+      if (!st || typeof st !== 'object') throw new Error('not a guardians file');
+      state = Object.assign(defaultState(), st); render(); scheduleSave();
+    }).catch((err) => alert('Could not read that file: ' + err.message));
+    e.target.value = '';
+  });
 
   function legendHTML() {
     const row = document.getElementById('legend-row');

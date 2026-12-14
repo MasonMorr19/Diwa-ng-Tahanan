@@ -3,7 +3,7 @@
 
     py tools/larawan/generate.py --limit 3          (or double-click tools/larawan/larawan.bat)
     py tools/larawan/generate.py                    all pictures not made yet (run overnight)
-    py tools/larawan/generate.py --only station     only station pictures (or chain, opposite, or picture ids)
+    py tools/larawan/generate.py --only station     only station pictures (or chain, opposite, pook, or picture ids)
     py tools/larawan/generate.py --page-only        just rebuild the gallery page
     py tools/larawan/generate.py --limit 5          just the next 5 (one chunk)
 
@@ -190,7 +190,7 @@ body:not(.live) .todo,body:not(.live) .again{{display:none}}.pic{{position:relat
 <p class="livehint">Open <b>larawan_live.bat</b> to make any missing picture on the spot (about a minute each).</p>
 <form id="own"><input id="ownt" placeholder="Make your own picture: describe a scene for a word…"><button>🖼️ Paint</button>
 <select id="where" title="Where to paint"><option value="laptop">💻 this laptop</option><option value="online">☁️ Hugging Face (free daily minutes)</option></select></form>
-<nav><button data-k="">All</button><button data-k="station">Stations</button><button data-k="chain">Chains</button><button data-k="opposite">Opposites</button><button data-k="own">Mine</button><button id="mix">Shuffle</button></nav></header>
+<nav><button data-k="">All</button><button data-k="station">Stations</button><button data-k="chain">Chains</button><button data-k="opposite">Opposites</button><button data-k="pook">Pook</button><button data-k="own">Mine</button><button id="mix">Shuffle</button></nav></header>
 <main>{''.join(cards)}</main>
 <script>
 document.querySelectorAll('.rev').forEach(b=>b.onclick=()=>{{b.hidden=true;b.nextElementSibling.hidden=false}});

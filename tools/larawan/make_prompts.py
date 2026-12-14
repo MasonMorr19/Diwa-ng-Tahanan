@@ -121,6 +121,31 @@ def station_entries(data, guard):
     return out
 
 
+def pook_entries(data, guard):
+    """The places inside each locus (pook: barangay, nayon, street): three rooms each, door, main
+    room and window, made from the same fields as a station (imago, peg, statue, action)."""
+    out = []
+    for P in data.get("pook", []):
+        for r in P.get("rooms", []):
+            if not r.get("imago"):
+                continue
+            bits = [plain(r["imago"]).rstrip(".") + "."]
+            if r.get("peg"):
+                bits.append(f"Also visible: {peg_detail(r['peg'])}.")
+            for k in ("statue", "action"):
+                if r.get(k):
+                    t = plain(r[k]).rstrip(".")
+                    bits.append(t[0].upper() + t[1:] + ".")
+            pid = f"pk-{r['num'].replace('.', '-')}-{slug(P['name'])}-{slug(r.get('room_tl', ''))}"
+            out.append({
+                "id": pid, "kind": "pook", "locus": P["locus"], "pook": P["name"], "room": r["num"],
+                "stair": r.get("stair_name", ""), "word": plain(r.get("item", "")), "meaning": plain(r.get("meaning", "")),
+                "title": f"{r['num']} · {P['name']} · {r.get('room_tl', '')} · {plain(r.get('item', ''))}",
+                "prompt": cut(guard(" ".join(bits))),
+            })
+    return out
+
+
 def chain_entries(data, guard):
     out = []
     for ch in data["chains"]:
@@ -159,7 +184,7 @@ def make():
     data = build(VAULT)
     codenames = [p["name"] for p in data.get("people", []) if p.get("name", "").isupper()]
     guard = Guard(codenames)
-    items = station_entries(data, guard) + chain_entries(data, guard) + opposite_entries(guard)
+    items = station_entries(data, guard) + chain_entries(data, guard) + opposite_entries(guard) + pook_entries(data, guard)
     ids = [i["id"] for i in items]
     assert len(ids) == len(set(ids)), "duplicate picture ids"
     for i in items:
