@@ -289,7 +289,7 @@ const TABS2 = Object.entries(ROOMS).filter(([, r]) => !r.primary && !r.hidden).m
 function renderTabs(cur) {
   $('#tabs').innerHTML = TABS.map(([k, label, tl]) => `<a href="#/${k}" class="${k === cur ? 'on' : ''}">${label}<span class="tl">${tl}</span></a>`).join('');
   $('#tabs2').innerHTML = TABS2.map(([k, label]) => `<a href="#/${k}" class="${k === cur ? 'on' : ''}">${label}</a>`).join('')
-    + '<a href="tahanan-app.html">Seven modules</a><a href="#/search" class="' + (cur === 'search' ? 'on' : '') + '" title="Search (press /)">🔎 Hanap</a>';
+    + '<a href="tahanan-app.html">Seven modules</a><a href="storymap.html" title="A scrolling story map of the palace, centred on Rose">StoryMap</a><a href="#/search" class="' + (cur === 'search' ? 'on' : '') + '" title="Search (press /)">🔎 Hanap</a>';
 }
 const H = (s, k) => (s.html && s.html[k]) || esc(s[k] || '');
 const speak = (t) => (window.DIWA_SPEAK ? window.DIWA_SPEAK(t) : null);

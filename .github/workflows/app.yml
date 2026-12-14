@@ -23,6 +23,9 @@ jobs:
       - name: Build the app data from the vault
         run: python3 app/build_data.py
 
+      - name: StoryMap page is up to date with its content
+        run: python3 tools/storymap/build_storymap.py --check
+
       - name: Puno poster SVG in the vault is up to date
         run: node tools/tree/poster.js --check
 

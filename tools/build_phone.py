@@ -58,6 +58,10 @@ def main():
         s = s.replace('<script src="../data/app_data.js"></script>', '<script src="data/app_data.js"></script>')
         assert 'src="data/app_data.js"' in s, name
         if name == "index.html":
+            # The StoryMap is its own private artifact, not part of the phone copies: drop its nav link.
+            story = '<a href="storymap.html" title="A scrolling story map of the palace, centred on Rose">StoryMap</a>'
+            assert story in s
+            s = s.replace(story, "")
             a1 = "<small>Mind of the Hearth · Kapayapaan</small>"
             assert a1 in s
             s = s.replace(a1, f"<small>Mind of the Hearth · Kapayapaan · {ver}</small>")
