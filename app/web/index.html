@@ -419,6 +419,7 @@ function locusPanel(name) {
 function pookPanel(pooks) {
   if (!pooks.length) return '';
   const room = (r) => `<div class="station pook-room"><div class="rn">${esc(r.num)}</div><div><div class="st">${esc(r.room_tl)} · ${esc(r.stair)}</div>`
+    + (r.pic ? `<img src="${esc(r.pic)}" alt="" loading="lazy" style="width:min(220px,100%);border-radius:10px;margin:6px 0;display:block" onerror="this.remove()">` : '')
     + (r.item ? `<div class="it note-body">${r.html.item || esc(r.item)} ${spk(r.item)}<span class="muted small">${r.html.meaning || ''}</span></div>` : '')
     + (r.imago ? `<div class="small note-body">${r.html.imago}</div>` : '')
     + ['statue', 'action', 'peg'].filter((k) => r[k]).map((k) => `<div class="seal note-body"><b>${k}</b>${r.html[k]}</div>`).join('')

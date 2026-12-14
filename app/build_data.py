@@ -1206,7 +1206,7 @@ def rose_check(notes, max_hops=4):
 
 
 # --------------------------------------------------------------------------
-def add_larawan(loci, vault: Path):
+def add_larawan(loci, vault: Path, pook=()):
     """Larawan memory pictures. Returns data.larawan (every picture in the bank, with "pic" set
     only when it was made on this computer: tools/larawan/generate.py writes _media/larawan/),
     and gives each station st["pic"]. Nothing made, nothing shown."""
@@ -1215,7 +1215,7 @@ def add_larawan(loci, vault: Path):
         return {"items": [], "made": 0}
     bank = json.loads(pj.read_text(encoding="utf-8"))
     web, media = HERE / "web", vault / "_media" / "larawan"
-    keep = ("id", "kind", "station", "locus", "stair", "word", "meaning", "title", "prompt", "file", "from", "to", "pair")
+    keep = ("id", "kind", "station", "locus", "stair", "word", "meaning", "title", "prompt", "file", "from", "to", "pair", "pook", "room")
     items = []
     for i in bank["items"]:
         e = {k: i[k] for k in keep if k in i}
@@ -1236,6 +1236,11 @@ def add_larawan(loci, vault: Path):
             n += 1
             if by_station.get(n):
                 st["pic"] = by_station[n]
+    by_room = {(e["pook"], e["room"]): e["pic"] for e in items if e.get("kind") == "pook" and e["pic"]}
+    for P in pook:
+        for r in P.get("rooms", []):
+            if by_room.get((P["name"], r.get("num"))):
+                r["pic"] = by_room[(P["name"], r["num"])]
     return {"items": items, "made": sum(1 for e in items if e["pic"]), "style": bank.get("style", "")}
 
 
@@ -1262,7 +1267,6 @@ def build(vault: Path):
         L["baybayin"] = baybayin(L["name"])
         L["rose_image"] = imgs.get(L["name"], {}).get("image", "")
         L["exercise"] = imgs.get(L["name"], {}).get("exercise", "")
-    larawan = add_larawan(loci, vault)
     home = ""
     if rose_note:
         m = re.search(r"home station is \[\[([^\]|]+)", rose_note.body)
@@ -1282,6 +1286,7 @@ def build(vault: Path):
     collections = build_collections(notes)
     regional = build_regional(notes, vault)
     pook = build_pook(notes)
+    larawan = add_larawan(loci, vault, pook)   # stations and pook rooms get their pictures
     learn = build_learn(notes, pook)
     phrases = build_phrases(notes)
     study = build_study(notes, vault)

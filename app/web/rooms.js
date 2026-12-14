@@ -1570,7 +1570,23 @@ function larawanCSS() {
 .lw-row{display:flex;flex-wrap:wrap;gap:6px}
 .lw-locus{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-top:14px}
 .lw-own[hidden],.lw-card [hidden]{display:none!important}
-.lw-own{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.lw-own input{flex:1;min-width:220px;font-size:calc(17px*var(--fz,1));padding:8px}`;
+.lw-own{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.lw-own input{flex:1;min-width:220px;font-size:calc(17px*var(--fz,1));padding:8px}
+.lw-strip{display:flex;gap:6px;overflow-x:auto;padding:6px 2px 10px;margin:6px 0 4px;scroll-snap-type:x proximity}
+.lw-ico{flex:0 0 auto;width:64px;height:64px;border-radius:10px;border:2px solid var(--line,#2a3546);background:#0003;padding:0;overflow:hidden;cursor:pointer;position:relative;scroll-snap-align:start;display:flex;align-items:center;justify-content:center;font-size:calc(13px*var(--fz,1));color:var(--capiz,#9fb)}
+.lw-ico img{width:100%;height:100%;object-fit:cover;display:block}
+.lw-ico.on{border-color:var(--brass,#e6c374);box-shadow:0 0 0 2px var(--brass,#e6c374)}
+.lw-ico .lw-n{position:absolute;left:3px;bottom:2px;font-size:11px;background:#000a;color:#fff;border-radius:6px;padding:0 4px}
+.lw-ico .lw-cyc{position:absolute;right:3px;top:2px;font-size:11px;background:#000a;color:#fff;border-radius:6px;padding:0 3px}
+.lw-pic img{cursor:zoom-in}
+.lw-view{position:fixed;inset:0;z-index:9000;background:#05080dfa;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:10px;gap:8px}
+.lw-view[hidden]{display:none!important}
+.lw-view .lw-big{max-width:min(96vw,900px);max-height:62vh;flex:0 1 auto;display:flex;align-items:center;justify-content:center;touch-action:pan-y}
+.lw-view .lw-big img{max-width:100%;max-height:62vh;border-radius:12px;display:block}
+.lw-view .lw-big .lw-blank{max-width:560px;font-size:calc(18px*var(--fz,1))}
+.lw-view .lw-cap{max-width:min(96vw,900px);text-align:center;font-size:calc(17px*var(--fz,1))}
+.lw-view .lw-nav{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.lw-view .lw-nav .btn{font-size:calc(18px*var(--fz,1));min-width:54px}
+.lw-view .lw-strip{max-width:min(96vw,900px)}`;
   document.head.appendChild(st);
 }
 async function larawanPing() {
@@ -1584,8 +1600,8 @@ R.larawan = {
     const L = D.larawan || { items: [], made: 0 };
     larawanCSS();
     const loci = (D.loci || []).map((l) => l.name);
-    const sel = loci.includes(arg) ? arg : (arg === 'chains' || arg === 'opposites' || arg === 'mine' ? arg : '');
-    const items = L.items.filter((i) => sel === '' ? i.kind === 'station' : sel === 'chains' ? i.kind === 'chain' : sel === 'opposites' ? i.kind === 'opposite' : sel === 'mine' ? false : i.locus === sel);
+    const sel = loci.includes(arg) ? arg : (['chains', 'opposites', 'pook', 'mine'].includes(arg) ? arg : '');
+    const items = L.items.filter((i) => sel === '' ? i.kind === 'station' : sel === 'chains' ? i.kind === 'chain' : sel === 'opposites' ? i.kind === 'opposite' : sel === 'pook' ? i.kind === 'pook' : sel === 'mine' ? false : i.locus === sel);
     const card = (i) => `<div class="lw-card" data-id="${esc(i.id)}">
       <div class="lw-pic">${i.pic ? `<img src="${esc(i.pic)}" alt="" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'lw-blank',textContent:'Picture not found on this computer'}))">`
         : `<div class="lw-blank">${esc(i.prompt || '')}</div>`}</div>
@@ -1598,10 +1614,16 @@ R.larawan = {
           <button class="btn lw-save" ${i.pic ? '' : 'hidden'}>💾 Save a copy</button>
           ${i.locus ? `<button class="btn" data-note="${esc(i.locus)}">${esc(i.locus)}</button>` : ''}</div>
       </div></div>`;
-    const groups = sel === '' ? loci.map((n) => [n, items.filter((i) => i.locus === n)]) : [[sel, items]];
+    // One icon per picture, made or not; a picture with other versions cycles through them
+    const ico = (i) => `<button class="lw-ico" data-open="${esc(i.id)}" title="${esc(i.title)}">${i.pic ? `<img src="${esc(i.pic)}" alt="" loading="lazy"${(i.alts || []).length ? ` data-cycle="${esc(JSON.stringify([i.pic, ...i.alts]))}"` : ''} onerror="this.remove()">` : '🖼️'}<span class="lw-n">${esc(i.station || (i.kind === 'chain' ? '⛓' : i.kind === 'opposite' ? '⇄' : i.kind === 'pook' ? i.room || '' : ''))}</span>${(i.alts || []).length ? `<span class="lw-cyc">🔁${i.alts.length + 1}</span>` : ''}</button>`;
+    // A locus: its seven stations, then each pook (place inside it) with its three rooms
+    const byPook = (xs) => [...new Set(xs.filter((i) => i.kind === 'pook').map((i) => i.pook))].map((n) => ['📍 ' + n, xs.filter((i) => i.pook === n)]);
+    const groups = sel === '' ? loci.map((n) => [n, items.filter((i) => i.locus === n)])
+      : sel === 'pook' ? byPook(items)
+      : loci.includes(sel) ? [[sel, items.filter((i) => i.kind !== 'pook')], ...byPook(items)] : [[sel, items]];
     const madeHere = (xs) => xs.filter((i) => i.pic).length;
     view.innerHTML = `<h1>🖼️ Larawan</h1>
-      <p class="sub">Memory pictures for every station, chain and pair of opposites. Look at the picture first, say the word, then tap to check.
+      <p class="sub">Memory pictures for every station, chain, pair of opposites and pook room. Look at the picture first, say the word, then tap to check.
         <b>${L.made}</b> of ${L.items.length} made so far.</p>
       <p class="small" id="lwStatus">Looking for the painter on this computer…</p>
       <form class="lw-own" id="lwOwn" hidden><input id="lwOwnT" placeholder="Make your own picture: describe a scene for a word…"><button class="btn primary">🖼️ Paint</button>
@@ -1609,9 +1631,16 @@ R.larawan = {
       <div id="lwMine"></div>
       <div class="row" style="flex-wrap:wrap;gap:6px"><a class="pill${sel === '' ? ' on' : ''}" href="#/larawan">All stations</a>
         ${loci.map((n) => `<a class="pill${sel === n ? ' on' : ''}" href="#/larawan/${encodeURIComponent(n)}">${esc(n)}</a>`).join('')}
-        <a class="pill${sel === 'chains' ? ' on' : ''}" href="#/larawan/chains">Chains</a><a class="pill${sel === 'opposites' ? ' on' : ''}" href="#/larawan/opposites">Opposites</a></div>
-      ${groups.filter(([, xs]) => xs.length).map(([n, xs]) => `${sel === '' || loci.includes(sel) ? `<div class="lw-locus"><h2 style="margin:0">${esc(n)}</h2><span class="muted small">${madeHere(xs)} of ${xs.length} pictures</span></div>` : ''}
-        <div class="lw-grid">${xs.map(card).join('')}</div>`).join('')}`;
+        <a class="pill${sel === 'chains' ? ' on' : ''}" href="#/larawan/chains">Chains</a><a class="pill${sel === 'opposites' ? ' on' : ''}" href="#/larawan/opposites">Opposites</a><a class="pill${sel === 'pook' ? ' on' : ''}" href="#/larawan/pook">Pook · places inside</a></div>
+      ${groups.filter(([, xs]) => xs.length).map(([n, xs]) => `${sel === '' || sel === 'pook' || loci.includes(sel) ? `<div class="lw-locus"><h2 style="margin:0">${esc(n)}</h2><span class="muted small">${madeHere(xs)} of ${xs.length} pictures</span></div>` : ''}
+        <div class="lw-strip" aria-label="Every picture here: tap one to open it">${xs.map(ico).join('')}</div>
+        <div class="lw-grid">${xs.map(card).join('')}</div>`).join('')}
+      <div class="lw-view" id="lwView" hidden role="dialog" aria-label="Picture viewer">
+        <div class="lw-big" id="lwBig"></div>
+        <div class="lw-cap"><div class="muted small" id="lwCount"></div><button class="btn" id="lwRev">What word lives here?</button><div id="lwAns" hidden></div></div>
+        <div class="lw-nav"><button class="btn" id="lwPrev" title="Previous picture (←)">◀</button><button class="btn" id="lwVer" title="Other version">🔁</button><button class="btn" id="lwNext" title="Next picture (→)">▶</button><button class="btn" id="lwClose" title="Close (Esc)">✕</button></div>
+        <div class="lw-strip" id="lwViewStrip"></div>
+      </div>`;
     const byId = Object.fromEntries(L.items.map((i) => [i.id, i]));
     const save = async (src, name) => {
       try { const b = await (await fetch(src)).blob(); const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000); }
@@ -1641,6 +1670,48 @@ R.larawan = {
           alt.textContent = `🔁 Other version (${k + 1} of ${all.length})`; };
       }
     });
+    /* The viewer: one picture at a time, ◀ ▶ (or ← →, or a swipe) through every picture on this page */
+    const order = groups.flatMap(([, xs]) => xs);
+    const V = view.querySelector('#lwView'), big = V.querySelector('#lwBig');
+    let at = 0, ver = 0;
+    const vers = (i) => (i.pic ? [i.pic, ...(i.alts || [])] : []);
+    V.querySelector('#lwViewStrip').innerHTML = order.map(ico).join('');
+    const draw = () => {
+      const i = order[at], vs = vers(i);
+      big.innerHTML = vs.length ? `<img src="${esc(vs[ver % vs.length])}" alt="">` : `<div class="lw-blank">${esc(i.prompt || '')}<br><br><span class="muted">Not painted yet.</span></div>`;
+      V.querySelector('#lwCount').textContent = `${at + 1} / ${order.length} · ${i.locus || ''}${vs.length > 1 ? ` · version ${ver % vs.length + 1} of ${vs.length}` : ''}`;
+      V.querySelector('#lwVer').hidden = vs.length < 2;
+      const ans = V.querySelector('#lwAns'); ans.hidden = true; V.querySelector('#lwRev').hidden = false;
+      ans.innerHTML = `<div class="lw-word tl-line">${esc(i.word || i.title)}</div><div class="small">${esc(i.meaning || '')}</div><div class="muted small">${esc(i.title)}</div>`;
+      V.querySelectorAll('#lwViewStrip .lw-ico').forEach((b, k) => { b.classList.toggle('on', k === at); if (k === at) b.scrollIntoView({ block: 'nearest', inline: 'center' }); });
+    };
+    const go = (k) => { at = (k + order.length) % order.length; ver = 0; draw(); };
+    const open = (id) => { const k = order.findIndex((x) => x.id === id); if (k < 0) return; V.hidden = false; go(k); };
+    const close = () => { V.hidden = true; };
+    V.querySelector('#lwPrev').onclick = () => go(at - 1);
+    V.querySelector('#lwNext').onclick = () => go(at + 1);
+    V.querySelector('#lwVer').onclick = () => { ver++; draw(); };
+    V.querySelector('#lwClose').onclick = close;
+    V.querySelector('#lwRev').onclick = (e) => { e.target.hidden = true; V.querySelector('#lwAns').hidden = false; };
+    V.onclick = (e) => { if (e.target === V) close(); };
+    let x0 = null;
+    big.addEventListener('pointerdown', (e) => { x0 = e.clientX; });
+    big.addEventListener('pointerup', (e) => { if (x0 === null) return; const dx = e.clientX - x0; x0 = null; if (Math.abs(dx) > 40) go(at + (dx < 0 ? 1 : -1)); });
+    const keys = (e) => { if (!document.body.contains(V)) { document.removeEventListener('keydown', keys); return; } if (V.hidden) return;
+      if (e.key === 'ArrowRight') go(at + 1); else if (e.key === 'ArrowLeft') go(at - 1); else if (e.key === 'Escape') close(); };
+    document.addEventListener('keydown', keys);
+    view.querySelectorAll('[data-open]').forEach((b) => { b.onclick = () => open(b.dataset.open); });
+    V.querySelectorAll('#lwViewStrip [data-open]').forEach((b, k) => { b.onclick = () => go(k); });
+    view.querySelectorAll('.lw-card').forEach((c) => { const im = c.querySelector('.lw-pic'); im.onclick = (e) => { if (e.target.tagName === 'IMG') open(c.dataset.id); }; });
+    // Icons with other versions turn through them slowly; stops when you leave the room
+    const cyc = [...view.querySelectorAll('img[data-cycle]')];
+    if (cyc.length) {
+      let tick = 0;
+      const t = setInterval(() => {
+        if (!document.body.contains(V)) { clearInterval(t); return; }
+        tick++; cyc.forEach((im) => { const all = JSON.parse(im.dataset.cycle); im.src = all[tick % all.length]; });
+      }, 2500);
+    }
     larawanPing().then((p) => {
       const s = view.querySelector('#lwStatus'); if (!s) return;
       if (!p && (window.TAHANAN_DATA.meta || {}).phone_version) { s.innerHTML = 'New pictures are painted on the PC and arrive here with the next phone version.'; return; }
