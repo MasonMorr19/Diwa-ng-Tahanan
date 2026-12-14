@@ -13,7 +13,7 @@ verified: "no"
 # Mga Pook
 
 > [!noun] 🟫 Hub · places inside places
-> Every Philippine locus and Pinellas Park holds two *pook*: a real **barangay** (with its PSGC code) or a **nayon** (a village or neighbourhood). The *Amerika* walk is being filled in: Stockton, San Francisco, Delano and Los Angeles have theirs (neighbourhoods, parks and halls, facts from two sources each). Each pook hangs from one station of its locus and has three rooms (door, main room, window), each a full seal.
+> Every Philippine locus and Pinellas Park holds two *pook*: a real **barangay** (with its PSGC code) or a **nayon** (a village or neighbourhood). The US loci hold two each as well: neighbourhoods, parks, halls and landmarks, with facts from two sources each where they could be found. Each pook hangs from one station of its locus and has three rooms (door, main room, window), each a full seal.
 
 ## How it works
 
@@ -68,6 +68,16 @@ verified: "no"
 | [[Delano]] | [[Forty Acres]] | nayon | 144.1–144.3 | lungsod ng Delano |
 | [[Los Angeles]] | [[Unidad Park]] | nayon | 148.1–148.3 | lungsod ng Los Angeles |
 | [[Los Angeles]] | [[Lake Street Park]] | nayon | 151.1–151.3 | lungsod ng Los Angeles |
+| [[Morro Bay]] | [[Coleman Park]] | nayon | 120.1–120.3 | lungsod ng Morro Bay |
+| [[Morro Bay]] | [[Embarcadero]] | nayon | 123.1–123.3 | lungsod ng Morro Bay |
+| [[Saint Malo]] | [[Manila Village]] | nayon | 155.1–155.3 | look ng Barataria |
+| [[Saint Malo]] | [[Jean Lafitte]] | nayon | 158.1–158.3 | bayan ng Jean Lafitte |
+| [[Hawaii]] | [[Plantation Village]] | nayon | 162.1–162.3 | bayan ng Waipahu |
+| [[Hawaii]] | [[FilCom Center]] | nayon | 165.1–165.3 | bayan ng Waipahu |
+| [[Juneau]] | [[Manila Square]] | nayon | 169.1–169.3 | lungsod ng Juneau |
+| [[Juneau]] | [[A-J Mine]] | nayon | 172.1–172.3 | lungsod ng Juneau |
+| [[Washington DC]] | [[Shoreham Hotel]] | nayon | 176.1–176.3 | lungsod ng Washington |
+| [[Washington DC]] | [[Massachusetts Avenue]] | nayon | 179.1–179.3 | lungsod ng Washington |
 
 ## Words
 
