@@ -13,11 +13,11 @@ verified: "no"
 # Mga Pook
 
 > [!noun] 🟫 Hub · places inside places
-> Every locus now holds two *pook*: a real **barangay** (with its PSGC code) or a **nayon** (a village or neighbourhood). Each pook hangs from one station of its locus and has three rooms (door, main room, window), each a full seal.
+> Every Philippine locus and Pinellas Park holds two *pook*: a real **barangay** (with its PSGC code) or a **nayon** (a village or neighbourhood). The *Amerika* walk is being filled in: Stockton, San Francisco, Delano and Los Angeles have theirs (neighbourhoods, parks and halls, facts from two sources each). Each pook hangs from one station of its locus and has three rooms (door, main room, window), each a full seal.
 
 ## How it works
 
-- **A · three stations:** each pook has three small stations, numbered after its parent station: 29.1, 29.2, 29.3. The palace keeps its 119 numbers.
+- **A · three stations:** each pook has three small stations, numbered after its parent station: 29.1, 29.2, 29.3. The palace keeps its 182 numbers.
 - **C · rooms:** the three stations are rooms of a house: *pintuan* (door), *sala* (main room), *bintana* (window). You step in, sit, and look out.
 - **D · the seven stairs go on inside:** the first pook of a locus carries stairs I–III (be, live, think), the second carries IV–VI (imagine, reason, understand); the parent locus keeps VII (intend).
 - **The grammar:** every door sentence nests the place: *Nasa lungsod ng Pasig ang Barangay Kapitolyo.* See [[place-nesting]].
@@ -60,6 +60,14 @@ verified: "no"
 | [[Pampanga]] | [[Santa Lucia]] | barangay | 109.1–109.3 | lungsod ng San Fernando |
 | [[Cebu]] | [[Pari-an]] | barangay | 113.1–113.3 | lungsod ng Cebu |
 | [[Cebu]] | [[Mactan]] | barangay | 116.1–116.3 | lungsod ng Lapu-Lapu |
+| [[Stockton]] | [[Lafayette Street]] | nayon | 127.1–127.3 | lungsod ng Stockton |
+| [[Stockton]] | [[Filipino Plaza]] | nayon | 130.1–130.3 | lungsod ng Stockton |
+| [[San Francisco]] | [[Kearny Street]] | nayon | 134.1–134.3 | lungsod ng San Francisco |
+| [[San Francisco]] | [[SoMa Pilipinas]] | nayon | 137.1–137.3 | lungsod ng San Francisco |
+| [[Delano]] | [[Filipino Hall]] | nayon | 141.1–141.3 | lungsod ng Delano |
+| [[Delano]] | [[Forty Acres]] | nayon | 144.1–144.3 | lungsod ng Delano |
+| [[Los Angeles]] | [[Unidad Park]] | nayon | 148.1–148.3 | lungsod ng Los Angeles |
+| [[Los Angeles]] | [[Lake Street Park]] | nayon | 151.1–151.3 | lungsod ng Los Angeles |
 
 ## Words
 
