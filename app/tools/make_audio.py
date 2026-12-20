@@ -62,6 +62,85 @@ def mms_text(text: str, vocab=None) -> str:
 
 # Cousin voices: silence around each clip and a slower pace for single words (seconds, MMS speaking_rate)
 COUSIN_LEAD, COUSIN_TAIL, COUSIN_WORD_RATE, COUSIN_LINE_RATE = 0.25, 0.6, 0.85, 0.95
+# The MMS voice sometimes swallows a word's last sound. Each cousin word is recorded in up to four
+# takes (seed, ending); Meta's MMS speech recogniser listens to each and the take it hears best is kept.
+COUSIN_TAKES = [(0, ""), (0, "-"), (1, ""), (2, "-")]
+ASR_MODEL = "facebook/mms-1b-all"   # speech to text for 1,100+ languages (CC BY-NC 4.0), ~4 GB once
+ASR_LANG = {"Bisaya": "ceb", "Waray": "war", "Kapampangan": "pam"}
+GOOD_ENOUGH = 0.95   # stop trying takes once one is heard this well
+UNCLEAR = 0.85       # below this a clip gets ⚠ on the review page (a lost last sound scores ~0.77)
+
+
+def plain_letters(text: str) -> str:
+    """Only the letters of a word, lower case, no accents: what a listener should hear."""
+    import unicodedata
+    t = unicodedata.normalize("NFD", str(text).split(" (")[0].split("/")[0].lower())
+    return "".join(c for c in t if c.isalpha() and unicodedata.category(c) != "Mn")
+
+
+def heard_score(word: str, heard: str) -> float:
+    """0..1: how close what the recogniser heard is to the word, with extra weight on the ending,
+    because a cut-off clip loses its last sound. 'dahon' heard as 'dahon' = 1.0, as 'daho' < UNCLEAR."""
+    from difflib import SequenceMatcher
+    w, h = plain_letters(word), plain_letters(heard)
+    if not w or not h:
+        return 0.0
+    whole = SequenceMatcher(None, w, h).ratio()
+    end = SequenceMatcher(None, w[-2:], h[-2:]).ratio()
+    return round(0.7 * whole + 0.3 * end, 3)
+
+
+def asr_judge(lang: str):
+    """A function wav(np.float32 at `rate`) -> text, from MMS speech recognition in this language,
+    or None when it cannot be loaded (no internet the first time, or too little memory)."""
+    code = ASR_LANG.get(lang)
+    if not code:
+        return None
+    try:
+        import numpy as np
+        import torch
+        from transformers import AutoProcessor, Wav2Vec2ForCTC
+        proc = AutoProcessor.from_pretrained(ASR_MODEL, target_lang=code)
+        model = Wav2Vec2ForCTC.from_pretrained(ASR_MODEL, target_lang=code, ignore_mismatched_sizes=True).eval()
+    except Exception as e:   # the clips are still recorded, only without the listening check
+        print(f"  (listening check off for {lang}: {e.__class__.__name__}: {e})", flush=True)
+        return None
+
+    def hear(wav, rate: int) -> str:
+        if rate != 16000:
+            n = int(len(wav) * 16000 / rate)
+            wav = np.interp(np.linspace(0, len(wav) - 1, n), np.arange(len(wav)), wav)
+        inp = proc(np.asarray(wav, dtype=np.float32), sampling_rate=16000, return_tensors="pt")
+        with torch.no_grad():
+            ids = torch.argmax(model(**inp).logits, dim=-1)[0]
+        return proc.decode(ids)
+    return hear
+
+
+def write_checks(folder: Path, lang: str, checks: dict):
+    """_audio/cousin_check.tsv: lang, word key, what the recogniser heard, score, take. Rows of
+    other languages are kept, so the review page can show every language."""
+    p = folder / "cousin_check.tsv"
+    rows = {}
+    if p.is_file():
+        for ln in p.read_text(encoding="utf-8").splitlines()[1:]:
+            parts = ln.split("\t")
+            if len(parts) >= 4:
+                rows[(parts[0], parts[1])] = parts
+    for key, (heard, score, take) in checks.items():
+        rows[(lang, key)] = [lang, key, heard, f"{score:.3f}", take]
+    p.write_text("lang\tword\theard\tscore\ttake\n" + "".join("\t".join(r) + "\n" for _, r in sorted(rows.items())),
+                 encoding="utf-8")
+
+
+def read_checks(folder: Path) -> dict:
+    p, out = folder / "cousin_check.tsv", {}
+    if p.is_file():
+        for ln in p.read_text(encoding="utf-8").splitlines()[1:]:
+            parts = ln.split("\t")
+            if len(parts) >= 4:
+                out[(parts[0], parts[1])] = (parts[2], float(parts[3]))
+    return out
 
 
 
@@ -98,7 +177,7 @@ def read_say_as(folder: Path) -> dict:
 
 
 def record_mms(items, folder: Path, voice: str, index: dict, limit: int = 0, cousin: str = "",
-               again=frozenset(), say_as=None):
+               again=frozenset(), say_as=None, check: bool = True):
     """Same job as record(), with Meta's MMS voices on this computer (no internet after
     the first download, about 2-3 s a clip on a laptop). A clip already made is kept, unless its
     key is in `again` (or again is True: every clip). cousin = the Rehiyon language for a cousin
@@ -111,6 +190,8 @@ def record_mms(items, folder: Path, voice: str, index: dict, limit: int = 0, cou
     model = VitsModel.from_pretrained(voice).eval()
     vocab, rate = set(tok.get_vocab()), model.config.sampling_rate
     say_as = say_as or {}
+    judge = asr_judge(cousin) if cousin and check else None
+    checks = {}
     done = {"n": 0, "fail": 0, "made": 0}
     bar = Progress(len(items), cousin or voice, every=1 if cousin else 10)
     for kind, text, key in items:
@@ -125,13 +206,27 @@ def record_mms(items, folder: Path, voice: str, index: dict, limit: int = 0, cou
             if not say:
                 continue
             try:
-                torch.manual_seed(0)   # same text, same clip
                 if cousin:
                     model.speaking_rate = COUSIN_WORD_RATE if len(say.split()) <= 2 else COUSIN_LINE_RATE
-                with torch.no_grad():
-                    wav = model(**tok(say, return_tensors="pt")).waveform[0].numpy()
+                best = None
+                for seed, ending in (COUSIN_TAKES if judge else [(0, "")]):
+                    torch.manual_seed(seed)   # same text and seed, same clip
+                    with torch.no_grad():
+                        w = model(**tok(say + ending, return_tensors="pt")).waveform[0].numpy()
+                    if not judge:
+                        best = (w, "", 0.0, "")
+                        break
+                    heard = judge(np.concatenate([np.zeros(int(0.1 * rate)), w, np.zeros(int(0.3 * rate))]), rate)
+                    score = heard_score(text, heard)
+                    if best is None or score > best[2]:
+                        best = (w, heard, score, f"{seed}{ending}")
+                    if score >= GOOD_ENOUGH:
+                        break
+                wav = best[0]
+                if judge:
+                    checks[key] = best[1:]
                 if cousin:
-                    fade = min(len(wav), int(0.03 * rate))   # soft end, so the last sound is not clipped
+                    fade = min(len(wav), int(0.01 * rate))   # a 10 ms soft end against a click, not a cut
                     if fade:
                         wav[-fade:] *= np.linspace(1, 0, fade)
                     wav = np.concatenate([np.zeros(int(COUSIN_LEAD * rate)), wav, np.zeros(int(COUSIN_TAIL * rate))])
@@ -153,6 +248,10 @@ def record_mms(items, folder: Path, voice: str, index: dict, limit: int = 0, cou
                 continue
         index[key] = name
         done["n"] += 1
+    if checks:
+        write_checks(folder, cousin, checks)
+        low = sum(1 for _, s, _ in checks.values() if s < UNCLEAR)
+        print(f"  listening check: {len(checks)} heard, {low} still unclear (marked ⚠ on the review page)", flush=True)
     return done
 
 
@@ -160,32 +259,39 @@ def review_page(data, folder: Path, idx: dict):
     """review_cousins.html: every cousin clip with its word, meaning, Tagalog bridge and beats.
     Tick the bad ones, type how a word should be said, and save redo.txt + say_as.tsv (offline)."""
     import html
+    checks = read_checks(folder)
     rows = []
     for v, lang in COUSINS.items():
         files = idx.get(VOICES[v], {})
         for r in sorted((r for r in data.get("regional", []) if r.get("lang") == lang), key=lambda r: r["word"].lower()):
             f = files.get(codes.audio_key(r["word"]))
             if f:
-                rows.append((lang, r["word"], r.get("en", ""), r.get("tl", ""), r.get("sounds", ""), f))
+                heard, score = checks.get((lang, codes.audio_key(r["word"])), ("", None))
+                rows.append((lang, r["word"], r.get("en", ""), r.get("tl", ""), r.get("sounds", ""), f, heard, score))
     e = html.escape
+
+    def heard_cell(h, s):
+        if s is None:
+            return "<td></td>"
+        return f'<td class="{"low" if s < UNCLEAR else "ok"}">{"⚠ " if s < UNCLEAR else ""}{e(h)} <small>{s:.2f}</small></td>'
     body = "".join(
-        f'<tr data-lang="{e(L)}" data-word="{e(w)}"><td>{e(L)}</td><td><button onclick="play(this)" data-f="{e(f)}">🔈</button></td>'
-        f'<td class="w">{e(w)}</td><td>{e(en)}</td><td>{e(tl)}</td><td>{e(so)}</td>'
-        f'<td><input type="checkbox" class="bad"></td><td><input class="as" placeholder="e.g. ti-il"></td></tr>' for L, w, en, tl, so, f in rows)
+        f'<tr data-lang="{e(L)}" data-word="{e(w)}" data-low="{1 if s is not None and s < UNCLEAR else 0}"><td>{e(L)}</td><td><button onclick="play(this)" data-f="{e(f)}">🔈</button></td>'
+        f'<td class="w">{e(w)}</td><td>{e(en)}</td><td>{e(tl)}</td><td>{e(so)}</td>{heard_cell(h, s)}'
+        f'<td><input type="checkbox" class="bad"></td><td><input class="as" placeholder="e.g. ti-il"></td></tr>' for L, w, en, tl, so, f, h, s in rows)
     page = f"""<!DOCTYPE html><html><head><meta charset="utf-8"><title>Cousin voices: listen and mark</title>
 <style>body{{font:18px system-ui;background:#0d1320;color:#eee;margin:24px}}table{{border-collapse:collapse;width:100%}}
 td,th{{padding:6px 10px;border-bottom:1px solid #334}}.w{{font-size:24px;font-weight:600}}button{{font-size:20px}}
-input.as{{font-size:18px;width:9em}}tr.marked{{background:#4a2330}}.bar{{position:sticky;top:0;background:#0d1320;padding:10px 0}}</style></head><body>
+input.as{{font-size:18px;width:9em}}td.low{{color:#ffb4a8}}td.ok{{color:#9fd8a8}}tr.marked{{background:#4a2330}}.bar{{position:sticky;top:0;background:#0d1320;padding:10px 0}}</style></head><body>
 <h1>Cousin voices: listen and mark</h1>
-<p>Press 🔈 (or Space for the next one). Tick the clips that sound wrong. If you know how the word should be said, type it in beats (a hyphen is a short break, e.g. <b>ti-il</b>). Then press <b>Save</b>: put <code>redo.txt</code> and <code>say_as.tsv</code> in <code>TAHANAN Vault\\_audio</code> and run <code>make_audio.bat --voice cousins --redo "..\\TAHANAN Vault\\_audio\\redo.txt"</code>.</p>
-<div class="bar"><select id="lang" onchange="filt()"><option value="">All languages</option><option>Bisaya</option><option>Waray</option><option>Kapampangan</option></select>
+<p><b>Heard as</b> is what Meta's MMS speech recogniser heard in the clip (1.00 = the whole word, ending included); ⚠ means it is still unclear, so start with those. Press 🔈 (or Space for the next one). Tick the clips that sound wrong. If you know how the word should be said, type it in beats (a hyphen is a short break, e.g. <b>ti-il</b>). Then press <b>Save</b>: put <code>redo.txt</code> and <code>say_as.tsv</code> in <code>TAHANAN Vault\\_audio</code> and run <code>make_audio.bat --voice cousins --redo "..\\TAHANAN Vault\\_audio\\redo.txt"</code>.</p>
+<div class="bar"><select id="lang" onchange="filt()"><option value="">All languages</option><option>Bisaya</option><option>Waray</option><option>Kapampangan</option></select> <label><input type="checkbox" id="lowOnly" onchange="filt()"> only ⚠ unclear</label>
 <button onclick="next()">▶ Next</button> <button onclick="save()">💾 Save</button> <span id="n"></span></div>
-<table><thead><tr><th>Language</th><th></th><th>Word</th><th>English</th><th>Tagalog</th><th>Beats</th><th>Redo</th><th>Say it as</th></tr></thead><tbody>{body}</tbody></table>
+<table><thead><tr><th>Language</th><th></th><th>Word</th><th>English</th><th>Tagalog</th><th>Beats</th><th>Heard as</th><th>Redo</th><th>Say it as</th></tr></thead><tbody>{body}</tbody></table>
 <script>
 const a=new Audio();let cur=-1;const rows=()=>[...document.querySelectorAll('tbody tr')].filter(r=>r.style.display!=='none');
 function play(b){{a.src=b.dataset.f;a.play();cur=rows().indexOf(b.closest('tr'));}}
 function next(){{const R=rows();cur=(cur+1)%R.length;R[cur].scrollIntoView({{block:'center'}});play(R[cur].querySelector('button'));}}
-function filt(){{const L=document.getElementById('lang').value;document.querySelectorAll('tbody tr').forEach(r=>r.style.display=!L||r.dataset.lang===L?'':'none');cur=-1;}}
+function filt(){{const L=document.getElementById('lang').value,lo=document.getElementById('lowOnly').checked;document.querySelectorAll('tbody tr').forEach(r=>r.style.display=(!L||r.dataset.lang===L)&&(!lo||r.dataset.low==='1')?'':'none');cur=-1;}}
 document.addEventListener('change',e=>{{if(e.target.classList.contains('bad'))e.target.closest('tr').classList.toggle('marked',e.target.checked);count();}});
 document.addEventListener('keydown',e=>{{if(e.code==='Space'&&e.target.tagName!=='INPUT'){{e.preventDefault();next();}}}});
 function count(){{document.getElementById('n').textContent=document.querySelectorAll('.bad:checked').length+' marked';}}
@@ -359,6 +465,7 @@ def main(argv=None):
     ap.add_argument("--default", action="store_true", help="make this voice the app's first voice")
     ap.add_argument("--only", default="", help="record only the verse of these collections, comma separated (e.g. balagtasan)")
     ap.add_argument("--again", action="store_true", help="cousin voices: record every word again (replaces the clips)")
+    ap.add_argument("--no-check", action="store_true", help="cousin voices: skip the listening check (one take per word)")
     ap.add_argument("--redo", default="", help="cousin voices: a redo.txt from review_cousins.html (lines: language<TAB>word)")
     a = ap.parse_args(argv)
     if a.voice == "cousins":
@@ -395,7 +502,8 @@ def main(argv=None):
             keys = {k for _, _, k in items}
             items = [it for it in items if it[2] in again]
             print(f"  {len(items)} marked {lang} words to record again" + ("" if again <= keys else " (some marked words are no longer in the vault)"))
-        done = record_mms(items, folder, voice, index, a.limit, cousin=lang, again=again, say_as=read_say_as(folder))
+        done = record_mms(items, folder, voice, index, a.limit, cousin=lang, again=again, say_as=read_say_as(folder),
+                          check=not a.no_check)
     elif mms:
         done = record_mms(items, folder, voice, index, a.limit)
     else:

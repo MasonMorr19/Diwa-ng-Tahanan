@@ -24,10 +24,6 @@ class CousinReview(unittest.TestCase):
             self.assertEqual(make_audio.read_say_as(Path(d)), {})
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class CousinBeats(unittest.TestCase):
     """The beat rule copies the hand-written spellings from the review page."""
     def test_hand_spellings(self):
@@ -54,3 +50,24 @@ class CousinBeats(unittest.TestCase):
             cb.fill(Path(d), data)
             self.assertEqual(first, Path(d, "say_as.tsv").read_text(encoding="utf-8"))
         self.assertEqual(first, "Waray\ttiil\tti-il\nWaray\tbalay\tbah-lay\n")
+
+
+class ListeningCheck(unittest.TestCase):
+    """The speech recogniser's transcript picks the clearest take; a lost ending must be flagged."""
+    def test_whole_word_scores_full(self):
+        self.assertEqual(make_audio.heard_score("dahon", "dahon"), 1.0)
+
+    def test_cut_off_ending_is_unclear(self):
+        self.assertLess(make_audio.heard_score("dahon", "daho"), make_audio.UNCLEAR)
+        self.assertLess(make_audio.heard_score("abaga", "abag"), make_audio.UNCLEAR)
+
+    def test_checks_keep_other_languages(self):
+        with tempfile.TemporaryDirectory() as d:
+            make_audio.write_checks(Path(d), "Waray", {"amay": ("amay", 1.0, "0")})
+            make_audio.write_checks(Path(d), "Bisaya", {"dahon": ("daho", 0.6, "1-")})
+            got = make_audio.read_checks(Path(d))
+        self.assertEqual(got, {("Waray", "amay"): ("amay", 1.0), ("Bisaya", "dahon"): ("daho", 0.6)})
+
+
+if __name__ == "__main__":
+    unittest.main()
