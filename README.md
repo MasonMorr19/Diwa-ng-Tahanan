@@ -367,7 +367,11 @@ Rose links to almost every note, so "everything is within 3 steps of Rose" is al
 - `- words-inside:: [[w]]` in sentences, idioms, proverbs, riddles, poems, stories, debates and phrases, for content words written in *italics* that have their own word note. Words whose note holds only one of two common meanings (*tayo*, *puno*, *daan*, *talon*, *gabi*, *bago*) are skipped: these were the counterexamples on the first run.
 - `- same-form:: [[w]]` in a Bisaya, Waray or Kapampangan word spelled exactly like a Tagalog word, sorted by hand into true twin, cousin or false friend in `connections/Kambal at linlang.md`.
 
-Hand-made bridges use `- tulay:: [[other note]] · why`. `--check` fails CI if a bridge link breaks or the auto lines are out of date.
+- `- tl-uses:: [[note]]` in a Bisaya, Waray or Kapampangan word: up to three Tagalog riddles, idioms, sayings or sentences that use its Tagalog bridge word (riddles first). This is the bridge from the cousin languages to the Tagalog text wings, which never met before.
+
+Hand-made bridges use `- tulay:: [[other note]] · why`. Every generator (`tools/tree/*`, `tools/rehiyon/*`, `tools/gulong/*`) passes the note on disk through `tools/auto_lines.py` before it rebuilds a note, so the auto lines **and your tulay lines** survive a rebuild. `--check` fails CI if a bridge link breaks or the auto lines are out of date.
+
+**Cousin sentences.** `tools/rehiyon/make_island_sentences.py` writes *Bisaya sentences*, *Kapampangan sentences* and *Waray sentences* in `rehiyon/`: the example sentences Wiktionary gives for the cousin words already in the vault (56 Bisaya, 23 Kapampangan, 1 Waray), each with its English, the word note and the Tagalog bridge word. The data is kept in `tools/rehiyon/wiktionary_examples.json` so it rebuilds offline; `--fetch` refreshes it from kaikki.org. Waray is thin on Wiktionary: that gap is written in the note, not filled with guesses. First hand bridge: Kapampangan *Tau pu?* ↔ Tagalog *Tao po?* (at the gate).
 
 ```sh
 python3 tools/hidden_links.py                   # report

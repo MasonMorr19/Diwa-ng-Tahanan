@@ -96,6 +96,7 @@ Also on 2026-12-08, outside the repo: RoBERTa-Tagalog and Ollama + Qwen 4B insta
 - **ex-51 Linlang**: false-friends exercise at Cebu (which shore? two meanings, drifted cousins, a peace line).
 - **Pananampalataya**: faith words and the feast months joined to the calendar and church wing (13 faith words and 5 months had only Rose before).
 - **Katawan ng wika**: map of body-part idioms; the idioms wing touched only one other wing before.
+- **Cousin sentences**: 80 Wiktionary sentences in Bisaya, Kapampangan and Waray; every cousin word gets `tl-uses` links to Tagalog riddles, idioms and sentences; generators now keep hand `tulay::` lines.
 
 ---
 
