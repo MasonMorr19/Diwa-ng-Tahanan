@@ -113,7 +113,7 @@ def restress(folder, data, redo_lines):
     import make_audio
     codes = make_audio.codes
     marked = {(r["lang"], codes.audio_key(r["word"])): r.get("accented", "") for r in data.get("regional", [])}
-    redo = {(L.strip(), codes.audio_key(w)) for L, w, *_ in (ln.split("\t") for ln in redo_lines if "\t" in ln)}
+    redo = None if redo_lines is None else {(L.strip(), codes.audio_key(w)) for L, w, *_ in (ln.split("\t") for ln in redo_lines if "\t" in ln)}
     p = folder / "say_as.tsv"
     lines = p.read_text(encoding="utf-8").splitlines()
     changed = []
@@ -122,7 +122,7 @@ def restress(folder, data, redo_lines):
         if line.startswith("#") or len(q) < 3:
             continue
         key = (q[0], codes.audio_key(q[1]))
-        if key not in redo or q[2] != beats(q[1]):
+        if (redo is not None and key not in redo) or q[2] != beats(q[1]):
             continue
         back = stress_of_marked(marked.get(key, ""))
         if back is None:
@@ -162,12 +162,12 @@ if __name__ == "__main__":
     sys.path.insert(0, str(Path(__file__).parent))
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--check", action="store_true")
-    ap.add_argument("--restress", default="", help="a redo.txt: respell those words with the length on the stressed beat")
+    ap.add_argument("--restress", default="", help="a redo.txt: respell those words with the length on the stressed beat ('all' = every marked word)")
     a = ap.parse_args()
     folder = root / "TAHANAN Vault" / "_audio"
     if a.restress:
         data = json.loads((root / "app" / "data" / "app_data.json").read_text(encoding="utf-8"))
-        rows = restress(folder, data, Path(a.restress).read_text(encoding="utf-8").splitlines())
+        rows = restress(folder, data, None if a.restress == "all" else Path(a.restress).read_text(encoding="utf-8").splitlines())
         for r in rows:
             print("\t".join(r))
         print(f"say_as.tsv: {len(rows)} marked words respelled by their stress")
