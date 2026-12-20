@@ -61,6 +61,18 @@ class ListeningCheck(unittest.TestCase):
         self.assertLess(make_audio.heard_score("dahon", "daho"), make_audio.UNCLEAR)
         self.assertLess(make_audio.heard_score("abaga", "abag"), make_audio.UNCLEAR)
 
+    def test_fit_score(self):
+        self.assertEqual(make_audio.fit_score(3.0, 3.0, 4), 1.0)     # the word is the best guess
+        self.assertEqual(make_audio.fit_score(2.0, 3.0, 4), 1.0)     # never above 1
+        self.assertLess(make_audio.fit_score(9.0, 3.0, 4), make_audio.UNCLEAR)   # far less likely
+        self.assertGreater(make_audio.fit_score(3.16, 3.0, 4), make_audio.GOOD_ENOUGH)
+
+    def test_red_search_starts_with_the_old_takes(self):
+        first = [(s, e) for s, e, _ in make_audio.RED_TAKES[:12]]
+        for take in make_audio.COUSIN_TAKES:
+            self.assertIn(take, first)
+        self.assertEqual(len(make_audio.RED_TAKES), 24)
+
     def test_checks_keep_other_languages(self):
         with tempfile.TemporaryDirectory() as d:
             make_audio.write_checks(Path(d), "Waray", {"amay": ("amay", 1.0, "0")})

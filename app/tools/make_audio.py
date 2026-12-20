@@ -5,6 +5,7 @@
     py tools/make_audio.py --voice angelo --only balagtasan   (Angelo reads the debates: the second poet)
     py tools/make_audio.py --voice cousins   (Bisaya, Waray and Kapampangan words in their own MMS voices)
     py tools/make_audio.py --voice cousins --again   (record every cousin word again, e.g. after a change of pace)
+    py tools/make_audio.py --voice cousins --red     (only the words still red on the review page, 24 takes each)
     py tools/make_audio.py --voice cousins --redo "TAHANAN Vault/_audio/redo.txt"   (only the words you marked)
 
 Cousin words get a short silence before and after (so a short word is not swallowed and the
@@ -65,6 +66,9 @@ COUSIN_LEAD, COUSIN_TAIL, COUSIN_WORD_RATE, COUSIN_LINE_RATE = 0.25, 0.6, 0.75, 
 # The MMS voice sometimes swallows a word's last sound. Each cousin word is recorded in up to four
 # takes (seed, ending); Meta's MMS speech recogniser listens to each and the take it hears best is kept.
 COUSIN_TAKES = [(0, ""), (0, "-"), (1, ""), (2, "-")]
+# --red (words still unclear): a wider search, 24 takes = 6 seeds x 2 endings x 2 paces, the first
+# four being the takes above, so the kept clip can only get better. Stops early at GOOD_ENOUGH.
+RED_TAKES = [(sd, end, rt) for rt in (COUSIN_WORD_RATE, 0.65) for sd in range(6) for end in ("", "-")]
 ASR_MODEL = "facebook/mms-1b-all"   # speech to text for 1,100+ languages (CC BY-NC 4.0), ~4 GB once
 ASR_LANG = {"Bisaya": "ceb", "Waray": "war", "Kapampangan": "pam"}
 GOOD_ENOUGH = 0.95   # stop trying takes once one is heard this well
@@ -90,9 +94,20 @@ def heard_score(word: str, heard: str) -> float:
     return round(0.7 * whole + 0.3 * end, 3)
 
 
+def fit_score(target_nll: float, heard_nll: float, letters: int) -> float:
+    """0..1: how believable the intended word is to the recogniser, next to its own best guess.
+    Both are CTC losses (minus log probability) of the same clip; 1.0 = the word is as likely as the
+    best guess. Unlike comparing letters, this is not fooled when the recogniser invents an
+    extra sound in front of a short word ('bato' heard as 'langto')."""
+    import math
+    gap = max(0.0, target_nll - heard_nll) / max(1, letters)
+    return round(min(1.0, math.exp(-gap)), 3)
+
+
 def asr_judge(lang: str):
-    """A function wav(np.float32 at `rate`) -> text, from MMS speech recognition in this language,
-    or None when it cannot be loaded (no internet the first time, or too little memory)."""
+    """A function (wav as np.float32 at `rate`, rate, word) -> (text heard, score 0..1), from MMS speech
+    recognition in this language, or None when it cannot be loaded (no internet the first time,
+    or too little memory). The score is the better of the letter match and the CTC fit."""
     code = ASR_LANG.get(lang)
     if not code:
         return None
@@ -106,14 +121,29 @@ def asr_judge(lang: str):
         print(f"  (listening check off for {lang}: {e.__class__.__name__}: {e})", flush=True)
         return None
 
-    def hear(wav, rate: int) -> str:
+    blank = proc.tokenizer.pad_token_id
+    known = set(proc.tokenizer.get_vocab())
+
+    def nll(logp, text: str) -> float:
+        ids = [proc.tokenizer.convert_tokens_to_ids(c) for c in text if c in known]
+        if not ids:
+            return float("inf")
+        return float(torch.nn.functional.ctc_loss(
+            logp, torch.tensor([ids]), torch.tensor([logp.shape[0]]), torch.tensor([len(ids)]),
+            blank=blank, reduction="sum", zero_infinity=True))
+
+    def hear(wav, rate: int, word: str):
         if rate != 16000:
             n = int(len(wav) * 16000 / rate)
             wav = np.interp(np.linspace(0, len(wav) - 1, n), np.arange(len(wav)), wav)
         inp = proc(np.asarray(wav, dtype=np.float32), sampling_rate=16000, return_tensors="pt")
         with torch.no_grad():
-            ids = torch.argmax(model(**inp).logits, dim=-1)[0]
-        return proc.decode(ids)
+            logits = model(**inp).logits
+        heard = proc.decode(torch.argmax(logits, dim=-1)[0])
+        logp = torch.log_softmax(logits[0].float(), dim=-1)[:, None, :]   # (time, batch 1, letters)
+        target, guess = plain_letters(word), plain_letters(heard)
+        fit = fit_score(nll(logp, target), nll(logp, guess), len(target)) if guess else 0.0
+        return heard, max(heard_score(word, heard), fit)
     return hear
 
 
@@ -176,7 +206,7 @@ def read_say_as(folder: Path) -> dict:
     return out
 
 
-def record_mms(items, folder: Path, voice: str, index: dict, limit: int = 0, cousin: str = "",
+def record_mms(items, folder: Path, voice: str, index: dict, limit: int = 0, cousin: str = "", takes=None,
                again=frozenset(), say_as=None, check: bool = True):
     """Same job as record(), with Meta's MMS voices on this computer (no internet after
     the first download, about 2-3 s a clip on a laptop). A clip already made is kept, unless its
@@ -209,17 +239,19 @@ def record_mms(items, folder: Path, voice: str, index: dict, limit: int = 0, cou
                 if cousin:
                     model.speaking_rate = COUSIN_WORD_RATE if len(say.split()) <= 2 else COUSIN_LINE_RATE
                 best = None
-                for seed, ending in (COUSIN_TAKES if judge else [(0, "")]):
+                base = model.speaking_rate
+                for seed, ending, *pace in ((takes or COUSIN_TAKES) if judge else [(0, "")]):
+                    if cousin:
+                        model.speaking_rate = pace[0] if pace and len(say.split()) <= 2 else base
                     torch.manual_seed(seed)   # same text and seed, same clip
                     with torch.no_grad():
                         w = model(**tok(say + ending, return_tensors="pt")).waveform[0].numpy()
                     if not judge:
                         best = (w, "", 0.0, "")
                         break
-                    heard = judge(np.concatenate([np.zeros(int(0.1 * rate)), w, np.zeros(int(0.3 * rate))]), rate)
-                    score = heard_score(text, heard)
+                    heard, score = judge(np.concatenate([np.zeros(int(0.1 * rate)), w, np.zeros(int(0.3 * rate))]), rate, text)
                     if best is None or score > best[2]:
-                        best = (w, heard, score, f"{seed}{ending}")
+                        best = (w, heard, score, f"{seed}{ending}" + (f"@{pace[0]}" if pace else ""))
                     if score >= GOOD_ENOUGH:
                         break
                 wav = best[0]
@@ -466,12 +498,15 @@ def main(argv=None):
     ap.add_argument("--only", default="", help="record only the verse of these collections, comma separated (e.g. balagtasan)")
     ap.add_argument("--again", action="store_true", help="cousin voices: record every word again (replaces the clips)")
     ap.add_argument("--no-check", action="store_true", help="cousin voices: skip the listening check (one take per word)")
+    ap.add_argument("--red", action="store_true",
+                    help="cousin voices: record again every word still marked ⚠ (red) on the review page, with 24 takes each")
     ap.add_argument("--redo", default="", help="cousin voices: a redo.txt from review_cousins.html (lines: language<TAB>word)")
     a = ap.parse_args(argv)
     if a.voice == "cousins":
         for v in COUSINS:
             main(["--vault", a.vault, "--voice", v] + (["--limit", str(a.limit)] if a.limit else [])
-                 + (["--again"] if a.again else []) + (["--redo", a.redo] if a.redo else []))
+                 + (["--again"] if a.again else []) + (["--redo", a.redo] if a.redo else [])
+                 + (["--red"] if a.red else []) + (["--no-check"] if a.no_check else []))
         return
     mms = a.voice.startswith("mms")
     try:
@@ -502,8 +537,13 @@ def main(argv=None):
             keys = {k for _, _, k in items}
             items = [it for it in items if it[2] in again]
             print(f"  {len(items)} marked {lang} words to record again" + ("" if again <= keys else " (some marked words are no longer in the vault)"))
+        if a.red:
+            red = {k for (L, k), (_, sc) in read_checks(folder).items() if L == lang and sc < UNCLEAR}
+            again = frozenset(red) if again is True else again | red
+            items = [it for it in items if it[2] in again]
+            print(f"  {len(items)} {lang} words still unclear (red), recording again with up to {len(RED_TAKES)} takes each")
         done = record_mms(items, folder, voice, index, a.limit, cousin=lang, again=again, say_as=read_say_as(folder),
-                          check=not a.no_check)
+                          check=not a.no_check, takes=RED_TAKES if a.red else None)
     elif mms:
         done = record_mms(items, folder, voice, index, a.limit)
     else:
