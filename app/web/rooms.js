@@ -1220,6 +1220,136 @@ R.butas = {
   },
 };
 
+/* ---------------- Tatlong Saksi: three witnesses for a new sentence ----------------
+   Before a made-up sentence goes into the vault, three witnesses look at it, all offline:
+   1 the grammar rules (markers, aspect with a time word, ng/nang), 2 the crowd (are its word
+   pairs heard in the Tatoeba bank?), 3 the meaning (do the vault's glosses show up in the
+   English?). None of them can say a sentence is right: it stays ⚠️ until a speaker confirms it. */
+function saksiCheck(D, tl, en) {
+  const S = D.saksi || { uni: {}, bi: '', bi_n: [] };
+  if (!S._bi) { S._bi = new Map(); (S.bi || '').split('|').forEach((p, i) => { if (p) S._bi.set(p, S.bi_n[i] || 1); }); }
+  const raw = String(tl || '').replace(/[’‘]/g, "'").match(/[A-Za-zÑñ][A-Za-zÑñ'-]*/g) || [];
+  const toks = raw.map((w, i) => ({ w: w.toLowerCase(), cap: i > 0 && /^[A-ZÑ]/.test(w) }));
+  const MARK = new Set(['ang', 'ng', 'sa', 'si', 'ni', 'kay', 'sina', 'nina', 'kina', 'ang mga', 'mga', 'na', 'at', 'ay', 'nang']);
+  // word -> {root, aspect 0/1/2} from the vault's verb forms; word -> gloss
+  if (!D._saksiForms) {
+    const f = new Map(), g = new Map();
+    (D.words || []).forEach((x) => {
+      const tlw = String(x.tl || '').toLowerCase();
+      if (tlw) g.set(tlw, String(x.en || '').toLowerCase());
+      Object.values(x.forms || {}).forEach((arr) => (arr || []).forEach((v, i) => { if (v && i < 3) { f.set(String(v).toLowerCase(), { root: tlw, aspect: i }); if (!g.has(String(v).toLowerCase())) g.set(String(v).toLowerCase(), String(x.en || '').toLowerCase()); } }));
+    });
+    D._saksiForms = f; D._saksiGloss = g;
+  }
+  const FORMS = D._saksiForms, GLOSS = D._saksiGloss;
+  const TIME = { kahapon: 0, kanina: 0, noong: 0, palagi: 1, lagi: 1, madalas: 1, bukas: 2, mamaya: 2 };
+  const TNAME = ['completed (did)', 'progressive (does, is doing)', 'contemplated (will do)'];
+  const words = toks.map((t) => t.w);
+  // ---------- witness 1: the grammar rules ----------
+  const g = [];
+  for (let i = 0; i < toks.length; i++) {
+    const a = words[i], b = words[i + 1], B = toks[i + 1];
+    if (b && a === b && MARK.has(a)) g.push({ lv: 'red', msg: `"${a} ${a}": the same marker twice.` });
+    if (['si', 'ni', 'kay', 'sina', 'nina', 'kina'].includes(a) && B && !B.cap) {
+      if (!['ate', 'kuya', 'lola', 'lolo', 'tita', 'tito', 'nanay', 'tatay', 'inay', 'itay', 'lolay', 'mang', 'aling', 'g', 'gng', 'bb', 'dr', 'padre', 'san', 'santa'].includes(b)) g.push({ lv: 'amber', msg: `"${a} ${b}": si/ni/kay go before a person's name (or ate, kuya, lola…). Is "${b}" a name? If it is a thing, use ang/ng/sa.` });
+    }
+    if (['ang', 'ng'].includes(a) && B && B.cap) g.push({ lv: 'amber', msg: `"${a} ${raw[i + 1]}": before a person's name, Tagalog uses ${a === 'ang' ? 'si' : 'ni'}. Fine if ${raw[i + 1]} is a place or a thing.` });
+    if (a === 'ng' && b && FORMS.has(b)) g.push({ lv: 'amber', msg: `"ng ${b}": before a verb, the linker is usually nang ("when", "so that", "in a … way").` });
+  }
+  // aspect against time words
+  // "bukas ang mata" is "eyes open", not tomorrow
+  const times = new Set(); words.forEach((w, i) => { if (w === 'araw-araw' || (w === 'araw' && words[i - 1] === 'araw')) times.add(1); else if (w in TIME && !(w === 'bukas' && words[i + 1] === 'ang')) times.add(TIME[w]); });
+  const verbs = words.map((w) => ({ w, f: FORMS.get(w) })).filter((x) => x.f);
+  if (times.size === 1 && verbs.length) {
+    const want = [...times][0];
+    // only did-vs-will is a sure clash: the progressive is fine for "was eating when…" and for a plan ("Umaalis ako bukas").
+    verbs.forEach((v) => {
+      if (v.f.aspect === want) return;
+      // an -um- verb's completed form is also its infinitive ("Gusto kong bumalik ka bukas"), so it is never a sure clash
+      const inf = v.f.aspect === 0 && /^[^aeiou]?um/.test(v.w);
+      const sure = v.f.aspect + want === 2 && v.f.aspect !== 1 && !inf;
+      g.push({ lv: sure ? 'red' : 'amber', msg: `"${v.w}" is ${TNAME[v.f.aspect]}, but the time word points to ${TNAME[want]}.${sure ? ` The ${['completed', 'progressive', 'contemplated'][want]} form of ${v.f.root} would fit.` : (inf ? ' But it is also the infinitive, which is right after gusto, maaari, kailangan or puwede.' : ' Often fine (a plan, a habit, or "was doing when…"), so just make sure it is what you mean.')}` });
+    });
+  }
+  // ---------- witness 2: the crowd ----------
+  const unknown = words.filter((w, i) => !toks[i].cap && !S.uni[w] && !GLOSS.has(w) && !MARK.has(w));
+  const pairs = []; for (let i = 0; i + 1 < toks.length; i++) { if (toks[i].cap || toks[i + 1].cap) continue; pairs.push(words[i] + ' ' + words[i + 1]); }
+  const heard = pairs.filter((p) => S._bi.has(p));
+  const crowd = pairs.length ? heard.length / pairs.length : (unknown.length ? 0 : 1);
+  // ---------- witness 3: the meaning ----------
+  const stem = (w) => w.replace(/(ing|ed|es|s)$/, '').replace(/(.)\1$/, '$1');
+  // the English past of the most common irregular verbs, so "ate" can match the gloss "eat"
+  const IRR = { ate: 'eat', went: 'go', gone: 'go', saw: 'see', seen: 'see', came: 'come', took: 'take', gave: 'give', bought: 'buy', drank: 'drink', slept: 'sleep', made: 'make', did: 'do', said: 'say', told: 'tell', wrote: 'write', read: 'read', ran: 'run', swam: 'swim', sang: 'sing', left: 'leave', thought: 'think', brought: 'bring', taught: 'teach', found: 'find', got: 'get', knew: 'know', heard: 'hear', felt: 'feel', met: 'meet', sat: 'sit', stood: 'stand', spoke: 'speak', woke: 'wake', fell: 'fall', forgot: 'forget', lost: 'lose', paid: 'pay', sent: 'send', spent: 'spend', understood: 'understand', won: 'win', wore: 'wear', became: 'become', began: 'begin', cried: 'cry', tried: 'try', studied: 'study', men: 'man', women: 'woman', children: 'child', feet: 'foot' };
+  const enSet = new Set((String(en || '').toLowerCase().match(/[a-z]+/g) || []).map((w) => stem(IRR[w] || w)));
+  const SKIP = new Set(['ako', 'ka', 'ikaw', 'siya', 'kami', 'tayo', 'kayo', 'sila', 'ko', 'mo', 'niya', 'namin', 'natin', 'ninyo', 'nila', 'akin', 'iyo', 'kanya', 'atin', 'amin', 'po', 'opo', 'ba', 'din', 'rin', 'naman', 'pa', 'na', 'lang', 'lamang', 'nga', 'kasi', 'ito', 'iyan', 'iyon', 'dito', 'diyan', 'doon', 'hindi', 'huwag', 'may', 'mayroon', 'wala']);
+  const content = words.filter((w, i) => !toks[i].cap && !MARK.has(w) && !SKIP.has(w) && GLOSS.has(w));
+  const meaning = content.map((w) => {
+    const gl = GLOSS.get(w); const keys = (gl.match(/[a-z]+/g) || []).filter((k) => k.length > 2 && !['the', 'and', 'for', 'something', 'someone', 'one', 'with', 'from', 'about'].includes(k)).map(stem);
+    return { w, gl, ok: !en || keys.some((k) => enSet.has(k)) };
+  });
+  const mis = meaning.filter((m) => !m.ok);
+  const gLv = g.some((x) => x.lv === 'red') ? 'red' : g.length ? 'amber' : 'green';
+  const cLv = unknown.length > 1 || crowd < 0.34 ? 'red' : unknown.length || crowd < 0.67 ? 'amber' : 'green';
+  const mLv = !en ? 'grey' : !content.length ? 'grey' : mis.length > content.length / 2 ? 'red' : mis.length ? 'amber' : 'green';
+  return { grammar: { lv: gLv, notes: g }, crowd: { lv: cLv, unknown, pairs, heard, share: crowd }, meaning: { lv: mLv, list: meaning, mis } };
+}
+
+R.saksi = {
+  label: 'Tatlong Saksi', tl: 'three witnesses',
+  render(ctx, arg, q) {
+    const { D, esc, view, spk, P } = ctx;
+    if (!D.saksi) { view.innerHTML = '<h1>Tatlong Saksi</h1><p class="sub">No crowd data yet. Run tools/saksi/make_corpus.py.</p>'; return; }
+    const DOT = { green: '🟢', amber: '🟡', red: '🔴', grey: '⚪' };
+    const tl0 = q.get('tl') || (P.saksiDraft || {}).tl || 'Kumain ako ng mangga kahapon.';
+    const en0 = q.get('en') || (P.saksiDraft || {}).en || 'I ate a mango yesterday.';
+    view.innerHTML = `<p class="eyebrow">Tatlong Saksi · three witnesses</p><h1>Is this sentence ready for the vault?</h1>
+      <p class="sub">Type a sentence you made (or one an AI drafted) and its English. Three witnesses look at it, all offline: <b>the rules</b>, <b>the crowd</b> of ${Object.keys(D.saksi.uni).length.toLocaleString()} words heard in ${D.saksi.sentences.toLocaleString()} Tatoeba sentences, and <b>the meaning</b> from the vault's own glosses. They can catch mistakes, but none of them can say a sentence is right. It stays ⚠️ until a speaker says yes.</p>
+      <div class="grid" style="grid-template-columns:minmax(0,1fr) minmax(0,1fr)">
+        <label class="small"><b>Tagalog</b><textarea id="skT" rows="2" style="width:100%;font-size:1.35rem">${esc(tl0)}</textarea></label>
+        <label class="small"><b>English</b><textarea id="skE" rows="2" style="width:100%;font-size:1.15rem">${esc(en0)}</textarea></label></div>
+      <div class="row" style="gap:10px"><button class="btn primary" id="skGo">Call the witnesses</button><button class="btn" id="skSave">Save for a speaker</button></div>
+      <div id="skOut" style="margin-top:12px"></div>
+      <h2 style="margin-top:28px">Ask a speaker first</h2>
+      <p class="sub">Vault sentences that did not come from Tatoeba and are not marked checked, where the witnesses are least sure. These are the ones to show Rose or a teacher first. The three dots are the rules, the crowd and the meaning. Tap one to call the witnesses.</p>
+      <div id="skAsk"></div>
+      <div id="skMine"></div>`;
+    const card = (n, title, lv, body) => `<div class="panel" style="border-left:5px solid ${{ green: '#5c9c6b', amber: '#d9b15f', red: '#c0675c', grey: '#999' }[lv]}"><p class="eyebrow">Saksi ${n}</p><h3>${DOT[lv]} ${title}</h3>${body}</div>`;
+    const run = () => {
+      const tl = document.getElementById('skT').value, en = document.getElementById('skE').value;
+      P.saksiDraft = { tl, en }; ctx.saveP();
+      const r = saksiCheck(D, tl, en);
+      const g = r.grammar.notes.length ? '<ul>' + r.grammar.notes.map((x) => `<li>${DOT[x.lv]} ${esc(x.msg)}</li>`).join('') + '</ul>' : '<p>No rule broken that I know how to check: markers, si/ni/kay, ng/nang, and the verb form against a time word.</p>';
+      const c = `<p><b>${r.crowd.heard.length} of ${r.crowd.pairs.length}</b> word pairs were heard in Tatoeba${r.crowd.pairs.length ? ` (${Math.round(r.crowd.share * 100)}%)` : ''}.</p>
+        ${r.crowd.pairs.length ? `<p class="small">${r.crowd.pairs.map((p) => `<span style="white-space:nowrap;margin-right:8px">${r.crowd.heard.includes(p) ? '✓' : '·'} ${esc(p)}</span>`).join('')}</p>` : ''}
+        ${r.crowd.unknown.length ? `<p class="small">Words neither Tatoeba nor the vault knows: <b>${r.crowd.unknown.map(esc).join(', ')}</b>. Check the spelling.</p>` : ''}
+        <p class="small muted">A pair not heard is not wrong; it is only unheard. Names are left out.</p>`;
+      const m = r.meaning.list.length ? '<ul>' + r.meaning.list.map((x) => `<li>${x.ok ? '✓' : '✗'} <b>${esc(x.w)}</b> · ${esc(x.gl)}</li>`).join('') + '</ul>' + (r.meaning.mis.length ? '<p class="small">✗ means that word\'s vault gloss does not appear in your English. Maybe the English uses another word for it, or maybe the Tagalog says something else.</p>' : '') : '<p class="small muted">No vault words to compare yet.</p>';
+      document.getElementById('skOut').innerHTML = `<p class="tl-line" style="font-size:1.5rem">${esc(tl)} ${spk(tl)} <span title="not checked by a speaker">⚠️</span></p>
+        <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">${card(1, 'The rules', r.grammar.lv, g)}${card(2, 'The crowd', r.crowd.lv, c)}${card(3, 'The meaning', r.meaning.lv, m)}</div>`;
+    };
+    document.getElementById('skGo').onclick = run;
+    document.getElementById('skSave').onclick = () => {
+      const tl = document.getElementById('skT').value.trim(), en = document.getElementById('skE').value.trim(); if (!tl) return;
+      P.saksiAsk = (P.saksiAsk || []).filter((x) => x.tl !== tl); P.saksiAsk.unshift({ tl, en, date: ctx.today() }); ctx.saveP(); ctx.toast('Saved for a speaker'); mine();
+    };
+    const mine = () => {
+      const L = P.saksiAsk || [];
+      document.getElementById('skMine').innerHTML = L.length ? `<h3 style="margin-top:18px">Your sentences waiting for a speaker</h3><ol>${L.map((x, i) => `<li><span class="tl-line">${esc(x.tl)}</span> ${spk(x.tl)} <span class="muted small">${esc(x.en)} · ${esc(x.date)}</span> <button class="btn small" data-skx="${i}">✓ a speaker said yes</button></li>`).join('')}</ol>` : '';
+      document.querySelectorAll('[data-skx]').forEach((b) => { b.onclick = () => { const x = P.saksiAsk.splice(+b.dataset.skx, 1)[0]; P.saksiOk = P.saksiOk || []; P.saksiOk.push(Object.assign(x, { ok: ctx.today() })); ctx.saveP(); mine(); }; });
+    };
+    // the vault's own sentences that did not come from Tatoeba, least sure first
+    const ask = (D.sentences || []).filter((s) => !/^sentence-bank/.test(s.source || '') && !s.verified).map((s) => {
+      const r = saksiCheck(D, s.tl, s.en);
+      const score = (r.grammar.lv === 'red' ? 3 : r.grammar.lv === 'amber' ? 1 : 0) + (1 - r.crowd.share) * 2 + r.crowd.unknown.length + (r.meaning.lv === 'red' ? 1 : 0);
+      return { s, r, score };
+    }).filter((x) => x.r.crowd.unknown.length * 2 < (x.s.tl.match(/[A-Za-zÑñ][A-Za-zÑñ'-]*/g) || []).length) // mostly-English puns are not for this list
+      .sort((a, b) => b.score - a.score || a.s.tl.localeCompare(b.s.tl)).slice(0, 30);
+    document.getElementById('skAsk').innerHTML = `<ol class="sk-ask">${ask.map((x) => `<li style="margin:8px 0"><a data-sk="${esc(x.s.tl)}" data-ske="${esc(x.s.en)}" style="cursor:pointer" class="tl-line">${esc(x.s.tl)}</a> <span class="small" title="rules · crowd · meaning">${DOT[x.r.grammar.lv]}${DOT[x.r.crowd.lv]}${DOT[x.r.meaning.lv]} ${Math.round(x.r.crowd.share * 100)}% heard</span><br><span class="small muted">${esc(x.s.en)}</span></li>`).join('')}</ol>`;
+    view.querySelectorAll('[data-sk]').forEach((a) => { a.onclick = () => { document.getElementById('skT').value = a.dataset.sk; document.getElementById('skE').value = a.dataset.ske; run(); window.scrollTo(0, 0); }; });
+    run(); mine();
+  },
+};
+
 /* ---------------- Rasadkhana ni Rose: derive the rule yourself ----------------
    Evidence first, your own rule second, a test on new roots, then the grammarian's rule and the
    word that breaks it. A star lights when you have written a rule and looked for its counterexample. */
