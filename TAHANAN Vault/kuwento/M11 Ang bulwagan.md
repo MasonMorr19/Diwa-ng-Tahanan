@@ -69,3 +69,4 @@ Filipino men came to Juneau to work in the gold mine and the salmon canneries, a
 - locus:: [[Juneau]]
 - hub:: [[Kuwentuhan]]
 - person:: [[Rose]]
+- words-inside:: [[dalawa]], [[lola]], [[lolo]], [[mainit]] · auto: same spelling, check the meaning

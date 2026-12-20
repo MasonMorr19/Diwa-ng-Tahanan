@@ -18,6 +18,9 @@ jobs:
       - name: Vault health (links, Rose, stations, app shapes)
         run: python3 tools/vault_health.py --summary health.md
 
+      - name: Hidden links are up to date (words-inside, same-form, tulay)
+        run: python3 tools/hidden_links.py --check
+
       - name: Tagalog Tree is up to date
         run: |
           python3 tools/tree/make_fruit.py --check

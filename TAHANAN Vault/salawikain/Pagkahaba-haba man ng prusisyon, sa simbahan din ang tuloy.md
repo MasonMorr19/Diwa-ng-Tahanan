@@ -39,3 +39,4 @@ Say it slowly, one phrase per breath, then once at speaking speed. Notice the tw
 - seal-of:: [[Baguio]]
 - hub:: [[Salawikain]]
 - peace-thread:: [[kapayapaan]]
+- words-inside:: [[prusisyon]] · auto: same spelling, check the meaning

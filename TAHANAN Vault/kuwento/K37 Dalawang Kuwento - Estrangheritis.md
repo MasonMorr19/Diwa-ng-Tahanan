@@ -63,3 +63,4 @@ Two satires a century apart about "estrangheritis", wanting to look foreign: a 1
 - words:: [[bahay]], [[bayan]]
 - connect:: [[Destination image]] (how a country sees itself) · [[Kapwa - shared self]]
 - person:: [[Rose]]
+- words-inside:: [[kuwento]] · auto: same spelling, check the meaning

@@ -30,3 +30,4 @@ verified: "no"
 - person:: [[Rose]]
 - locus:: [[Bohol]]
 - source:: [[Rose Practice Sentences]]
+- words-inside:: [[salamat]] · auto: same spelling, check the meaning

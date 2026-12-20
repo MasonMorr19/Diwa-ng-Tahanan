@@ -42,6 +42,7 @@ Mix-up! In Tagalog *hawak* means hold.
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[baywang]]
+- same-form:: [[hawak]] · Tagalog has the same spelling: false friend, different meaning · map [[Kambal at linlang]]
 
 ## My palace
 

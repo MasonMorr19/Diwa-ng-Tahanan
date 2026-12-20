@@ -32,3 +32,4 @@ verified: "no"
 - uses:: [[sama]], [[kaya]], [[pagkakaisa]]
 - locus:: [[Maynila]]
 - person:: [[Rose]]
+- words-inside:: [[malakas]] · auto: same spelling, check the meaning

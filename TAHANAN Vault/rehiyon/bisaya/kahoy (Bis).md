@@ -35,6 +35,7 @@ Tagalog *kahoy* is wood only; Bisaya *kahoy* is also the living tree.
 - wing:: [[Bisaya]]
 - tl-note:: [[puno]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- same-form:: [[kahoy]] · Tagalog has the same spelling: true twin, same meaning · map [[Kambal at linlang]]
 
 ## My palace
 

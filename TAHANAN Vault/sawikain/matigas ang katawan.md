@@ -37,3 +37,4 @@ Said by a parent to a child who won't get up and help.
 - sanga:: [[Sanga 15 - Trabaho at hanapbuhay]] (15.2 Sa trabaho · At work)
 - salita:: [[tulong]]
 - hub:: [[Sawikain]]
+- words-inside:: [[katawan]], [[matigas]] · auto: same spelling, check the meaning

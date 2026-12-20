@@ -40,3 +40,4 @@ From *bahala* (responsibility), long linked by speakers with *Bathala*, the old 
 - salita:: [[bahala]], [[tapang]]
 - hub:: [[Pahayag]]
 - person:: [[Rose]]
+- words-inside:: [[pamilya]] · auto: same spelling, check the meaning

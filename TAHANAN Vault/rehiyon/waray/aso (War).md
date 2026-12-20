@@ -42,6 +42,7 @@ Mix-up! In Waray *aso* is smoke; in Tagalog *aso* is a dog (Waray: *ayam*).
 - wing:: [[Waray]]
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
+- same-form:: [[aso]] · Tagalog has the same spelling: false friend, different meaning · map [[Kambal at linlang]]
 
 ## My palace
 

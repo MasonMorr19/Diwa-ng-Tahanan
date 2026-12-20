@@ -64,3 +64,4 @@ A woman tries on red dresses for a Valentine's date in a Manila department store
 - locus:: [[Caloocan]]
 - connect:: [[feeling-words]]
 - person:: [[Rose]]
+- words-inside:: [[ahas]] · auto: same spelling, check the meaning

@@ -51,3 +51,4 @@ Riddles start with *Bugtong-bugtong!* and the listener answers *Ano ito?* (What 
 - sanga:: [[Sanga 05 - Pagkain at inumin]] (05.2 Prutas at gulay · Fruit and vegetables)
 - hub:: [[Mga Bugtong]]
 - person:: [[Rose]]
+- words-inside:: [[kawayan]] · auto: same spelling, check the meaning

@@ -37,3 +37,4 @@ Everyday health word in the hot months. A *bunga* is a fruit or a result.
 - sanga:: [[Sanga 01 - Katawan at kalusugan]] (01.3 Sakit at lunas · Illness and cure)
 - salita:: [[bunga]], [[araw]], [[init]]
 - hub:: [[Sawikain]]
+- words-inside:: [[bata]] · auto: same spelling, check the meaning

@@ -140,3 +140,4 @@ What to notice: *Paki-* turns a verb into a polite request (*pakiabot* = please 
 - hub:: [[Phrase Bank]]
 - see:: [[Usapan - Fillers]], [[Usapan - Quick reactions]], [[Greetings]]
 - person:: [[Rose]]
+- words-inside:: [[asin]], [[balita]], [[baso]], [[ngayon]], [[sabi]], [[tubig]], [[tunay]] · auto: same spelling, check the meaning

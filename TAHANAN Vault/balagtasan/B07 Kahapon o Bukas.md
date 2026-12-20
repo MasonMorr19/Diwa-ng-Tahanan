@@ -72,3 +72,4 @@ Past and future only meet in the present, the one place where action happens. Se
 - grammar:: [[time-markers]], [[ability-verbs]], [[contemplated]]
 - opposite:: [[kahapon]] ↔ [[bukas]] · map [[Opposites]]
 - peace-thread:: [[kapayapaan]]
+- words-inside:: [[bata]], [[pangarap]] · auto: same spelling, check the meaning

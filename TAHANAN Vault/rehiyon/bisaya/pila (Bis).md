@@ -35,6 +35,7 @@ Bisaya **pila** = Tagalog [[magkano]]
 - wing:: [[Bisaya]]
 - tl-note:: [[magkano]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- same-form:: [[pila]] · Tagalog has the same spelling: false friend, different meaning · map [[Kambal at linlang]]
 
 ## My palace
 

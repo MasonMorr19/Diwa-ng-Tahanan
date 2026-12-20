@@ -64,3 +64,4 @@ The first man and woman step out of a bamboo split by a bird, but the details ch
 - locus:: [[Pasig]]
 - connect:: the old classes in the first version: [[Old barangay]] · Rose and Belle as the vault's own first pair: [[Rose]], [[Belle]]
 - person:: [[Rose]]
+- words-inside:: [[kuwento]], [[maganda]], [[malakas]] · auto: same spelling, check the meaning

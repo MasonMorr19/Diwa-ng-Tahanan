@@ -34,3 +34,4 @@ verified: "no"
 - person:: [[Rose]]
 - locus:: [[Siargao]]
 - source:: [[Rose Practice Sentences]]
+- words-inside:: [[bukas]] · auto: same spelling, check the meaning

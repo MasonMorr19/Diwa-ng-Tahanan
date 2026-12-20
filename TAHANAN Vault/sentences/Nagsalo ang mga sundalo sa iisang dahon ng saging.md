@@ -38,3 +38,4 @@ verified: "no"
 - person:: [[Rose]]
 - locus:: [[Tacloban]]
 - source:: [[Kain tayo - food and care]]
+- words-inside:: [[dahon]], [[sundalo]] · auto: same spelling, check the meaning

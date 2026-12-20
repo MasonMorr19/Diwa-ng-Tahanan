@@ -57,3 +57,4 @@ Source: the user's screenshots of **@ling_app** Instagram posts (Nov–Dec 2026)
 - practice:: [[ex-41 Just now, hugot and sweets]]
 - locus:: [[Bulacan]]
 - person:: [[Rose]]
+- words-inside:: [[kilig]] · auto: same spelling, check the meaning

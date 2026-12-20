@@ -39,3 +39,4 @@ Note: two meanings.
 - sanga:: [[Sanga 21 - Siklo ng buhay]] (21.2 Kamatayan at pag-alala · Death and remembrance)
 - salita:: [[uwi]], [[pamahiin]]
 - hub:: [[Pahayag]]
+- words-inside:: [[galing]], [[lamay]] · auto: same spelling, check the meaning

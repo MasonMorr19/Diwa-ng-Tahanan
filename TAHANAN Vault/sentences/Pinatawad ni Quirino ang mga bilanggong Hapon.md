@@ -33,3 +33,4 @@ verified: "no"
 - uses:: [[in-pattern]], [[patawad]], [[Peace with Japan]]
 - locus:: [[Tacloban]]
 - person:: [[Rose]]
+- words-inside:: [[hapon]] · auto: same spelling, check the meaning

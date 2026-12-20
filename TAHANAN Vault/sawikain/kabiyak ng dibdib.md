@@ -38,3 +38,4 @@ Tender and a little formal: used in speeches, letters and songs about a husband 
 - salita:: [[balang araw]]
 - hub:: [[Sawikain]]
 - person:: [[Rose]]
+- words-inside:: [[araw]] · auto: same spelling, check the meaning

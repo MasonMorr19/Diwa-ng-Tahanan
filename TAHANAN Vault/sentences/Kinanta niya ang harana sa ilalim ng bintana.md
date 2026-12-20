@@ -34,3 +34,4 @@ verified: "no"
 - person:: [[Rose]]
 - locus:: [[Pasig]]
 - source:: [[Buhay probinsya - province life]]
+- words-inside:: [[bintana]] · auto: same spelling, check the meaning

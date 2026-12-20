@@ -61,3 +61,4 @@ The last line is the Tagalog of 'don't put off till tomorrow what you can do tod
 - salita:: [[oras]], [[sayang]], [[ngayon]], [[bukas]]
 - hub:: [[Dakilang Asal]]
 - person:: [[Rose]]
+- words-inside:: [[malakas]] · auto: same spelling, check the meaning

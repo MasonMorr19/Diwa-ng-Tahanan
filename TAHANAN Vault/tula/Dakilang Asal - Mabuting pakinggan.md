@@ -61,3 +61,4 @@ Listening first is part of *pakikiramdam*: feeling out the other person before y
 - salita:: [[salita]], [[usap]]
 - hub:: [[Dakilang Asal]]
 - person:: [[Rose]]
+- words-inside:: [[malakas]] · auto: same spelling, check the meaning

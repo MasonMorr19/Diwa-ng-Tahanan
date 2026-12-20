@@ -35,6 +35,7 @@ Bisaya **langgam** = Tagalog [[ibon]]
 - wing:: [[Bisaya]]
 - tl-note:: [[ibon]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- same-form:: [[langgam]] · Tagalog has the same spelling: false friend, different meaning · map [[Kambal at linlang]]
 
 ## My palace
 

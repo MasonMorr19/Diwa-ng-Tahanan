@@ -34,3 +34,4 @@ verified: "no"
 - uses:: [[magkano]], [[counting]], [[po-opo]], [[alimango]]
 - locus:: [[Siargao]]
 - person:: [[Rose]]
+- words-inside:: [[kilo]] · auto: same spelling, check the meaning

@@ -39,3 +39,4 @@ Say it slowly, one phrase per breath, then once at speaking speed. Notice the tw
 - seal-of:: [[Marilao]]
 - hub:: [[Salawikain]]
 - peace-thread:: [[kapayapaan]]
+- words-inside:: [[katawan]], [[malasakit]] · auto: same spelling, check the meaning

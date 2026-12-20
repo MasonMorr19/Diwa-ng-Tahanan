@@ -63,3 +63,4 @@ When the first woman pounds deer bones for marrow, her pestle keeps hitting the 
 - locus:: [[Baguio]]
 - connect:: [[buwan]] · [[Cordillera calendars]]
 - person:: [[Rose]]
+- words-inside:: [[langit]], [[mataas]] · auto: same spelling, check the meaning

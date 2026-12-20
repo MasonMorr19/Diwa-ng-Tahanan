@@ -64,3 +64,4 @@ Cashew is tired of the dark inside his fruit and wants sun and rain. Mango says 
 - locus:: [[Cabagan]]
 - connect:: [[loob]] (inside) and *labas* (outside): [[Opposites]]
 - person:: [[Rose]]
+- words-inside:: [[buto]], [[labas]] · auto: same spelling, check the meaning

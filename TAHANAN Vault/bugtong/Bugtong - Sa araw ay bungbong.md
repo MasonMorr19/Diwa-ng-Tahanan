@@ -53,3 +53,4 @@ Riddles start with *Bugtong-bugtong!* and the listener answers *Ano ito?* (What 
 - sagot:: [[banig]]
 - hub:: [[Mga Bugtong]]
 - person:: [[Rose]]
+- words-inside:: [[araw]], [[dagat]], [[dahon]] · auto: same spelling, check the meaning

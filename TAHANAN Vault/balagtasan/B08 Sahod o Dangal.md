@@ -77,3 +77,4 @@ Both poets use the same word without noticing: [[halaga]], which means price *an
 - history:: [[Mayo Uno 1903]], [[Union Obrera Democratica]]
 - idea:: [[Lakas-paggawa at labis na halaga]]
 - peace-thread:: [[kapayapaan]]
+- words-inside:: [[bahay]], [[bayad]], [[hiya]], [[makina]], [[malaki]], [[mesa]], [[oras]], [[pagkain]], [[pamilya]], [[pera]], [[presyo]], [[trabaho]] · auto: same spelling, check the meaning

@@ -89,3 +89,4 @@ Sources: [Fiona De Vos and Frederik De Vos, Learning Tagalog course books 1-3 an
 - words:: [[po]], [[opo]], [[kayo]], [[ikaw]]
 - see:: [[Respect ladder]], [[Greetings]], [[Usapan - Short dialogues]]
 - person:: [[Rose]]
+- words-inside:: [[ampalaya]], [[anuman]], [[banyo]], [[ingat]], [[likod]], [[pangalan]], [[salamat]] · auto: same spelling, check the meaning

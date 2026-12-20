@@ -51,3 +51,4 @@ Riddles start with *Bugtong-bugtong!* and the listener answers *Ano ito?* (What 
 - sanga:: [[Sanga 07 - Damit at palamuti]] (07.1 Kasuotan · Clothes)
 - hub:: [[Mga Bugtong]]
 - person:: [[Rose]]
+- words-inside:: [[mataas]] · auto: same spelling, check the meaning

@@ -35,6 +35,7 @@ Bisaya **layo** = Tagalog [[malayo]]
 - wing:: [[Bisaya]]
 - tl-note:: [[malayo]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- same-form:: [[layo]] · Tagalog has the same spelling: cousin, meaning drifted · map [[Kambal at linlang]]
 
 ## My palace
 

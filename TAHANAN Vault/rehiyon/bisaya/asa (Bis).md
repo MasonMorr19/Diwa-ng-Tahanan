@@ -35,6 +35,7 @@ Bisaya **asa** = Tagalog [[saan]]
 - wing:: [[Bisaya]]
 - tl-note:: [[saan]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- same-form:: [[asa]] · Tagalog has the same spelling: not sorted yet · map [[Kambal at linlang]]
 
 ## My palace
 

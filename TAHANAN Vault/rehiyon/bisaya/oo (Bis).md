@@ -35,6 +35,7 @@ Same as Tagalog.
 - wing:: [[Bisaya]]
 - map:: [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- same-form:: [[oo]] · Tagalog has the same spelling: true twin, same meaning · map [[Kambal at linlang]]
 
 ## My palace
 
