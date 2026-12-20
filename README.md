@@ -347,6 +347,7 @@ The **Major System** (`pegs/Major System.md`) maps sounds to digits in both Taga
 | Feelings compass | *loob* feelings: toward others, inside, rising, falling |
 | Pacific crossings | the roads under the US loci: galleon, sakada, seasonal circuit (Alaska canneries ↔ California farms), organisers (Seattle → Stockton → Delano), memory (I-Hotel → Historic Filipinotown) |
 | Two Coasts (`places/`) | Pinellas Park ↔ Ontario |
+| Katawan ng wika | the body in sayings: 31 idioms and proverbs hung on 14 body words (*ulo, dila, mukha, palad, loob*…), ending on the little-finger proverb (kapwa) |
 | Tulay · hidden links | the bridges not built yet (made by `tools/hidden_links.py`) |
 | Kambal at linlang | same spelling in a cousin language and Tagalog: true twin, drifted cousin or false friend (Bisaya *gubat* = war, Tagalog *gubat* = forest); practise with exercise ex-51 *Linlang* |
 

@@ -36,6 +36,7 @@ verified: "no"
 | [[Diplomacy web]] | every locus ↔ a diplomacy thread, war → treaty | find the envoy at each locus |
 | [[Tulay - hidden links]] | the bridges not built yet: wings that never meet, notes that share rare words, words only Rose holds (made by a script) | write one bridge sentence a week |
 | [[Kambal at linlang]] | same spelling in Bisaya, Waray or Kapampangan and Tagalog: true twin, drifted cousin or false friend (*gubat* = war / forest) | say both meanings |
+| [[Katawan ng wika]] | the body in sayings: head (temper), tongue (speech), face (shame), hands and feet, skin and bone, the *loob* inside | point, say the body word, then its idioms |
 | [[Kultura]] | kapwa, loob, peace pacts, rice, calendars | climb the pakikipagkapwa ladder |
 
 Study with them: [[Study Guides]]. Older maps: [[Grammar Map]] · [[Word Index]] · [[Locus Map]] · [[Phrase Bank]] · [[Exercise Map]].
