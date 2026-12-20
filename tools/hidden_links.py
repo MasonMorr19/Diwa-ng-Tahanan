@@ -25,6 +25,8 @@ of the graph and asks three questions:
     descriptor) written in italics that have their own word note.
   - same-form:: [[w]] · ...     in a Bisaya/Waray/Kapampangan word spelled
     exactly like a Tagalog word note (true twin, shifted cousin or false friend).
+  - tl-uses:: [[note]], ...      in a Bisaya/Waray/Kapampangan word: up to 3 riddles,
+    idioms, sayings or sentences that use its Tagalog bridge word (tl-word::).
 Both lines are rebuilt from scratch on every run, so running twice is a no-op.
 
 Standard library only. Same input gives the same output (sorted, no randomness).
@@ -196,7 +198,7 @@ def tulay_links(notes):
     out = []
     for k, n in notes.items():
         for line in n["body"].splitlines():
-            m = re.match(r"^\s*[-*]\s+(?:tulay|words-inside|same-form)::\s*(.*)$", line)
+            m = re.match(r"^\s*[-*]\s+(?:tulay|words-inside|same-form|tl-uses)::\s*(.*)$", line)
             if m:
                 for t in re.findall(r"\[\[([^\]|#]+)", m.group(1)):
                     out.append((k, t.strip()))
@@ -248,6 +250,11 @@ def plain_links(body):
     return {t.strip().lower() for t in re.findall(r"\[\[([^\]|#^]+)", AUTO_LINE.sub("", body))}
 
 
+USE_ORDER = ("bugtong", "sawikain", "salawikain", "pahayag", "tula", "sentences",
+             "kuwento", "balagtasan", "phrases")
+MAX_USES = 3
+
+
 def plan(notes, core):
     words = {}
     for k in core:
@@ -258,26 +265,43 @@ def plan(notes, core):
                 words[tl] = k
     all_words = {(notes[k]["meta"].get("tl") or k).lower(): k for k in core
                  if notes[k]["meta"].get("type") == "word"}
-    lines = {}
+    lines = defaultdict(list)
+    used_in = defaultdict(set)  # Tagalog word note -> text notes that use it
     for k in sorted(core):
         n = notes[k]
+        if wing(n["path"]) not in TEXT_WINGS:
+            continue
         have = plain_links(n["body"])
-        if wing(n["path"]) in TEXT_WINGS:
-            toks = set()
-            for it in re.findall(r"\*([^*\n]{3,80})\*", n["body"].lower()):
-                toks.update(TOKEN.findall(it))
-            found = sorted({words[t] for t in toks if t in words}
-                           - {k} - {w for w in words.values() if w.lower() in have})
-            if found:
-                lines[k] = ("- words-inside:: " + ", ".join(f"[[{w}]]" for w in found)
+        toks = set()
+        for it in re.findall(r"\*([^*\n]{3,80})\*", n["body"].lower()):
+            toks.update(TOKEN.findall(it))
+        found = sorted({words[t] for t in toks if t in words}
+                       - {k} - {w for w in words.values() if w.lower() in have})
+        if found:
+            lines[k].append("- words-inside:: " + ", ".join(f"[[{w}]]" for w in found)
                             + " · auto: same spelling, check the meaning")
-        if n["meta"].get("type") == "regional-word":
-            w = all_words.get((n["meta"].get("word") or "").lower())
-            if w and w.lower() not in have:
-                kind = SAME_FORM_KIND.get(k)
-                lines[k] = (f"- same-form:: [[{w}]] · Tagalog has the same spelling: "
+        for w in set(found) | {all_words[h] for h in have if h in all_words}:
+            used_in[w].add(k)
+    for k in sorted(core):
+        n = notes[k]
+        if n["meta"].get("type") != "regional-word":
+            continue
+        have = plain_links(n["body"])
+        w = all_words.get((n["meta"].get("word") or "").lower())
+        if w and w.lower() not in have:
+            kind = SAME_FORM_KIND.get(k)
+            lines[k].append(f"- same-form:: [[{w}]] · Tagalog has the same spelling: "
                             f"{KIND_LABEL[kind]} · map [[Kambal at linlang]]")
-    return lines
+        # Where the Tagalog bridge word is used: riddles, idioms, sentences.
+        bridge = re.search(r"^\s*[-*]\s+tl-(?:word|note)::\s*\[\[([^\]|#]+)", n["body"], re.M)
+        tw = bridge.group(1).strip() if bridge else None
+        if tw in notes and used_in.get(tw):
+            uses = sorted(used_in[tw] - {k}, key=lambda t: (USE_ORDER.index(wing(notes[t]["path"])), t))
+            uses = [u for u in uses if u.lower() not in have][:MAX_USES]
+            if uses:
+                lines[k].append(f"- tl-uses:: " + ", ".join(f"[[{u}]]" for u in uses)
+                                + f" · where Tagalog uses [[{tw}]]")
+    return {k: "\n".join(v) for k, v in lines.items()}
 
 
 def apply(vault, notes, core):
