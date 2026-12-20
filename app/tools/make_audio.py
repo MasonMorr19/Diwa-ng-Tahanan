@@ -61,7 +61,7 @@ def mms_text(text: str, vocab=None) -> str:
 
 
 # Cousin voices: silence around each clip and a slower pace for single words (seconds, MMS speaking_rate)
-COUSIN_LEAD, COUSIN_TAIL, COUSIN_WORD_RATE, COUSIN_LINE_RATE = 0.25, 0.6, 0.85, 0.95
+COUSIN_LEAD, COUSIN_TAIL, COUSIN_WORD_RATE, COUSIN_LINE_RATE = 0.25, 0.6, 0.75, 0.9
 # The MMS voice sometimes swallows a word's last sound. Each cousin word is recorded in up to four
 # takes (seed, ending); Meta's MMS speech recogniser listens to each and the take it hears best is kept.
 COUSIN_TAKES = [(0, ""), (0, "-"), (1, ""), (2, "-")]
