@@ -103,6 +103,7 @@ home-church:: This is Rose's home church. (Private copy only: the public phone c
 ## Relations
 
 - locus:: [[Marilao]]
+- martyrs:: [[Mga Martir]] (Kolbe's cell in Little Poland)
 - hub:: [[Mga Pook]]
 - grammar:: [[place-nesting]], [[nasa]]
 - words:: [[awa]], [[habag]], [[dambana]], [[dasal]], [[tiwala]], [[simbahan]], [[barangay]], [[pook]], [[pintuan]], [[sala]], [[bintana]]
