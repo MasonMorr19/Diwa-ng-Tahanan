@@ -178,6 +178,8 @@ def year_rows():
     out, rose_day = [], None
     for line in p.read_text(encoding="utf-8").splitlines():
         c = [x.strip() for x in line.strip().strip("|").split("|")]
+        if c:  # month cells may be links: [[Marso]]/[[Abril]]
+            c[0] = re.sub(r"\[\[([^\]|]+)(?:\|[^\]]+)?\]\]", r"\1", c[0])
         if len(c) != 4 or not c[0].split("/")[0] in MONTHS:
             continue
         ms = [MONTHS[m] for m in c[0].split("/")]
