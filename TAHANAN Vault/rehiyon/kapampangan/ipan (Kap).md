@@ -38,6 +38,7 @@ Kapampangan **ipan** = Tagalog [[ngipin]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[ngipin]]
+- tl-uses:: [[Dakilang Asal - Pagbangon mo]] · where Tagalog uses [[ngipin]]
 
 ## My palace
 

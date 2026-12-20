@@ -43,6 +43,7 @@ Tagalog *l*, Waray *r*: *tulog* → *turog*.
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[tulog]]
+- tl-uses:: [[Ang tulog na hipon, tinatangay ng agos]], [[bangungot]], [[Matutulog tayo]] · where Tagalog uses [[tulog]]
 
 ## My palace
 

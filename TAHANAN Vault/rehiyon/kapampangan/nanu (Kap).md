@@ -38,6 +38,7 @@ Kapampangan **nanu** = Tagalog [[ano]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[ano]]
+- tl-uses:: [[Ano ang gusto mo Rose]], [[Ano ang ibig sabihin ng pamana]], [[Ano ang niluto ni Rose]] · where Tagalog uses [[ano]]
 
 ## My palace
 

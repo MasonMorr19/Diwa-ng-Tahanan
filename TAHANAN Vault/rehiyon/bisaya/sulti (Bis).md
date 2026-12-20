@@ -35,6 +35,7 @@ Bisaya **sulti** = Tagalog [[salita]]
 - wing:: [[Bisaya]]
 - tl-note:: [[salita]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[makati ang dila]], [[Dakilang Asal - Mabuting pakinggan]], [[B03 Salita o Gawa]] · where Tagalog uses [[salita]]
 
 ## My palace
 

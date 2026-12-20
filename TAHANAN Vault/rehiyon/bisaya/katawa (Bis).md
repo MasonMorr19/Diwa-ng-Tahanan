@@ -38,6 +38,7 @@ Bisaya **katawa** = Tagalog [[tawa]]
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[tawa]]
+- tl-uses:: [[Nagkuwentuhan at nagtawanan kami sa salo-salo]], [[Tumawa kami]], [[K28 Ang Wak-wak Queen ng Bundok Diwata]] · where Tagalog uses [[tawa]]
 
 ## My palace
 

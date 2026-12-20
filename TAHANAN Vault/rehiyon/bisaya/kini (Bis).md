@@ -38,6 +38,7 @@ Bisaya **kini** = Tagalog [[ito]]
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[ito]]
+- tl-uses:: [[Usapan - Short spoken forms]] · where Tagalog uses [[ito]]
 
 ## My palace
 

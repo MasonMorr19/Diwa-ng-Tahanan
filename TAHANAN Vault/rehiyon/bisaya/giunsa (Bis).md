@@ -35,6 +35,7 @@ Bisaya **giunsa** = Tagalog [[paano]]
 - wing:: [[Bisaya]]
 - tl-note:: [[paano]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[Paano po kayo nagdiriwang ng pista]], [[Paano sabihin ang salamat sa Bisaya]], [[Asking the way]] · where Tagalog uses [[paano]]
 
 ## My palace
 

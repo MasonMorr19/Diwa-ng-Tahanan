@@ -38,6 +38,7 @@ Bisaya **hulam** = Tagalog [[hiram]]
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[hiram]]
+- tl-uses:: [[On and off, open and close]] · where Tagalog uses [[hiram]]
 
 ## My palace
 

@@ -42,6 +42,7 @@ Simply the same.
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[baha]]
+- tl-uses:: [[Bumaha na naman sa bahay nila]] · where Tagalog uses [[baha]]
 
 ## My palace
 

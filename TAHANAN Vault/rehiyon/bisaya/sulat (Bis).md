@@ -43,6 +43,7 @@ Mix-up! In Tagalog *sulat* means write.
 - locus:: [[Cebu]]
 - tl-word:: [[liham]]
 - same-form:: [[sulat]] · Tagalog has the same spelling: cousin, meaning drifted · map [[Kambal at linlang]]
+- tl-uses:: [[Binasa ni Rose ang liham]], [[Sumulat ako ng liham]], [[Sumulat ako ng liham kay Rose]] · where Tagalog uses [[liham]]
 
 ## My palace
 

@@ -38,6 +38,7 @@ Kapampangan **bage** = Tagalog [[bagay]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[bagay]]
+- tl-uses:: [[Bugtong - Aling bagay sa mundo]], [[Dakilang Asal - Huwag magbulaan]], [[Love language]] · where Tagalog uses [[bagay]]
 
 ## My palace
 

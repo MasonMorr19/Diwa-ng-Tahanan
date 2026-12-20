@@ -38,6 +38,7 @@ Kapampangan **ita** = Tagalog [[iyon]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[iyon]]
+- tl-uses:: [[Usapan - Short spoken forms]] · where Tagalog uses [[iyon]]
 
 ## My palace
 

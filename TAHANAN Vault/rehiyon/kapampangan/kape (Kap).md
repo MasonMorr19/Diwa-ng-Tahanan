@@ -56,6 +56,7 @@ Accents in the forms come from the post; a final glottal mark (â î û) may hav
 - tl-word:: [[kape]]
 - wing:: [[Kapampangan]]
 - tl-note:: [[kape]] · map [[Cousin words]]
+- tl-uses:: [[Pabili po ng kape]], [[B02 Umaga o Gabi]], [[What I'm doing now]] · where Tagalog uses [[kape]]
 
 ## My palace
 

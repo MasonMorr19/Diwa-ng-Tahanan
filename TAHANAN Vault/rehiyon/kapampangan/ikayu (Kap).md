@@ -38,6 +38,7 @@ Kapampangan **ikayu** = Tagalog [[kayo]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[kayo]]
+- tl-uses:: [[Usapan - Po at opo]] · where Tagalog uses [[kayo]]
 
 ## My palace
 

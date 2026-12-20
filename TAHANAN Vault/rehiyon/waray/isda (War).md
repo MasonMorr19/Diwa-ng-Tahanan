@@ -43,6 +43,7 @@ Simply the same.
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[isda]]
+- tl-uses:: [[Bugtong - Isda ko sa Mariveles]], [[Kinain ko ang isda]], [[Kumain ako ng isda]] · where Tagalog uses [[isda]]
 
 ## My palace
 

@@ -38,6 +38,7 @@ Kapampangan **gulut** = Tagalog [[likod]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[likod]]
+- tl-uses:: [[Usapan - Po at opo]] · where Tagalog uses [[likod]]
 
 ## My palace
 

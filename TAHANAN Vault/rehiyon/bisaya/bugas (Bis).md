@@ -35,6 +35,7 @@ Bisaya **bugas** = Tagalog [[bigas]]
 - wing:: [[Bisaya]]
 - tl-note:: [[bigas]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[Bigas ang binibili kanin ang kinakain]], [[B08 Sahod o Dangal]], [[B09 Lupa o Puhunan]] · where Tagalog uses [[bigas]]
 
 ## My palace
 

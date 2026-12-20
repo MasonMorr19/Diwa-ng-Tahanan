@@ -35,6 +35,7 @@ Bisaya **duol** = Tagalog [[malapit]]
 - wing:: [[Bisaya]]
 - tl-note:: [[malapit]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[Asking the way]] · where Tagalog uses [[malapit]]
 
 ## My palace
 

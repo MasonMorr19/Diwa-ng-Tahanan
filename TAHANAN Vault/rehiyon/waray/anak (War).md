@@ -43,6 +43,7 @@ Simply the same.
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[anak]]
+- tl-uses:: [[Bugtong - Ang anak ay nakaupo na]], [[M02 Tubig para sa lahat]], [[M10 Ang sulat ng sakada]] · where Tagalog uses [[anak]]
 
 ## My palace
 

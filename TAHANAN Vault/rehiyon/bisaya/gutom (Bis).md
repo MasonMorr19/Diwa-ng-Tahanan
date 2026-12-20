@@ -35,6 +35,7 @@ Same as Tagalog.
 - wing:: [[Bisaya]]
 - tl-note:: [[gutom]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[mainit ang ulo]], [[B05 Tinapay o Rosas]], [[At the table]] · where Tagalog uses [[gutom]]
 
 ## My palace
 

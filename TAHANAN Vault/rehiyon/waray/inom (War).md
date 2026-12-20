@@ -43,6 +43,7 @@ Simply the same.
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[inom]]
+- tl-uses:: [[Iinumin mo ang tubig]], [[Ininom ni Rose ang tsaa]], [[Umiinom ka ng tubig]] · where Tagalog uses [[inom]]
 
 ## My palace
 

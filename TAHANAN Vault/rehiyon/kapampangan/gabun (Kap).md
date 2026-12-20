@@ -44,6 +44,7 @@ Accents in the forms come from the post; a final glottal mark (â î û) may hav
 - wing:: [[Kapampangan]]
 - tl-note:: [[lupa]] · map [[Cousin words]]
 - season:: [[Limbúlan]]
+- tl-uses:: [[K19 Napakatungak ko]], [[K34 Si Juan Pusong at ang Pinuno]], [[B09 Lupa o Puhunan]] · where Tagalog uses [[lupa]]
 
 ## My palace
 

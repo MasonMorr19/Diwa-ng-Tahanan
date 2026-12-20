@@ -38,6 +38,7 @@ Bisaya **lipay** = Tagalog [[masaya]]
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[masaya]]
+- tl-uses:: [[Bakit masaya si Rose]], [[Masaya rin ako]], [[Masaya si Rose kasi payapa ang tahanan]] · where Tagalog uses [[masaya]]
 
 ## My palace
 

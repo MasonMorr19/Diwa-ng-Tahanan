@@ -54,6 +54,7 @@ Accents in the forms come from the post; a final glottal mark (â î û) may hav
 
 - wing:: [[Kapampangan]]
 - tl-note:: [[salamat]] · map [[Cousin words]]
+- tl-uses:: [[kagandahang-loob]], [[Ano ang salamat sa Kapampangan]], [[Busog na ako salamat]] · where Tagalog uses [[salamat]]
 
 ## My palace
 

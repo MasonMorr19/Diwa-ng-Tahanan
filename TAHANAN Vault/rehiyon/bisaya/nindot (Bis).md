@@ -35,6 +35,7 @@ Bisaya **nindot** = Tagalog [[maganda]]
 - wing:: [[Bisaya]]
 - tl-note:: [[maganda]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[makalaglag-matsing]], [[kagandahang-loob]], [[Ipinakita ng mga vlogger ang ganda ng Boracay]] · where Tagalog uses [[maganda]]
 
 ## My palace
 

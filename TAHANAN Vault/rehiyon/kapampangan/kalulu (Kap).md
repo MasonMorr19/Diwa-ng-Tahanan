@@ -54,6 +54,7 @@ Accents in the forms come from the post; a final glottal mark (â î û) may hav
 
 - wing:: [[Kapampangan]]
 - tl-note:: [[mahirap]] · map [[Cousin words]]
+- tl-uses:: [[B10 Reporma o Rebolusyon]] · where Tagalog uses [[mahirap]]
 
 ## My palace
 

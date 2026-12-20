@@ -47,6 +47,7 @@ Accents in the forms come from the post; a final glottal mark (â î û) may hav
 
 - wing:: [[Kapampangan]]
 - tl-note:: [[ginto]] · map [[Cousin words]]
+- tl-uses:: [[Bugtong - Ginto sa kalangitan]], [[M08 Ang larawan sa pader]] · where Tagalog uses [[ginto]]
 
 ## My palace
 

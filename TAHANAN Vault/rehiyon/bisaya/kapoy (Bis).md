@@ -37,6 +37,7 @@ Bisaya **kapoy** = Tagalog [[pagod]]
 - tl-note:: [[pagod]] · map [[Bisaya cousins]]
 - phrases:: [[Love in the Visayas]]
 - locus:: [[Cebu]]
+- tl-uses:: [[Pagod si Rose, kaya natulog siya]], [[B02 Umaga o Gabi]], [[B04 Sarili o Kapwa]] · where Tagalog uses [[pagod]]
 
 ## My palace
 

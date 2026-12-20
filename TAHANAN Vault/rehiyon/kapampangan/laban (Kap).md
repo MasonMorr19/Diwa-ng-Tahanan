@@ -42,6 +42,7 @@ Simply the same.
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[laban]]
+- tl-uses:: [[M07 Tubig sa welga]], [[Words of strength]] · where Tagalog uses [[laban]]
 
 ## My palace
 

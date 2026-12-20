@@ -36,6 +36,7 @@ Bisaya **bukid** = Tagalog [[bundok]]
 - tl-note:: [[bundok]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
 - same-form:: [[bukid]] · Tagalog has the same spelling: cousin, meaning drifted · map [[Kambal at linlang]]
+- tl-uses:: [[Bugtong - Tatlong bundok]], [[Aakyat tayo sa bundok bukas]], [[K12 Papuntang Sagada]] · where Tagalog uses [[bundok]]
 
 ## My palace
 

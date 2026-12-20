@@ -41,6 +41,7 @@ Waray **tulo** = Tagalog [[tatlo]]
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[tatlo]]
+- tl-uses:: [[tatlong pulang rosas]], [[Numbers 1 to 10]] · where Tagalog uses [[tatlo]]
 
 ## My palace
 

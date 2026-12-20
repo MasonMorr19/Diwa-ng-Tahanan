@@ -43,6 +43,7 @@ Simply the same.
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[langit]]
+- tl-uses:: [[Bugtong - Dalawang patukod-langit]], [[Bugtong - Langit sa itaas]], [[Kulay kahel ang langit sa Manila Bay]] · where Tagalog uses [[langit]]
 
 ## My palace
 

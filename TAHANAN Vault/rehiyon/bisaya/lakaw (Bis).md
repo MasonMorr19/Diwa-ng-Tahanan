@@ -35,6 +35,7 @@ Bisaya **lakaw** = Tagalog [[lakad]]
 - wing:: [[Bisaya]]
 - tl-note:: [[lakad]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[makati ang paa]], [[takipsilim]], [[Kumain kami tapos naglakad kami sa daan ng mga niyog]] · where Tagalog uses [[lakad]]
 
 ## My palace
 

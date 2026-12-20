@@ -38,6 +38,7 @@ Kapampangan **saup** = Tagalog [[tulong]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[tulong]]
+- tl-uses:: [[bukal sa loob]], [[matigas ang katawan]], [[Kanino sila humingi ng tulong]] · where Tagalog uses [[tulong]]
 
 ## My palace
 

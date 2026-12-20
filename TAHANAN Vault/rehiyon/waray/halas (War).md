@@ -42,6 +42,7 @@ Tagalog *ahas*, Waray *halas*: an *h* and an *l* more.
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[ahas]]
+- tl-uses:: [[K05 Ahas]] · where Tagalog uses [[ahas]]
 
 ## My palace
 

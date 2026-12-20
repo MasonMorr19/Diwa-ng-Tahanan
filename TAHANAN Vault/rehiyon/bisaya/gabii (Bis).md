@@ -38,6 +38,7 @@ Bisaya **gabii** = Tagalog [[gabi]]
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[gabi]]
+- tl-uses:: [[Bugtong - Dumaan si Ulikba]], [[takipsilim]], [[Ipagluluto kita ng adobo mamayang gabi]] · where Tagalog uses [[gabi]]
 
 ## My palace
 

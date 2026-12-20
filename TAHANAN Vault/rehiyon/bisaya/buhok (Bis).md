@@ -42,6 +42,7 @@ Simply the same.
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[buhok]]
+- tl-uses:: [[Bugtong - Tubo sa punso]], [[Dakilang Asal - Pagbangon mo]], [[Long high tall]] · where Tagalog uses [[buhok]]
 
 ## My palace
 

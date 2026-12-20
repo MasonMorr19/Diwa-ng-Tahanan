@@ -57,6 +57,7 @@ Accents in the forms come from the post; a final glottal mark (â î û) may hav
 
 - wing:: [[Kapampangan]]
 - tl-note:: [[ngiti]] · map [[Cousin words]]
+- tl-uses:: [[makalaglag-matsing]], [[gigil]] · where Tagalog uses [[ngiti]]
 
 ## My palace
 

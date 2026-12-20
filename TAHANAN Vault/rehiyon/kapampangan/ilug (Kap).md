@@ -48,6 +48,7 @@ Accents in the forms come from the post; a final glottal mark (â î û) may hav
 - tl-word:: [[ilog]]
 - wing:: [[Kapampangan]]
 - tl-note:: [[ilog]] · map [[Cousin words]]
+- tl-uses:: [[namamangka sa dalawang ilog]], [[Ang tulog na hipon, tinatangay ng agos]], [[Galing sa lawa ang ilog ng Pasig]] · where Tagalog uses [[ilog]]
 
 ## My palace
 

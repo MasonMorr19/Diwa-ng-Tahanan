@@ -38,6 +38,7 @@ Waray **bugto** = Tagalog [[kapatid]]
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[kapatid]]
+- tl-uses:: [[K03 Tatay]], [[M07 Tubig sa welga]], [[Family words]] · where Tagalog uses [[kapatid]]
 
 ## My palace
 

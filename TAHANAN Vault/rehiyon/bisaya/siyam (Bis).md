@@ -42,6 +42,7 @@ Simply the same.
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[siyam]]
+- tl-uses:: [[Numbers 1 to 10]] · where Tagalog uses [[siyam]]
 
 ## My palace
 

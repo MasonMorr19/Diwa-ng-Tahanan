@@ -38,6 +38,7 @@ Bisaya **ihap** = Tagalog [[bilang]]
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[bilang]]
+- tl-uses:: [[B01 Ilog o Dagat]] · where Tagalog uses [[bilang]]
 
 ## My palace
 

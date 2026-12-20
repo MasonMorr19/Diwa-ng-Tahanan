@@ -38,6 +38,7 @@ Kapampangan **ali** = Tagalog [[hindi]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[hindi]]
+- tl-uses:: [[Usapan - Short spoken forms]] · where Tagalog uses [[hindi]]
 
 ## My palace
 

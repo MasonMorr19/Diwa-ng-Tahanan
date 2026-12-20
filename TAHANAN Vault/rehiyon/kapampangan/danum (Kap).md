@@ -38,6 +38,7 @@ Kapampangan **danum** = Tagalog [[tubig]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[tubig]]
+- tl-uses:: [[Bugtong - Bibingka ng hari]], [[Bugtong - Langit sa itaas]], [[isulat sa tubig]] · where Tagalog uses [[tubig]]
 
 ## My palace
 

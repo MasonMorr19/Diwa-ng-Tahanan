@@ -38,6 +38,7 @@ Bisaya **tawo** = Tagalog [[tao]]
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[tao]]
+- tl-uses:: [[tao po]], [[Akala ko walang tao rito]], [[Kahit malamig, nagkapit-bisig ang libu-libong tao]] · where Tagalog uses [[tao]]
 
 ## My palace
 

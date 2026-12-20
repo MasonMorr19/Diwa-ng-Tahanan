@@ -38,6 +38,7 @@ Bisaya **ngipon** = Tagalog [[ngipin]]
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[ngipin]]
+- tl-uses:: [[Dakilang Asal - Pagbangon mo]] · where Tagalog uses [[ngipin]]
 
 ## My palace
 

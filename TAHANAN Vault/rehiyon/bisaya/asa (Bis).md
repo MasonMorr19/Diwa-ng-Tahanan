@@ -36,6 +36,7 @@ Bisaya **asa** = Tagalog [[saan]]
 - tl-note:: [[saan]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
 - same-form:: [[asa]] · Tagalog has the same spelling: not sorted yet · map [[Kambal at linlang]]
+- tl-uses:: [[Saan nagsisimula ang ilog]], [[Saan nagtitipon ang mga Pilipino sa Juneau]], [[Saan nanggaling ang mga Manilamen]] · where Tagalog uses [[saan]]
 
 ## My palace
 

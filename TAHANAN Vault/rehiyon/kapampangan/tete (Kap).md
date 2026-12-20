@@ -38,6 +38,7 @@ Kapampangan **tete** = Tagalog [[tulay]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[tulay]]
+- tl-uses:: [[B09 Lupa o Puhunan]] · where Tagalog uses [[tulay]]
 
 ## My palace
 

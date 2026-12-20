@@ -42,6 +42,7 @@ Simply the same.
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[sayaw]]
+- tl-uses:: [[Sasayaw tayo sa bulwagan mamayang gabi]], [[Tara sumayaw tayo sa buhangin]], [[M11 Ang bulwagan]] · where Tagalog uses [[sayaw]]
 
 ## My palace
 

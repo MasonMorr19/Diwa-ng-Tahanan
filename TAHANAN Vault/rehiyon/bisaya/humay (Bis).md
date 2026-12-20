@@ -38,6 +38,7 @@ Bisaya **humay** = Tagalog [[palay]]
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[palay]]
+- tl-uses:: [[Bugtong - Isang butil ng palay]], [[Tularan mo ang palay, habang nagkakalaman ay lalong yumuyuko]], [[Inaawit ang hudhud habang nag-aani sa palayan]] · where Tagalog uses [[palay]]
 
 ## My palace
 
