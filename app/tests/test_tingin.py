@@ -56,6 +56,12 @@ class TestTingin(unittest.TestCase):
 
 
 class TestPeaceGate(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        if not (ROOT / "app" / "data" / "app_data.json").exists():  # CI runs tests before the build
+            import subprocess, sys
+            subprocess.run([sys.executable, str(ROOT / "app" / "build_data.py")], check=True, capture_output=True)
+
     def test_four_doors_two_sources_each(self):
         d = json.loads((ROOT / "app" / "data" / "app_data.json").read_text(encoding="utf-8"))["pintuan"]
         self.assertEqual([x["lang"] for x in d["doors"]], ["Tagalog", "Tatar", "Bashkir", "Turkish"])
