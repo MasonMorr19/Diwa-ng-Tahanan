@@ -1350,6 +1350,46 @@ R.saksi = {
   },
 };
 
+/* ---------------- Pintuan ng Kapayapaan: the Peace Gate ----------------
+   Four words for peace (Tagalog, Tatar, Bashkir, Turkish) from rasad/Pintuan ng Kapayapaan.md. Three are
+   "calm + an ending"; Turkish barış breaks the pattern. A small quiz opens each door. */
+R.pintuan = {
+  label: 'Pintuan ng Kapayapaan', tl: 'the Peace Gate',
+  render(ctx) {
+    const { D, esc, view, spk, P } = ctx;
+    const G = D.pintuan;
+    if (!G) { view.innerHTML = '<h1>Pintuan ng Kapayapaan</h1><p class="sub">Add rasad/Pintuan ng Kapayapaan.md to the vault.</p>'; return; }
+    const doors = G.doors, open = P.pintuan = P.pintuan || {};
+    const FLAG = { Tagalog: '🇵🇭', Tatar: '🕌', Bashkir: '🦅', Turkish: '🌹' };
+    const card = (d) => `<div class="panel" style="border-top:5px solid ${open[d.lang] ? '#5c9c6b' : '#d9b15f'}">
+      <p class="eyebrow">${FLAG[d.lang] || ''} ${esc(d.lang)} ${open[d.lang] ? '· bukas ✓' : ''}</p>
+      <p class="tl-line" style="font-size:2rem;margin:4px 0">${esc(d.w)} ${d.lang === 'Tagalog' ? spk(d.w) : ''}</p>
+      <p><b>${esc(d.root)}</b>${d.affix && d.affix !== '(none)' ? ` + <b>${esc(d.affix)}</b>` : ' <span class="muted">(its own word)</span>'}</p>
+      <p class="small">The root: ${esc(d.rootmean)}</p>
+      <p class="tl-line">${esc(d.ex)} ${d.lang === 'Tagalog' ? spk(d.ex) : ''}</p><p class="small muted">${esc(d.en)}</p>
+      <p class="small muted">Sources: ${esc(d.src)}</p></div>`;
+    const qs = doors.filter((d) => d.affix && d.affix !== '(none)').map((d) => ({ q: `${d.lang}: ${d.root} (calm) + ${d.affix} = ?`, a: d.w, lang: d.lang }))
+      .concat([{ q: 'Which peace word is NOT built from a word for calm?', a: (doors.find((d) => d.affix === '(none)') || {}).w, lang: 'Turkish' }]);
+    const k = (P.pintuanQ || 0) % qs.length, cur = qs[k];
+    const opts = doors.map((d) => d.w);
+    view.innerHTML = `<p class="eyebrow">Pintuan ng Kapayapaan · the Peace Gate</p><h1>Four doors, one peace</h1>
+      <p class="sub">${esc(G.summary || '')} Why it matters and the sound bridge: <a class="wl" data-note="${esc(G.name)}">${esc(G.name)}</a>. Hear the Tatar, Bashkir and Turkish words in BashTat's Peace Gate.</p>
+      <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">${doors.map(card).join('')}</div>
+      <h2 style="margin-top:24px">Buksan ang pinto · open a door</h2>
+      <div class="panel"><p style="font-size:1.25rem"><b>${esc(cur.q)}</b></p>
+        <div class="row" style="gap:8px;flex-wrap:wrap">${opts.map((o) => `<button class="btn" data-pg="${esc(o)}">${esc(o)}</button>`).join('')}</div>
+        <p id="pgOut" class="small"></p></div>
+      <p class="sub" style="margin-top:18px">Peace begins as calm: <i>payapa</i> before <i>kapayapaan</i>. Every door here opens toward <a class="wl" data-note="Rose">Rose</a>. <i>Kapayapaan · тынычлык · тыныслыҡ · barış.</i></p>`;
+    view.querySelectorAll('[data-pg]').forEach((b) => {
+      b.onclick = () => {
+        const ok = b.dataset.pg === cur.a;
+        document.getElementById('pgOut').innerHTML = ok ? `✅ Yes: <b>${esc(cur.a)}</b>. The ${esc(cur.lang)} door opens.` : `Not this one. Look at the ${esc(cur.lang)} door above.`;
+        if (ok) { open[cur.lang] = ctx.today(); P.pintuanQ = k + 1; ctx.saveP(); setTimeout(() => R.pintuan.render(ctx), 900); }
+      };
+    });
+  },
+};
+
 /* ---------------- Tingin ng Dayuhan: the outsider's gaze (PRIVATE copy only) ----------------
    Old sentences about Filipinos from an ethnography dataset (tools/tingin/make_tingin.py), always shown as a
    quote, never as a fact. You say emic or etic, write what Rose would answer, then see the OCM branch.
