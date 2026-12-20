@@ -49,7 +49,7 @@ verified: "no"
 | 17 | [[Sanga 17 - Bukid at dagat\|Bukid at dagat]] | Farm and sea | 23 / 40 | 240 Agriculture, 220 Food quest (fishing) |
 | 18 | [[Sanga 18 - Pag-aaral at wika\|Pag-aaral at wika]] | Learning, language and writing | 41 / 55 | 190 Language, 200 Communication, 870 Education |
 | 19 | [[Sanga 19 - Sining at libangan\|Sining at libangan]] | Arts, play and sport | 42 / 60 | 520 Recreation, 530 Arts, 540 Entertainment |
-| 20 | [[Sanga 20 - Pananampalataya at paniniwala\|Pananampalataya at paniniwala]] | Faith, ritual and belief | 26 / 35 | 770 Religious beliefs, 780 Religious practices |
+| 20 | [[Sanga 20 - Pananampalataya at paniniwala\|Pananampalataya at paniniwala]] | Faith, ritual and belief | 29 / 35 | 770 Religious beliefs, 780 Religious practices |
 | 21 | [[Sanga 21 - Siklo ng buhay\|Siklo ng buhay]] | Life cycle | 21 / 30 | 840 Reproduction, 850 Infancy, 860 Socialisation, 760 Death |
 | 22 | [[Sanga 22 - Pamahalaan at batas\|Pamahalaan at batas]] | Government and law | 27 / 35 | 640 State, 650 Government, 660 Political behaviour, 670 Law, 680 Offences |
 | 23 | [[Sanga 23 - Digmaan at kapayapaan\|Digmaan at kapayapaan]] | War and peace | 18 / 30 | 700 Armed forces, 720 War, 660 Political behaviour |
@@ -65,7 +65,7 @@ verified: "no"
 | 33 | [[Sanga 33 - Agham at kaalaman\|Agham at kaalaman]] | Science and knowledge | 24 / 27 | 810 Sciences and humanities |
 | 34 | [[Sanga 34 - Pamayanan at kapakanan\|Pamayanan at kapakanan]] | Community, welfare and migration | 21 / 45 | 160 Demography, 620 Community, 730 Social problems, 740 Health and welfare |
 
-Filled: 1238 of 1818 target words. The [[Gap report]] shows every twig.
+Filled: 1241 of 1818 target words. The [[Gap report]] shows every twig.
 
 ## The Net · how leaves link
 

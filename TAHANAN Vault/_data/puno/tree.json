@@ -1,6 +1,6 @@
 {
  "made_by": "tools/tree/grow.py",
- "have": 1238,
+ "have": 1241,
  "target": 1818,
  "branches": [
   {
@@ -3087,13 +3087,16 @@
      "tl": "Simbahan at dasal",
      "en": "Church and prayer",
      "target": 20,
-     "have": 17,
+     "have": 20,
      "status": "full",
      "words": [
       "simbahan",
       "panalangin",
       "langit",
       "kaluluwa",
+      "awa",
+      "habag",
+      "dambana",
       "prusisyon",
       "dasal",
       "simba",

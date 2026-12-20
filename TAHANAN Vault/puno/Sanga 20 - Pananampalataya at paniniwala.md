@@ -24,9 +24,9 @@ ocm: "770 Religious beliefs, 780 Religious practices"
 
 ### 20.1 Simbahan at dasal · Church and prayer
 
-17 of 20 words · full · 22 Tatoeba sentences touch it
+20 of 20 words · full · 22 Tatoeba sentences touch it
 
-- dahon:: [[simbahan]], [[panalangin]], [[langit]], [[kaluluwa]], [[prusisyon]], [[dasal]], [[simba]], [[Diyos]], [[Bibliya]], [[Hesus]], [[Kristo]], [[relihiyon]], [[pananampalataya]], [[Kristiyano]], [[Muslim]], [[templo]], [[kapilya]]
+- dahon:: [[simbahan]], [[panalangin]], [[langit]], [[kaluluwa]], [[awa]], [[habag]], [[dambana]], [[prusisyon]], [[dasal]], [[simba]], [[Diyos]], [[Bibliya]], [[Hesus]], [[Kristo]], [[relihiyon]], [[pananampalataya]], [[Kristiyano]], [[Muslim]], [[templo]], [[kapilya]]
 - bunga:: [[Bugtong - Nang hatakin ang baging]]
 
 ### 20.2 Espiritu at pamahiin · Spirits and superstitions

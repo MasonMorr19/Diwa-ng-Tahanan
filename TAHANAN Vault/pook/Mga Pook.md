@@ -21,7 +21,7 @@ verified: "no"
 
 - **A · three stations:** each pook has three small stations, numbered after its parent station: 29.1, 29.2, 29.3. The palace keeps its 182 numbers.
 - **C · rooms:** the three stations are rooms of a house: *pintuan* (door), *sala* (main room), *bintana* (window). You step in, sit, and look out.
-- **D · the seven stairs go on inside:** the first pook of a locus carries stairs I–III (be, live, think), the second carries IV–VI (imagine, reason, understand); the parent locus keeps VII (intend).
+- **D · the seven stairs go on inside:** the first pook of a locus carries stairs I–III (be, live, think), the second carries IV–VI (imagine, reason, understand); the parent locus keeps VII (intend). A third pook, where a locus has one (a church or shrine), hangs from station VII and speaks in the contemplated aspect: what you *will* do.
 - **The grammar:** every door sentence nests the place: *Nasa lungsod ng Pasig ang Barangay Kapitolyo.* See [[place-nesting]].
 
 ## Every pook
@@ -34,6 +34,7 @@ verified: "no"
 | [[Bulacan]] | [[Poblacion (Santa Maria)]] | barangay | 11.1–11.3 | bayan ng Santa Maria |
 | [[Marilao]] | [[Poblacion I (Marilao)]] | barangay | 15.1–15.3 | bayan ng Marilao |
 | [[Marilao]] | [[Tabing Ilog]] | barangay | 18.1–18.3 | bayan ng Marilao |
+| [[Marilao]] | [[Santa Rosa I (Marilao)]] · Divine Mercy Shrine | barangay | 21.1–21.3 | bayan ng Marilao |
 | [[Caloocan]] | [[Monumento]] | nayon | 22.1–22.3 | lungsod ng Caloocan |
 | [[Caloocan]] | [[Bagong Barrio]] | nayon | 25.1–25.3 | lungsod ng Caloocan |
 | [[Pasig]] | [[Kapitolyo]] | barangay | 29.1–29.3 | lungsod ng Pasig |

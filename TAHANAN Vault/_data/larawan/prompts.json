@@ -5,7 +5,7 @@
   "station": 182,
   "chain": 32,
   "opposite": 34,
-  "pook": 165
+  "pook": 168
  },
  "items": [
   {
@@ -3551,6 +3551,51 @@
    "seed": 41058760,
    "negative": "photograph of a real person, celebrity likeness, face close-up, gore, blood, weapons pointed at people, nudity, blurry, extra limbs, watermark",
    "file": "pk-18-3-tabing-ilog-bintana.jpg"
+  },
+  {
+   "id": "pk-21-1-santa-rosa-i-marilao-pintuan",
+   "kind": "pook",
+   "locus": "Marilao",
+   "pook": "Santa Rosa I (Marilao)",
+   "room": "21.1",
+   "stair": "To Intend",
+   "word": "awa",
+   "meaning": "mercy · hihingi ng awa = will ask for mercy",
+   "title": "21.1 · Santa Rosa I (Marilao) · Pintuan · awa",
+   "prompt": "the giant white Divine Mercy statue, rays of red and pale light pouring from its heart over the gate. Also visible: heat · at the door. A pilgrim with a fever, wrapped in a towel.",
+   "seed": 407391716,
+   "negative": "photograph of a real person, celebrity likeness, face close-up, gore, blood, weapons pointed at people, nudity, blurry, extra limbs, watermark",
+   "file": "pk-21-1-santa-rosa-i-marilao-pintuan.jpg"
+  },
+  {
+   "id": "pk-21-2-santa-rosa-i-marilao-sala",
+   "kind": "pook",
+   "locus": "Marilao",
+   "pook": "Santa Rosa I (Marilao)",
+   "room": "21.2",
+   "stair": "To Intend",
+   "word": "dasal",
+   "meaning": "prayer · magdadasal = will pray",
+   "title": "21.2 · Santa Rosa I (Marilao) · Sala · dasal",
+   "prompt": "the church at three in the afternoon, fans turning, people kneeling in rows. Also visible: heat · in the main room: the warm candle flame. a young woman seen from behind with a red rose in her hair, a rosary in her hands.",
+   "seed": 1435903792,
+   "negative": "photograph of a real person, celebrity likeness, face close-up, gore, blood, weapons pointed at people, nudity, blurry, extra limbs, watermark",
+   "file": "pk-21-2-santa-rosa-i-marilao-sala.jpg"
+  },
+  {
+   "id": "pk-21-3-santa-rosa-i-marilao-bintana",
+   "kind": "pook",
+   "locus": "Marilao",
+   "pook": "Santa Rosa I (Marilao)",
+   "room": "21.3",
+   "stair": "To Intend",
+   "word": "tiwala",
+   "meaning": "trust · magtitiwala = will trust",
+   "title": "21.3 · Santa Rosa I (Marilao) · Bintana · tiwala",
+   "prompt": "from the Little Poland museum window: the garden, the Calvary hill, and the statue's back against the evening sky. Also visible: heat · at the window: the cooled evening air. St Maximilian Kolbe's replica cell, door open.",
+   "seed": 482348257,
+   "negative": "photograph of a real person, celebrity likeness, face close-up, gore, blood, weapons pointed at people, nudity, blurry, extra limbs, watermark",
+   "file": "pk-21-3-santa-rosa-i-marilao-bintana.jpg"
   },
   {
    "id": "pk-22-1-monumento-pintuan",
