@@ -1113,11 +1113,11 @@ R.kultura = {
     // working folders (drill banks, the tree, single notes other rooms show) stay out; the rest sits on five shelves
     const skip = new Set(['baybayin', 'pegs', 'drills', 'sentence-bank', 'puno', 'grammar', 'loci', 'pook', 'study']);
     const SHELVES = [['Kuwento · stories', ['kuwento', 'stories', 'tula', 'bugtong', 'salawikain', 'sawikain', 'balagtasan']],
-      ['Kultura · culture and ideas', ['kultura', 'kaisipan', 'pahayag', 'aklatan', 'media']],
+      ['Kultura · culture and ideas', ['kultura', 'kaisipan', 'rasad', 'pahayag', 'aklatan', 'media']],
       ['Kasaysayan · history and peace', ['kasaysayan', 'diplomasya', 'side-wing']],
       ['Lugar · places', ['places', 'planned', 'rehiyon']],
       ['Ugnayan · connection maps', ['connections', 'pinsan']]];
-    const NAMES = { stories: 'Kuwentuhan · stories', kuwento: 'Kuwentuhan · stories', tula: 'Tula · poems', bugtong: 'Bugtong · riddles', sawikain: 'Sawikain · idioms', pahayag: 'Pahayag · sayings', diplomasya: 'Diplomasya · diplomacy', places: 'Places', planned: 'Planned loci', rehiyon: 'Rehiyon', connections: 'Connection maps', pinsan: 'Pinsan · cousin languages', kultura: 'Kultura', balagtasan: 'Balagtasan', aklatan: 'Aklatan · library', kaisipan: 'Kaisipan · ideas', salawikain: 'Salawikain · proverbs', kasaysayan: 'Kasaysayan · history', media: 'Media', 'side-wing': 'Side wings · War, Chinita, Rehiyon' };
+    const NAMES = { stories: 'Kuwentuhan · stories', kuwento: 'Kuwentuhan · stories', tula: 'Tula · poems', bugtong: 'Bugtong · riddles', sawikain: 'Sawikain · idioms', pahayag: 'Pahayag · sayings', diplomasya: 'Diplomasya · diplomacy', places: 'Places', planned: 'Planned loci', rehiyon: 'Rehiyon', connections: 'Connection maps', pinsan: 'Pinsan · cousin languages', kultura: 'Kultura', balagtasan: 'Balagtasan', aklatan: 'Aklatan · library', kaisipan: 'Kaisipan · ideas', rasad: 'Rasadkhana · Rose\'s Observatory', salawikain: 'Salawikain · proverbs', kasaysayan: 'Kasaysayan · history', media: 'Media', 'side-wing': 'Side wings · War, Chinita, Rehiyon' };
     const groups = Object.keys(col).filter((k) => !skip.has(k));
     const shelfOf = (k) => { const i = SHELVES.findIndex(([, ks]) => ks.includes(k)); return i < 0 ? SHELVES.length : i; };
     const shelves = SHELVES.map(([label, ks]) => [label, ks.filter((k) => col[k] && col[k].length && !skip.has(k))])
