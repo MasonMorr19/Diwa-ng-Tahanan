@@ -1062,11 +1062,12 @@ R.rehiyon = {
     const href = (o) => { const p = new URLSearchParams({ lang, theme, season, quiz: quiz ? '1' : '', dir: back ? 'back' : '', ...o }); [...p.keys()].forEach((k) => { if (!p.get(k)) p.delete(k); }); return '#/rehiyon' + (o.w ? '/' + encodeURIComponent(o.w) : '') + '?' + p; };
     const sel = (id, opts, cur, blank) => `<select id="${id}">${blank ? `<option value="">${blank}</option>` : ''}${opts.map((o) => `<option ${o === cur ? 'selected' : ''}>${esc(o)}</option>`).join('')}</select>`;
     const head = `<p class="eyebrow">Rehiyon · ${esc(lang)}</p><h1>Words from beyond Manila</h1>
-      <p class="sub">Each word with its sound, its meaning and its Tagalog bridge. Click the Tagalog to open that note in your vault. Quiz mode asks both ways: the word for its meaning, or the meaning for the word. 🔈 reads the word in this language's own recorded voice (Meta MMS) when the PC has made it; otherwise the Filipino voice reads it: close, but not a native speaker.</p>
+      <p class="sub">Each word with its sound, its meaning and its Tagalog bridge. Click the Tagalog to open that note in your vault. Quiz mode asks both ways: the word for its meaning, or the meaning for the word. 🔈 reads the word in this language's own recorded voice (Meta MMS) when the PC has made it (a Tagalog voice never reads these words, it would say them wrong). Marks like á show the stressed beat, from dictionaries (see the Stress marks note).</p>
       <div class="panel" style="margin-bottom:14px"><div class="row">${sel('rLang', langs, lang)}${sel('rTheme', themes, theme, 'All themes')}${seasons.length ? sel('rSeason', seasons, season, 'All seasons') : ''}
       <a class="btn ${quiz ? 'primary' : ''}" href="${href({ quiz: quiz ? '' : '1' })}">${quiz ? 'Back to the list' : 'Quiz me'}</a>${quiz ? `<a class="btn" href="${href({ dir: back ? '' : 'back' })}">${back ? `${esc(lang)} → meaning` : `meaning → ${esc(lang)}`}</a>` : ''}<span class="small muted">${list.length} words</span></div></div>`;
     const card = (w) => `<p class="eyebrow">${esc([w.pos, w.theme, w.season].filter(Boolean).join(' · '))}</p>
-      <h2>${esc(w.word)} ${ctx.spk(w.word, COUSIN_VOICE[w.lang])} <span class="muted small">${esc(w.sounds)}</span></h2>
+      <h2>${esc(w.accented || w.word)} ${ctx.spk(w.word, COUSIN_VOICE[w.lang])} <span class="muted small">${esc(w.sounds)}</span></h2>
+      ${w.accented ? `<p class="small muted">Stress marks: ${esc(w.stress_src)} (W Wiktionary, A ACD, B ABVD; see Stress marks)</p>` : ''}
       <p style="font-size:1.15rem">${esc(w.en)}</p>
       ${w.tl ? `<p>Tagalog: ${w.tl_note ? `<a class="wl" data-note="${esc(w.tl_note)}">${esc(w.tl)}</a>` : `<b>${esc(w.tl)}</b>`} ${ctx.spk(w.tl)} <span class="bay muted">${esc(textBay(w.tl))}</span></p>` : ''}
       ${w.root ? `<p class="small">Root: <b>${esc(w.root)}</b></p>` : ''}
@@ -1082,8 +1083,8 @@ R.rehiyon = {
       const opts = shuffle([ans, ...shuffle(list.filter((w) => w !== ans && w.en !== ans.en)).slice(0, 3)]);
       view.innerHTML = head + (back
         ? `<div class="panel" style="text-align:center"><p class="eyebrow">Which ${esc(lang)} word means this?</p><h1>${esc(ans.en)}</h1><p class="muted">${ans.tl ? 'Tagalog: ' + esc(ans.tl) : ''}</p>
-        <div class="row" style="justify-content:center;margin-top:12px">${opts.map((o, i) => `<button class="btn" data-i="${i}" style="font-size:calc(17px*var(--fz,1))">${esc(o.word)}</button>`).join('')}</div>`
-        : `<div class="panel" style="text-align:center"><p class="eyebrow">What does this mean?</p><h1>${esc(ans.word)} ${ctx.spk(ans.word, COUSIN_VOICE[ans.lang])}</h1><p class="muted">${esc(ans.sounds)}</p>
+        <div class="row" style="justify-content:center;margin-top:12px">${opts.map((o, i) => `<button class="btn" data-i="${i}" style="font-size:calc(17px*var(--fz,1))">${esc(o.accented || o.word)}</button>`).join('')}</div>`
+        : `<div class="panel" style="text-align:center"><p class="eyebrow">What does this mean?</p><h1>${esc(ans.accented || ans.word)} ${ctx.spk(ans.word, COUSIN_VOICE[ans.lang])}</h1><p class="muted">${esc(ans.sounds)}</p>
         <div class="row" style="justify-content:center;margin-top:12px">${opts.map((o, i) => `<button class="btn" data-i="${i}">${esc(o.en)}${o.tl ? ` <span class="muted small">(${esc(o.tl)})</span>` : ''}</button>`).join('')}</div>`)
         + `<div id="rRes" style="margin-top:14px"></div><a class="btn primary" href="${href({ n: Date.now() })}" style="margin-top:10px">Next</a></div>`;
       view.querySelectorAll('[data-i]').forEach((b) => { b.onclick = () => {
@@ -1095,7 +1096,7 @@ R.rehiyon = {
     } else {
       const cur = list.find((w) => w.name === arg) || list[0];
       view.innerHTML = head + `<div class="grid" style="grid-template-columns:minmax(200px,280px) minmax(0,1fr)">
-        <div class="panel"><div class="list">${list.map((w) => `<button class="${cur && w.name === cur.name ? 'on' : ''}" data-w="${esc(w.name)}">${esc(w.word)}<small>${esc(w.en)}</small></button>`).join('')}</div></div>
+        <div class="panel"><div class="list">${list.map((w) => `<button class="${cur && w.name === cur.name ? 'on' : ''}" data-w="${esc(w.name)}">${esc(w.accented || w.word)}<small>${esc(w.en)}</small></button>`).join('')}</div></div>
         <div class="panel">${cur ? card(cur) : '<p class="empty">No words match.</p>'}</div></div>`;
       view.querySelectorAll('[data-w]').forEach((b) => { b.onclick = () => { location.hash = href({ w: b.dataset.w }); }; });
     }

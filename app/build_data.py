@@ -1012,7 +1012,24 @@ def build_regional(notes, vault: Path):
         body = re.sub(r"!\[\[[^\]]+\]\]", "", drop_title(n.body))
         e["html"] = md_to_html(body)
         out.append(e)
+    marks = stress_marks(notes)
+    for e in out:
+        e["accented"], e["stress_src"] = marks.get(e["name"], ("", ""))
     return sorted(out, key=lambda w: (w["lang"], w["name"].lower()))
+
+
+def stress_marks(notes):
+    """{regional note name: (word with stress marks, sources)} from rehiyon/Stress marks.md, whose
+    rows read | [[note|word]] | dáhon | AW | note |. A row without a mark gives nothing."""
+    n = notes.get("Stress marks")
+    out = {}
+    if not n:
+        return out
+    for line in n.body.splitlines():
+        m = re.match(r"^\|\s*\[\[([^\]|\\]+)(?:\\?\|[^\]]*)?\]\]\s*\|\s*([^|]*?)\s*\|\s*([^|]*?)\s*\|\s*([^|]*?)\s*\|", line)
+        if m and m.group(2) not in ("", "—"):
+            out[m.group(1)] = (m.group(2), m.group(3) + (" · " + m.group(4) if m.group(4) else ""))
+    return out
 
 
 POOK_FIELDS = ("room", "stair", "item", "meaning", "sounds", "imago", "statue", "action", "peg", "sentence", "reviewed")

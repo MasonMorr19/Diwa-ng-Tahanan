@@ -64,6 +64,77 @@ def beats(text):
     return " ".join(w if w == "/" else beat_word(w) for w in words)
 
 
+def stress_beats(text, back):
+    """Beats with the length on the STRESSED beat (from the Stress marks note) instead of the first:
+    ('dahon', 1) -> 'dah-hon', ('asawa', 1) -> 'a-sah-wa'. Only an open beat (not the last) gets the h, a closed
+    one before m/n/ng gets it inside (kam-bal -> kahm-bal); one-word texts only."""
+    w = strip(text)
+    if not re.fullmatch(r"[a-z\-]+", w):
+        return beats(text)
+    w = re.sub(r"(?<=[^aeiou\-])-(?=[aeiou])", "", w)
+    pieces = []
+    for chunk in w.split("-"):
+        if chunk: pieces += syllables(chunk)
+    i = len(pieces) - 1 - back
+    if len(pieces) < 2 or not 0 <= i < len(pieces):
+        return beats(text)
+    out = list(pieces)
+    p = pieces[i]
+    if p[-1] in V and i < len(pieces) - 1:      # a final open beat stays as it is: an h there is heard
+        out[i] = p + "h"
+    elif re.fullmatch(r"[^aeiou]*[aeiou](m|n|ng)", p):
+        nas = re.search(r"(m|n|ng)$", p).group()
+        out[i] = p[:-len(nas)] + "h" + nas
+    return "-".join(out)
+
+
+def stress_of_marked(marked):
+    """How many beats from the end the stress is, from a marked word: 'dáhon' -> 1, 'kamót' -> 0."""
+    t = unicodedata.normalize("NFD", marked.lower())
+    vowels = []
+    for c in t:
+        if c in V:
+            vowels.append("")
+        elif unicodedata.category(c) == "Mn" and vowels:
+            vowels[-1] += c
+    for k, m in enumerate(vowels):
+        back = len(vowels) - 1 - k
+        if "\u0301" in m or "\u0302" in m:
+            return back
+        if "\u0300" in m:
+            return 1 if back == 0 and len(vowels) > 1 else back
+    return None
+
+
+def restress(folder, data, redo_lines):
+    """For each word marked Redo: if its say_as row is still the plain rule (not typed by hand)
+    and the Stress marks note has its stress, respell it with the length on the stressed beat.
+    Returns the rows changed as (lang, word, old, new)."""
+    import make_audio
+    codes = make_audio.codes
+    marked = {(r["lang"], codes.audio_key(r["word"])): r.get("accented", "") for r in data.get("regional", [])}
+    redo = {(L.strip(), codes.audio_key(w)) for L, w, *_ in (ln.split("\t") for ln in redo_lines if "\t" in ln)}
+    p = folder / "say_as.tsv"
+    lines = p.read_text(encoding="utf-8").splitlines()
+    changed = []
+    for k, line in enumerate(lines):
+        q = line.split("\t")
+        if line.startswith("#") or len(q) < 3:
+            continue
+        key = (q[0], codes.audio_key(q[1]))
+        if key not in redo or q[2] != beats(q[1]):
+            continue
+        back = stress_of_marked(marked.get(key, ""))
+        if back is None:
+            continue
+        new = stress_beats(q[1], back)
+        if new != q[2]:
+            changed.append((q[0], q[1], q[2], new))
+            lines[k] = f"{q[0]}\t{q[1]}\t{new}"
+    p.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    return changed
+
+
 
 def fill(folder, data):
     """Add a rule row for every cousin word that has no row yet. Returns (kept, added)."""
@@ -91,9 +162,16 @@ if __name__ == "__main__":
     sys.path.insert(0, str(Path(__file__).parent))
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--check", action="store_true")
+    ap.add_argument("--restress", default="", help="a redo.txt: respell those words with the length on the stressed beat")
     a = ap.parse_args()
     folder = root / "TAHANAN Vault" / "_audio"
-    if a.check:
+    if a.restress:
+        data = json.loads((root / "app" / "data" / "app_data.json").read_text(encoding="utf-8"))
+        rows = restress(folder, data, Path(a.restress).read_text(encoding="utf-8").splitlines())
+        for r in rows:
+            print("\t".join(r))
+        print(f"say_as.tsv: {len(rows)} marked words respelled by their stress")
+    elif a.check:
         for line in (folder / "say_as.tsv").read_text(encoding="utf-8").splitlines():
             q = line.split("\t")
             if len(q) >= 3 and not line.startswith("#"):
