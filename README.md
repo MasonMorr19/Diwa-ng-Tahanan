@@ -73,6 +73,7 @@ Diwa-ng-Tahanan/
 │   └── app.yml               unit tests + offline Playwright smoke test of every room
 ├── tools/
 │   ├── vault_health.py       counts notes, links, stations, steps to Rose, weak and broken links
+│   ├── hidden_links.py       the connection keeper: wing blind spots, surprising pairs, words only Rose holds; --apply adds safe links
 │   ├── fetch_sources.py      refreshes the PSGC list and barangay outlines, cut to the palace towns
 │   ├── gulong/               gulong_data.py + make_gulong.py: the memory wheel notes and _data/gulong/gulong.json
 │   ├── larawan/              make_prompts.py (vault → _data/larawan/prompts.json), generate.py + larawan.bat (all pictures, made once), serve.py + larawan_live.bat (on the spot)
@@ -343,6 +344,29 @@ The **Major System** (`pegs/Major System.md`) maps sounds to digits in both Taga
 | Feelings compass | *loob* feelings: toward others, inside, rising, falling |
 | Pacific crossings | the roads under the US loci: galleon, sakada, seasonal circuit (Alaska canneries ↔ California farms), organisers (Seattle → Stockton → Delano), memory (I-Hotel → Historic Filipinotown) |
 | Two Coasts (`places/`) | Pinellas Park ↔ Ontario |
+| Tulay · hidden links | the bridges not built yet (made by `tools/hidden_links.py`) |
+| Kambal at linlang | same spelling in a cousin language and Tagalog: true twin, drifted cousin or false friend (Bisaya *gubat* = war, Tagalog *gubat* = forest) |
+
+### Hidden links: keeping and finding connections
+
+Rose links to almost every note, so "everything is within 3 steps of Rose" is always true and hides how the wings meet each other. `tools/hidden_links.py` takes Rose and the index notes out for a moment and looks at what is left:
+
+- **Wing blind spots.** How many direct links join each pair of folders. On 2026-12-20, 300 of 435 wing pairs had none (for example `rehiyon` ↔ `sentences`, `kuwento` ↔ `rehiyon`), and the idioms, poems and proverbs touched only one or two other wings.
+- **Notes only Rose holds.** Without Rose the vault falls into 245 pieces; 235 notes (mostly words such as the months and *Diyos*) hang on Rose alone.
+- **Surprising pairs.** Two notes in different wings that share rare words but sit 3 or more steps apart.
+
+`--apply` adds only two kinds of line, rebuilt from scratch each run (running it twice changes nothing):
+
+- `- words-inside:: [[w]]` in sentences, idioms, proverbs, riddles, poems, stories, debates and phrases, for content words written in *italics* that have their own word note. Words whose note holds only one of two common meanings (*tayo*, *puno*, *daan*, *talon*, *gabi*, *bago*) are skipped: these were the counterexamples on the first run.
+- `- same-form:: [[w]]` in a Bisaya, Waray or Kapampangan word spelled exactly like a Tagalog word, sorted by hand into true twin, cousin or false friend in `connections/Kambal at linlang.md`.
+
+Hand-made bridges use `- tulay:: [[other note]] · why`. `--check` fails CI if a bridge link breaks or the auto lines are out of date.
+
+```sh
+python3 tools/hidden_links.py                   # report
+python3 tools/hidden_links.py --apply --write   # add safe links, rebuild the two map notes
+python3 tools/hidden_links.py --check           # what CI runs
+```
 
 
 ### The Tagalog Tree
@@ -651,7 +675,7 @@ Hermes writes **only** to `TAHANAN Vault/_drafts/hermes/`; drafts are merged by 
 
 | Workflow | Runs | Fails when |
 |---|---|---|
-| **Health check** (`health.yml`) | `tools/vault_health.py`, `app/build_data.py`, `py_compile` on all Python, `node --check` on all JS. Posts the report on the PR. | front matter is left unclosed, two notes share a name, a note shape the app reads is broken, or the build or compile fails. Broken links and weak notes are reported, not failed. |
+| **Health check** (`health.yml`) | `tools/vault_health.py`, `tools/hidden_links.py --check`, `app/build_data.py`, `py_compile` on all Python, `node --check` on all JS. Posts the report on the PR. | front matter is left unclosed, two notes share a name, a note shape the app reads is broken, or the build or compile fails. Broken links and weak notes are reported, not failed. |
 | **App** (`app.yml`) | `python -m unittest discover app/tests` and `tools/monthsary`, a full build, then `node app/tests/smoke.js`: headless Chromium opens every room offline; then `node app/tests/fit.js`: every room fits phone and tablet screens; then `node app/tests/overlap.js`: no text overlaps other text. | any test or room fails |
 
 The health report covers:
@@ -668,6 +692,7 @@ Run it locally:
 
 ```sh
 python3 tools/vault_health.py                 # report in the terminal
+python3 tools/hidden_links.py --check         # bridges intact, auto links up to date
 python3 -m unittest discover app/tests        # unit tests
 python3 app/build_data.py                     # build + Rose check
 node app/tests/smoke.js                       # needs `npm i playwright` and Chromium

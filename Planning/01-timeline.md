@@ -90,6 +90,10 @@ Also on 2026-12-08, outside the repo: RoBERTa-Tagalog and Ollama + Qwen 4B insta
 
 - This **Planning** folder and a matching Notion record page.
 
+## 2026-12-20
+
+- **Hidden links** (`tools/hidden_links.py`): looks at the vault without Rose to find wings that never meet, notes only Rose holds and surprising pairs; links 209 sentences, sayings and cousin words to their word notes; new maps *Tulay · hidden links* and *Kambal at linlang* (false friends such as Bisaya *gubat* = war).
+
 ---
 
 **Running totals today** (from `python tools/vault_health.py`): 2,431 notes, 30,635 links, 182/182 stations, every note within 3 steps of Rose, 0 broken links, 1 weak note, 534 ⚠️ marks, nothing teacher-verified yet. Phone copies at **V_2.47**.
