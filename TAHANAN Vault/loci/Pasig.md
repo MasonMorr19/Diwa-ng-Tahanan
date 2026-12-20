@@ -27,6 +27,7 @@ route::
 
 ## Relations
 
+- river:: [[Pasig to Maynila]] (the river of churches, from Pasig Cathedral in [[Malinao]] to Intramuros)
 - salawikain:: [[Ang tulog na hipon, tinatangay ng agos]]
 - balagtasan:: [[B01 Ilog o Dagat]]
 - history:: [[Jose Rizal]]
