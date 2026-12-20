@@ -38,6 +38,7 @@ Kapampangan **atlu** = Tagalog [[tatlo]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[tatlo]]
+- tl-uses:: [[tatlong pulang rosas]], [[Numbers 1 to 10]] · where Tagalog uses [[tatlo]]
 
 ## My palace
 

@@ -38,6 +38,7 @@ Bisaya **buhatan** = Tagalog [[opisina]]
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[opisina]]
+- tl-uses:: [[Where I am]] · where Tagalog uses [[opisina]]
 
 ## My palace
 

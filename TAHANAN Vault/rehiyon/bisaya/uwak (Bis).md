@@ -42,6 +42,7 @@ Simply the same.
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[uwak]]
+- tl-uses:: [[K33 Kung Bakit Maitim ang Uwak]] · where Tagalog uses [[uwak]]
 
 ## My palace
 

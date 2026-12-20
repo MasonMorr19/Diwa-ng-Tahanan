@@ -43,6 +43,7 @@ Simply the same.
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[langoy]]
+- tl-uses:: [[Kung may dikya huwag kang lumangoy]], [[Lalangoy tayo bukas ng madaling-araw]], [[Naglaro kami ng volleyball at lumangoy pagkatapos]] · where Tagalog uses [[langoy]]
 
 ## My palace
 

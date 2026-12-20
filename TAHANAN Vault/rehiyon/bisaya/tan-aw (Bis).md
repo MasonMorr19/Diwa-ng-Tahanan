@@ -35,6 +35,7 @@ Like Tagalog *tanaw* (to view from afar).
 - wing:: [[Bisaya]]
 - tl-note:: [[tingin]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[Sa tingin ko malalaki ang alon bukas]], [[M04 Ang unang paglapag]] · where Tagalog uses [[tingin]]
 
 ## My palace
 

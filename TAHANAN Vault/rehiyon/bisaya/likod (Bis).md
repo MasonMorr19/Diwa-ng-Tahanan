@@ -42,6 +42,7 @@ Simply the same.
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[likod]]
+- tl-uses:: [[Usapan - Po at opo]] · where Tagalog uses [[likod]]
 
 ## My palace
 

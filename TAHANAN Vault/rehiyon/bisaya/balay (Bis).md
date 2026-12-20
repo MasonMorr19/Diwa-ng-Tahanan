@@ -35,6 +35,7 @@ Tagalog *bahay*, Bisaya *balay*: the *h* and the *l* swap places.
 - wing:: [[Bisaya]]
 - tl-note:: [[bahay]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[Bugtong - Bahay ni Ka Huli]], [[Bugtong - Bahay ni Milagring]], [[Bugtong - Bahay ni Santa Ana]] · where Tagalog uses [[bahay]]
 
 ## My palace
 

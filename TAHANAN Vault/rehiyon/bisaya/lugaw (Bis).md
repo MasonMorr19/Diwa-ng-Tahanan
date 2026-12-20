@@ -42,6 +42,7 @@ Simply the same.
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[lugaw]]
+- tl-uses:: [[Mainit na lugaw ang almusal namin]] · where Tagalog uses [[lugaw]]
 
 ## My palace
 

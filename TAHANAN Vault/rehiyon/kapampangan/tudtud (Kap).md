@@ -38,6 +38,7 @@ Kapampangan **tudtud** = Tagalog [[tulog]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[tulog]]
+- tl-uses:: [[Ang tulog na hipon, tinatangay ng agos]], [[bangungot]], [[Matutulog tayo]] · where Tagalog uses [[tulog]]
 
 ## My palace
 

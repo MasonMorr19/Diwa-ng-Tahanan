@@ -35,6 +35,7 @@ Bisaya **uli** = Tagalog [[uwi]]
 - wing:: [[Bisaya]]
 - tl-note:: [[uwi]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[Ang hindi lumingon sa pinanggalingan ay hindi makararating sa paroroonan]], [[pagpag]], [[Alam ni Rose ang daan pauwi]] · where Tagalog uses [[uwi]]
 
 ## My palace
 

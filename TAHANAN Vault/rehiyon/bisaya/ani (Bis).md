@@ -42,6 +42,7 @@ Simply the same.
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[ani]]
+- tl-uses:: [[Inaawit ang hudhud habang nag-aani sa palayan]], [[Nag-aani sila ng asparagus sa Delta]], [[Pagkatapos mag-ani nagluto kami ng sinigang]] · where Tagalog uses [[ani]]
 
 ## My palace
 

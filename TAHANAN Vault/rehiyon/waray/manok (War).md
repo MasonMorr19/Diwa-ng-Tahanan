@@ -42,6 +42,7 @@ Simply the same.
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[manok]]
+- tl-uses:: [[Bugtong - Ang manok kong puti]], [[isang kahig, isang tuka]] · where Tagalog uses [[manok]]
 
 ## My palace
 

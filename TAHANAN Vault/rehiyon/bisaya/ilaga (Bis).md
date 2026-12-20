@@ -38,6 +38,7 @@ Bisaya **ilaga** = Tagalog [[daga]]
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[daga]]
+- tl-uses:: [[daga sa dibdib]] · where Tagalog uses [[daga]]
 
 ## My palace
 

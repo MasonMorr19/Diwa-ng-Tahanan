@@ -42,6 +42,7 @@ Simply the same.
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[puti]]
+- tl-uses:: [[Bugtong - Ang manok kong puti]] · where Tagalog uses [[puti]]
 
 ## My palace
 

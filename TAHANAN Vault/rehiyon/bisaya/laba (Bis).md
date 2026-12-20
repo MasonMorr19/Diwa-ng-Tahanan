@@ -38,6 +38,7 @@ Bisaya **laba** = Tagalog [[hugas]]
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[hugas]]
+- tl-uses:: [[Hinugasan ni Rose ang mga pinggan]], [[Huhugasan ko ang mga plato pagkatapos kumain]], [[At the table]] · where Tagalog uses [[hugas]]
 
 ## My palace
 

@@ -35,6 +35,7 @@ Bisaya **karon** = Tagalog [[ngayon]]
 - wing:: [[Bisaya]]
 - tl-note:: [[ngayon]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[butas ang bulsa]], [[Dakilang Asal - Huwag ipagpabukas]], [[Ano ang ulam natin ngayon]] · where Tagalog uses [[ngayon]]
 
 ## My palace
 

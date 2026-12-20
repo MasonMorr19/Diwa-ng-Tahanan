@@ -38,6 +38,7 @@ Kapampangan **ugtu** = Tagalog [[tanghali]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[tanghali]]
+- tl-uses:: [[Greetings]], [[Time words]] · where Tagalog uses [[tanghali]]
 
 ## My palace
 

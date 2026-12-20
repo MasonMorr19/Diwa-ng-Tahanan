@@ -38,6 +38,7 @@ Bisaya **wahig** = Tagalog [[ilog]]
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[ilog]]
+- tl-uses:: [[namamangka sa dalawang ilog]], [[Ang tulog na hipon, tinatangay ng agos]], [[Galing sa lawa ang ilog ng Pasig]] · where Tagalog uses [[ilog]]
 
 ## My palace
 

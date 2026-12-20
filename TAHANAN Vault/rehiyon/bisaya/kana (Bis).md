@@ -38,6 +38,7 @@ Bisaya **kana** = Tagalog [[iyan]]
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[iyan]]
+- tl-uses:: [[Usapan - Short spoken forms]] · where Tagalog uses [[iyan]]
 
 ## My palace
 

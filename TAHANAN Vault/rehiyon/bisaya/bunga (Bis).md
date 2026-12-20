@@ -42,6 +42,7 @@ Simply the same.
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[bunga]]
+- tl-uses:: [[bungang-araw]], [[Kung ano ang puno, siya rin ang bunga]], [[B07 Kahapon o Bukas]] · where Tagalog uses [[bunga]]
 
 ## My palace
 

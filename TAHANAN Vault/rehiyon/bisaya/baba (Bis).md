@@ -43,6 +43,7 @@ Mix-up! In Tagalog *baba* is the chin (or *down*).
 - locus:: [[Cebu]]
 - tl-word:: [[bibig]]
 - same-form:: [[baba]] · Tagalog has the same spelling: cousin, meaning drifted · map [[Kambal at linlang]]
+- tl-uses:: [[Bugtong - Isang balong malalim]], [[B03 Salita o Gawa]] · where Tagalog uses [[bibig]]
 
 ## My palace
 

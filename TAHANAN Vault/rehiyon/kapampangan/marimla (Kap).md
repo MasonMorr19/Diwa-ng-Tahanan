@@ -38,6 +38,7 @@ Kapampangan **marimla** = Tagalog [[malamig]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[malamig]]
+- tl-uses:: [[Asul at malamig ang yelo sa bundok]], [[Madilim at malamig sa loob ng ilog]], [[Malamig sa Baguio, pero mainit ang tsaa ni Rose]] · where Tagalog uses [[malamig]]
 
 ## My palace
 

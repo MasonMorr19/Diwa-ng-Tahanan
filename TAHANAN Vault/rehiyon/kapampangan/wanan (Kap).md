@@ -38,6 +38,7 @@ Kapampangan **wanan** = Tagalog [[kanan]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[kanan]]
+- tl-uses:: [[Asking the way]] · where Tagalog uses [[kanan]]
 
 ## My palace
 

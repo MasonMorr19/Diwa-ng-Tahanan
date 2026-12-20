@@ -38,3 +38,4 @@ You announce you are a person, not a spirit, when calling at a house. Answered w
 - salita:: [[tao]], [[bahay]]
 - hub:: [[Pahayag]]
 - person:: [[Rose]]
+- tulay:: [[tau (Kap)]] · the same call at the gate in Kapampangan: *Tau pu? Atin pung tau kene?* (Is anyone here?)

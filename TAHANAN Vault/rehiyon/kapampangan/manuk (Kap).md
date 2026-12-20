@@ -38,6 +38,7 @@ Kapampangan **manuk** = Tagalog [[manok]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[manok]]
+- tl-uses:: [[Bugtong - Ang manok kong puti]], [[isang kahig, isang tuka]] · where Tagalog uses [[manok]]
 
 ## My palace
 

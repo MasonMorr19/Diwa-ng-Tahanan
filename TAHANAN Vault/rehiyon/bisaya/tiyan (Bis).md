@@ -42,6 +42,7 @@ Simply the same.
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[tiyan]]
+- tl-uses:: [[Bugtong - Naligo ang kapitan]], [[B05 Tinapay o Rosas]], [[Health]] · where Tagalog uses [[tiyan]]
 
 ## My palace
 

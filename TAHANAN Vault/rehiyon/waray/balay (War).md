@@ -44,6 +44,7 @@ Bisaya *balay* too.
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[bahay]]
+- tl-uses:: [[Bugtong - Bahay ni Ka Huli]], [[Bugtong - Bahay ni Milagring]], [[Bugtong - Bahay ni Santa Ana]] · where Tagalog uses [[bahay]]
 
 ## My palace
 

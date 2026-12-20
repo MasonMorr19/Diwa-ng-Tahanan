@@ -43,6 +43,7 @@ The hyphen is a catch in the throat: *tul·an*.
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[buto]]
+- tl-uses:: [[K20 Kung Bakit Nasa Labas ang Buto ng Kasoy]] · where Tagalog uses [[buto]]
 
 ## My palace
 

@@ -38,6 +38,7 @@ Kapampangan **alun** = Tagalog [[alon]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[alon]]
+- tl-uses:: [[Bugtong - Lumalakad nang walang paa]], [[Sa tingin ko malalaki ang alon bukas]], [[K35 Reyna ng Dagat]] · where Tagalog uses [[alon]]
 
 ## My palace
 

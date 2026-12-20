@@ -57,6 +57,7 @@ Accents in the forms come from the post; a final glottal mark (â î û) may hav
 
 - wing:: [[Kapampangan]]
 - tl-note:: [[tira]] · map [[Cousin words]]
+- tl-uses:: [[Dito na ako titira]], [[Nakatira sila sa maliliit na kuwarto]], [[Saan po kayo nakatira]] · where Tagalog uses [[tira]]
 
 ## My palace
 

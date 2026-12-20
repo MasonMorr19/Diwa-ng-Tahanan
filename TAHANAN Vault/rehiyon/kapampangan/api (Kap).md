@@ -38,6 +38,7 @@ Kapampangan **api** = Tagalog [[apoy]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[apoy]]
+- tl-uses:: [[ningas-kugon]], [[B06 Galit o Patawad]] · where Tagalog uses [[apoy]]
 
 ## My palace
 

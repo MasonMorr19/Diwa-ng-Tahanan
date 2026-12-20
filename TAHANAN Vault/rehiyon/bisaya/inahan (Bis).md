@@ -35,6 +35,7 @@ Also *nanay* and *mama* in everyday speech.
 - wing:: [[Bisaya]]
 - tl-note:: [[nanay]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[ilaw ng tahanan]], [[May utang na loob ako sa nanay ko]], [[Nagdarasal si Nanay bago matulog]] · where Tagalog uses [[nanay]]
 
 ## My palace
 

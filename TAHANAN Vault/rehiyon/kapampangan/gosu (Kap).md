@@ -44,6 +44,7 @@ Accents in the forms come from the post; a final glottal mark (â î û) may hav
 - wing:: [[Kapampangan]]
 - tl-note:: [[awit]] · map [[Cousin words]]
 - season:: [[Limbúlan]]
+- tl-uses:: [[Inaawit ang hudhud habang nag-aani sa palayan]], [[K11 Ang Ibong Adarna]], [[B05 Tinapay o Rosas]] · where Tagalog uses [[awit]]
 
 ## My palace
 

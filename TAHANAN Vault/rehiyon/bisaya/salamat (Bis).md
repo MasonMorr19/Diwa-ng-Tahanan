@@ -35,6 +35,7 @@ The same word in Tagalog, Bisaya and Kapampangan.
 - wing:: [[Bisaya]]
 - tl-note:: [[salamat]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[kagandahang-loob]], [[Ano ang salamat sa Kapampangan]], [[Busog na ako salamat]] · where Tagalog uses [[salamat]]
 
 ## My palace
 

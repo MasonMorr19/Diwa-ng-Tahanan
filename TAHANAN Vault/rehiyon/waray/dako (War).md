@@ -43,6 +43,7 @@ Bisaya *dako* too.
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[malaki]]
+- tl-uses:: [[utang na loob]], [[Malaking bayan ang Tondo noon]], [[B08 Sahod o Dangal]] · where Tagalog uses [[malaki]]
 
 ## My palace
 

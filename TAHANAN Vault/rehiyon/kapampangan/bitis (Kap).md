@@ -38,6 +38,7 @@ Kapampangan **bitis** = Tagalog [[paa]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[paa]]
+- tl-uses:: [[Bugtong - Dalawang magkaibigan]] · where Tagalog uses [[paa]]
 
 ## My palace
 

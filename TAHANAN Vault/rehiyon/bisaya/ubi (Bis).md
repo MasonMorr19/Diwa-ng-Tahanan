@@ -38,6 +38,7 @@ Bisaya **ubi** = Tagalog [[ube]]
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[ube]]
+- tl-uses:: [[Sweets and kilig lines]] · where Tagalog uses [[ube]]
 
 ## My palace
 

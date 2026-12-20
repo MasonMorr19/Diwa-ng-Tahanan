@@ -38,6 +38,7 @@ Bisaya **yuta** = Tagalog [[lupa]]
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[lupa]]
+- tl-uses:: [[K19 Napakatungak ko]], [[K34 Si Juan Pusong at ang Pinuno]], [[B09 Lupa o Puhunan]] · where Tagalog uses [[lupa]]
 
 ## My palace
 

@@ -35,6 +35,7 @@ Bisaya **dagan** = Tagalog [[takbo]]
 - wing:: [[Bisaya]]
 - tl-note:: [[takbo]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[What I'm doing now]] · where Tagalog uses [[takbo]]
 
 ## My palace
 

@@ -38,6 +38,7 @@ Waray **palit** = Tagalog [[bili]]
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[bili]]
+- tl-uses:: [[Bibilhin ko ang pulang rosas]], [[Bigas ang binibili kanin ang kinakain]], [[Binili nila ang tinapay]] · where Tagalog uses [[bili]]
 
 ## My palace
 

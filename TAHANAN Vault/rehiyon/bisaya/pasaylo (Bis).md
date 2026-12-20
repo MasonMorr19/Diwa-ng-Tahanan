@@ -35,6 +35,7 @@ Bisaya **pasaylo** = Tagalog [[patawad]]
 - wing:: [[Bisaya]]
 - tl-note:: [[patawad]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[isulat sa tubig]], [[Pinatawad ni Quirino ang mga bilanggong Hapon]], [[B06 Galit o Patawad]] · where Tagalog uses [[patawad]]
 
 ## My palace
 

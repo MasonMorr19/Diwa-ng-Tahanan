@@ -38,6 +38,7 @@ Bisaya **bulawan** = Tagalog [[ginto]]
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[ginto]]
+- tl-uses:: [[Bugtong - Ginto sa kalangitan]], [[M08 Ang larawan sa pader]] · where Tagalog uses [[ginto]]
 
 ## My palace
 

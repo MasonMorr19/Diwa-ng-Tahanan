@@ -38,6 +38,7 @@ Kapampangan **sake** = Tagalog [[sakay]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[sakay]]
+- tl-uses:: [[Sumakay kami ng barko papuntang Cebu]], [[Sumakay kami ng tricycle papunta sa palengke]], [[On and off, open and close]] · where Tagalog uses [[sakay]]
 
 ## My palace
 

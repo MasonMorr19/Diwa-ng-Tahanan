@@ -38,6 +38,7 @@ Bisaya **taytay** = Tagalog [[tulay]]
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[tulay]]
+- tl-uses:: [[B09 Lupa o Puhunan]] · where Tagalog uses [[tulay]]
 
 ## My palace
 

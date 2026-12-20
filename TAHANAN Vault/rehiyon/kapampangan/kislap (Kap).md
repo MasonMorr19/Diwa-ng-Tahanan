@@ -55,6 +55,7 @@ Accents in the forms come from the post; a final glottal mark (â î û) may hav
 - wing:: [[Kapampangan]]
 - tl-note:: [[kislap]] · map [[Cousin words]]
 - season:: [[Limbúlan]]
+- tl-uses:: [[Kumikislap ang malalaking parol sa San Fernando]] · where Tagalog uses [[kislap]]
 
 ## My palace
 

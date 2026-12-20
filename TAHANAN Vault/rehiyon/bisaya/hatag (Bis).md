@@ -38,6 +38,7 @@ Bisaya **hatag** = Tagalog [[bigay]]
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[bigay]]
+- tl-uses:: [[Binigyan ko si Rose ng rosas]], [[Hugot lines]] · where Tagalog uses [[bigay]]
 
 ## My palace
 

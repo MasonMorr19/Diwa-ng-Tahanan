@@ -38,6 +38,7 @@ Bisaya **dapal** = Tagalog [[palad]]
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[palad]]
+- tl-uses:: [[bukas ang palad]] · where Tagalog uses [[palad]]
 
 ## My palace
 

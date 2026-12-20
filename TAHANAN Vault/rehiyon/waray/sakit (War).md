@@ -43,6 +43,7 @@ Simply the same.
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[sakit]]
+- tl-uses:: [[Ang sakit ng kalingkingan, damdam ng buong katawan]], [[Inaalagaan ni Rose ang may sakit]], [[Mas masakit kahapon kaysa ngayon]] · where Tagalog uses [[sakit]]
 
 ## My palace
 

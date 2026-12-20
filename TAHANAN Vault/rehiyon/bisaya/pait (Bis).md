@@ -38,6 +38,7 @@ Bisaya **pait** = Tagalog [[mapait]]
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[mapait]]
+- tl-uses:: [[Flavours]] · where Tagalog uses [[mapait]]
 
 ## My palace
 

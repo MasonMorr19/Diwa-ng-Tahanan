@@ -62,6 +62,7 @@ Accents in the forms come from the post; a final glottal mark (â î û) may hav
 - tl-word:: [[alaala]]
 - wing:: [[Kapampangan]]
 - tl-note:: [[alaala]] · map [[Cousin words]]
+- tl-uses:: [[Naaalala ko ang futon ko]], [[Naaalala ko pa ang mga kuwento ni Lola]], [[Naaalala natin si Rizal sa Calamba]] · where Tagalog uses [[alaala]]
 
 ## My palace
 

@@ -43,6 +43,7 @@ Tagalog *s*, Waray *h* again.
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[sino]]
+- tl-uses:: [[Sino ang mga unang dumating]], [[Sino ang nagtatag ng Katipunan]], [[Sino ang nandiyan]] · where Tagalog uses [[sino]]
 
 ## My palace
 

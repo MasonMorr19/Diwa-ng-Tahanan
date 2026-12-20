@@ -38,6 +38,7 @@ Bisaya **sanday** = Tagalog [[pahinga]]
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[pahinga]]
+- tl-uses:: [[B02 Umaga o Gabi]], [[B05 Tinapay o Rosas]] · where Tagalog uses [[pahinga]]
 
 ## My palace
 

@@ -38,6 +38,7 @@ Waray **tiil** = Tagalog [[paa]]
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[paa]]
+- tl-uses:: [[Bugtong - Dalawang magkaibigan]] · where Tagalog uses [[paa]]
 
 ## My palace
 

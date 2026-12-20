@@ -38,6 +38,7 @@ Waray **tanom** = Tagalog [[tanim]]
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[tanim]]
+- tl-uses:: [[Magtatanim kami ng rosas]], [[Nagtanim si Lola ng kalabasa]], [[Nagtanim si Rose ng rosas]] · where Tagalog uses [[tanim]]
 
 ## My palace
 

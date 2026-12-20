@@ -44,6 +44,7 @@ Accents in the forms come from the post; a final glottal mark (â î û) may hav
 - wing:: [[Kapampangan]]
 - tl-note:: [[palaka]] · map [[Cousin words]]
 - season:: [[Limbúlan]]
+- tl-uses:: [[Bugtong - Pag munti'y may buntot]] · where Tagalog uses [[palaka]]
 
 ## My palace
 

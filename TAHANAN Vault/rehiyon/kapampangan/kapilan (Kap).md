@@ -38,6 +38,7 @@ Kapampangan **kapilan** = Tagalog [[kailan]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[kailan]]
+- tl-uses:: [[Kahit kailan nandito lang ako]], [[Kailan bumalik ang pamahalaan sa Maynila]], [[Kailan dumating ang mga unang sakada]] · where Tagalog uses [[kailan]]
 
 ## My palace
 

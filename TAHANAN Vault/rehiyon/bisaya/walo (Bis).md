@@ -42,6 +42,7 @@ Simply the same.
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[walo]]
+- tl-uses:: [[Numbers 1 to 10]] · where Tagalog uses [[walo]]
 
 ## My palace
 

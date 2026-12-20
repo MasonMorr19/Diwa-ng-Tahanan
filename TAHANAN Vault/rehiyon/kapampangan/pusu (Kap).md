@@ -38,6 +38,7 @@ Kapampangan **pusu** = Tagalog [[puso]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[puso]]
+- tl-uses:: [[K25 Kerida]], [[M08 Ang larawan sa pader]], [[B01 Ilog o Dagat]] · where Tagalog uses [[puso]]
 
 ## My palace
 
