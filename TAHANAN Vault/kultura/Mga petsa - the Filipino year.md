@@ -27,18 +27,18 @@ Pattern: **sa** + month + day = "on (date)". Months are Spanish loans: *Enero, P
 | Enero | all month | Buwan ng Santo Niño | month of the Holy Child; Sinulog in [[Cebu]] |
 | Pebrero | 14 | Araw ng mga Puso | Valentine's Day ([[puso]] = heart) |
 | Pebrero | 25 | Anibersaryo ng EDSA | People Power, 1986 |
-| Marso/Abril | moves | Semana Santa | Holy Week: Huwebes Santo, Biyernes Santo |
+| [[Marso]]/[[Abril]] | moves | Semana Santa | Holy Week: Huwebes Santo, Biyernes Santo |
 | Abril | 9 | Araw ng Kagitingan | Day of Valor |
-| Mayo | 1 | Araw ng Paggawa | Labour Day ([[Mayo Uno 1903]]) |
-| Hunyo | moves | Sagradong Puso | feast of the Sacred Heart; June is its month |
+| [[Mayo]] | 1 | Araw ng Paggawa | Labour Day ([[Mayo Uno 1903]]) |
+| [[Hunyo]] | moves | Sagradong Puso | feast of the Sacred Heart; June is its month |
 | Hunyo | 12 | Araw ng Kalayaan | Independence Day |
-| Hulyo | all month | Buwan ng Nutrisyon | Nutrition Month (PD 491, 1974) |
-| Agosto | 1 | **Araw natin** | the day we became official; online it is Girlfriend Day |
+| [[Hulyo]] | all month | Buwan ng Nutrisyon | Nutrition Month (PD 491, 1974) |
+| [[Agosto]] | 1 | **Araw natin** | the day we became official; online it is Girlfriend Day |
 | Agosto | all month | Buwan ng Wika | Language Month (Proclamation 1041, 1997) |
 | Agosto | last Monday | Araw ng mga Bayani | National Heroes Day |
 | Setyembre | 1 | ber months begin | Christmas songs start |
-| Oktubre | all month | Buwan ng Santo Rosaryo | month of the Holy Rosary |
-| Nobyembre | 1–2 | Undas | All Saints and All Souls: families visit graves |
+| [[Oktubre]] | all month | Buwan ng Santo Rosaryo | month of the Holy Rosary |
+| [[Nobyembre]] | 1–2 | Undas | All Saints and All Souls: families visit graves |
 | Nobyembre | 30 | Araw ni Bonifacio | born 1863; [[Katipunan]] |
 | Disyembre | 16–24 | Simbang Gabi | nine dawn Masses |
 | Disyembre | 25 | Pasko | Christmas |
@@ -59,7 +59,8 @@ Proclamation 1427 (2027 holidays, Inquirer) and timeanddate.com; Buwan ng Wika (
 ## Relations
 
 - hub:: [[Kultura]]
-- time:: [[Time river]], [[time-markers]]
+- time:: [[Time river]], [[time-markers]], [[petsa]], [[kaarawan]], [[siglo]], [[hatinggabi]], [[bukang-liwayway]]
+- faith:: [[Pananampalataya - faith in everyday words]], [[kandila]], [[kapilya]]
 - history:: [[Jose Rizal]], [[Katipunan]], [[Kasaysayan]]
 - monthsary:: the carousel generator `tools/monthsary/` builds a post for Rose from these dates every month
 - person:: [[Rose]]
