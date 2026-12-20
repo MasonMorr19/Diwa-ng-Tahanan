@@ -1307,6 +1307,9 @@ def build(vault: Path):
     # Butas, the gap drill (written into the vault by tools/butas/make_butas.py); missing file = no Butas room data.
     bp = vault / "_data" / "butas" / "butas.json"
     butas = json.loads(bp.read_text(encoding="utf-8")) if bp.exists() else None
+    # Tatlong Saksi, the crowd witness's word lists (tools/saksi/make_corpus.py); missing file = no crowd witness.
+    sp = vault / "_data" / "saksi" / "corpus.json"
+    saksi = json.loads(sp.read_text(encoding="utf-8")) if sp.exists() else None
     index = {name: {"type": n.type, "path": n.rel} for name, n in notes.items()}
 
     data = {
@@ -1326,7 +1329,7 @@ def build(vault: Path):
         "loci": loci, "sentences": sentences, "exercises": exercises, "grammar": grammar,
         "words": words, "people": people, "chains": chains, "bridges": bridges,
         "guides": guides, "rose_check": check, "index": index,
-        "collections": collections, "regional": regional, "pook": pook, "learn": learn, "phrases": phrases, "study": study, "audio": audio, "major": major, "verbs": [w["name"] for w in verbs], "tree": tree, "gulong": gulong, "butas": butas, "larawan": larawan,
+        "collections": collections, "regional": regional, "pook": pook, "learn": learn, "phrases": phrases, "study": study, "audio": audio, "major": major, "verbs": [w["name"] for w in verbs], "tree": tree, "gulong": gulong, "butas": butas, "saksi": saksi, "larawan": larawan,
         # Drop-in replacements for the hard-coded lists in tahanan-app.html
         "app": {
             "LOCI": [{"name": L["name"], "theme": L["theme"], "seeds": ", ".join(L["seeds"])} for L in loci],

@@ -110,6 +110,11 @@ const ROUTES = ['', 'drill', 'forge', 'voice', 'study', 'exercises', 'nest', 'ma
   await page.goto(INDEX + '#/butas'); await page.waitForTimeout(300);
   { const c = page.locator('#bzC [data-c]'); if ((await c.count()) < 2) errors.push('#/butas: no choices');
     else { await c.first().click(); await page.waitForTimeout(150); if (!(await page.$('#bzN'))) errors.push('#/butas: no Next after answering'); } }
+  await page.goto(INDEX + '#/saksi'); await page.waitForTimeout(400);
+  { const cards = await page.locator('#skOut .panel').count(); if (cards !== 3) errors.push('#/saksi: expected 3 witness cards, got ' + cards);
+    await page.fill('#skT', 'Kakain ako ng mangga kahapon.'); await page.click('#skGo'); await page.waitForTimeout(150);
+    if (!/🔴/.test(await page.locator('#skOut').innerText())) errors.push('#/saksi: kakain + kahapon not flagged red');
+    if ((await page.locator('#skAsk li').count()) < 1) errors.push('#/saksi: empty ask-a-speaker list'); }
   await page.goto(INDEX + '#/rasad'); await page.waitForTimeout(300);
   if (!(await page.$('#rRule')) || !(await page.$('#rCheck'))) errors.push('#/rasad: no rule box or check button');
   await page.goto(INDEX + '#/balagtasan'); await page.waitForTimeout(300);

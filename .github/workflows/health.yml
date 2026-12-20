@@ -35,6 +35,7 @@ jobs:
           python3 tools/tree/net.py --check
           python3 tools/gulong/make_gulong.py --check
           python3 tools/butas/make_butas.py --check
+          python3 tools/saksi/make_corpus.py --check
           python3 tools/larawan/make_prompts.py --check
 
       - name: App builds from the vault
