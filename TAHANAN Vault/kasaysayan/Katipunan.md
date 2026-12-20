@@ -48,3 +48,4 @@ Freedom was the goal; peace is what freedom is for. *Kalayaan* → [[kapayapaan]
 - also:: [[Caloocan]]
 - person:: [[Rose]]
 - related:: [[Jose Rizal]], [[Anakbayan]], [[Baybayin]], [[war - digmaan]]
+- faith:: [[Ang Simbahan at ang Katipunan]] (the pasyon's words in the Katipunan, after Ileto)

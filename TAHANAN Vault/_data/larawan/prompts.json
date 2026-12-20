@@ -3,9 +3,9 @@
  "style": "storybook illustration, warm colours",
  "counts": {
   "station": 182,
-  "chain": 32,
+  "chain": 33,
   "opposite": 34,
-  "pook": 171
+  "pook": 174
  },
  "items": [
   {
@@ -2810,6 +2810,17 @@
    "file": "ch-pasig-to-bulacan.jpg"
   },
   {
+   "id": "ch-pasig-to-maynila",
+   "kind": "chain",
+   "from": "Pasig",
+   "to": "Maynila",
+   "title": "Pasig → Maynila",
+   "prompt": "A long road from Pasig to Maynila, both places visible at once. Mood: the river of churches: from a young woman seen from behind with a red rose in her hair and her cathedral to the bay.",
+   "seed": 1482581165,
+   "negative": "photograph of a real person, celebrity likeness, face close-up, gore, blood, weapons pointed at people, nudity, blurry, extra limbs, watermark",
+   "file": "ch-pasig-to-maynila.jpg"
+  },
+  {
    "id": "ch-pasig-to-zambales",
    "kind": "chain",
    "from": "Pasig",
@@ -4766,6 +4777,51 @@
    "seed": 159182326,
    "negative": "photograph of a real person, celebrity likeness, face close-up, gore, blood, weapons pointed at people, nudity, blurry, extra limbs, watermark",
    "file": "pk-102-3-binondo-bintana.jpg"
+  },
+  {
+   "id": "pk-105-1-intramuros-pintuan",
+   "kind": "pook",
+   "locus": "Maynila",
+   "pook": "Intramuros",
+   "room": "105.1",
+   "stair": "To Intend",
+   "word": "simbahan",
+   "meaning": "church · bibisitahin = will visit",
+   "title": "105.1 · Intramuros · Pintuan · simbahan",
+   "prompt": "San Agustin's heavy carved wooden doors, the oldest stone church standing. Also visible: ilaw wearing a korona · at the door. An Augustinian friar with a ring of iron keys. He unlocks the door with a lamp (ilaw) on a crown-shaped hook.",
+   "seed": 1755767094,
+   "negative": "photograph of a real person, celebrity likeness, face close-up, gore, blood, weapons pointed at people, nudity, blurry, extra limbs, watermark",
+   "file": "pk-105-1-intramuros-pintuan.jpg"
+  },
+  {
+   "id": "pk-105-2-intramuros-sala",
+   "kind": "pook",
+   "locus": "Maynila",
+   "pook": "Intramuros",
+   "room": "105.2",
+   "stair": "To Intend",
+   "word": "dasal",
+   "meaning": "prayer · magdadasal = will pray",
+   "title": "105.2 · Intramuros · Sala · dasal",
+   "prompt": "the nave of Manila Cathedral, rebuilt again and again, light pouring through the rose window. Also visible: ilaw wearing a korona · in the main room: the rose window's light.",
+   "seed": 1243562808,
+   "negative": "photograph of a real person, celebrity likeness, face close-up, gore, blood, weapons pointed at people, nudity, blurry, extra limbs, watermark",
+   "file": "pk-105-2-intramuros-sala.jpg"
+  },
+  {
+   "id": "pk-105-3-intramuros-bintana",
+   "kind": "pook",
+   "locus": "Maynila",
+   "pook": "Intramuros",
+   "room": "105.3",
+   "stair": "To Intend",
+   "word": "alala",
+   "meaning": "memory · aalalahanin = will remember",
+   "title": "105.3 · Intramuros · Bintana · alala",
+   "prompt": "from the fort's wall: bronze footprints crossing the courtyard toward the gate. Also visible: ilaw wearing a korona · at the window: the lamp with the poem. Rizal, writing by a small lamp the night before. He hides a folded poem inside the lamp.",
+   "seed": 1579225263,
+   "negative": "photograph of a real person, celebrity likeness, face close-up, gore, blood, weapons pointed at people, nudity, blurry, extra limbs, watermark",
+   "file": "pk-105-3-intramuros-bintana.jpg"
   },
   {
    "id": "pk-106-1-cabambangan-pintuan",
