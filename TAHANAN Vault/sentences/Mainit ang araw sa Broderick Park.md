@@ -33,3 +33,4 @@ verified: "no"
 - locus:: [[Pinellas Park]]
 - person:: [[Rose]] (Pinellas Park is where her first message arrived from across the sea)
 - source:: my own memory
+- words-inside:: [[mainit]] · auto: same spelling, check the meaning

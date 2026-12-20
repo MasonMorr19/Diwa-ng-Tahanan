@@ -37,3 +37,4 @@ verified: "no"
 - person:: [[Rose]]
 - locus:: [[Baguio]]
 - source:: [[Rose Practice Sentences]]
+- words-inside:: [[mainit]], [[malamig]] · auto: same spelling, check the meaning

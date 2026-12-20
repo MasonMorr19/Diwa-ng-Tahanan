@@ -109,3 +109,4 @@ Sources: [Fiona De Vos and Frederik De Vos, Learning Tagalog course books 1-3 an
 - words:: [[ito]], [[iyan]], [[iyon]], [[huwag]], [[hindi]], [[bakit]], [[ayaw]]
 - see:: [[Usapan - Fillers]], [[Usapan - Taglish]]
 - person:: [[Rose]]
+- words-inside:: [[Linggo]], [[oras]], [[sabi]], [[totoo]] · auto: same spelling, check the meaning

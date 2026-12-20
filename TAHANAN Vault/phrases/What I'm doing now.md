@@ -50,3 +50,4 @@ Source: the user's screenshots of **@tagalogtayoph** reels (Dec 2026). The wordi
 - words:: [[aral]], [[luto]], [[kape]], [[kain]], [[sayaw]], [[takbo]]
 - locus:: [[Cabagan]]
 - person:: [[Rose]]
+- words-inside:: [[Tagalog]] · auto: same spelling, check the meaning

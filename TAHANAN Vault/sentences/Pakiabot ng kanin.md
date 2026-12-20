@@ -33,3 +33,4 @@ verified: "no"
 - person:: [[Rose]]
 - locus:: [[Bulacan]]
 - source:: [[Kain tayo - food and care]]
+- words-inside:: [[abot]] · auto: same spelling, check the meaning

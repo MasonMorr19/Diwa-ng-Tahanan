@@ -61,3 +61,4 @@ A whole morning routine in four lines of verbs: *maghilamos* (wash the face), *m
 - salita:: [[ngipin]], [[buhok]], [[damit]], [[kamay]]
 - hub:: [[Dakilang Asal]]
 - person:: [[Rose]]
+- words-inside:: [[malakas]] · auto: same spelling, check the meaning

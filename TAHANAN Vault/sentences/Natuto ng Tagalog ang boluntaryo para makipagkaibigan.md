@@ -34,3 +34,4 @@ verified: "no"
 - uses:: [[makipag-]], [[kaibigan]], [[People-to-people diplomacy]]
 - locus:: [[Pinellas Park]]
 - person:: [[Rose]]
+- words-inside:: [[Tagalog]] · auto: same spelling, check the meaning

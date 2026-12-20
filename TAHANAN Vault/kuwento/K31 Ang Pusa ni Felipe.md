@@ -63,3 +63,4 @@ Muning, adopted from a neighbour who moved to the province, follows Felipe every
 - words:: [[if-sentences]], [[ma-pattern]]
 - locus:: [[Bulacan]]
 - person:: [[Rose]]
+- words-inside:: [[pusa]] · auto: same spelling, check the meaning

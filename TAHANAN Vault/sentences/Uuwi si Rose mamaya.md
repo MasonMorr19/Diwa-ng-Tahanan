@@ -33,3 +33,4 @@ verified: "no"
 - person:: [[Rose]]
 - locus:: [[Pasig]]
 - source:: [[Rose Practice Sentences]]
+- words-inside:: [[mamaya]] · auto: same spelling, check the meaning

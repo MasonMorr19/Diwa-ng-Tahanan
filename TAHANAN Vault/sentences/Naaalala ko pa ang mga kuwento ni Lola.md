@@ -34,3 +34,4 @@ verified: "no"
 - uses:: [[possession]], [[alaala]], [[ability-verbs]], [[lola]], [[pa]]
 - locus:: [[Cabagan]]
 - person:: [[Rose]]
+- words-inside:: [[kuwento]] · auto: same spelling, check the meaning

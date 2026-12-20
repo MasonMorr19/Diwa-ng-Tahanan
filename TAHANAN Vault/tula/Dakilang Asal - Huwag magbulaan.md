@@ -61,3 +61,4 @@ Truth, but with care for *kapwa*: if the truth would wound, silence can be kinde
 - salita:: [[katotohanan]]
 - hub:: [[Dakilang Asal]]
 - person:: [[Rose]]
+- words-inside:: [[bagay]], [[kapwa]], [[malakas]] · auto: same spelling, check the meaning

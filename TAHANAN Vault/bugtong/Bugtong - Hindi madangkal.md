@@ -51,3 +51,4 @@ Riddles start with *Bugtong-bugtong!* and the listener answers *Ano ito?* (What 
 - sanga:: [[Sanga 06 - Bahay at gamit]] (06.3 Gamit sa bahay · Household objects)
 - hub:: [[Mga Bugtong]]
 - person:: [[Rose]]
+- words-inside:: [[lima]] · auto: same spelling, check the meaning

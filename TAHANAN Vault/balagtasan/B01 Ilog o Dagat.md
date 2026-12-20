@@ -72,3 +72,4 @@ Neither side wins. The synthesis is the cycle: each opposite becomes the other o
 - grammar:: [[comparison]], [[word-order]]
 - opposite:: [[ilog]] ↔ dagat · map [[Opposites]]
 - peace-thread:: [[kapayapaan]]
+- words-inside:: [[alam]], [[bayan]], [[bilang]], [[dagat]], [[hapon]], [[maliit]], [[mula]], [[puso]], [[tahanan]] · auto: same spelling, check the meaning

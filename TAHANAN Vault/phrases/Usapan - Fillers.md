@@ -151,3 +151,4 @@ A soft *you see* or *well* at the end of a line; gives a reason and keeps the to
 - words:: [[kasi]], [[naman]], [[nga]], [[ba]]
 - see:: [[Interjections]]
 - person:: [[Rose]]
+- words-inside:: [[alam]], [[gasolina]], [[kaagad]], [[mainit]], [[ngayon]], [[pasensya]], [[pera]] · auto: same spelling, check the meaning

@@ -31,3 +31,4 @@ verified: "no"
 - uses:: [[aral]], [[Kapampangan]], [[contemplated]]
 - locus:: [[Pampanga]]
 - person:: [[Rose]]
+- words-inside:: [[mag-aaral]] · auto: same spelling, check the meaning

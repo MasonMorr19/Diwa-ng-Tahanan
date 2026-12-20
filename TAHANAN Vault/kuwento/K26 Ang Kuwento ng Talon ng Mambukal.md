@@ -63,3 +63,4 @@ In a drought the people of Mambucal promise the maiden Kudyapa to the mountain g
 - words:: [[mang-verbs]]
 - locus:: [[Boracay]]
 - person:: [[Rose]]
+- words-inside:: [[kuwento]] · auto: same spelling, check the meaning

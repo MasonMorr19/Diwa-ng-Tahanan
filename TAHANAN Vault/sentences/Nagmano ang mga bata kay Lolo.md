@@ -34,3 +34,4 @@ verified: "no"
 - person:: [[Rose]]
 - locus:: [[Bohol]]
 - source:: [[Buhay probinsya - province life]]
+- words-inside:: [[bata]] · auto: same spelling, check the meaning

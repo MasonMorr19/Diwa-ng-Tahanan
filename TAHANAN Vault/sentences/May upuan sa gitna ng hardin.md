@@ -33,3 +33,4 @@ verified: "no"
 - uses:: [[may-wala]], [[position-words]], [[upuan]], [[hardin]]
 - locus:: [[Cabagan]]
 - person:: [[Rose]]
+- words-inside:: [[gitna]] · auto: same spelling, check the meaning

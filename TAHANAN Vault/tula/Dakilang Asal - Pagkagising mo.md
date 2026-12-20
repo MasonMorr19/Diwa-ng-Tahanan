@@ -61,3 +61,4 @@ A morning greeting from 1907: a kiss on the mother's cheek and on the father's h
 - salita:: [[pisngi]], [[ina]], [[ama]], [[kamay]], [[halik]], [[mano]]
 - hub:: [[Dakilang Asal]]
 - person:: [[Rose]]
+- words-inside:: [[bati]], [[malakas]], [[tatay]] · auto: same spelling, check the meaning

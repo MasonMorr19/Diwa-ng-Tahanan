@@ -37,3 +37,4 @@ Criticism of someone who asks for too much or doesn't feel *hiya*.
 - sanga:: [[Sanga 02 - Damdamin at loob]] (02.2 Takot, galit, hiya · Fear, anger, shame)
 - salita:: [[mukha]], [[hiya]]
 - hub:: [[Sawikain]]
+- words-inside:: [[makapal]] · auto: same spelling, check the meaning
