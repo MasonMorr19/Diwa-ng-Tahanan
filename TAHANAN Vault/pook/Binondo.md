@@ -29,7 +29,7 @@ kind:: nayon (a village or neighbourhood, not an official barangay)
 - A district of Manila founded in 1594 for Chinese residents; often called the oldest Chinatown in the world ⚠️. Next door to Tondo.
 - A bridge to the Chinita wing.
 - **Binondo Church**, the Minor Basilica of **San Lorenzo Ruiz** (Our Lady of the Most Holy Rosary): the Dominicans began a mission for Chinese converts here in 1587, and it became a parish in **1596** (Dominus Est; Philstar and Wikipedia give 1596).
-- **San Lorenzo Ruiz** (born in Binondo, 1594) served this church as altar server, catechist and clerk, and belonged to its Rosary confraternity (Dominus Est; Philstar calls him its sacristan). He was killed in Nagasaki in 1637 and became the first Filipino saint in 1987 (Wikipedia).
+- **San Lorenzo Ruiz** (born in Binondo, 1594) served this church as altar server, catechist and clerk, and belonged to its Rosary confraternity (Dominus Est; Philstar calls him its sacristan). He was killed in Nagasaki in 1637 and became the first Filipino saint in 1987 (Wikipedia). See [[Mga Martir]].
 - Minor basilica since **1992**; American bombing on 22 September 1944 left only the walls and the octagonal bell tower; national shrine since **22 September 2024** (Wikipedia; Dominus Est).
 
 ## Rooms
