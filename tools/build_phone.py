@@ -138,7 +138,7 @@ def pack_audio(out, d, folder=None):
     sys.path.insert(0, str(ROOT / "app"))
     sys.path.insert(0, str(ROOT / "app" / "tools"))
     import make_audio
-    say = {k for _, _, k in make_audio.texts(d)}
+    say = {k for _, _, k in make_audio.texts(d)} | {k for _, _, k in make_audio.cousin_texts(d)}
     (out / "audio").mkdir(exist_ok=True)
     out_audio = {"base": "", "voice": voice, "voices": [voice], "files": {},
                  "packs": _pack(out, folder, files, say, "a")}

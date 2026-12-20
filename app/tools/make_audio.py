@@ -3,6 +3,7 @@
     py tools/make_audio.py                 (or double-click make_audio.bat)
     py tools/make_audio.py --voice angelo  (the male voice)
     py tools/make_audio.py --voice angelo --only balagtasan   (Angelo reads the debates: the second poet)
+    py tools/make_audio.py --voice cousins   (Bisaya, Waray and Kapampangan words in their own MMS voices)
 
 Uses Microsoft's free neural Filipino voices (fil-PH Blessica / Angelo) through the
 edge-tts package. It needs the internet only while it runs. Every word, word form,
@@ -28,7 +29,11 @@ import build_data  # noqa: E402
 import tahanan_codes as codes  # noqa: E402
 
 VOICES = {"blessica": "fil-PH-BlessicaNeural", "angelo": "fil-PH-AngeloNeural",
-          "mms": "facebook/mms-tts-tgl"}   # Meta's MMS Tagalog voice: runs on this computer, CC BY-NC 4.0
+          "mms": "facebook/mms-tts-tgl",   # Meta's MMS Tagalog voice: runs on this computer, CC BY-NC 4.0
+          # Cousin languages: Meta's MMS voices for Cebuano (Bisaya), Waray and Kapampangan (same
+          # licence). They read only the words of their own Rehiyon wing and never become the default.
+          "mms-ceb": "facebook/mms-tts-ceb", "mms-war": "facebook/mms-tts-war", "mms-pam": "facebook/mms-tts-pam"}
+COUSINS = {"mms-ceb": "Bisaya", "mms-war": "Waray", "mms-pam": "Kapampangan"}   # voice -> Rehiyon lang
 MMS_VOWELS = "aeiou"
 
 
@@ -152,6 +157,14 @@ def sweep(data):
     return found
 
 
+def cousin_texts(data, lang=None):
+    """(kind, text) for the regional words of one cousin language (all of them if lang is None):
+    the word itself, which the Rehiyon room reads with that language's own voice."""
+    out = [("word", r["word"]) for r in data.get("regional", [])
+           if r.get("word") and (lang is None or r.get("lang") == lang)]
+    return _uniq(out)
+
+
 def texts(data, only=None):
     """(kind, text) for everything the app can say. only = a set of collection names
     (e.g. {"balagtasan"}): just the verse of those notes, no words or syllables."""
@@ -238,19 +251,25 @@ async def record(items, folder: Path, voice: str, index: dict, workers: int = 4)
 def main(argv=None):
     ap = argparse.ArgumentParser(description="Record the vault in a Filipino neural voice.")
     ap.add_argument("--vault", default=str(build_data.DEFAULT_VAULT))
-    ap.add_argument("--voice", default="blessica", choices=sorted(VOICES))
+    ap.add_argument("--voice", default="blessica", choices=sorted(VOICES) + ["cousins"],
+                    help="cousins = the three cousin-language voices one after another")
     ap.add_argument("--limit", type=int, default=0, help="MMS only: make at most this many new clips (a chunk)")
     ap.add_argument("--default", action="store_true", help="make this voice the app's first voice")
     ap.add_argument("--only", default="", help="record only the verse of these collections, comma separated (e.g. balagtasan)")
     a = ap.parse_args(argv)
+    if a.voice == "cousins":
+        for v in COUSINS:
+            main(["--vault", a.vault, "--voice", v] + (["--limit", str(a.limit)] if a.limit else []))
+        return
+    mms = a.voice.startswith("mms")
     try:
-        if a.voice == "mms":
+        if mms:
             import transformers, torch, av  # noqa: F401,E401
         else:
             import edge_tts  # noqa: F401
     except ImportError:
         sys.exit("Please install the voice package first:   py -m pip install -U "
-                 + ("transformers torch av" if a.voice == "mms" else "edge-tts"))
+                 + ("transformers torch av" if mms else "edge-tts"))
     vault = Path(a.vault).resolve()
     voice = VOICES[a.voice]
     data = build_data.build(vault)
@@ -260,13 +279,13 @@ def main(argv=None):
     idx = json.loads(idx_path.read_text(encoding="utf-8")) if idx_path.exists() else {}
     index = idx.setdefault(voice, {})
     only = {x.strip() for x in a.only.split(",") if x.strip()} or None
-    items = texts(data, only)
+    items = cousin_texts(data, COUSINS[a.voice]) if a.voice in COUSINS else texts(data, only)
     print(f"Recording {len(items)} words, sentences and syllables with {voice} into {folder}")
-    if a.voice == "mms":
+    if mms:
         done = record_mms(items, folder, voice, index, a.limit)
     else:
         done = asyncio.run(record(items, folder, voice, index))
-    if a.default or not idx.get("default"):
+    if a.voice not in COUSINS and (a.default or not idx.get("default")):
         idx["default"] = voice   # a second voice never replaces the first one unless asked
     idx_path.write_text(json.dumps(idx, ensure_ascii=False, indent=0), encoding="utf-8")
     print(f"Done: {done['n']} ready" + (f", {done['fail']} failed (run again to retry)" if done["fail"] else "") + ".")
