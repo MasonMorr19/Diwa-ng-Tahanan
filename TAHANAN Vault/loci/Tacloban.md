@@ -29,6 +29,7 @@ route::
 - salawikain:: [[Ang hindi lumingon sa pinanggalingan ay hindi makararating sa paroroonan]]
 - balagtasan:: [[B06 Galit o Patawad]]
 - place:: [[San Juanico Bridge]]
+- language:: [[Waray]] · map [[Waray cousins]]
 - grammar:: [[gaano-ka]], [[pag-nouns]], [[intensive-doubling]], [[verb-chains]]
 - practice:: [[ex-31 Coming home]]
 - loop:: [[Pinellas Park]]

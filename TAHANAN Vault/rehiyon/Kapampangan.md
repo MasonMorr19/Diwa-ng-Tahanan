@@ -40,6 +40,10 @@ The words here come from the user's screenshots of **@kapampangan.words** on Ins
 
 **Language, teaching, everyday** · [[turu (Kap)]] · [[mestra (Kap)]] · [[likas (Kap)]] · [[malda (Kap)]] · [[katutubu (Kap)]] · [[sali (Kap)]] · [[kape (Kap)]] · [[oktubri (Kap)]] · [[nobiembri (Kap)]]
 
+## More words
+
+84 more everyday words (numbers, body, nature, people, small words), each found in two sources: [[More Kapampangan words]].
+
 ## False friends
 
 | Word | Kapampangan | Elsewhere |
@@ -71,4 +75,5 @@ The pictures in `_media/kapampangan/` and the example sentences belong to @kapam
 - locus:: [[Pampanga]] (the Kindred locus, stations 106–112)
 - next-door:: [[Bulacan]]
 - practice:: [[ex-16 Kapampangan bridge]]
-- also:: [[Rice in 12 languages]], [[Limbúlan]]
+- also:: [[Rice in 12 languages]], [[Limbúlan]], [[Waray]]
+- map:: [[More Kapampangan words]]
