@@ -29,6 +29,7 @@ verified: "no"
 | Silangan · east | [[B11 Isip o Puso]] | The Great Debate between Tusi (the mind) and Qunawi (the heart), as a balagtasan |
 | Timog · south | [[Ang ugat na S-L-M]] | The peace root that *salamat*, *сәлам* and *selam* share, and the words that only look like it |
 | Kanluran · west | [[Ang Malaking Debate]] | The real letters between al-Qūnawī and al-Ṭūsī, and what they show |
+| Gitna · centre | [[Tuklas 1 - um]] · [[Tuklas 2 - pang-angkop]] · [[Tuklas 3 - bukas]] | Derive it yourself: find a grammar rule from the evidence, test it, then hunt for the word that breaks it. Each one lights a star (app room *Rasadkhana*) |
 
 ## Iisang langit · one sky, many minds
 

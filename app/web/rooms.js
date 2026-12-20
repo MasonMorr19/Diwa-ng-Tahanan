@@ -1155,6 +1155,67 @@ function mdSections(md) {
 function verseLines(lines) {
   return (lines || []).map((ln) => /^-\s+\*(.+?)\*\s+·\s+(.+)$/.exec(ln.trim())).filter(Boolean).map((m) => ({ tl: m[1], en: m[2] }));
 }
+/* ---------------- Rasadkhana ni Rose: derive the rule yourself ----------------
+   Evidence first, your own rule second, a test on new roots, then the grammarian's rule and the
+   word that breaks it. A star lights when you have written a rule and looked for its counterexample. */
+R.rasad = {
+  label: 'Rasadkhana', tl: 'derive it yourself',
+  render(ctx, arg) {
+    const { D, esc, view, spk, P } = ctx;
+    const all = (D.collections || {}).rasad || [];
+    const list = all.filter((n) => n.type === 'tuklas');
+    const hub = all.find((n) => n.type === 'hub');
+    const cur = list.find((x) => x.name === arg) || list[0];
+    if (!cur) { view.innerHTML = '<h1>Rasadkhana</h1><p class="sub">No puzzles yet. Add tuklas notes to rasad/ in the vault.</p>'; return; }
+    const sec = mdSections(cur.md);
+    const pick = (re) => sec[Object.keys(sec).find((k) => re.test(k))] || [];
+    const rows = pick(/^Mga halimbawa/i).filter((l) => /^\|/.test(l.trim()) && !/^\|\s*-/.test(l.trim())).map((l) => l.trim().replace(/^\||\|$/g, '').split('|').map((c) => c.trim()));
+    const head = rows.shift() || [];
+    const ex = verseLines(pick(/^Mga halimbawa/i));
+    const pred = pick(/^Hulaan/i).map((l) => /^-\s+(.+?)\s+::\s+(.+?)\s+·\s+(.+)$/.exec(l.trim())).filter(Boolean).map((m) => ({ q: m[1], a: m[2], en: m[3] }));
+    const prose = (re) => esc(pick(re).join(' ').trim()).replace(/\[\[([^\]|]+)(\|[^\]]+)?\]\]/g, '<a data-note="$1">$1</a>').replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\*(.+?)\*/g, '<i>$1</i>');
+    const key = 'r:' + cur.name;
+    const mine = ((P.teach || {})[key] || {});
+    const lit = (n) => { const t = (P.teach || {})['r:' + n] || {}; return !!(t.rule && t.counter); };
+    const norm = (t) => String(t || '').toLowerCase().replace(/[^a-z\u00f1 -]/g, '').replace(/\s+/g, ' ').trim();
+    const m = cur.meta || {};
+    view.innerHTML = `<p class="eyebrow">Rasadkhana ni Rose · Rose's Observatory</p><h1>Find the rule before anyone tells you</h1>
+    <p class="sub">Look at the evidence, then write the rule in your own words. Test it on new roots, compare it with the grammarian's, and then look for the word that breaks it. People who work a rule out for themselves keep arriving at the same answer, the way astronomers under one sky did.</p>
+    <p class="small">${list.map((x) => lit(x.name) ? '⭐' : '☆').join(' ')} <span class="muted">${list.filter((x) => lit(x.name)).length} of ${list.length} stars lit</span>${hub ? ` · <a data-note="${esc(hub.name)}">About the observatory</a>` : ''}</p>
+    <div class="grid" style="grid-template-columns:minmax(220px,280px) minmax(0,1fr)">
+      <div class="panel"><div class="list">${list.map((x) => `<button class="${x.name === cur.name ? 'on' : ''}" data-r="${esc(x.name)}">${lit(x.name) ? '⭐ ' : '☆ '}${esc((x.meta || {}).title_en || x.name)}<small>${esc((x.meta || {}).title_tl || '')} · ${esc((x.meta || {}).star || '')}</small></button>`).join('')}</div></div>
+      <div class="panel">
+        <p class="eyebrow">Tuklas · ${esc(m.star || '')}</p>
+        <h2 class="tlh">${esc(m.title_tl || cur.name)} <span class="muted" style="font-size:1rem">${esc(m.title_en || '')}</span></h2>
+        <h3>1 · The evidence</h3>
+        <table class="tbl"><thead><tr>${head.map((h) => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${rows.map((r) => `<tr>${r.map((c, i) => `<td>${i === 1 ? '<b class="tl-line">' + esc(c) + '</b> ' + spk(c) : esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>
+        ${ex.map((l) => `<p><span class="tl-line">${esc(l.tl)}</span> ${spk(l.tl)}<br><span class="muted small">${esc(l.en)}</span></p>`).join('')}
+        <label class="small" style="display:block;margin-top:12px"><b>2 · Your rule</b> <span class="muted">in your own words, as if you were explaining it to a friend.</span>
+          <textarea id="rRule" rows="3" style="width:100%;margin-top:4px">${esc(mine.rule || '')}</textarea></label>
+        <h3>3 · Test it</h3>
+        ${pred.map((x, i) => `<div class="row" style="margin:6px 0"><span>${esc(x.q)} →</span><input id="rP${i}" value="${esc((mine.pred || [])[i] || '')}" style="max-width:220px" placeholder="your form"><span class="small muted" id="rA${i}"></span></div>`).join('')}
+        <div class="row"><button class="btn" id="rCheck">Check my forms</button></div>
+        <details class="callout" id="rGram" style="margin-top:12px"><summary>4 · The grammarian's rule</summary><p>${prose(/^Ang tuntunin/i)}</p>
+          <label class="small" style="display:block;margin-top:8px"><b>Did yours match?</b> <span class="muted">what did you see that the grammarian said differently?</span>
+          <textarea id="rAfter" rows="2" style="width:100%;margin-top:4px">${esc(mine.after || '')}</textarea></label></details>
+        <details class="callout" id="rKontra" style="border-left-color:#c0675c"><summary>5 · The counterexample</summary><p>${prose(/^Kontra/i)}</p>
+          <label class="small" style="display:block;margin-top:8px"><b>Mend your rule</b> <span class="muted">one line: how would you change it now?</span>
+          <textarea id="rCounter" rows="2" style="width:100%;margin-top:4px">${esc(mine.counter || '')}</textarea></label></details>
+        <p class="small muted" style="margin-top:10px">${m.grammar ? `<a data-note="${esc(m.grammar)}">Grammar note: ${esc(m.grammar)}</a> · ` : ''}<a data-note="${esc(cur.name)}">Open the full note</a> for sources.</p>
+      </div></div>`;
+    const save = (k, v) => { P.teach = P.teach || {}; const t = P.teach[key] = P.teach[key] || {}; t[k] = v; t.date = new Date().toISOString().slice(0, 10); ctx.saveP(); };
+    document.getElementById('rRule').oninput = (e) => save('rule', e.target.value);
+    document.getElementById('rAfter').oninput = (e) => save('after', e.target.value);
+    document.getElementById('rCounter').oninput = (e) => save('counter', e.target.value);
+    pred.forEach((x, i) => { document.getElementById('rP' + i).oninput = (e) => { const p = ((P.teach || {})[key] || {}).pred || []; p[i] = e.target.value; save('pred', p); }; });
+    document.getElementById('rCheck').onclick = () => pred.forEach((x, i) => {
+      const ok = norm(document.getElementById('rP' + i).value) === norm(x.a);
+      document.getElementById('rA' + i).innerHTML = (ok ? '✓ ' : '✗ ') + `<b>${esc(x.a)}</b> ${spk(x.a)} · ${esc(x.en)}`;
+    });
+    view.querySelectorAll('[data-r]').forEach((b) => { b.onclick = () => { location.hash = '#/rasad/' + encodeURIComponent(b.dataset.r); }; });
+  },
+};
+
 R.balagtasan = {
   label: 'Balagtasan', tl: 'debate in verse',
   render(ctx, arg) {
