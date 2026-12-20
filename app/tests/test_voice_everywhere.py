@@ -72,3 +72,14 @@ class VoiceEverywhere(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+@unittest.skipUnless(DATA.exists(), "build the app data first")
+def test_cousin_voices_read_only_their_own_words():
+    d = json.loads(DATA.read_text(encoding="utf-8"))
+    for v, lang in make_audio.COUSINS.items():
+        words = make_audio.cousin_texts(d, lang)
+        assert len(words) >= 50, (lang, len(words))
+        mine = {r["word"] for r in d["regional"] if r["lang"] == lang}
+        assert {t for _, t, _ in words} <= mine
+        assert make_audio.VOICES[v].startswith("facebook/mms-tts-")
