@@ -1350,6 +1350,56 @@ R.saksi = {
   },
 };
 
+/* ---------------- Tingin ng Dayuhan: the outsider's gaze (PRIVATE copy only) ----------------
+   Old sentences about Filipinos from an ethnography dataset (tools/tingin/make_tingin.py), always shown as a
+   quote, never as a fact. You say emic or etic, write what Rose would answer, then see the OCM branch.
+   The public phone build drops the data, so this room hides itself there. */
+R.tingin = {
+  label: 'Tingin ng Dayuhan', tl: "the outsider's gaze",
+  get hidden() { const D = window.TAHANAN_DATA; return !(D && D.tingin); },
+  render(ctx, arg) {
+    const { D, esc, view, P } = ctx;
+    const T = D.tingin;
+    if (!T || !(T.rows || []).length) { view.innerHTML = '<h1>Tingin ng Dayuhan</h1><p class="sub">No rows yet. Run tools/tingin/make_tingin.py on the dataset.</p>'; return; }
+    const rows = T.rows, A = P.tingin = P.tingin || {};
+    const left = rows.filter((r) => !A[r.idx] || !A[r.idx].rose);
+    let i = arg != null && arg !== '' ? rows.findIndex((r) => String(r.idx) === String(arg)) : -1;
+    if (i < 0) i = rows.indexOf(left[0] || rows[0]);
+    const r = rows[i], a = A[r.idx] || {}, done = a.view && a.rose;
+    const go = (k) => { location.hash = '#/tingin/' + rows[(k + rows.length) % rows.length].idx; };
+    const c = T.counts || {};
+    view.innerHTML = `<p class="eyebrow">Tingin ng Dayuhan · the outsider's gaze · private</p><h1>Old eyes, new eyes</h1>
+      <p class="sub">Sentences about Filipinos from old ethnography, kept only when they are about the Philippines and do not measure or rank people (${(c.dropped_harm || 0).toLocaleString()} such rows were dropped and never kept). Each one is a quote from an outsider, <b>not a fact</b>. Read it, say whose view it is, and answer it the way <a class="wl" data-note="Rose">Rose</a> would. Why this room exists: <a class="wl" data-note="Tingin ng Dayuhan">Tingin ng Dayuhan</a>.</p>
+      <p class="small muted">${rows.length - left.length} of ${rows.length} answered · row ${i + 1}</p>
+      <div class="panel" style="border-left:5px solid #9a8f80"><p class="eyebrow">Lumang mata · old eyes · ${esc(T.source)} row ${r.idx}</p>
+        <blockquote style="font-size:1.25rem;margin:8px 0">“${esc(r.input).replace(/\n+/g, '<br>')}”</blockquote>
+        ${r.output ? `<p class="small"><b>The dataset's answer:</b> “${esc(r.output).replace(/\n+/g, '<br>')}”</p>` : ''}</div>
+      <h3>1 · Kaninong tingin? · whose view is it?</h3>
+      <div class="row" style="gap:8px"><button class="btn${a.view === 'emic' ? ' primary' : ''}" data-tv="emic">Emic: how the people see it</button><button class="btn${a.view === 'etic' ? ' primary' : ''}" data-tv="etic">Etic: an outsider's category</button></div>
+      <h3>2 · Ano ang sasabihin ni Rose? · what would Rose say?</h3>
+      <textarea id="tgRose" rows="3" style="width:100%;font-size:1.15rem" placeholder="In Tagalog, English or both">${esc(a.rose || '')}</textarea>
+      <div class="row" style="gap:8px;margin-top:6px"><button class="btn primary" id="tgSave">Save and look closer</button><button class="btn" id="tgPrev">‹ Back</button><button class="btn" id="tgNext">Next ›</button></div>
+      <div id="tgMore">${done ? more() : ''}</div>`;
+    function more() {
+      return `<div class="panel" style="margin-top:14px"><p class="eyebrow">Bagong mata · new eyes</p>
+        <p><b>OCM branch:</b> ${r.ocm.map((o) => `${esc(o.code)} ${esc(o.name)}`).join(' · ')} <span class="small muted">(a rough guess from the row's words)</span></p>
+        <p><b>Kept because it names:</b> ${esc(r.kept_because)}</p>
+        <p>Before trusting the old sentence, read the Filipino view in Filipino terms: <a class="wl" data-note="Kapwa - shared self">Kapwa</a>, <a class="wl" data-note="Loob - the inner self">Loob</a>, the <a class="wl" data-note="Pakikipagkapwa ladder">Pakikipagkapwa ladder</a>. What does the outsider's sentence leave out?</p>
+        <p class="small muted">No sourced emic answer is written for this row yet: it stays a question until two sources agree.</p></div>`;
+    }
+    view.querySelectorAll('[data-tv]').forEach((b) => { b.onclick = () => { A[r.idx] = Object.assign(A[r.idx] || {}, { view: b.dataset.tv }); ctx.saveP(); R.tingin.render(ctx, r.idx); }; });
+    document.getElementById('tgSave').onclick = () => {
+      const t = document.getElementById('tgRose').value.trim();
+      if (!t) { ctx.toast('Write what Rose would say first'); return; }
+      A[r.idx] = Object.assign(A[r.idx] || {}, { rose: t, date: ctx.today() }); ctx.saveP();
+      if (!A[r.idx].view) ctx.toast('Also choose emic or etic');
+      document.getElementById('tgMore').innerHTML = more();
+    };
+    document.getElementById('tgPrev').onclick = () => go(i - 1);
+    document.getElementById('tgNext').onclick = () => go(i + 1);
+  },
+};
+
 /* ---------------- Rasadkhana ni Rose: derive the rule yourself ----------------
    Evidence first, your own rule second, a test on new roots, then the grammarian's rule and the
    word that breaks it. A star lights when you have written a rule and looked for its counterexample. */

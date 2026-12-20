@@ -1310,6 +1310,9 @@ def build(vault: Path):
     # Tatlong Saksi, the crowd witness's word lists (tools/saksi/make_corpus.py); missing file = no crowd witness.
     sp = vault / "_data" / "saksi" / "corpus.json"
     saksi = json.loads(sp.read_text(encoding="utf-8")) if sp.exists() else None
+    # Tingin ng Dayuhan, old outsider sentences (tools/tingin/make_tingin.py); PRIVATE copy only, missing file = empty room.
+    tg = vault / "_data" / "tingin" / "tingin.json"
+    tingin = json.loads(tg.read_text(encoding="utf-8")) if tg.exists() else None
     index = {name: {"type": n.type, "path": n.rel} for name, n in notes.items()}
 
     data = {
@@ -1329,7 +1332,7 @@ def build(vault: Path):
         "loci": loci, "sentences": sentences, "exercises": exercises, "grammar": grammar,
         "words": words, "people": people, "chains": chains, "bridges": bridges,
         "guides": guides, "rose_check": check, "index": index,
-        "collections": collections, "regional": regional, "pook": pook, "learn": learn, "phrases": phrases, "study": study, "audio": audio, "major": major, "verbs": [w["name"] for w in verbs], "tree": tree, "gulong": gulong, "butas": butas, "saksi": saksi, "larawan": larawan,
+        "collections": collections, "regional": regional, "pook": pook, "learn": learn, "phrases": phrases, "study": study, "audio": audio, "major": major, "verbs": [w["name"] for w in verbs], "tree": tree, "gulong": gulong, "butas": butas, "saksi": saksi, "tingin": tingin, "larawan": larawan,
         # Drop-in replacements for the hard-coded lists in tahanan-app.html
         "app": {
             "LOCI": [{"name": L["name"], "theme": L["theme"], "seeds": ", ".join(L["seeds"])} for L in loci],
