@@ -5,7 +5,7 @@
   "station": 182,
   "chain": 32,
   "opposite": 34,
-  "pook": 168
+  "pook": 171
  },
  "items": [
   {
@@ -3461,6 +3461,51 @@
    "seed": 2115362830,
    "negative": "photograph of a real person, celebrity likeness, face close-up, gore, blood, weapons pointed at people, nudity, blurry, extra limbs, watermark",
    "file": "pk-11-3-poblacion-santa-maria-bintana.jpg"
+  },
+  {
+   "id": "pk-14-1-san-jose-bulakan-pintuan",
+   "kind": "pook",
+   "locus": "Bulacan",
+   "pook": "San Jose (Bulakan)",
+   "room": "14.1",
+   "stair": "To Intend",
+   "word": "simbahan",
+   "meaning": "church · pupunta sa simbahan = will go to church",
+   "title": "14.1 · San Jose (Bulakan) · Pintuan · simbahan",
+   "prompt": "the old stone church with its square bell tower, smoke-dark stones from the fire of 1762 at the base. Also visible: let's go · at the door. A young courier with a bundle of papers under his shirt.",
+   "seed": 2015646334,
+   "negative": "photograph of a real person, celebrity likeness, face close-up, gore, blood, weapons pointed at people, nudity, blurry, extra limbs, watermark",
+   "file": "pk-14-1-san-jose-bulakan-pintuan.jpg"
+  },
+  {
+   "id": "pk-14-2-san-jose-bulakan-sala",
+   "kind": "pook",
+   "locus": "Bulacan",
+   "pook": "San Jose (Bulakan)",
+   "room": "14.2",
+   "stair": "To Intend",
+   "word": "awit",
+   "meaning": "song · aawit = will sing",
+   "title": "14.2 · San Jose (Bulakan) · Sala · awit",
+   "prompt": "May evening: children carrying flowers up the aisle to the Virgin. Also visible: let's go · in the main room: everyone joins in. An old priest with a small songbook in Tagalog. He lifts the book and the children start the Flores de Mayo song.",
+   "seed": 2147079361,
+   "negative": "photograph of a real person, celebrity likeness, face close-up, gore, blood, weapons pointed at people, nudity, blurry, extra limbs, watermark",
+   "file": "pk-14-2-san-jose-bulakan-sala.jpg"
+  },
+  {
+   "id": "pk-14-3-san-jose-bulakan-bintana",
+   "kind": "pook",
+   "locus": "Bulacan",
+   "pook": "San Jose (Bulakan)",
+   "room": "14.3",
+   "stair": "To Intend",
+   "word": "alala",
+   "meaning": "memory · aalalahanin = will remember",
+   "title": "14.3 · San Jose (Bulakan) · Bintana · alala",
+   "prompt": "through the window: the two bronze busts side by side in the churchyard. Also visible: let's go · at the window: time to go home. a young woman seen from behind with a red rose in her hair, setting a sampaguita garland on the bust.",
+   "seed": 287809028,
+   "negative": "photograph of a real person, celebrity likeness, face close-up, gore, blood, weapons pointed at people, nudity, blurry, extra limbs, watermark",
+   "file": "pk-14-3-san-jose-bulakan-bintana.jpg"
   },
   {
    "id": "pk-15-1-poblacion-i-marilao-pintuan",

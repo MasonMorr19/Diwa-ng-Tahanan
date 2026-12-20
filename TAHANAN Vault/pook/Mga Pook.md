@@ -32,6 +32,7 @@ verified: "no"
 | [[Pinellas Park]] | [[Broderick Park]] | nayon | 4.1–4.3 | lungsod ng Pinellas Park |
 | [[Bulacan]] | [[San Gabriel]] | barangay | 8.1–8.3 | lungsod ng Malolos |
 | [[Bulacan]] | [[Poblacion (Santa Maria)]] | barangay | 11.1–11.3 | bayan ng Santa Maria |
+| [[Bulacan]] | [[San Jose (Bulakan)]] · Asuncion church | barangay | 14.1–14.3 | bayan ng Bulakan |
 | [[Marilao]] | [[Poblacion I (Marilao)]] | barangay | 15.1–15.3 | bayan ng Marilao |
 | [[Marilao]] | [[Tabing Ilog]] | barangay | 18.1–18.3 | bayan ng Marilao |
 | [[Marilao]] | [[Santa Rosa I (Marilao)]] · Divine Mercy Shrine | barangay | 21.1–21.3 | bayan ng Marilao |
