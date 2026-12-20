@@ -41,7 +41,7 @@ Diplomacy makes the most connections, but Rose binds everything.
 | Notes in the vault | **2,431** Markdown notes, about **30,600** links between them |
 | Memory palace | **26** loci × **7** stairs = **182** stations, all filled (first walk 1–91, second walk 92–119, third walk 120–154, fourth walk 155–168, fifth walk 169–182) |
 | Grammar | **93** grammar notes, each with a colour, examples and a sentence bank |
-| Words | **1,086** word notes, plus **140** regional words (Kapampangan, Bisaya) in the Rehiyon wing |
+| Words | **1,086** word notes, plus **397** regional words (Kapampangan, Bisaya, Waray) in the Rehiyon wing |
 | Sentences | **329** colour-coded sentence notes and **9,381** tagged Tatoeba sentences in **94** banks (86 by grammar, 8 by theme) |
 | Practice | **51** exercises with folded answer keys, **39** phrase sets, **75** drills, **10** interactive study guides |
 | Reading | **39** story companions (Joi Barrios) + 12 own stories, **17** culture notes, **10** diplomacy notes, **29** history notes |
@@ -176,7 +176,7 @@ To move your practice progress, use **export progress** in the browser app. That
 | `places/` | 16 | `place` | real places behind the loci (Two Coasts map, Chocolate Hills, San Juanico Bridge, Morro Rock, Little Manila, the International Hotel, Agbayani Village, Historic Filipinotown, Lake Borgne, Hanapepe …) |
 | `planned/` | 6 | `planned-locus`, `hub` | planned loci: capitals, former capitals and Indigenous places (Quezon City, Kawit, Iloilo, Corregidor, Palanan; Juneau and Washington DC became full loci on 2026-12-08), each with sourced facts and seed words; map pins now, stations later. Kept outside the station count |
 | `people/` | 8 | `person` | Rose, Belle and codenamed guardians (private) |
-| `rehiyon/` | 139 | `regional-word` | Kapampangan wing: 59 words, the Limbúlan seasons, *Rice in 12 languages* (private); **Bisaya wing**: 81 Cebuano words with Tagalog cousins and the `Bisaya` hub |
+| `rehiyon/` | 400 | `regional-word` | Kapampangan wing: 143 words (59 from posts + 84 sourced), the Limbúlan seasons, *Rice in 12 languages* (private); **Bisaya wing**: 153 Cebuano words with Tagalog cousins and the `Bisaya` hub; **Waray wing**: 101 words and the `Waray` hub |
 | `baybayin/`, `pegs/` | 3 | `script`, `peg-system` | Baybayin chart and practice; the Tagalog and English Major System |
 | `_data/tatoeba/` | | | `tags.tsv`: 9,381 English–Tagalog pairs with grammar tags and vault-word links (351 added 2026-12-07 from the LASER copy of the Tatoeba test set, tagged by `tools/tatoeba_tagger.py`) |
 | `_fonts/` | | | Noto Sans Tagalog, Hanunoo, Buhid and Tagbanwa + `tahanan-fonts.css` |
@@ -309,7 +309,7 @@ The **Major System** (`pegs/Major System.md`) maps sounds to digits in both Taga
 | **Labour words** | `connections/Paggawa at puhunan`, 40 words tagged `labour` | Work, money, land, class, struggle and change, with root families (*gawa → paggawa → manggagawa*) and new mix-ups (*uri* kind/class, *tubo* profit/pipe/sugarcane, *masa* masses/dough, *kasama* companion/comrade/tenant). They join the word drill. |
 | **Mix-ups** | `connections/Mix-ups`, phrase set `On and off, open and close`, words tagged `mixup` | Literal-translation traps and words English needs a sentence for (*kilig, sayang, pasalubong*). Shows in Parirala and Kultura. |
 | **Food** | `connections/Hapag web`, `At the table`, `At the carinderia`, ex-34 | Meals, dishes, pantry, cooking verbs, taste and table manners. |
-| **Regional** | `rehiyon/kapampangan/`, `Kapampangan`, `Limbúlan`, `rehiyon/bisaya/`, `Bisaya` | Kapampangan words with Tagalog cousins (`connections/Cousin words`). **Bisaya** (Cebuano): 81 everyday words in 11 themes (greetings, people, food, nature, numbers, questions, heart and peace, and feelings such as *gikapoy* tired and *bagag nawong* thick-faced), first phrases, and `connections/Bisaya cousins` with three patterns to listen for: the kept *l* (*bulan*/*buwan*, *dalan*/*daan*, *uli*/*uwi*), false friends (*bukid* = mountain, *langgam* = bird) and words that are simply the same. *Kalinaw* is Bisaya for peace. Practice: `ex-40 Bisaya bridge`. Lives at the Cebu locus. |
+| **Regional** | `rehiyon/kapampangan/`, `Kapampangan`, `Limbúlan`, `rehiyon/bisaya/`, `Bisaya` | Kapampangan words with Tagalog cousins (`connections/Cousin words`). **Bisaya** (Cebuano): 81 everyday words in 11 themes (greetings, people, food, nature, numbers, questions, heart and peace, and feelings such as *gikapoy* tired and *bagag nawong* thick-faced), first phrases, and `connections/Bisaya cousins` with three patterns to listen for: the kept *l* (*bulan*/*buwan*, *dalan*/*daan*, *uli*/*uwi*), false friends (*bukid* = mountain, *langgam* = bird) and words that are simply the same. *Kalinaw* is Bisaya for peace. Practice: `ex-40 Bisaya bridge`. Lives at the Cebu locus. **More words**: 72 Bisaya and 84 Kapampangan everyday words, each found in both the Austronesian Basic Vocabulary Database and Wiktionary (`connections/More Bisaya words`, `connections/More Kapampangan words`). **Waray** (`rehiyon/waray/`, `Waray`, `connections/Waray cousins`): 101 words of Samar and Leyte, every one in two or more sources (two ABVD word lists, the Austronesian Comparative Dictionary, Wiktionary, Wikipedia, Wikibooks, a Swarthmore grammar wiki), with four patterns to hear (Tagalog *l* → Waray *r*: *ulan*/*uran*; *s* → *h*: *siya*/*hiya*; the kept *l*: *araw*/*adlaw*; false friends: Waray *aso* is smoke). Lives at the Tacloban locus. Words seen in one source wait on the hub. |
 | **Scripts** | `baybayin/` | Baybayin chart and practice; the app converts any text. |
 
 ---
@@ -327,6 +327,8 @@ The **Major System** (`pegs/Major System.md`) maps sounds to digits in both Taga
 | Sound twins | one beat, stress or letter apart |
 | Peg words | a word is a number (Major System) |
 | Cousin words | Kapampangan ↔ Tagalog |
+| Waray cousins | Waray ↔ Tagalog, by theme |
+| More Bisaya words / More Kapampangan words | sourced everyday words ↔ Tagalog |
 | Landscape words | words ↔ palace places |
 | Peace thread | conflict word → peace word |
 | Diplomacy web | every locus ↔ a diplomacy thread |
@@ -378,6 +380,7 @@ python3 tools/tree/make_fruit.py    # write idioms, expressions and anthropology
 python3 tools/tree/make_riddles.py  # write bugtong/ (riddles with two sources) and the Mga Bugtong hub
 python3 tools/tree/make_verse.py    # write tula/ (short verse from public-domain Tagalog books) and a hub per book
 python3 tools/tree/make_cousins.py  # write pinsan/ (Bisaya cousin words beside their Tagalog leaves)
+python3 tools/rehiyon/make_rehiyon.py  # write the Waray wing and the sourced Bisaya/Kapampangan words (data in tools/rehiyon/*_data.py)
 python3 tools/tree/make_usapan.py   # write the Usapan phrase sets (fillers, reactions, dialogues, short forms, po/opo, Taglish)
 python3 tools/tree/make_leaves.py   # write nouns that have Tatoeba evidence
 python3 tools/tree/make_verbs.py    # write verbs whose built forms appear in Tatoeba
@@ -411,7 +414,7 @@ Everything is described in detail in **[`app/README.md`](app/README.md)**. In sh
 | **Balagtasan** | The debates side by side, *Panig 1* and *Panig 2*, with audio. Write your synthesis, then open the lakandiwa's and note what each of you kept. Saved in your progress. *▶ Play the debate* reads Panig 1 then Panig 2 line by line, lighting each line; the lakandiwa joins once you have written your synthesis. Buttons drill the peace word and both sides. *Your own Panig* is a box to write a side of your own. It is a duet: Panig 1 and the lakandiwa speak in Blessica, Panig 2 in Angelo (the second poet), every line a real recording. |
 | **Mga Peg** | Major System encoder, Tagalog and English side by side. *The station pegs, 0 to 99* lists every peg word and the stations that use it (👑 marks a station past 99 reusing a peg); *Peg quiz* asks number → word and word → number. |
 | **Baybayin** | Live transliteration + a reading quiz from your own words. *Trace it* shows each letter of your word big and faint to draw over with a finger or mouse. The quiz goes both ways (Baybayin → word, word → Baybayin). A short note explains how foreign names such as Rose are written by sound. |
-| **Rehiyon** | Bisaya and Kapampangan words: pick the language, then a theme; each word shows its sound, meaning and Tagalog bridge, with a quiz. Kapampangan words also have pictures and seasons. 🔈 reads the regional word with the Filipino voice (close, not a native speaker). The quiz also runs backwards: meaning → regional word. |
+| **Rehiyon** | Bisaya, Kapampangan and Waray words: pick the language, then a theme; each word shows its sound, meaning and Tagalog bridge, with a quiz. Kapampangan words also have pictures and seasons. 🔈 reads the regional word with the Filipino voice (close, not a native speaker). The quiz also runs backwards: meaning → regional word. |
 | **Kultura** | Culture, story and side-wing notes with their vocabulary. Each note says **where it comes from**, and a **Loob muna** box asks for the inside (Filipino) view first, then your own comparison. Notes sit on five shelves (stories; culture and ideas; history and peace; places; connection maps); working folders such as drill banks stay out. It opens on the first story. The *Loob muna* box adds *Setting and feeling* (where, who says it to whom, how it feels). |
 | **Balarila / Salita** | Searchable grammar and word notes; wikilinks open in place. Every grammar note has a **Turo · teach it back** box: say it simply, your own example, where it gets fuzzy, and a sentence that breaks it. Each rule links to its drill, exercises and study guides; each word lists the sentences that use it, with a drill button and, for verbs, a jump to Hurno. Balarila lists rules as a *learning path* (the order the study guides, then the exercises, first use them; A to Z is a choice), each with a plain title from its summary and *Next on the path*. Salita shows each word's drill status (word card box, sentences practised and known) and ●○ dots in the list. |
 | **Rose check** | Which notes lead back to Rose, and by which path. A health card on top: % tied, loose notes, average steps to Rose and how many are more than 3 steps away, with *What is counted* explained. |
@@ -601,7 +604,7 @@ The app never needs a CDN. Leaflet, the map shapes, the barangay outlines and th
 **Online sources, three ways in** (full list with terms in the vault note `Pinagmulan.md`, opened from "sources and credits" at the bottom of every page):
 
 1. **Bundled**: PSA place codes (PSGC) and PSA/NAMRIA barangay outlines, Natural Earth provinces, Tatoeba sentences, Noto script fonts, your recorded audio. `python3 tools/fetch_sources.py` refreshes the PSGC list and the outlines on any computer that reaches github.com and pypi.org (they change every quarter).
-2. **Learn more ↗ links**: every single-word Tagalog note links to Wiktionary and the KWF Diksiyonaryo; Bisaya and Kapampangan words to a Wiktionary search; each locus to its Wikipedia article; pook, places, history, culture and concept notes to a Wikipedia search. They show in the note window, the locus panel and each pook, and open only when tapped.
+2. **Learn more ↗ links**: every single-word Tagalog note links to Wiktionary and the KWF Diksiyonaryo; Bisaya, Kapampangan and Waray words to a Wiktionary search; each locus to its Wikipedia article; pook, places, history, culture and concept notes to a Wikipedia search. They show in the note window, the locus panel and each pook, and open only when tapped.
 3. **Your own links**: a line `learn:: [label](https://...)` in any note adds a link. Markdown links in notes are now clickable too (the Tatoeba numbers in the sentence bank, the Gutenberg shelf and the Lawphil laws in `Pinagmulan`).
 
 ---
@@ -728,7 +731,7 @@ None of the Tagalog has been checked by a teacher yet.
 The full project record (timeline, what is built, decisions with reasons, open items and links) is in **[`Planning/`](Planning/README.md)**.
 
 - ~~**Drill generator**~~ done: `tools/make_drills.py` writes `drills/`. Next: an app room that reads the drill notes.
-- **More regional wings**: ~~Bisaya~~ done (76 words, `rehiyon/bisaya/`); Ilocano next.
+- **More regional wings**: ~~Bisaya~~ done (153 words, `rehiyon/bisaya/`); ~~Waray~~ done (101 words, `rehiyon/waray/`); Ilocano next.
 - **More open data** (see `Pinagmulan` and the research notes): Wiktionary words via kaikki.org, Wikidata facts and NHCP markers by PSGC code, Lingua Libre recordings. They need a network that reaches those sites, so they wait for `fetch_sources.py` to grow on the PC.
 - **Your own seals**: replace proposed station images with real memories.
 - **Vlogger transcripts**: mine NoteGPT transcripts of Filipino vlogs for everyday phrases, without adding the videos themselves to the vault.

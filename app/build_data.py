@@ -1072,7 +1072,7 @@ LOCUS_WIKI = {
     "San Francisco": "Manilatown,_San_Francisco", "Delano": "Delano_grape_strike", "Los Angeles": "Historic_Filipinotown,_Los_Angeles",
     "Saint Malo": "Saint_Malo,_Louisiana", "Hawaii": "Sakadas", "Juneau": "Filipinos_in_Alaska", "Washington DC": "Government_in_exile_of_the_Commonwealth_of_the_Philippines",
 }
-WIKT_LANG = {"Bisaya": ("Cebuano", "Cebuano"), "Kapampangan": ("Kapampangan", "Kapampangan")}
+WIKT_LANG = {"Bisaya": ("Cebuano", "Cebuano"), "Kapampangan": ("Kapampangan", "Kapampangan"), "Waray": ("Waray-Waray", "Waray-Waray")}
 SEARCH_TYPES = {"place", "history", "diplomacy", "culture", "concept"}
 
 

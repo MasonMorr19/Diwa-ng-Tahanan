@@ -19,7 +19,7 @@ verified: "no"
 
 - [[Cebu]] (stations 113–119, *Crossing*): the heart of the language. Its pook [[Pari-an]] and [[Mactan]].
 - [[Bohol]] (57–63): Boholano Bisaya ⚠️. [[Siargao]] (78–84): Bisaya and Surigaonon ⚠️; the island [[Daku]] is named with the Bisaya word for *big*.
-- [[Tacloban]] speaks **Waray**, a different Visayan language: not Bisaya ⚠️.
+- [[Tacloban]] speaks **Waray**, a different Visayan language: not Bisaya. See the [[Waray]] wing.
 
 ## First phrases
 
@@ -45,6 +45,8 @@ verified: "no"
 
 All the cousins, grouped by theme: [[Bisaya cousins]]. Practice: [[ex-40 Bisaya bridge]].
 
+72 more everyday words (body, nature, animals, people, small words), each found in two sources: [[More Bisaya words]].
+
 ## Sources
 
 My own knowledge of Cebuano, checked against general references; every note is marked unverified ⚠️. The vlog notes in [[Buhay probinsya - province life]] gave the first words. To check a word, look it up in Wiktionary (Cebuano section) or ask a speaker.
@@ -62,5 +64,6 @@ Five more words from a @ling_app post, checked against Wiktionary: [[kapoy (Bis)
 - map:: [[Bisaya cousins]]
 - locus:: [[Cebu]], [[Bohol]], [[Siargao]]
 - culture:: [[Buhay probinsya - province life]]
-- also:: [[Kapampangan]]
+- also:: [[Kapampangan]], [[Waray]]
+- map:: [[More Bisaya words]]
 - person:: [[Rose]]
