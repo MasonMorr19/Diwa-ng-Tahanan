@@ -34,6 +34,7 @@ Where the river meets the bay, people gather: traders long ago, the [[Katipunan]
 
 ## Relations
 
+- pook:: [[Divisoria]] · [[Binondo]] (Binondo Church) · [[Intramuros]] (churches and Fort Santiago) · river chain [[Pasig to Maynila]]
 - place:: [[Tondo]]
 - history:: [[Katipunan]], [[Kartilya ng Katipunan]], [[Union Obrera Democratica]], [[PKP 1930]], [[Laguna Copperplate Inscription]]
 - river:: [[Pasig]] · [[Laguna]] (the river ends here) · chain [[Laguna to Maynila]]

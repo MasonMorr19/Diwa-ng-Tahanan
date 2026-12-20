@@ -58,6 +58,7 @@ verified: "no"
 | [[Laguna]] | [[Pansol]] | barangay | 95.1–95.3 | lungsod ng Calamba |
 | [[Maynila]] | [[Divisoria]] | nayon | 99.1–99.3 | lungsod ng Maynila |
 | [[Maynila]] | [[Binondo]] | nayon | 102.1–102.3 | lungsod ng Maynila |
+| [[Maynila]] | [[Intramuros]] · San Agustin, Manila Cathedral, Fort Santiago | nayon | 105.1–105.3 | lungsod ng Maynila |
 | [[Pampanga]] | [[Cabambangan]] | barangay | 106.1–106.3 | bayan ng Bacolor |
 | [[Pampanga]] | [[Santa Lucia]] | barangay | 109.1–109.3 | lungsod ng San Fernando |
 | [[Cebu]] | [[Pari-an]] | barangay | 113.1–113.3 | lungsod ng Cebu |

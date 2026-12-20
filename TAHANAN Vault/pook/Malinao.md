@@ -28,6 +28,11 @@ kind:: barangay (an official unit, with its PSGC code)
 
 - A barangay of Pasig, close to the Pasig River and the old town centre.
 - *Malinaw* means clear; whether the name comes from it is not certain ⚠️.
+- **Pasig Cathedral**, the Cathedral of the Immaculate Conception, stands on **Plaza Rizal in Barangay Malinao** (Wikipedia; GCatholic). It is the church of Rose's home station.
+- The **Augustinians** founded the parish on **2 July 1573**, the same day as the town of Pasig, after a first mission at Pinagbuhatan in 1572 (Wikipedia, one source ⚠️).
+- It became a **cathedral in 2003**, when the Diocese of Pasig was created (Wikipedia: 21 August 2003; GCatholic: "cath. 2003").
+- During the British occupation of Manila (1762–1764) the church was used as British military headquarters (Wikipedia, one source ⚠️). A seven-year restoration ended on 25 March 2022.
+- On the river walk, this is where the Pasig River chain begins: [[Pasig to Maynila]].
 - PSGC code **1381200010** (Philippine Statistics Authority place code).
 
 ## Rooms
