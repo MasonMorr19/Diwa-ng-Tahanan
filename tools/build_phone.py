@@ -114,8 +114,9 @@ NAME_RE = r"(?:(?<=\\[nt])|(?<![A-Za-z])){}(?![A-Za-z])"
 PRIVATE_WORDS = ("Araw natin", "monthsary", "became official", '"rose_day"', "home church")
 PRIVATE_RES = [
     r" ?Our own rhythm sits on top:[^.]*?Agosto 1(?:\*\*|</strong>)?\.",  # summary sentence
-    r"<tr><td>Agosto</td><td>1</td><td><strong>Araw natin</strong>.*?</tr>",  # html table row
-    r"\| Agosto \| 1 \| \*\*Araw natin\*\* \|[^\n]*\n",  # md table row
+    # the month may be a plain word or a link ([[Agosto]] / <a ...>Agosto</a>)
+    r"<tr><td>(?:<a [^>]*>)?Agosto(?:</a>)?</td><td>1</td><td><strong>Araw natin</strong>.*?</tr>",  # html table row
+    r"\| (?:\[\[)?Agosto(?:\]\])? \| 1 \| \*\*Araw natin\*\* \|[^\n]*\n",  # md table row
     r"<li>monthsary::.*?</li>\n?", r"- monthsary::[^\n]*\n",  # relation line
     # Rose's own church (a pook's "## Rose" section with a home-church:: field): private copy only
     r'<h3>Rose</h3>\n<div class="field"><span class="k">home-church</span>.*?</div>\n?',
