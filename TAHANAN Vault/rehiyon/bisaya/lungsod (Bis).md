@@ -35,6 +35,7 @@ The same word as Tagalog *lungsod*, but in Bisaya it means any town.
 - wing:: [[Bisaya]]
 - tl-note:: [[bayan]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- same-form:: [[lungsod]] · Tagalog has the same spelling: true twin, same meaning · map [[Kambal at linlang]]
 
 ## My palace
 

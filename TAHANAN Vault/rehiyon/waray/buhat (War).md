@@ -38,6 +38,7 @@ Waray **buhat** = Tagalog [[gawa]]
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[gawa]]
+- same-form:: [[buhat]] · Tagalog has the same spelling: cousin, meaning drifted · map [[Kambal at linlang]]
 
 ## My palace
 

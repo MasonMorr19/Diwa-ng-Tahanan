@@ -38,6 +38,7 @@ Bisaya **hain** = Tagalog [[saan]]
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[saan]]
+- same-form:: [[hain]] · Tagalog has the same spelling: false friend, different meaning · map [[Kambal at linlang]]
 
 ## My palace
 

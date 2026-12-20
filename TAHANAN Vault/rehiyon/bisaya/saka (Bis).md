@@ -42,6 +42,7 @@ Mix-up! In Tagalog *saka* means and then, and also.
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[akyat]]
+- same-form:: [[saka]] · Tagalog has the same spelling: false friend, different meaning · map [[Kambal at linlang]]
 
 ## My palace
 

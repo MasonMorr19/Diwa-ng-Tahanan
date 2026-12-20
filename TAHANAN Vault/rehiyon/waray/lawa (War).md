@@ -41,6 +41,7 @@ Mix-up! In Tagalog *lawa* is a lake (Waray: *danaw*).
 - wing:: [[Waray]]
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
+- same-form:: [[lawa]] · Tagalog has the same spelling: false friend, different meaning · map [[Kambal at linlang]]
 
 ## My palace
 

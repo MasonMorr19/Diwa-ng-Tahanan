@@ -41,6 +41,7 @@ Mix-up! In Tagalog *paa* is the foot.
 - wing:: [[Bisaya]]
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
+- same-form:: [[paa]] · Tagalog has the same spelling: cousin, meaning drifted · map [[Kambal at linlang]]
 
 ## My palace
 
