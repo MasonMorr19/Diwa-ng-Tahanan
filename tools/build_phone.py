@@ -111,12 +111,15 @@ PUBLIC_NAME = ("Belle", "Bea")
 NAME_RE = r"(?:(?<=\\[nt])|(?<![A-Za-z])){}(?![A-Za-z])"
 
 
-PRIVATE_WORDS = ("Araw natin", "monthsary", "became official", '"rose_day"')
+PRIVATE_WORDS = ("Araw natin", "monthsary", "became official", '"rose_day"', "home church")
 PRIVATE_RES = [
     r" ?Our own rhythm sits on top:[^.]*?Agosto 1(?:\*\*|</strong>)?\.",  # summary sentence
     r"<tr><td>Agosto</td><td>1</td><td><strong>Araw natin</strong>.*?</tr>",  # html table row
     r"\| Agosto \| 1 \| \*\*Araw natin\*\* \|[^\n]*\n",  # md table row
     r"<li>monthsary::.*?</li>\n?", r"- monthsary::[^\n]*\n",  # relation line
+    # Rose's own church (a pook's "## Rose" section with a home-church:: field): private copy only
+    r'<h3>Rose</h3>\n<div class="field"><span class="k">home-church</span>.*?</div>\n?',
+    r"## Rose\n\nhome-church::[^\n]*\n",
 ]
 
 
@@ -241,6 +244,10 @@ def make_public(out, data):
     if isinstance(d.get("tree"), dict):
         d["tree"].pop("rose_day", None)
     d.setdefault("meta", {})["public"] = True
+    for P in d.get("pook", []):
+        for k in ("html", "facts_html"):
+            if isinstance(P.get(k), str):
+                P[k] = scrub_private(P[k])
     for notes in d.get("collections", {}).values():
         for n in notes if isinstance(notes, list) else []:
             for k in ("summary", "md", "html"):

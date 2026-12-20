@@ -96,7 +96,7 @@ verified: "no"
 | 19.3 | Pista at handaan | Fiestas and parties | 11 | 15 | growing | 9 / 2 / 0 | 0 | 55 |
 | 19.4 | Kuwento at sining | Stories, film and art | 9 | 15 | growing | 7 / 2 / 0 | 0 | 61 |
 | **20** | **[[Sanga 20 - Pananampalataya at paniniwala\|Pananampalataya at paniniwala]]** | **Faith, ritual and belief** · OCM 770 Religious beliefs, 780 Religious practices | | | | | | |
-| 20.1 | Simbahan at dasal | Church and prayer | 17 | 20 | full | 16 / 1 / 0 | 1 | 22 |
+| 20.1 | Simbahan at dasal | Church and prayer | 20 | 20 | full | 19 / 1 / 0 | 1 | 22 |
 | 20.2 | Espiritu at pamahiin | Spirits and superstitions | 9 | 15 | growing | 8 / 0 / 1 | 2 | 3 |
 | **21** | **[[Sanga 21 - Siklo ng buhay\|Siklo ng buhay]]** | **Life cycle** · OCM 840 Reproduction, 850 Infancy, 860 Socialisation, 760 Death | | | | | | |
 | 21.1 | Pagsilang at paglaki | Birth and growing up | 12 | 15 | full | 9 / 2 / 1 | 2 | 157 |
@@ -144,7 +144,7 @@ verified: "no"
 | 34.2 | Tulong at sakuna | Welfare and disaster aid | 8 | 15 | growing | 6 / 1 / 1 | 0 | 81 |
 | 34.3 | Pandarayuhan at OFW | Migration and work abroad | 5 | 15 | thin | 5 / 0 / 0 | 0 | 114 |
 
-Filled: 1238 of 1818 target slots (68 %). Idioms and expressions: 117.
+Filled: 1241 of 1818 target slots (68 %). Idioms and expressions: 117.
 
 Status: bare under 25 %, thin under 50 %, growing under 80 %, full from 80 %.
 
