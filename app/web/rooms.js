@@ -1155,6 +1155,71 @@ function mdSections(md) {
 function verseLines(lines) {
   return (lines || []).map((ln) => /^-\s+\*(.+?)\*\s+·\s+(.+)$/.exec(ln.trim())).filter(Boolean).map((m) => ({ tl: m[1], en: m[2] }));
 }
+/* ---------------- Butas: the gap drill ----------------
+   Real Tatoeba sentences with one word hidden; the choices are the words a learner really mixes up
+   (ang/ng/sa, si/ni/kay, ng/nang, the three aspect forms). Spaced like the drill: boxes 0,1,2,4,8,16 days. */
+R.butas = {
+  label: 'Butas', tl: 'fill the gap',
+  render(ctx, arg, q) {
+    const { D, esc, view, spk, today, toast } = ctx;
+    const P = ctx.P;
+    const B = D.butas;
+    if (!B || !(B.items || []).length) { view.innerHTML = '<h1>Butas</h1><p class="sub">No gaps yet. Run tools/butas/make_butas.py.</p>'; return; }
+    P.butas = P.butas || {};
+    const DAYS = [0, 1, 2, 4, 8, 16];
+    const addDays = (d, n) => { const x = new Date(d + 'T12:00:00'); x.setDate(x.getDate() + n); return x.toISOString().slice(0, 10); };
+    const t = today();
+    const set = q.get('set') || 'all';
+    const NAMES = { all: 'All', markers: 'ang · ng · sa', personal: 'si · ni · kay', nang: 'ng · nang', aspect: 'aspect' };
+    const pool = B.items.filter((x) => set === 'all' || x.set === set);
+    // a fixed daily shuffle, so the order changes each day but not on every click
+    let seed = 0; for (const c of t + set) seed = (seed * 31 + c.charCodeAt(0)) >>> 0;
+    const rnd = () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
+    const mix = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+    const due = pool.filter((x) => P.butas[x.id] && P.butas[x.id].due <= t);
+    const cap = (P.settings && P.settings.newPerDay) || 10;
+    const newToday = Object.values(P.butas).filter((v) => v.first === t).length;
+    const fresh = mix(pool.filter((x) => !P.butas[x.id])).slice(0, Math.max(0, cap - newToday));
+    const queue = mix(due).concat(fresh);
+    const seen = Object.keys(P.butas).length;
+    const head = `<p class="eyebrow">Butas · fill the gap</p><h1>Which word fits the gap?</h1>
+      <p class="sub">Real sentences from Tatoeba with one small word hidden. The English tells you the meaning; the choices are the words learners really mix up. A wrong answer shows the rule.</p>
+      <div class="row" style="flex-wrap:wrap;gap:6px">${Object.keys(NAMES).map((k) => `<a class="btn${k === set ? ' primary' : ''}" href="#/butas?set=${k}">${esc(NAMES[k])}${k !== 'all' && B.sets[k] ? ` <small>(${B.sets[k].count})</small>` : ''}</a>`).join('')}</div>
+      <p class="small muted" style="margin-top:8px">${due.length} to review · ${fresh.length} new today · ${seen} of ${B.items.length} met so far</p>`;
+    if (!queue.length) { view.innerHTML = head + '<div class="panel"><p>Tapos na! Nothing due in this set today. Come back tomorrow, or pick another set.</p></div>'; return; }
+    const it = queue[0];
+    const rule = B.sets[it.set] || {};
+    view.innerHTML = head + `<div class="panel">
+      <p class="eyebrow">${esc(NAMES[it.set] || it.set)}${P.butas[it.id] ? ' · box ' + P.butas[it.id].box : ' · new'}</p>
+      <p class="tl-line" style="font-size:2rem;line-height:1.4;margin:8px 0" id="bzS">${esc(it.a)}<span style="border-bottom:3px solid var(--gold,#d9b15f);padding:0 1.2em">&nbsp;</span>${esc(it.b)}</p>
+      <p class="muted" style="font-size:1.15rem">${esc(it.en)}</p>
+      <div class="row" style="flex-wrap:wrap;gap:10px;margin-top:12px" id="bzC">${mix(it.choices).map((c) => `<button class="btn" style="font-size:1.4rem;min-width:7em" data-c="${esc(c)}">${esc(c)}</button>`).join('')}</div>
+      <div id="bzR" style="margin-top:14px"></div></div>`;
+    const full = it.a + it.answer + it.b;
+    view.querySelectorAll('#bzC [data-c]').forEach((b) => {
+      b.onclick = () => {
+        const ok = b.dataset.c === it.answer;
+        view.querySelectorAll('#bzC [data-c]').forEach((x) => { x.disabled = true; if (x.dataset.c === it.answer) x.classList.add('primary'); });
+        if (!ok) b.style.borderColor = 'var(--ember,#c0675c)';
+        const st = P.butas[it.id] || { box: 0, first: t };
+        st.box = ok ? Math.min(DAYS.length - 1, st.box + 1) : 0;
+        st.due = addDays(t, ok ? DAYS[st.box] : 0); st.last = t;
+        if (!ok) st.misses = (st.misses || 0) + 1;
+        P.butas[it.id] = st;
+        ctx.logToday('reviews'); if (ok) ctx.logToday('correct'); ctx.saveP();
+        document.getElementById('bzS').innerHTML = esc(it.a) + `<b style="color:var(--gold,#d9b15f)">${esc(it.answer)}</b>` + esc(it.b) + ' ' + spk(full);
+        document.getElementById('bzR').innerHTML = `<p style="font-size:1.2rem">${ok ? '✓ Tama!' : '✗ Not quite. The word is <b>' + esc(it.answer) + '</b>.'}</p>
+          ${ok ? '' : `<div class="callout"><div class="callout-title">The rule</div><p>${esc(rule.rule || '')}</p><p class="small">${(rule.grammar || []).map((g) => `<a data-note="${esc(g)}">${esc(g)}</a>`).join(' · ')}</p></div>`}
+          <div class="row" style="gap:10px;margin-top:10px"><button class="btn primary" id="bzN">Next →</button>
+          <button class="btn" id="bzF" title="Saved in your progress, so the sentence can be checked">Two answers fit?</button>
+          <a class="small muted" href="https://tatoeba.org/en/sentences/show/${encodeURIComponent(it.src)}" target="_blank" rel="noopener">Tatoeba #${esc(it.src)}</a></div>`;
+        document.getElementById('bzN').onclick = () => ctx.view && R.butas.render(ctx, arg, q);
+        document.getElementById('bzF').onclick = () => { P.butasFlags = P.butasFlags || {}; P.butasFlags[it.id] = { date: t, picked: b.dataset.c }; ctx.saveP(); toast('Flagged for checking'); };
+      };
+    });
+  },
+};
+
 /* ---------------- Rasadkhana ni Rose: derive the rule yourself ----------------
    Evidence first, your own rule second, a test on new roots, then the grammarian's rule and the
    word that breaks it. A star lights when you have written a rule and looked for its counterexample. */
