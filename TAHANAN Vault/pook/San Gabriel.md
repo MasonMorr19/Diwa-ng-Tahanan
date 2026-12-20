@@ -28,6 +28,10 @@ kind:: barangay (an official unit, with its PSGC code)
 
 - A barangay of the City of Malolos, the capital of Bulacan.
 - Barasoain Church stands here ⚠️; the Malolos Congress first met in it on 15 September 1898. See [[Malolos Republic]].
+- **Barasoain Church**: the parish was founded in **1859**, when Barasoain was separated from Malolos; the present church was begun in **1885**, after a fire in 1884 (Wikipedia; the parish's own history page). Wikipedia says it was finished in 1888 (one source ⚠️).
+- Declared a **National Shrine** by Presidential Decree No. 260, approved **1 August 1973** (the decree on Lawphil; Wikipedia).
+- The First Philippine Republic was inaugurated here on **23 January 1899** (Wikipedia; the parish history page). The church sits at Paseo del Congreso; that it is inside this barangay is our reading of the map ⚠️.
+- In the church wing: the church where a nation's congress met is a place of *pag-uusap* (talking things through) as well as prayer. See [[Santa Rosa I (Marilao)]] and [[San Jose (Bulakan)]].
 - PSGC code **0301410042** (Philippine Statistics Authority place code).
 
 ## Rooms

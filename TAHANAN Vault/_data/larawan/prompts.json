@@ -3,9 +3,9 @@
  "style": "storybook illustration, warm colours",
  "counts": {
   "station": 182,
-  "chain": 32,
+  "chain": 33,
   "opposite": 34,
-  "pook": 165
+  "pook": 174
  },
  "items": [
   {
@@ -2810,6 +2810,17 @@
    "file": "ch-pasig-to-bulacan.jpg"
   },
   {
+   "id": "ch-pasig-to-maynila",
+   "kind": "chain",
+   "from": "Pasig",
+   "to": "Maynila",
+   "title": "Pasig → Maynila",
+   "prompt": "A long road from Pasig to Maynila, both places visible at once. Mood: the river of churches: from a young woman seen from behind with a red rose in her hair and her cathedral to the bay.",
+   "seed": 1482581165,
+   "negative": "photograph of a real person, celebrity likeness, face close-up, gore, blood, weapons pointed at people, nudity, blurry, extra limbs, watermark",
+   "file": "ch-pasig-to-maynila.jpg"
+  },
+  {
    "id": "ch-pasig-to-zambales",
    "kind": "chain",
    "from": "Pasig",
@@ -3463,6 +3474,51 @@
    "file": "pk-11-3-poblacion-santa-maria-bintana.jpg"
   },
   {
+   "id": "pk-14-1-san-jose-bulakan-pintuan",
+   "kind": "pook",
+   "locus": "Bulacan",
+   "pook": "San Jose (Bulakan)",
+   "room": "14.1",
+   "stair": "To Intend",
+   "word": "simbahan",
+   "meaning": "church · pupunta sa simbahan = will go to church",
+   "title": "14.1 · San Jose (Bulakan) · Pintuan · simbahan",
+   "prompt": "the old stone church with its square bell tower, smoke-dark stones from the fire of 1762 at the base. Also visible: let's go · at the door. A young courier with a bundle of papers under his shirt.",
+   "seed": 2015646334,
+   "negative": "photograph of a real person, celebrity likeness, face close-up, gore, blood, weapons pointed at people, nudity, blurry, extra limbs, watermark",
+   "file": "pk-14-1-san-jose-bulakan-pintuan.jpg"
+  },
+  {
+   "id": "pk-14-2-san-jose-bulakan-sala",
+   "kind": "pook",
+   "locus": "Bulacan",
+   "pook": "San Jose (Bulakan)",
+   "room": "14.2",
+   "stair": "To Intend",
+   "word": "awit",
+   "meaning": "song · aawit = will sing",
+   "title": "14.2 · San Jose (Bulakan) · Sala · awit",
+   "prompt": "May evening: children carrying flowers up the aisle to the Virgin. Also visible: let's go · in the main room: everyone joins in. An old priest with a small songbook in Tagalog. He lifts the book and the children start the Flores de Mayo song.",
+   "seed": 2147079361,
+   "negative": "photograph of a real person, celebrity likeness, face close-up, gore, blood, weapons pointed at people, nudity, blurry, extra limbs, watermark",
+   "file": "pk-14-2-san-jose-bulakan-sala.jpg"
+  },
+  {
+   "id": "pk-14-3-san-jose-bulakan-bintana",
+   "kind": "pook",
+   "locus": "Bulacan",
+   "pook": "San Jose (Bulakan)",
+   "room": "14.3",
+   "stair": "To Intend",
+   "word": "alala",
+   "meaning": "memory · aalalahanin = will remember",
+   "title": "14.3 · San Jose (Bulakan) · Bintana · alala",
+   "prompt": "through the window: the two bronze busts side by side in the churchyard. Also visible: let's go · at the window: time to go home. a young woman seen from behind with a red rose in her hair, setting a sampaguita garland on the bust.",
+   "seed": 287809028,
+   "negative": "photograph of a real person, celebrity likeness, face close-up, gore, blood, weapons pointed at people, nudity, blurry, extra limbs, watermark",
+   "file": "pk-14-3-san-jose-bulakan-bintana.jpg"
+  },
+  {
    "id": "pk-15-1-poblacion-i-marilao-pintuan",
    "kind": "pook",
    "locus": "Marilao",
@@ -3551,6 +3607,51 @@
    "seed": 41058760,
    "negative": "photograph of a real person, celebrity likeness, face close-up, gore, blood, weapons pointed at people, nudity, blurry, extra limbs, watermark",
    "file": "pk-18-3-tabing-ilog-bintana.jpg"
+  },
+  {
+   "id": "pk-21-1-santa-rosa-i-marilao-pintuan",
+   "kind": "pook",
+   "locus": "Marilao",
+   "pook": "Santa Rosa I (Marilao)",
+   "room": "21.1",
+   "stair": "To Intend",
+   "word": "awa",
+   "meaning": "mercy · hihingi ng awa = will ask for mercy",
+   "title": "21.1 · Santa Rosa I (Marilao) · Pintuan · awa",
+   "prompt": "the giant white Divine Mercy statue, rays of red and pale light pouring from its heart over the gate. Also visible: heat · at the door. A pilgrim with a fever, wrapped in a towel.",
+   "seed": 407391716,
+   "negative": "photograph of a real person, celebrity likeness, face close-up, gore, blood, weapons pointed at people, nudity, blurry, extra limbs, watermark",
+   "file": "pk-21-1-santa-rosa-i-marilao-pintuan.jpg"
+  },
+  {
+   "id": "pk-21-2-santa-rosa-i-marilao-sala",
+   "kind": "pook",
+   "locus": "Marilao",
+   "pook": "Santa Rosa I (Marilao)",
+   "room": "21.2",
+   "stair": "To Intend",
+   "word": "dasal",
+   "meaning": "prayer · magdadasal = will pray",
+   "title": "21.2 · Santa Rosa I (Marilao) · Sala · dasal",
+   "prompt": "the church at three in the afternoon, fans turning, people kneeling in rows. Also visible: heat · in the main room: the warm candle flame. a young woman seen from behind with a red rose in her hair, a rosary in her hands.",
+   "seed": 1435903792,
+   "negative": "photograph of a real person, celebrity likeness, face close-up, gore, blood, weapons pointed at people, nudity, blurry, extra limbs, watermark",
+   "file": "pk-21-2-santa-rosa-i-marilao-sala.jpg"
+  },
+  {
+   "id": "pk-21-3-santa-rosa-i-marilao-bintana",
+   "kind": "pook",
+   "locus": "Marilao",
+   "pook": "Santa Rosa I (Marilao)",
+   "room": "21.3",
+   "stair": "To Intend",
+   "word": "tiwala",
+   "meaning": "trust · magtitiwala = will trust",
+   "title": "21.3 · Santa Rosa I (Marilao) · Bintana · tiwala",
+   "prompt": "from the Little Poland museum window: the garden, the Calvary hill, and the statue's back against the evening sky. Also visible: heat · at the window: the cooled evening air. St Maximilian Kolbe's replica cell, door open.",
+   "seed": 482348257,
+   "negative": "photograph of a real person, celebrity likeness, face close-up, gore, blood, weapons pointed at people, nudity, blurry, extra limbs, watermark",
+   "file": "pk-21-3-santa-rosa-i-marilao-bintana.jpg"
   },
   {
    "id": "pk-22-1-monumento-pintuan",
@@ -4676,6 +4777,51 @@
    "seed": 159182326,
    "negative": "photograph of a real person, celebrity likeness, face close-up, gore, blood, weapons pointed at people, nudity, blurry, extra limbs, watermark",
    "file": "pk-102-3-binondo-bintana.jpg"
+  },
+  {
+   "id": "pk-105-1-intramuros-pintuan",
+   "kind": "pook",
+   "locus": "Maynila",
+   "pook": "Intramuros",
+   "room": "105.1",
+   "stair": "To Intend",
+   "word": "simbahan",
+   "meaning": "church · bibisitahin = will visit",
+   "title": "105.1 · Intramuros · Pintuan · simbahan",
+   "prompt": "San Agustin's heavy carved wooden doors, the oldest stone church standing. Also visible: ilaw wearing a korona · at the door. An Augustinian friar with a ring of iron keys. He unlocks the door with a lamp (ilaw) on a crown-shaped hook.",
+   "seed": 1755767094,
+   "negative": "photograph of a real person, celebrity likeness, face close-up, gore, blood, weapons pointed at people, nudity, blurry, extra limbs, watermark",
+   "file": "pk-105-1-intramuros-pintuan.jpg"
+  },
+  {
+   "id": "pk-105-2-intramuros-sala",
+   "kind": "pook",
+   "locus": "Maynila",
+   "pook": "Intramuros",
+   "room": "105.2",
+   "stair": "To Intend",
+   "word": "dasal",
+   "meaning": "prayer · magdadasal = will pray",
+   "title": "105.2 · Intramuros · Sala · dasal",
+   "prompt": "the nave of Manila Cathedral, rebuilt again and again, light pouring through the rose window. Also visible: ilaw wearing a korona · in the main room: the rose window's light.",
+   "seed": 1243562808,
+   "negative": "photograph of a real person, celebrity likeness, face close-up, gore, blood, weapons pointed at people, nudity, blurry, extra limbs, watermark",
+   "file": "pk-105-2-intramuros-sala.jpg"
+  },
+  {
+   "id": "pk-105-3-intramuros-bintana",
+   "kind": "pook",
+   "locus": "Maynila",
+   "pook": "Intramuros",
+   "room": "105.3",
+   "stair": "To Intend",
+   "word": "alala",
+   "meaning": "memory · aalalahanin = will remember",
+   "title": "105.3 · Intramuros · Bintana · alala",
+   "prompt": "from the fort's wall: bronze footprints crossing the courtyard toward the gate. Also visible: ilaw wearing a korona · at the window: the lamp with the poem. Rizal, writing by a small lamp the night before. He hides a folded poem inside the lamp.",
+   "seed": 1579225263,
+   "negative": "photograph of a real person, celebrity likeness, face close-up, gore, blood, weapons pointed at people, nudity, blurry, extra limbs, watermark",
+   "file": "pk-105-3-intramuros-bintana.jpg"
   },
   {
    "id": "pk-106-1-cabambangan-pintuan",

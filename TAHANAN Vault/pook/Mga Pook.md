@@ -21,7 +21,7 @@ verified: "no"
 
 - **A · three stations:** each pook has three small stations, numbered after its parent station: 29.1, 29.2, 29.3. The palace keeps its 182 numbers.
 - **C · rooms:** the three stations are rooms of a house: *pintuan* (door), *sala* (main room), *bintana* (window). You step in, sit, and look out.
-- **D · the seven stairs go on inside:** the first pook of a locus carries stairs I–III (be, live, think), the second carries IV–VI (imagine, reason, understand); the parent locus keeps VII (intend).
+- **D · the seven stairs go on inside:** the first pook of a locus carries stairs I–III (be, live, think), the second carries IV–VI (imagine, reason, understand); the parent locus keeps VII (intend). A third pook, where a locus has one (a church or shrine), hangs from station VII and speaks in the contemplated aspect: what you *will* do.
 - **The grammar:** every door sentence nests the place: *Nasa lungsod ng Pasig ang Barangay Kapitolyo.* See [[place-nesting]].
 
 ## Every pook
@@ -32,8 +32,10 @@ verified: "no"
 | [[Pinellas Park]] | [[Broderick Park]] | nayon | 4.1–4.3 | lungsod ng Pinellas Park |
 | [[Bulacan]] | [[San Gabriel]] | barangay | 8.1–8.3 | lungsod ng Malolos |
 | [[Bulacan]] | [[Poblacion (Santa Maria)]] | barangay | 11.1–11.3 | bayan ng Santa Maria |
+| [[Bulacan]] | [[San Jose (Bulakan)]] · Asuncion church | barangay | 14.1–14.3 | bayan ng Bulakan |
 | [[Marilao]] | [[Poblacion I (Marilao)]] | barangay | 15.1–15.3 | bayan ng Marilao |
 | [[Marilao]] | [[Tabing Ilog]] | barangay | 18.1–18.3 | bayan ng Marilao |
+| [[Marilao]] | [[Santa Rosa I (Marilao)]] · Divine Mercy Shrine | barangay | 21.1–21.3 | bayan ng Marilao |
 | [[Caloocan]] | [[Monumento]] | nayon | 22.1–22.3 | lungsod ng Caloocan |
 | [[Caloocan]] | [[Bagong Barrio]] | nayon | 25.1–25.3 | lungsod ng Caloocan |
 | [[Pasig]] | [[Kapitolyo]] | barangay | 29.1–29.3 | lungsod ng Pasig |
@@ -59,6 +61,7 @@ verified: "no"
 | [[Laguna]] | [[Pansol]] | barangay | 95.1–95.3 | lungsod ng Calamba |
 | [[Maynila]] | [[Divisoria]] | nayon | 99.1–99.3 | lungsod ng Maynila |
 | [[Maynila]] | [[Binondo]] | nayon | 102.1–102.3 | lungsod ng Maynila |
+| [[Maynila]] | [[Intramuros]] · San Agustin, Manila Cathedral, Fort Santiago | nayon | 105.1–105.3 | lungsod ng Maynila |
 | [[Pampanga]] | [[Cabambangan]] | barangay | 106.1–106.3 | bayan ng Bacolor |
 | [[Pampanga]] | [[Santa Lucia]] | barangay | 109.1–109.3 | lungsod ng San Fernando |
 | [[Pampanga]] | [[Angeles]] | nayon | 112.1–112.3 | lalawigan ng Pampanga |
