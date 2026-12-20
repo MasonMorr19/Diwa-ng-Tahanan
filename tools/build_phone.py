@@ -245,6 +245,11 @@ def make_public(out, data):
     if isinstance(d.get("tree"), dict):
         d["tree"].pop("rose_day", None)
     d.setdefault("meta", {})["public"] = True
+    # Tingin ng Dayuhan (the outsider's gaze) stays in the private copy only: no rows, no hub, no index entry
+    d.pop("tingin", None)
+    d.get("collections", {}).pop("tingin", None)
+    for k in [k for k, v in d.get("index", {}).items() if str(v.get("path", "")).startswith("tingin/")]:
+        d["index"].pop(k, None)
     for P in d.get("pook", []):
         for k in ("html", "facts_html"):
             if isinstance(P.get(k), str):
@@ -263,6 +268,8 @@ def make_public(out, data):
         p.write_text(t, encoding="utf-8")
     for bad in PRIVATE_WORDS:
         assert bad.lower() not in data.lower(), f"{bad!r} still in the public data"
+    for bad in ("Tingin ng Dayuhan", "learningarena/Anthropology"):  # the outsider's gaze: private copy only
+        assert bad not in data, f"{bad!r} is in the public data"
     for f in [out / "data" / "app_data.js", *(out / n for n in ("index.html", "tahanan-app.html", "rooms.js"))]:
         body = data if f.name == "app_data.js" else f.read_text(encoding="utf-8")
         assert old not in body, f"{old} still in {f.name}"

@@ -1,0 +1,1003 @@
+{
+ "source": "learningarena/Anthropology",
+ "licence": "Apache-2.0",
+ "counts": {
+  "rows": 25516,
+  "not_clean": 7608,
+  "philippine": 143,
+  "dropped_harm": 73,
+  "kept": 70
+ },
+ "rows": [
+  {
+   "idx": 8476,
+   "type": "multi-choice",
+   "input": "Which religious orders were active in the Philippines during the period described in the text?\n Options:\nA: Augustinians, B: Dominicans, C: Recollects, D: Jesuits, E: Franciscans, F: Benedictines",
+   "output": "Answer:\nA, B, C, D\n\nExplanation:\nA, B, C, and D are correct because the Augustinians, Dominicans, Recollects, and Jesuits were active in the Philippines during the period described. The Franciscans and Benedictines are not mentioned as active during this specific period.",
+   "ocm": [
+    {
+     "code": "770",
+     "name": "Religious beliefs"
+    }
+   ],
+   "kept_because": "Philippines"
+  },
+  {
+   "idx": 9171,
+   "type": "judge",
+   "input": "The suppression of North Bornean corsairs by Keppel and Brooke led to a complete end to piracy in the region.",
+   "output": "Answer:\nFalse\n\nExplanation:\nThe suppression of North Bornean corsairs by Keppel and Brooke did not completely eradicate piracy in the region. While it significantly reduced the presence of corsairs in North Borneo, piracy continued to be a problem, particularly in the inland waters. The Bajau rovers of Celebes and the Balagnini of the Sulu Archipelago were still active and posed a significant threat to maritime safety in the area, indicating that piracy remained a persistent issue despite the efforts to control it.",
+   "ocm": [
+    {
+     "code": "100",
+     "name": "Orientation"
+    }
+   ],
+   "kept_because": "Sulu"
+  },
+  {
+   "idx": 9466,
+   "type": "judge",
+   "input": "The native Filipinos, particularly the Tagal and Visaya, are known for their unpredictable and incomprehensible behavior, which has been noted by long-term observers and residents.",
+   "output": "Answer:\nTrue\n\nExplanation:\nThis statement is true because the behavior of native Filipinos, especially the Tagal and Visaya, has been described as unpredictable and difficult to understand by both foreign and long-term residents. This characterization stems from the complex interplay of cultural, historical, and social factors. The long history of colonial rule, the influence of Catholicism, and the preservation of traditional beliefs have contributed to a unique and sometimes enigmatic temperament. Observers have noted that the natives can be outwardly compliant with colonial norms while secretly maintaining their own beliefs and practices, leading to a perception of unpredictability.",
+   "ocm": [
+    {
+     "code": "770",
+     "name": "Religious beliefs"
+    },
+    {
+     "code": "660",
+     "name": "Political behaviour"
+    }
+   ],
+   "kept_because": "Filipinos"
+  },
+  {
+   "idx": 9613,
+   "type": "open",
+   "input": "Where do the Aeta people primarily live in the Philippines?",
+   "output": "Answer:\nIn the mountainous districts of the larger islands and some of the smaller islands\n\nExplanation:\nThe Aeta people primarily inhabit the mountainous regions of the larger islands in the Philippines, as well as some of the smaller islands. This geographical distribution reflects their adaptation to high-altitude environments and their historical retreat to these areas.",
+   "ocm": [
+    {
+     "code": "100",
+     "name": "Orientation"
+    }
+   ],
+   "kept_because": "Aeta"
+  },
+  {
+   "idx": 9803,
+   "type": "open",
+   "input": "What is the primary language family of the Oceanic Mongols?",
+   "output": "Answer:\nAustronesian (Oceanic or Malayo-Polynesian)\n\nExplanation:\nThe primary language family of the Oceanic Mongols, also known as the Malayans, is Austronesian, which is also referred to as Oceanic or Malayo-Polynesian. This language family is widespread across the regions inhabited by these peoples, including Indonesia, the Philippines, and other Pacific islands. Austronesian languages are characterized by their agglutinative structure, where words are formed by combining morphemes, and they share many common roots and grammatical features.",
+   "ocm": [
+    {
+     "code": "590",
+     "name": "Family"
+    },
+    {
+     "code": "190",
+     "name": "Language"
+    }
+   ],
+   "kept_because": "Philippines"
+  },
+  {
+   "idx": 9916,
+   "type": "open",
+   "input": "What script do the Sulu people use, and how does it differ from the script used by the Palawan natives?",
+   "output": "Answer:\nArabic script; Devanagari variant\n\nExplanation:\nThe Sulu people use the Arabic script, which is common among Muslim populations. In contrast, the Palawan natives use a variant of the Devanagari script, which is derived directly from the Javanese script. This difference in script reflects the diverse cultural and linguistic influences in the region.",
+   "ocm": [
+    {
+     "code": "100",
+     "name": "Orientation"
+    }
+   ],
+   "kept_because": "Sulu"
+  },
+  {
+   "idx": 10071,
+   "type": "judge",
+   "input": "The Sulu people, despite being baptized, continue to maintain their traditional practices and beliefs, such as keeping harems and recognizing multiple gods.",
+   "output": "Answer:\nTrue\n\nExplanation:\nThe Sulu people, even after undergoing baptism, continue to adhere to their traditional customs and beliefs. They maintain harems and may recognize multiple deities, blending their indigenous religious practices with elements of Christianity and Islam.",
+   "ocm": [
+    {
+     "code": "770",
+     "name": "Religious beliefs"
+    }
+   ],
+   "kept_because": "Sulu"
+  },
+  {
+   "idx": 10161,
+   "type": "fill",
+   "input": "The _Moros_ are comprised of the ________ exclusively, some of whom are Malayans and some true Malays.",
+   "output": "Answer:\nMuhammadans\n\nExplanation:\nThe Moros are a group of people who are exclusively Muhammadans, or Muslims. This group includes both Malayans, who are primarily found in Mindanao, Basilan, and Palawan, and true Malays, who are mainly in the Sulu archipelago. The term 'Moros' is a historical designation used to describe these Muslim communities, reflecting their religious and cultural identity in the Philippines.",
+   "ocm": [
+    {
+     "code": "770",
+     "name": "Religious beliefs"
+    }
+   ],
+   "kept_because": "Moros"
+  },
+  {
+   "idx": 10183,
+   "type": "open",
+   "input": "According to G. Friederici, from which part of Indonesia did the Melanesians originate?",
+   "output": "Answer:\nThe Southern Islands of the Philippine group, through the Minahasa peninsula of Celebes, to the Moluccas in the neighbourhood of Buru and Ceram\n\nExplanation:\nG. Friederici posits that the Melanesians originated from a specific region in Indonesia, which includes the Southern Islands of the Philippine group, the Minahasa peninsula of Celebes, and the Moluccas, particularly the areas around Buru and Ceram. This area was a crucial starting point for the Melanesian migrations, influencing their cultural and linguistic development.",
+   "ocm": [
+    {
+     "code": "620",
+     "name": "Intra-community relations"
+    }
+   ],
+   "kept_because": "Philippine"
+  },
+  {
+   "idx": 10295,
+   "type": "multi-choice",
+   "input": "Which of the following statements reflect the historical and cultural context of the Illanuns mentioned in the text?\n Options:\nA: They are primarily from the north side of the Philippine island of Mindanao, B: They were known for their piracy against the Spaniards, C: They have settled down to a more orderly way of life, D: They were involved in general warfare and piracy, E: They are known for their adherence to ancient customs and traditions",
+   "output": "Answer:\nB, C, D, E\n\nExplanation:\nB, C, D, and E are correct because the Illanuns were known for their piracy against the Spaniards, and their warfare degenerated into general piracy. Over time, many of them have settled down to a more orderly way of life. They also have a strong adherence to ancient customs and traditions.",
+   "ocm": [
+    {
+     "code": "100",
+     "name": "Orientation"
+    }
+   ],
+   "kept_because": "Philippine"
+  },
+  {
+   "idx": 10626,
+   "type": "multi-choice",
+   "input": "Which of the following groups are classified as more civilized according to historical records of the Philippines?\n Options:\nA: Tagalogs, B: Ilocano, C: Bicol, D: Manobo, E: Mandaya, F: Igorots",
+   "output": "Answer:\nA, B, C\n\nExplanation:\nA, B, and C are correct because the Tagalogs, Ilocano, and Bicol are recognized as more civilized groups in the historical context of the Philippines. These groups were noted for their advanced social structures, agricultural practices, and language development, which placed them in a more developed category compared to other tribes. The Tagalogs, in particular, were noted for their significant influence in Manila and other parts of Luzon, and their language was becoming dominant across the archipelago. The Ilocano and Bicol were also considered more civilized, with established communities and cultural practices that reflected a higher degree of social organization.",
+   "ocm": [
+    {
+     "code": "240",
+     "name": "Agriculture"
+    },
+    {
+     "code": "190",
+     "name": "Language"
+    }
+   ],
+   "kept_because": "Philippines"
+  },
+  {
+   "idx": 10976,
+   "type": "judge",
+   "input": "The Catholic clergy in the Philippines have played a significant role in the administration and governance of the country, often exercising more authority than civil officials.",
+   "output": "Answer:\nTrue\n\nExplanation:\nThis statement is true because the Catholic Church has had a profound influence on the social and political life of the Philippines. Priests and the regular clergy have often held significant power and influence, sometimes exceeding that of civil authorities. This theocratic administration has been a characteristic of the Philippines for several centuries, shaping the country's history and culture. The clergy's role extended beyond religious matters to include education, healthcare, and even political decision-making.",
+   "ocm": [
+    {
+     "code": "770",
+     "name": "Religious beliefs"
+    },
+    {
+     "code": "660",
+     "name": "Political behaviour"
+    }
+   ],
+   "kept_because": "Philippines"
+  },
+  {
+   "idx": 11067,
+   "type": "single-choice",
+   "input": "Which of the following best describes the geographical range of Mongol peoples in the Oceanic domain?\n Options:\nA: From Madagascar to Formosa and Micronesia, B: From Australia to Japan, C: From Madagascar to Hawaii, D: From New Zealand to the Philippines",
+   "output": "Answer:\nA\n\nExplanation:\nA is correct because Mongol peoples in the Oceanic domain are found ranging from Madagascar eastwards to Formosa and Micronesia. This region includes the mainland, the Sunda Islands, and the Philippines, where they often mix with other populations.",
+   "ocm": [
+    {
+     "code": "100",
+     "name": "Orientation"
+    }
+   ],
+   "kept_because": "Philippines"
+  },
+  {
+   "idx": 11197,
+   "type": "multi-choice",
+   "input": "Which groups are considered to be part of the Moros in the Philippines?\n Options:\nA: Muhammadans, B: Tagalogs, C: Manobo, D: Malayans, E: True Malays, F: Bicol",
+   "output": "Answer:\nA, D, E\n\nExplanation:\nA, D, and E are correct because the Moros are comprised of Muhammadans, which include both Malayans and true Malays. The Malayans are predominantly found in Mindanao, Basilan, and Palawan, while the true Malays are primarily in the Sulu archipelago. These groups are characterized by their Islamic faith and cultural practices, such as the use of Arabic script and the maintenance of harems. The Tagalogs, Manobo, and Bicol are not classified as Moros, as they are distinct ethnic groups with different religious and cultural affiliations.",
+   "ocm": [
+    {
+     "code": "770",
+     "name": "Religious beliefs"
+    }
+   ],
+   "kept_because": "Moros"
+  },
+  {
+   "idx": 11226,
+   "type": "judge",
+   "input": "The Aeta people have been recognized as the original owners of the soil in the Philippines, and they exercised seignorial rights over the Tagalogs and other immigrants.",
+   "output": "Answer:\nTrue\n\nExplanation:\nHistorical accounts indicate that the Aeta people were the original inhabitants of the Philippines, particularly in Luzon Island. They were recognized as the owners of the soil and held seignorial rights over the Tagalogs and other immigrant groups. These rights included the ability to levy taxes on the new settlers. Over time, as the number of immigrants increased, the Aeta were gradually pushed into the highlands, but their historical significance and ownership of the land are well-documented.",
+   "ocm": [
+    {
+     "code": "100",
+     "name": "Orientation"
+    }
+   ],
+   "kept_because": "Aeta"
+  },
+  {
+   "idx": 11319,
+   "type": "open",
+   "input": "What did mothers teach their children about white rulers in the Philippines?",
+   "output": "Answer:\nTo view them as demoniacal beings, evil spirits, or something to be dreaded.\n\nExplanation:\nNative mothers in the Philippines instilled a deep fear of the white rulers in their children, often describing them as demonic or evil entities. This fear was reinforced through common practices, such as using the word 'Castila' (Spaniard) to hush crying children or warning them of the approach of white men, which instilled a sense of dread and caution.",
+   "ocm": [
+    {
+     "code": "590",
+     "name": "Family"
+    },
+    {
+     "code": "770",
+     "name": "Religious beliefs"
+    }
+   ],
+   "kept_because": "Philippines"
+  },
+  {
+   "idx": 11425,
+   "type": "fill",
+   "input": "The Isthmus of _______ separates the Continental section from the Oceanic section of the Tibeto-Indo-Chinese branch.",
+   "output": "Answer:\nKra\n\nExplanation:\nThe Isthmus of Kra acts as a natural boundary separating the Continental section of the Tibeto-Indo-Chinese branch from the Oceanic section. The Continental section includes regions like China, Indo-China, and parts of Tibet, while the Oceanic section encompasses areas such as Malaysia, Madagascar, the Philippines, and Formosa.",
+   "ocm": [
+    {
+     "code": "100",
+     "name": "Orientation"
+    }
+   ],
+   "kept_because": "Philippines"
+  },
+  {
+   "idx": 11700,
+   "type": "fill",
+   "input": "The _Tagalogs_ form the bulk of the population in Manila and other parts of Luzon, and also in Mindanao, and their language is gradually displacing other dialects throughout the ________.",
+   "output": "Answer:\narchipelago\n\nExplanation:\nThe Tagalogs are a significant ethnic group primarily found in Manila, other parts of Luzon, and Mindanao. Their language, Tagalog, has been gradually displacing other dialects throughout the archipelago. This linguistic shift is a result of the Tagalogs' influence and the spread of their language, which has become a lingua franca in many parts of the Philippines.",
+   "ocm": [
+    {
+     "code": "190",
+     "name": "Language"
+    }
+   ],
+   "kept_because": "Manila"
+  },
+  {
+   "idx": 11709,
+   "type": "fill",
+   "input": "G. Friederici regards the Melanesians as having come from the part of Indonesia that extends from the Southern Islands of the Philippine group, through the Minahasa peninsula of Celebes, to the ______ in the neighbourhood of Buru and Ceram.",
+   "output": "Answer:\nMoluccas\n\nExplanation:\nThe Moluccas, also known as the Maluku Islands, are a group of islands in eastern Indonesia. According to G. Friederici's theory, the Melanesians originated from a region that includes the southern islands of the Philippines, the Minahasa peninsula of Sulawesi (Celebes), and the Moluccas. This region is considered a significant point of origin for the Melanesian people.",
+   "ocm": [
+    {
+     "code": "620",
+     "name": "Intra-community relations"
+    }
+   ],
+   "kept_because": "Philippine"
+  },
+  {
+   "idx": 11741,
+   "type": "multi-choice",
+   "input": "Which of the following regions are considered part of the Mongol peoples' range in the Oceanic domain?\n Options:\nA: Madagascar, B: Sunda Islands, C: Micronesia, D: Japan, E: New Zealand, F: Philippines",
+   "output": "Answer:\nA, B, C, F\n\nExplanation:\nA, B, C, and F are correct because the Mongol peoples are found in Madagascar, the Sunda Islands (which include Sumatra, Java, Bali, Lombok, Borneo, and Celebes), Micronesia, and the Philippines. These regions are part of the Oceanic domain and are known for their diverse ethnic and cultural backgrounds, often including significant Mongol influences.",
+   "ocm": [
+    {
+     "code": "100",
+     "name": "Orientation"
+    }
+   ],
+   "kept_because": "Philippines"
+  },
+  {
+   "idx": 11919,
+   "type": "single-choice",
+   "input": "Which of the following groups is NOT listed as part of the Proto-Malays (Malayans)?\n Options:\nA: Javanese, B: Bicols, C: Menangkabau, D: Balinese",
+   "output": "Answer:\nC\n\nExplanation:\nC is correct because the Menangkabau are listed as part of the Historical Malays, not the Proto-Malays. The Proto-Malays include groups such as the Javanese, Balinese, and Bicols, among others.",
+   "ocm": [
+    {
+     "code": "100",
+     "name": "Orientation"
+    }
+   ],
+   "kept_because": "Bicols"
+  },
+  {
+   "idx": 12479,
+   "type": "single-choice",
+   "input": "What is the primary religious influence on the inhabitants of the Philippines, according to the passage?\n Options:\nA: Islam, B: Hinduism, C: Roman Catholicism, D: Buddhism",
+   "output": "Answer:\nC\n\nExplanation:\nC is correct because the passage states that most of the settled populations in the Philippines have long been nominal Roman Catholics, influenced by a theocratic administration led by priests and the regular clergy.",
+   "ocm": [
+    {
+     "code": "770",
+     "name": "Religious beliefs"
+    }
+   ],
+   "kept_because": "Philippines"
+  },
+  {
+   "idx": 12560,
+   "type": "single-choice",
+   "input": "What was one of the social divisions used for administrative purposes in the Philippines?\n Options:\nA: Castilians, B: Moros, C: Europeans, D: Americans",
+   "output": "Answer:\nB\n\nExplanation:\nB is correct because the passage mentions that for administrative purposes, the natives were classed into three social divisions, one of which was Moros, referring to the Muslim inhabitants of the southern islands.",
+   "ocm": [
+    {
+     "code": "100",
+     "name": "Orientation"
+    }
+   ],
+   "kept_because": "Philippines"
+  },
+  {
+   "idx": 12861,
+   "type": "judge",
+   "input": "The Tibeto-Indo-Chinese branch of the Mongolian stock extends into a secondary branch known as the Oceanic Mongols.",
+   "output": "Answer:\nTrue\n\nExplanation:\nThe Tibeto-Indo-Chinese branch of the Mongolian stock does extend into a secondary branch called the Oceanic Mongols. This branch occupies a significant portion of south-east Asia, including Malaysia, Madagascar, the Philippines, and Formosa, indicating a broad and diverse distribution of this group.",
+   "ocm": [
+    {
+     "code": "100",
+     "name": "Orientation"
+    }
+   ],
+   "kept_because": "Philippines"
+  },
+  {
+   "idx": 12892,
+   "type": "fill",
+   "input": "The Illanuns, who are known for their history of piracy, are primarily located in the _ of the large Philippine island of Mindanao.",
+   "output": "Answer:\nsouth\n\nExplanation:\nThe Illanuns, a group with a notorious history of piracy, are primarily found in the southern part of the large Philippine island of Mindanao. Historically, they engaged in raids and piracy, but many have since settled down and adopted a more peaceful way of life.",
+   "ocm": [
+    {
+     "code": "660",
+     "name": "Political behaviour"
+    }
+   ],
+   "kept_because": "Philippine"
+  },
+  {
+   "idx": 13172,
+   "type": "fill",
+   "input": "The parent alphabet of the Javanese script was diffused throughout Malaysia from Java, the true center of ______.",
+   "output": "Answer:\ndispersion\n\nExplanation:\nJava is considered the true center of cultural and linguistic dispersion in the region. The Javanese script, which was influenced by Indian writing systems, spread from Java to other parts of Malaysia, including Sumatra, Celebes, and the Philippines, before the arrival of Islam.",
+   "ocm": [
+    {
+     "code": "100",
+     "name": "Orientation"
+    }
+   ],
+   "kept_because": "Philippines"
+  },
+  {
+   "idx": 13514,
+   "type": "multi-choice",
+   "input": "Which of the following statements about the Sulu people are true according to historical accounts?\n Options:\nA: They are primarily found in the Sulu archipelago, B: They use the Arabic script, C: They are known for their fierce sea-rovers, D: They have fully converted to Christianity, E: They maintain harems, F: They use the Devanagari script",
+   "output": "Answer:\nA, B, C, E\n\nExplanation:\nA, B, C, and E are correct because the Sulu people are primarily found in the Sulu archipelago, use the Arabic script, and are known for their history as fierce sea-rovers. Despite some conversions to Christianity, many Sulu people have maintained their Islamic practices, including the maintenance of harems. The statement that they have fully converted to Christianity is incorrect, as they retain significant Islamic cultural and religious practices. The use of the Devanagari script is not associated with the Sulu people; this script is used by some populations in Palawan.",
+   "ocm": [
+    {
+     "code": "770",
+     "name": "Religious beliefs"
+    }
+   ],
+   "kept_because": "Sulu"
+  },
+  {
+   "idx": 13547,
+   "type": "fill",
+   "input": "The true rulers of the Philippines under the theocratic administration were the ________.",
+   "output": "Answer:\npriests\n\nExplanation:\nUnder the theocratic administration in the Philippines, the true power and influence were held by the priests, particularly the regular clergy. This system of governance gave religious leaders significant control over both spiritual and secular matters, affecting the political and social landscape of the country.",
+   "ocm": [
+    {
+     "code": "770",
+     "name": "Religious beliefs"
+    },
+    {
+     "code": "660",
+     "name": "Political behaviour"
+    }
+   ],
+   "kept_because": "Philippines"
+  },
+  {
+   "idx": 13652,
+   "type": "fill",
+   "input": "The publication 'Die Mangianenschrift von Mindoro' was edited by ________ and ________, and specifically worked on by ________.",
+   "output": "Answer:\nA. B. Meyer, A. Schadenberg, W. Foy\n\nExplanation:\nThe publication 'Die Mangianenschrift von Mindoro' was edited by A. B. Meyer and A. Schadenberg, and specifically worked on by W. Foy. This scholarly work, published in 1895, provides detailed insights into the Mangyan script of Mindoro, an important document for understanding the historical and linguistic development of scripts in the region.",
+   "ocm": [
+    {
+     "code": "100",
+     "name": "Orientation"
+    }
+   ],
+   "kept_because": "Mangyan"
+  },
+  {
+   "idx": 13836,
+   "type": "multi-choice",
+   "input": "How did the relationship between the native Filipinos and their white rulers develop over the centuries of Spanish rule?\n Options:\nA: It was characterized by mutual respect and cooperation, B: It led to the development of deep sympathy between the two groups, C: It was marked by mistrust and fear, D: It improved significantly over time, E: It was marked by continuous and open conflict",
+   "output": "Answer:\nC, E\n\nExplanation:\nC and E are correct because the relationship between the native Filipinos and their Spanish rulers was marked by mistrust, fear, and continuous conflict. Native Filipinos often viewed the Spanish as demoniacal beings or evil spirits, and this perception was reinforced through the way children were taught to fear the white rulers. A, B, and D are incorrect because the relationship was not characterized by mutual respect, cooperation, or significant improvement over time.",
+   "ocm": [
+    {
+     "code": "590",
+     "name": "Family"
+    },
+    {
+     "code": "770",
+     "name": "Religious beliefs"
+    }
+   ],
+   "kept_because": "Filipinos"
+  },
+  {
+   "idx": 14256,
+   "type": "multi-choice",
+   "input": "Which of the following statements about the Orang-Laut are true according to the text?\n Options:\nA: They are known as 'Men of the Sea', B: They are considered 'Sea Gypsies' by the English, C: They were involved in piracy, D: They were particularly feared, E: They were primarily based in the Sulu Archipelago, F: They were primarily based in the Celebes Sea",
+   "output": "Answer:\nA, B, C, D, E\n\nExplanation:\nA, B, C, D, and E are correct because the Orang-Laut, known as 'Men of the Sea' and 'Sea Gypsies' by the English, were involved in piracy and were particularly feared. They were primarily based in the Sulu Archipelago, where they posed a significant threat to maritime trade. The Celebes Sea is not specifically mentioned as their primary base.",
+   "ocm": [
+    {
+     "code": "100",
+     "name": "Orientation"
+    }
+   ],
+   "kept_because": "Sulu"
+  },
+  {
+   "idx": 14257,
+   "type": "multi-choice",
+   "input": "What is a notable characteristic of the Filipino character as described by a Franciscan friar who lived among them for half his life?\n Options:\nA: Consistent and predictable, B: Incomprehensible and unpredictable, C: Highly sympathetic towards their Spanish rulers, D: Unchanging and stable, E: Deeply rooted in Christian values",
+   "output": "Answer:\nB, E\n\nExplanation:\nB and E are correct because the Filipino character was described as incomprehensible and unpredictable, with their true feelings and beliefs often hidden. They were deeply rooted in traditional values, which they sometimes disguised under the veneer of Christian observances. A, C, and D are incorrect because the character was not described as consistent, predictable, sympathetic towards their rulers, or unchanging.",
+   "ocm": [
+    {
+     "code": "770",
+     "name": "Religious beliefs"
+    },
+    {
+     "code": "660",
+     "name": "Political behaviour"
+    }
+   ],
+   "kept_because": "Filipino"
+  },
+  {
+   "idx": 14351,
+   "type": "judge",
+   "input": "The Illanuns, who occupied the south side of Mindanao, were known for their peaceful and settled lifestyle.",
+   "output": "Answer:\nFalse\n\nExplanation:\nThe Illanuns, who occupied the south side of the large Philippine island of Mindanao, were initially known for their aggressive and piratical activities. They were notorious for their warfare against the Spaniards, which later degenerated into general piracy. Their usual practice was to murder all aboard any boat they captured. However, many of the Illanuns who settled in British North Borneo eventually adopted a more orderly way of life, indicating a significant change in their behavior and lifestyle over time.",
+   "ocm": [
+    {
+     "code": "100",
+     "name": "Orientation"
+    }
+   ],
+   "kept_because": "Mindanao"
+  },
+  {
+   "idx": 14810,
+   "type": "judge",
+   "input": "In the southern island of Mindanao, the majority of the population has long been Roman Catholic.",
+   "output": "Answer:\nFalse\n\nExplanation:\nThis statement is false because the southern island of Mindanao has historically had a significant Muslim population, as well as indigenous groups that practice traditional religions. While Roman Catholicism is predominant in many parts of the Philippines, Mindanao has been a region where Islam has a strong presence, particularly in areas like the Autonomous Region in Muslim Mindanao (ARMM). This religious diversity has contributed to the complex social and political landscape of the island.",
+   "ocm": [
+    {
+     "code": "770",
+     "name": "Religious beliefs"
+    },
+    {
+     "code": "660",
+     "name": "Political behaviour"
+    }
+   ],
+   "kept_because": "Mindanao"
+  },
+  {
+   "idx": 15345,
+   "type": "judge",
+   "input": "G. Friederici's theory suggests that the Melanesians originated from the southern islands of the Philippines and moved through Indonesia to reach Melanesia.",
+   "output": "Answer:\nTrue\n\nExplanation:\nG. Friederici's extensive research on Melanesian cultural streams indicates that the Melanesians originated from a region that includes the southern islands of the Philippines, passing through the Minahasa peninsula of Celebes and the Moluccas before reaching Melanesia. This theory is supported by a large body of linguistic and material culture evidence, highlighting the significant migratory patterns and cultural exchanges in the region.",
+   "ocm": [
+    {
+     "code": "100",
+     "name": "Orientation"
+    }
+   ],
+   "kept_because": "Philippines"
+  },
+  {
+   "idx": 15642,
+   "type": "open",
+   "input": "Which group is described as the most advanced among the native tribes during the Spanish occupation in the sixteenth century?",
+   "output": "Answer:\nVisayas\n\nExplanation:\nDuring the Spanish occupation in the sixteenth century, the Visayas, located in the central islands and parts of Mindanao, were considered the most advanced among the native tribes. This advancement likely included aspects of social organization, agriculture, and cultural development.",
+   "ocm": [
+    {
+     "code": "240",
+     "name": "Agriculture"
+    }
+   ],
+   "kept_because": "Visayas"
+  },
+  {
+   "idx": 15756,
+   "type": "multi-choice",
+   "input": "Which of the following languages or scripts are mentioned as being part of the family radiating from India?\n Options:\nA: Harapa seal, B: Indo-Pali, C: Vatteluttu, D: Batta, E: Rejang, F: Lampong, G: Bugis, H: Makassar, I: Tagal, J: Lao, K: Siamese, L: Lolo, M: Korean, N: Japanese, O: Siao-chuan Chinese",
+   "output": "Answer:\nA, B, C, D, E, F, G, H, I, J, K, L, M, N, O\n\nExplanation:\nAll options from A to O are correct. The family of languages and scripts radiating from India includes the Harapa seal, Indo-Pali, Vatteluttu, Batta, Rejang, Lampong, Bugis, Makassar, Tagal, Lao, Siamese, Lolo, Korean, Japanese, and the Siao-chuan Chinese system. These languages and scripts are part of a widely diffused family that extends from India to Malaysia, Indo-China, Korea, and Japan.",
+   "ocm": [
+    {
+     "code": "590",
+     "name": "Family"
+    },
+    {
+     "code": "190",
+     "name": "Language"
+    }
+   ],
+   "kept_because": "Tagal"
+  },
+  {
+   "idx": 15757,
+   "type": "multi-choice",
+   "input": "Which of the following migration patterns of the Melanesians, as proposed by G. Friederici, are correct?\n Options:\nA: They came from the Southern Islands of the Philippine group, B: They moved through the Minahasa peninsula of Celebes, C: They reached the Moluccas near Buru and Ceram, D: They passed north of New Guinea, E: They settled in the Vitiaz and Dampier Straits region, F: They colonized the northern shores of New Britain, G: They settled along the eastern and south-eastern shores of New Guinea, H: They moved to the Northern Louisiades, Southern Solomons, and Northern New Hebrides, I: They took a more northerly route via the Admiralty group to New Hanover, East New Ireland, and the Solomons",
+   "output": "Answer:\nA, B, C, D, E, F, G, H, I\n\nExplanation:\nAll the options listed are correct as they accurately describe the migration patterns of the Melanesians according to the theory proposed by G. Friederici. The Melanesians are believed to have originated from the Southern Islands of the Philippine group, moved through the Minahasa peninsula of Celebes, and reached the Moluccas near Buru and Ceram. From there, they passed north of New Guinea, colonized the region about Vitiaz and Dampier Straits, and settled in various areas including the northern shores of New Britain, the eastern and south-eastern shores of New Guinea, the Northern Louisiades, Southern Solomons, Northern New Hebrides, and also took a more northerly route through the Admiralty group to New Hanover, East New Ireland, and the Solomons.",
+   "ocm": [
+    {
+     "code": "590",
+     "name": "Family"
+    }
+   ],
+   "kept_because": "Philippine"
+  },
+  {
+   "idx": 15823,
+   "type": "fill",
+   "input": "The Aeta people were recognized as the ________ of the soil long after the arrival of the Malayan intruders.",
+   "output": "Answer:\nowners\n\nExplanation:\nThe Aeta people were recognized as the owners of the soil long after the arrival of the Malayan intruders. This recognition indicates that the Aeta were considered the original inhabitants of the land, and their rights and authority over the territory were acknowledged even by the later settlers.",
+   "ocm": [
+    {
+     "code": "100",
+     "name": "Orientation"
+    }
+   ],
+   "kept_because": "Aeta"
+  },
+  {
+   "idx": 15922,
+   "type": "single-choice",
+   "input": "Which language family do the Oceanic Mongols primarily belong to?\n Options:\nA: Indo-European, B: Austronesian, C: Sino-Tibetan, D: Afro-Asiatic",
+   "output": "Answer:\nB\n\nExplanation:\nB is correct because the Oceanic Mongols speak various branches of the Austronesian (Oceanic or Malayo-Polynesian) language family, which is characterized by different stages of agglutination. This language family is widespread across Indonesia, the Philippines, and other parts of the region.",
+   "ocm": [
+    {
+     "code": "590",
+     "name": "Family"
+    },
+    {
+     "code": "190",
+     "name": "Language"
+    }
+   ],
+   "kept_because": "Philippines"
+  },
+  {
+   "idx": 16136,
+   "type": "single-choice",
+   "input": "What is the range of the Oceanic Mongols according to the text?\n Options:\nA: Indonesia, Philippines, Formosa, Nicobar Islands, Madagascar, B: China, Japan, Korea, C: Australia, New Zealand, D: India, Pakistan, Bangladesh",
+   "output": "Answer:\nA\n\nExplanation:\nA is correct because the range of the Oceanic Mongols includes Indonesia, the Philippines, Formosa, the Nicobar Islands, and Madagascar. These areas are characterized by the presence of Malay and related populations.",
+   "ocm": [
+    {
+     "code": "100",
+     "name": "Orientation"
+    }
+   ],
+   "kept_because": "Philippines"
+  },
+  {
+   "idx": 16510,
+   "type": "fill",
+   "input": "According to the census of 1903, the total population of the islands was ________.",
+   "output": "Answer:\n7,635,428\n\nExplanation:\nThe census conducted in 1903 recorded the total population of the islands as 7,635,428. This figure provides a snapshot of the population during that specific period, reflecting the demographic composition and size of the population in the Philippines at that time.",
+   "ocm": [
+    {
+     "code": "100",
+     "name": "Orientation"
+    }
+   ],
+   "kept_because": "Philippines"
+  },
+  {
+   "idx": 16993,
+   "type": "multi-choice",
+   "input": "Which groups are mentioned as using a script derived from the Javanese writing system?\n Options:\nA: Mentawi Islanders, B: Nias islanders, C: Lampongs, D: Rejangs, E: Korinchi, F: Tagalogs, G: Battas",
+   "output": "Answer:\nC, D, E, F\n\nExplanation:\nC, D, E, and F are correct because the Lampongs, Rejangs, Korinchi, and Tagalogs use scripts that are derived from the Javanese writing system. This system, originally introduced from India, is based on early forms of the Devanagari script. The Mentawi Islanders, Nias islanders, and Battas do not use this script, as they either have retained their indigenous writing systems or do not have a well-documented script.",
+   "ocm": [
+    {
+     "code": "100",
+     "name": "Orientation"
+    }
+   ],
+   "kept_because": "Tagalogs"
+  },
+  {
+   "idx": 17067,
+   "type": "judge",
+   "input": "The Moros are exclusively composed of true Malays and are found only in the Sulu archipelago.",
+   "output": "Answer:\nFalse\n\nExplanation:\nThe Moros, or Muhammadans, include both Malayans and true Malays. They are found in various regions, including Mindanao, Basilan, and Palawan, not just the Sulu archipelago. This group is diverse and includes different ethnic subgroups.",
+   "ocm": [
+    {
+     "code": "100",
+     "name": "Orientation"
+    }
+   ],
+   "kept_because": "Moros"
+  },
+  {
+   "idx": 17378,
+   "type": "multi-choice",
+   "input": "Which of the following groups are mentioned as retaining a script derived from the Javanese writing system, even though they are not fully integrated into the Islamic or Hindu cultural spheres?\n Options:\nA: Mentawi Islanders, B: Nias islanders, C: Palawan natives, D: Manguianes, E: Battas, F: Tagalogs, G: Visayas",
+   "output": "Answer:\nC, D, E\n\nExplanation:\nC, D, and E are correct because the Palawan natives, Manguianes, and Battas, despite being less integrated into the Islamic or Hindu cultural spheres, still use scripts derived from the Javanese writing system. These groups have maintained their unique cultural practices and writing systems, even in the face of broader cultural influences. The Mentawi Islanders, Nias islanders, Tagalogs, and Visayas, while part of the Indonesian and Philippine archipelagos, either use different scripts or have adopted more widely used writing systems.",
+   "ocm": [
+    {
+     "code": "100",
+     "name": "Orientation"
+    }
+   ],
+   "kept_because": "Palawan"
+  },
+  {
+   "idx": 17846,
+   "type": "multi-choice",
+   "input": "Which of the following groups are considered part of the cultured peoples of the Malayan populations?\n Options:\nA: Achinese, B: Tagalogs, C: Balinese, D: Orang Benua, E: Mangkassaras, F: Orang-Maláyu",
+   "output": "Answer:\nA, B, C, E\n\nExplanation:\nA, B, C, and E are correct because the Achinese, Tagalogs, Balinese, and Mangkassaras are considered part of the cultured peoples of the Malayan populations. These groups have historical records, flourishing arts, and industries, and speak cultivated languages. Options D and F are incorrect as the Orang Benua are the aboriginal people and the Orang-Maláyu are a more recent and intrusive group.",
+   "ocm": [
+    {
+     "code": "530",
+     "name": "Arts"
+    },
+    {
+     "code": "190",
+     "name": "Language"
+    }
+   ],
+   "kept_because": "Tagalogs"
+  },
+  {
+   "idx": 17867,
+   "type": "fill",
+   "input": "The Mongolian stock may be divided into two main branches: the Mongolo-Tatar and the _______.",
+   "output": "Answer:\nTibeto-Indo-Chinese\n\nExplanation:\nThe Mongolian stock is divided into two main branches: the Mongolo-Tatar and the Tibeto-Indo-Chinese. The Mongolo-Tatar branch occupies the western area, while the Tibeto-Indo-Chinese branch is found in the eastern area, extending into a secondary branch known as the Oceanic Mongols. These branches jointly occupy most of south-east Asia, including regions like Malaysia, Madagascar, the Philippines, and Formosa.",
+   "ocm": [
+    {
+     "code": "100",
+     "name": "Orientation"
+    }
+   ],
+   "kept_because": "Philippines"
+  },
+  {
+   "idx": 18434,
+   "type": "multi-choice",
+   "input": "Which of the following regions are part of the present range of the Oceanic Mongols?\n Options:\nA: Indonesia, B: Philippines, C: Formosa, D: Nicobar Islands, E: Madagascar, F: Japan",
+   "output": "Answer:\nA, B, C, D, E\n\nExplanation:\nA, B, C, D, and E are correct because the Oceanic Mongols, also known as Malayans, are distributed across Indonesia, the Philippines, Formosa (Taiwan), the Nicobar Islands, and Madagascar. These regions encompass a wide area in Southeast Asia and the Pacific. Japan, on the other hand, is not part of the historical or present range of the Oceanic Mongols.",
+   "ocm": [
+    {
+     "code": "100",
+     "name": "Orientation"
+    }
+   ],
+   "kept_because": "Philippines"
+  },
+  {
+   "idx": 18603,
+   "type": "multi-choice",
+   "input": "What are the two primary ways in which the Filipino people sought relief from the strict Christian observances imposed upon them?\n Options:\nA: By openly rebelling against the Spanish rulers, B: By making the most of Catholic ceremonial and feast-days, C: By secretly maintaining their old beliefs, D: By converting to Islam, E: By emigrating to other countries",
+   "output": "Answer:\nB, C\n\nExplanation:\nB and C are correct because the Filipino people found relief by fully participating in the Catholic ceremonies and feast-days, often turning these events into occasions of revelry and dissipation. They also secretly maintained their traditional beliefs and practices, sometimes revealing them only when the opportunity arose. A, D, and E are incorrect because there is no mention of open rebellion, conversion to Islam, or emigration as primary methods of relief.",
+   "ocm": [
+    {
+     "code": "770",
+     "name": "Religious beliefs"
+    },
+    {
+     "code": "620",
+     "name": "Intra-community relations"
+    }
+   ],
+   "kept_because": "Filipino"
+  },
+  {
+   "idx": 18837,
+   "type": "open",
+   "input": "What is the term used to describe the feared pirates of the Sulu Archipelago?",
+   "output": "Answer:\nBalagnini\n\nExplanation:\nThe Balagnini are a group of pirates from the Sulu Archipelago, known for their fearsome reputation and violent raids. They were among the most notorious of the Orang-Laut, or 'Men of the Sea,' who were sea-faring peoples known for their piracy and trade. The Balagnini were particularly feared for their attacks on coastal settlements and shipping, and their activities posed a significant threat to maritime safety in the region.",
+   "ocm": [
+    {
+     "code": "660",
+     "name": "Political behaviour"
+    },
+    {
+     "code": "360",
+     "name": "Settlements"
+    }
+   ],
+   "kept_because": "Sulu"
+  },
+  {
+   "idx": 18854,
+   "type": "open",
+   "input": "What was the result of the long-term theocratic administration in the Philippines?",
+   "output": "Answer:\nUnstable political and social relations and a transformation of the Malayan character.\n\nExplanation:\nThe theocratic administration in the Philippines, dominated by the clergy, led to over three centuries of political and social instability. Additionally, it significantly altered the Malayan character, making the native population's temperament appear unfathomable and unpredictable, as they outwardly complied with Christian practices while secretly retaining their traditional beliefs and customs.",
+   "ocm": [
+    {
+     "code": "770",
+     "name": "Religious beliefs"
+    },
+    {
+     "code": "660",
+     "name": "Political behaviour"
+    }
+   ],
+   "kept_because": "Philippines"
+  },
+  {
+   "idx": 18918,
+   "type": "multi-choice",
+   "input": "What social divisions were used for administrative purposes in the Philippines during the Spanish rule?\n Options:\nA: Indios, B: Infieles, C: Moros, D: Castilas, E: Europeans, F: Spaniards",
+   "output": "Answer:\nA, B, C\n\nExplanation:\nA, B, and C are correct because the native population was divided into three social divisions for administrative purposes: Indios, Infieles, and Moros. These divisions were based on religious and cultural differences. D, E, and F are incorrect because Castilas, Europeans, and Spaniards referred to the white rulers, not the native social divisions.",
+   "ocm": [
+    {
+     "code": "770",
+     "name": "Religious beliefs"
+    },
+    {
+     "code": "660",
+     "name": "Political behaviour"
+    }
+   ],
+   "kept_because": "Philippines"
+  },
+  {
+   "idx": 19685,
+   "type": "multi-choice",
+   "input": "Which tribes are mentioned as inhabiting the southern regions of the Philippine archipelago, including Mindanao and Palawan?\n Options:\nA: Mandayas, B: Bogobos, C: Caragas, D: Bisaya, E: Moros, F: Tagals, G: Ilocanos",
+   "output": "Answer:\nA, B, C, D, E\n\nExplanation:\nThe Mandayas, Bogobos, Caragas, Bisaya, and Moros are mentioned as inhabiting the southern regions of the Philippine archipelago, including Mindanao and Palawan. These groups have distinct cultural and linguistic characteristics and some, like the Moros, have a significant Islamic influence. The Tagals and Ilocanos are primarily found in other parts of the archipelago.",
+   "ocm": [
+    {
+     "code": "100",
+     "name": "Orientation"
+    }
+   ],
+   "kept_because": "Philippine"
+  },
+  {
+   "idx": 20294,
+   "type": "single-choice",
+   "input": "Which of the following languages is closely related to the Tziam or Chiam language?\n Options:\nA: Khmer, B: Khasia, C: Malaysian, D: Burmese",
+   "output": "Answer:\nC\n\nExplanation:\nC is correct because the Tziam or Chiam language is closely allied to the Malaysian linguistic family. This relationship is evident in the structure and vocabulary of the Tziam language, which shares similarities with the dialects of the Philippines, another region with significant Malaysian linguistic influence.",
+   "ocm": [
+    {
+     "code": "590",
+     "name": "Family"
+    },
+    {
+     "code": "190",
+     "name": "Language"
+    }
+   ],
+   "kept_because": "Philippines"
+  },
+  {
+   "idx": 20657,
+   "type": "single-choice",
+   "input": "Where are the Papuans most commonly found in the Asiatic Archipelago?\n Options:\nA: Luzon, B: Sumatra, C: Aru, D: Java",
+   "output": "Answer:\nC\n\nExplanation:\nC is correct because the text states that the Papuans are found, more or less pure, only in the Aru, Salawatti, and Waigiu Islands. These islands are part of the Asiatic Archipelago only from a political perspective and belong to the New Guinea and Australian world in terms of climate, flora, and fauna. The text does not mention significant populations of Papuans in Luzon, Sumatra, or Java.",
+   "ocm": [
+    {
+     "code": "660",
+     "name": "Political behaviour"
+    }
+   ],
+   "kept_because": "Luzon"
+  },
+  {
+   "idx": 21230,
+   "type": "single-choice",
+   "input": "In Borneo, which group is mentioned as occupying the north-east part of the coast, along with the Bajaus and Bugis?\n Options:\nA: Malays, B: Suluans, C: Sundanese, D: Javanese",
+   "output": "Answer:\nB\n\nExplanation:\nB is correct because the Suluans, who are Arabised Indonesians from the Sulu Islands, are mentioned as occupying the north-east part of the coast of Borneo, alongside the Bajaus and Bugis. The Suluans are a distinct group with a mixed Arab and Indonesian heritage, reflecting the complex cultural influences in the region.",
+   "ocm": [
+    {
+     "code": "100",
+     "name": "Orientation"
+    }
+   ],
+   "kept_because": "Sulu"
+  },
+  {
+   "idx": 21631,
+   "type": "fill",
+   "input": "The Tagaloc language is ________ other dialects in the Philippine archipelago.",
+   "output": "Answer:\nsuperseding\n\nExplanation:\nThe Tagaloc language, also known as Tagalog, is becoming increasingly dominant in the Philippine archipelago. It has already replaced other dialects in several areas, such as the north of the province of Camarine where it displaced Bicol, and on Marinduque Island where it replaced Bisayan. This linguistic shift reflects the growing influence and spread of Tagalog speakers throughout the region.",
+   "ocm": [
+    {
+     "code": "190",
+     "name": "Language"
+    }
+   ],
+   "kept_because": "Tagaloc"
+  },
+  {
+   "idx": 21760,
+   "type": "multi-choice",
+   "input": "What are some specific examples of mental states or conditions that are unique to certain ethnic groups?\n Options:\nA: Latah, B: Myriachit, C: Malimali, D: Bakchis, E: Schizophrenia, F: Bipolar Disorder",
+   "output": "Answer:\nA, B, C, D\n\nExplanation:\nA, B, C, and D are correct because latah, myriachit, malimali, and bakchis are all mental states or conditions that are unique to certain ethnic groups. Latah is a condition among the Malays that involves imitative madness and a fear of certain words. Myriachit is found among the Ostiaks and other Siberian natives, malimali among the Tagals of the Philippines, and bakchis among the Siamese. Schizophrenia and bipolar disorder, while significant mental health issues, are not specifically unique to any particular ethnic group.",
+   "ocm": [
+    {
+     "code": "190",
+     "name": "Language"
+    }
+   ],
+   "kept_because": "Tagals"
+  },
+  {
+   "idx": 22112,
+   "type": "multi-choice",
+   "input": "Which groups are considered part of the Indonesian population in the context of this discussion?\n Options:\nA: Dyaks of Borneo, B: Battas of Sumatra, C: Javanese, D: Sundanese, E: Various ‘Alfurus’ of Celebes and certain Moluccas, F: Moros of Mindanao, G: Olo-ot of the northern Archipelago",
+   "output": "Answer:\nA, B, E\n\nExplanation:\nA, B, and E are correct because the Dyaks of Borneo, Battas of Sumatra, and various ‘Alfurus’ of Celebes and certain Moluccas are considered part of the Indonesian population. These groups are described as little intermixed inland populations of the large islands, distinct from the more mixed groups like the Javanese and Sundanese, which are part of the Malay group.",
+   "ocm": [
+    {
+     "code": "100",
+     "name": "Orientation"
+    }
+   ],
+   "kept_because": "Moros"
+  },
+  {
+   "idx": 22128,
+   "type": "fill",
+   "input": "The ________ are found in the interior and east coast of Luzon, as well as on the coast of Mindoro.",
+   "output": "Answer:\nMangianes\n\nExplanation:\nThe Mangianes are a group of indigenous people found in the interior and along the east coast of Luzon, as well as on the coast of Mindoro in the Philippines. They are known for their hunting and gathering lifestyle and are considered to be one of the more isolated and less assimilated groups in the region.",
+   "ocm": [
+    {
+     "code": "100",
+     "name": "Orientation"
+    }
+   ],
+   "kept_because": "Luzon"
+  },
+  {
+   "idx": 22389,
+   "type": "single-choice",
+   "input": "In which region are rice-grains used as a form of money?\n Options:\nA: The Philippines, B: Mongolia, C: Abyssinia, D: Thibet",
+   "output": "Answer:\nA\n\nExplanation:\nA is correct because rice-grains are used as a form of money by the modern natives of the Philippines. This use of rice-grains as currency is a practical solution in areas where conventional money may be scarce or less reliable.",
+   "ocm": [
+    {
+     "code": "240",
+     "name": "Agriculture"
+    }
+   ],
+   "kept_because": "Philippines"
+  },
+  {
+   "idx": 22533,
+   "type": "judge",
+   "input": "The Tagals are a tribe found in the northern part of Luzon and are known for their skill in colonization.",
+   "output": "Answer:\nTrue\n\nExplanation:\nThe Tagals are a significant tribe found in the northern part of Luzon, particularly on the west coast. They are known for their bold and adventurous nature, which has led to their success in colonization. The Tagals have also spread to other parts of the archipelago and even to the Marianne Islands, and many are educated and proficient in Spanish, reflecting their historical interactions with Spanish colonizers.",
+   "ocm": [
+    {
+     "code": "100",
+     "name": "Orientation"
+    }
+   ],
+   "kept_because": "Tagals"
+  },
+  {
+   "idx": 23677,
+   "type": "multi-choice",
+   "input": "Which of the following groups are known for their unique writing systems in the Malay Archipelago?\n Options:\nA: Javanese, B: Sumatrans, C: Battas, D: Bugis, E: Mangkassars, F: Bisayans, G: Tagals",
+   "output": "Answer:\nA, D, E, F, G\n\nExplanation:\nA, D, E, F, and G are correct because the Javanese use a special alphabet, the Bugis and Mangkassars of Celebes, as well as the Bisayans and Tagals of the Philippines, have special forms of writing derived from the Devanagari script. The Sumatrans and Battas do not have a specifically mentioned unique writing system.",
+   "ocm": [
+    {
+     "code": "100",
+     "name": "Orientation"
+    }
+   ],
+   "kept_because": "Bisayans"
+  },
+  {
+   "idx": 23853,
+   "type": "multi-choice",
+   "input": "Which tribes are mentioned as inhabiting the Philippine archipelago, specifically in the island of Luzon?\n Options:\nA: Ibanags, B: Cagayanes, C: Ifugaos, D: Igorrotes, E: Tagals, F: Mangianes, G: Ilocanos, H: Zambales, I: Bicols",
+   "output": "Answer:\nB, C, D, E, F, G, H, I\n\nExplanation:\nThe Cagayanes, Ifugaos, Igorrotes, Tagals, Mangianes, Ilocanos, Zambales, and Bicols are all mentioned as tribes inhabiting various regions of the island of Luzon in the Philippine archipelago. These groups have diverse cultural practices and varying degrees of interaction with Chinese immigrants. The Ibanags, while not specifically mentioned, are another significant group in the northern Philippines.",
+   "ocm": [
+    {
+     "code": "100",
+     "name": "Orientation"
+    }
+   ],
+   "kept_because": "Philippine"
+  },
+  {
+   "idx": 23874,
+   "type": "open",
+   "input": "What is the name given to the mental state among the Malays, Tagals, and Sikhs of India where individuals are afraid of certain words like 'tiger' and 'crocodile'?",
+   "output": "Answer:\nLatah\n\nExplanation:\nLatah is a mental state observed among the Malays, Tagals, and Sikhs of India. Individuals with Latah are hypersensitive to certain words, such as 'tiger' and 'crocodile,' which can trigger unexpected and sometimes inappropriate reactions. This condition often involves imitative behaviors and can be a source of social distress for those affected.",
+   "ocm": [
+    {
+     "code": "190",
+     "name": "Language"
+    }
+   ],
+   "kept_because": "Tagals"
+  },
+  {
+   "idx": 24144,
+   "type": "multi-choice",
+   "input": "In which of the following societies was the loss of virginity before marriage not considered dishonoring for a girl?\n Options:\nA: Nias islanders, B: Igorrotes, C: Malays of Menangkabau, D: Bataks, E: Pelew islanders, F: Bissayas of the Philippines",
+   "output": "Answer:\nD, E, F\n\nExplanation:\nD, E, and F are correct because in societies like the Bataks, Pelew islanders, and Bissayas of the Philippines, the loss of virginity before marriage was not considered dishonoring for a girl. In some of these societies, defloration was even seen as a necessary or beneficial practice, often performed by parents, matrons, or priests. This contrasts with societies where virginity before marriage was highly valued, such as the Nias islanders, Igorrotes, and Malays of Menangkabau.",
+   "ocm": [
+    {
+     "code": "590",
+     "name": "Family"
+    },
+    {
+     "code": "770",
+     "name": "Religious beliefs"
+    }
+   ],
+   "kept_because": "Philippines"
+  },
+  {
+   "idx": 24389,
+   "type": "open",
+   "input": "What are some examples of eatables used as money in different cultures?",
+   "output": "Answer:\nRice-grains by the ancient Coreans and modern natives of the Philippines, grains of salt in Abyssinia and Laos, and cakes of tea in Mongolia.\n\nExplanation:\nIn various cultures, certain food items have been used as forms of currency. For example, ancient Coreans and modern natives of the Philippines have used rice-grains as money. Grains of salt have been used in Abyssinia and Laos, where they are highly valued and serve as a medium of exchange. In Mongolia, cakes of tea have been used as a monetary unit, reflecting the cultural and economic importance of tea in these regions.",
+   "ocm": [
+    {
+     "code": "240",
+     "name": "Agriculture"
+    }
+   ],
+   "kept_because": "Philippines"
+  },
+  {
+   "idx": 24848,
+   "type": "multi-choice",
+   "input": "Which of the following historical practices required young girls to engage in prostitution to acquire a dowry before marriage?\n Options:\nA: The Ouled-Naïl tribe in Algeria, B: The ancient cult of Aphrodite at Abydos, C: The ancient cult of Mylitta in Babylonia, D: The Bataks of Indonesia, E: The Pelew islanders, F: The Bissayas of the Philippines",
+   "output": "Answer:\nA, B, C\n\nExplanation:\nA, B, and C are correct because the Ouled-Naïl tribe in Algeria required young girls to acquire a dowry through prostitution before marriage. Similarly, in ancient times, certain cults such as the cult of Aphrodite at Abydos and the cult of Mylitta in Babylonia required young girls to engage in temple prostitution as part of their religious duties. These practices reflect the diverse and sometimes controversial cultural norms surrounding marriage and sexuality in different historical contexts.",
+   "ocm": [
+    {
+     "code": "590",
+     "name": "Family"
+    },
+    {
+     "code": "770",
+     "name": "Religious beliefs"
+    }
+   ],
+   "kept_because": "Philippines"
+  },
+  {
+   "idx": 24935,
+   "type": "judge",
+   "input": "The 'Latah' condition is a form of nervous disease that is characterized by imitative behaviors and a fear of certain words.",
+   "output": "Answer:\nTrue\n\nExplanation:\nThe 'Latah' condition is a form of nervous disease that is characterized by imitative behaviors and a heightened sensitivity to certain words. Among the Malays, individuals with Latah may engage in behaviors such as undressing in front of men or throwing children up in the air in imitation of a game of ball. Additionally, they may exhibit a fear of specific words, such as 'tiger' or 'crocodile.' This condition is also found among the Tagals and Sikhs of India, indicating that it is not limited to one particular ethnic group.",
+   "ocm": [
+    {
+     "code": "590",
+     "name": "Family"
+    },
+    {
+     "code": "190",
+     "name": "Language"
+    }
+   ],
+   "kept_because": "Tagals"
+  },
+  {
+   "idx": 25519,
+   "type": "fill",
+   "input": "The 'Malimali' is a similar disease to Amok and is found among the ________ of the Philippines.",
+   "output": "Answer:\nTagals\n\nExplanation:\nMalimali is a condition observed among the Tagal people of the Philippines. It is similar to Amok, a form of furious and imitative madness, which is more commonly associated with the Malay people. Both conditions involve sudden, intense episodes of aggressive or dissociative behavior, often triggered by social or psychological stressors. The term 'Malimali' reflects the cultural context and specific manifestations of this syndrome within the Tagal population.",
+   "ocm": [
+    {
+     "code": "100",
+     "name": "Orientation"
+    }
+   ],
+   "kept_because": "Philippines"
+  }
+ ]
+}
