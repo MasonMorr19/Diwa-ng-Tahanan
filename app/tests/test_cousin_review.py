@@ -26,3 +26,31 @@ class CousinReview(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class CousinBeats(unittest.TestCase):
+    """The beat rule copies the hand-written spellings from the review page."""
+    def test_hand_spellings(self):
+        import cousin_beats as cb
+        for word, want in [("abaga", "ah-ba-ga"), ("adlaw", "ad-law"), ("amahan", "ah-mah-han"),
+                           ("amping", "ahm-ping"), ("baba", "bah-bah"), ("babaye", "bah-bah-ye"),
+                           ("bag-o", "bah-go"), ("bagag nawong", "bah-gag nah-wong"), ("baha", "bah-ha")]:
+            self.assertEqual(cb.beats(word), want, word)
+
+    def test_one_beat_and_ng(self):
+        import cousin_beats as cb
+        self.assertEqual(cb.beats("ug"), "ug")
+        self.assertEqual(cb.beats("hangin"), "hah-ngin")      # ng is one sound
+        self.assertEqual(cb.beats("bitoon"), "bi-to-on")
+        self.assertEqual(cb.beats("bagiu / bagyu"), "bah-gi-u / bag-yu")
+
+    def test_fill_keeps_hand_rows_and_is_idempotent(self):
+        import cousin_beats as cb
+        data = {"regional": [{"lang": "Waray", "word": "tiil"}, {"lang": "Waray", "word": "balay"}]}
+        with tempfile.TemporaryDirectory() as d:
+            Path(d, "say_as.tsv").write_text("Waray\ttiil\tti-il\n", encoding="utf-8")
+            cb.fill(Path(d), data)
+            first = Path(d, "say_as.tsv").read_text(encoding="utf-8")
+            cb.fill(Path(d), data)
+            self.assertEqual(first, Path(d, "say_as.tsv").read_text(encoding="utf-8"))
+        self.assertEqual(first, "Waray\ttiil\tti-il\nWaray\tbalay\tbah-lay\n")
