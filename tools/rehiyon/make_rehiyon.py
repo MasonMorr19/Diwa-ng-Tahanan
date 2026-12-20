@@ -20,7 +20,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
 sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(ROOT / "app"))
-import waray_data, bisaya_data, kapampangan_data
+import waray_data, bisaya_data, kapampangan_data, pook_data
 from waray_data import SHORT, SOURCES, THEMES, WORDS
 import tahanan_codes as codes
 
@@ -182,6 +182,35 @@ def check_rows(L_):
         assert r[4] in d.THEMES and r[3] in POS, f"{r[0]}: bad theme or pos"
 
 
+def pook_note(P, names):
+    lang, loc, n = P["lang"], P["locus"], P["station"]
+    for r in P["rooms"]:
+        assert r[0] in names, f"{P['name']}: room word has no note: {r[0]}"
+    L = ['---\ntype: "pook"\ncat: "noun"\n' f'kind: "{P["kind"]}"\nlocus: "{loc}"\nparent_station: {n}\nunit: "{P["unit"]}"\npsgc: ""\n'
+         f'lang: "{lang}"\nlat: {P["lat"]}\nlon: {P["lon"]}\n'
+         'tags:\n  - g/noun\n  - pook\n' f'  - rehiyon/{lang.lower()}\n' 'cssclasses:\n  - g-noun\nverified: "no"\n' + MARK + "---\n",
+         f"# {P['name']}", "",
+         f"> [!noun] 🟫 Pook · {lang} · inside [[{loc}]] · hangs from station {n}", f"> {P['summary']}", "",
+         f"nasa:: *{P['nasa'][0]}* · {P['nasa'][1]}",
+         f"kind:: {P['kind']} (a place inside the locus, not an official barangay)",
+         f"language:: [[{lang}]] (every room teaches a {lang} word, with its Tagalog bridge)", "",
+         "## Facts", ""] + [f"- {f}" for f in P["facts"]] + ["", "## Sources", ""] + [f"- [{t}]({u})" for t, u in P["sources"]] + [
+         "", "## Rooms", "", "> [!tip] A language pook",
+         f"> This pook hangs from station {n} of [[{loc}]], its seventh stair. The rooms carry on round the stairs (VII, then I and II), "
+         f"and each one holds a **{lang}** word: say the {lang} word, then the Tagalog one, then the sentence.", ""]
+    for i, (word, tl, mean, stl, sen, imago, statue, action) in enumerate(P["rooms"]):
+        roman, stair = pook_data.STAIRS[i]
+        room, rdesc = pook_data.ROOMS[i]
+        where = ["at the door", "in the main room", "at the window"][i]
+        L += [f"### {n}.{i + 1} · {room} · {stair}", f"room:: {rdesc}", f"stair:: {roman} · {stair}",
+              f"item:: [[{word}|{word.split(' (')[0]}]]", f"meaning:: {mean} · Tagalog {('[[' + tl + ']]') if tl in names else '*' + tl + '*'}",
+              f"sounds:: {beats(word.split(' (')[0])}", f"imago:: {imago}", f"statue:: {statue}", f"action:: {action}",
+              f"peg:: {n} · {P['peg']} · {where}", f"sentence:: *{stl}* · {sen.replace('*', '')}", "reviewed::", ""]
+    L += ["## Relations", "", f"- locus:: [[{loc}]]", "- hub:: [[Mga Pook]]", f"- language:: [[{lang}]]",
+          "- grammar:: [[place-nesting]], [[nasa]]", "- words:: [[pook]], [[pintuan]], [[sala]], [[bintana]]", "- person:: [[Rose]]", ""]
+    return "\n".join(L)
+
+
 def plan():
     names = all_names()
     for L_ in LANGS.values():
@@ -196,6 +225,8 @@ def plan():
         for r in L_["data"].WORDS:
             out[folder / (fname(r[0], L_["suf"]) + ".md")] = word_note(r, names, L_)
         out[VAULT / "connections" / (L_["map"] + ".md")] = more_map(L_, names)
+    for P in pook_data.POOK:
+        out[VAULT / "pook" / (P["name"] + ".md")] = pook_note(P, names)
     return {**out, **plan_waray(names)}
 
 

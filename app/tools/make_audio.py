@@ -4,6 +4,14 @@
     py tools/make_audio.py --voice angelo  (the male voice)
     py tools/make_audio.py --voice angelo --only balagtasan   (Angelo reads the debates: the second poet)
     py tools/make_audio.py --voice cousins   (Bisaya, Waray and Kapampangan words in their own MMS voices)
+    py tools/make_audio.py --voice cousins --again   (record every cousin word again, e.g. after a change of pace)
+    py tools/make_audio.py --voice cousins --redo "TAHANAN Vault/_audio/redo.txt"   (only the words you marked)
+
+Cousin words get a short silence before and after (so a short word is not swallowed and the
+next one does not run into it) and a slower pace. After recording, open
+TAHANAN Vault/_audio/review_cousins.html (offline) to listen to each clip, mark the bad ones and
+type how a word should be said; it saves redo.txt, and say_as.tsv keeps your spellings for every
+later recording.
 
 Uses Microsoft's free neural Filipino voices (fil-PH Blessica / Angelo) through the
 edge-tts package. It needs the internet only while it runs. Every word, word form,
@@ -21,6 +29,7 @@ import asyncio
 import json
 import re
 import sys
+import time
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent.parent
@@ -51,9 +60,49 @@ def mms_text(text: str, vocab=None) -> str:
     return " ".join(t.split())
 
 
-def record_mms(items, folder: Path, voice: str, index: dict, limit: int = 0):
-    """Same job as record(), with Meta's MMS Tagalog voice on this computer (no internet after
-    the first download, about 2-3 s a clip on a laptop). A clip already made is kept."""
+# Cousin voices: silence around each clip and a slower pace for single words (seconds, MMS speaking_rate)
+COUSIN_LEAD, COUSIN_TAIL, COUSIN_WORD_RATE, COUSIN_LINE_RATE = 0.15, 0.45, 0.85, 0.95
+
+
+
+class Progress:
+    """One live line per step: '  Waray 37 / 109 · 1 failed · about 2 min left'. Printed with
+    flush, so a visible window (or a log file) shows it as it happens."""
+    def __init__(self, total: int, label: str = "", every: int = 1):
+        self.total, self.label, self.every, self.t0, self.k = total, label, every, time.time(), 0
+
+    def step(self, done: dict, before: bool = False):
+        """before=True: called as item k starts, so k-1 are finished."""
+        self.k += 1
+        if self.k % self.every and self.k != self.total:
+            return
+        fin = self.k - 1 if before else self.k
+        left = ""
+        if fin:
+            secs = (time.time() - self.t0) / fin * (self.total - fin)
+            left = f" · about {int(secs // 60)} min {int(secs % 60)} s left" if fin < self.total else " · finished"
+        fail = f" · {done['fail']} failed" if done.get("fail") else ""
+        print(f"  {self.label + ' ' if self.label else ''}{self.k} / {self.total}{fail}{left}", flush=True)
+
+
+def read_say_as(folder: Path) -> dict:
+    """say_as.tsv: lines 'lang<TAB>word<TAB>how to say it' (e.g. Waray  tiil  ti-il). The voice is
+    given the spelling on the right; the clip is still filed under the word, so the app finds it."""
+    out, p = {}, folder / "say_as.tsv"
+    if p.is_file():
+        for line in p.read_text(encoding="utf-8").splitlines():
+            parts = [x.strip() for x in line.split("\t")]
+            if len(parts) >= 3 and parts[1] and parts[2] and not line.startswith("#"):
+                out[(parts[0], codes.audio_key(parts[1]))] = parts[2]
+    return out
+
+
+def record_mms(items, folder: Path, voice: str, index: dict, limit: int = 0, cousin: str = "",
+               again=frozenset(), say_as=None):
+    """Same job as record(), with Meta's MMS voices on this computer (no internet after
+    the first download, about 2-3 s a clip on a laptop). A clip already made is kept, unless its
+    key is in `again` (or again is True: every clip). cousin = the Rehiyon language for a cousin
+    voice: those clips get silence around them and a slower pace, and say_as spellings."""
     import av
     import numpy as np
     import torch
@@ -61,20 +110,31 @@ def record_mms(items, folder: Path, voice: str, index: dict, limit: int = 0):
     tok = AutoTokenizer.from_pretrained(voice)
     model = VitsModel.from_pretrained(voice).eval()
     vocab, rate = set(tok.get_vocab()), model.config.sampling_rate
+    say_as = say_as or {}
     done = {"n": 0, "fail": 0, "made": 0}
+    bar = Progress(len(items), cousin or voice, every=1 if cousin else 10)
     for kind, text, key in items:
+        bar.step(done, before=True)
         name = codes.audio_file(voice + "|" + key)
         path = folder / name
-        if not path.exists():
+        redo = again is True or key in again
+        if redo or not path.exists():
             if limit and done["made"] >= limit:
                 continue   # this chunk is full; clips made before are still listed below
-            say = mms_text(text, vocab)
+            say = mms_text(say_as.get((cousin, key), text), vocab)
             if not say:
                 continue
             try:
                 torch.manual_seed(0)   # same text, same clip
+                if cousin:
+                    model.speaking_rate = COUSIN_WORD_RATE if len(say.split()) <= 2 else COUSIN_LINE_RATE
                 with torch.no_grad():
                     wav = model(**tok(say, return_tensors="pt")).waveform[0].numpy()
+                if cousin:
+                    fade = min(len(wav), int(0.03 * rate))   # soft end, so the last sound is not clipped
+                    if fade:
+                        wav[-fade:] *= np.linspace(1, 0, fade)
+                    wav = np.concatenate([np.zeros(int(COUSIN_LEAD * rate)), wav, np.zeros(int(COUSIN_TAIL * rate))])
                 pcm = (np.clip(wav, -1, 1) * 32767).astype(np.int16)
                 with av.open(str(path), "w", format="mp3") as c:
                     st = c.add_stream("mp3", rate=rate)
@@ -93,9 +153,51 @@ def record_mms(items, folder: Path, voice: str, index: dict, limit: int = 0):
                 continue
         index[key] = name
         done["n"] += 1
-        if done["n"] % 100 == 0:
-            print(f"  {done['n']} / {len(items)}")
     return done
+
+
+def review_page(data, folder: Path, idx: dict):
+    """review_cousins.html: every cousin clip with its word, meaning, Tagalog bridge and beats.
+    Tick the bad ones, type how a word should be said, and save redo.txt + say_as.tsv (offline)."""
+    import html
+    rows = []
+    for v, lang in COUSINS.items():
+        files = idx.get(VOICES[v], {})
+        for r in sorted((r for r in data.get("regional", []) if r.get("lang") == lang), key=lambda r: r["word"].lower()):
+            f = files.get(codes.audio_key(r["word"]))
+            if f:
+                rows.append((lang, r["word"], r.get("en", ""), r.get("tl", ""), r.get("sounds", ""), f))
+    e = html.escape
+    body = "".join(
+        f'<tr data-lang="{e(L)}" data-word="{e(w)}"><td>{e(L)}</td><td><button onclick="play(this)" data-f="{e(f)}">🔈</button></td>'
+        f'<td class="w">{e(w)}</td><td>{e(en)}</td><td>{e(tl)}</td><td>{e(so)}</td>'
+        f'<td><input type="checkbox" class="bad"></td><td><input class="as" placeholder="e.g. ti-il"></td></tr>' for L, w, en, tl, so, f in rows)
+    page = f"""<!DOCTYPE html><html><head><meta charset="utf-8"><title>Cousin voices: listen and mark</title>
+<style>body{{font:18px system-ui;background:#0d1320;color:#eee;margin:24px}}table{{border-collapse:collapse;width:100%}}
+td,th{{padding:6px 10px;border-bottom:1px solid #334}}.w{{font-size:24px;font-weight:600}}button{{font-size:20px}}
+input.as{{font-size:18px;width:9em}}tr.marked{{background:#4a2330}}.bar{{position:sticky;top:0;background:#0d1320;padding:10px 0}}</style></head><body>
+<h1>Cousin voices: listen and mark</h1>
+<p>Press 🔈 (or Space for the next one). Tick the clips that sound wrong. If you know how the word should be said, type it in beats (a hyphen is a short break, e.g. <b>ti-il</b>). Then press <b>Save</b>: put <code>redo.txt</code> and <code>say_as.tsv</code> in <code>TAHANAN Vault\\_audio</code> and run <code>make_audio.bat --voice cousins --redo "..\\TAHANAN Vault\\_audio\\redo.txt"</code>.</p>
+<div class="bar"><select id="lang" onchange="filt()"><option value="">All languages</option><option>Bisaya</option><option>Waray</option><option>Kapampangan</option></select>
+<button onclick="next()">▶ Next</button> <button onclick="save()">💾 Save</button> <span id="n"></span></div>
+<table><thead><tr><th>Language</th><th></th><th>Word</th><th>English</th><th>Tagalog</th><th>Beats</th><th>Redo</th><th>Say it as</th></tr></thead><tbody>{body}</tbody></table>
+<script>
+const a=new Audio();let cur=-1;const rows=()=>[...document.querySelectorAll('tbody tr')].filter(r=>r.style.display!=='none');
+function play(b){{a.src=b.dataset.f;a.play();cur=rows().indexOf(b.closest('tr'));}}
+function next(){{const R=rows();cur=(cur+1)%R.length;R[cur].scrollIntoView({{block:'center'}});play(R[cur].querySelector('button'));}}
+function filt(){{const L=document.getElementById('lang').value;document.querySelectorAll('tbody tr').forEach(r=>r.style.display=!L||r.dataset.lang===L?'':'none');cur=-1;}}
+document.addEventListener('change',e=>{{if(e.target.classList.contains('bad'))e.target.closest('tr').classList.toggle('marked',e.target.checked);count();}});
+document.addEventListener('keydown',e=>{{if(e.code==='Space'&&e.target.tagName!=='INPUT'){{e.preventDefault();next();}}}});
+function count(){{document.getElementById('n').textContent=document.querySelectorAll('.bad:checked').length+' marked';}}
+function dl(name,text){{const u=URL.createObjectURL(new Blob([text],{{type:'text/plain'}}));const l=document.createElement('a');l.href=u;l.download=name;l.click();}}
+function save(){{const R=[...document.querySelectorAll('tbody tr')];
+const redo=R.filter(r=>r.querySelector('.bad').checked||r.querySelector('.as').value.trim()).map(r=>r.dataset.lang+'\\t'+r.dataset.word);
+const as=R.filter(r=>r.querySelector('.as').value.trim()).map(r=>r.dataset.lang+'\\t'+r.dataset.word+'\\t'+r.querySelector('.as').value.trim());
+dl('redo.txt',redo.join('\\n')+'\\n');if(as.length)dl('say_as.tsv','# lang\\tword\\tsay it as\\n'+as.join('\\n')+'\\n');}}
+count();
+</script></body></html>"""
+    (folder / "review_cousins.html").write_text(page, encoding="utf-8")
+    return len(rows)
 
 
 SAY_KEYS = {"tl", "po", "nasa_tl", "rose_image"}      # every field the app puts behind a 🔈 button
@@ -221,6 +323,7 @@ async def record(items, folder: Path, voice: str, index: dict, workers: int = 4)
     for it in items:
         q.put_nowait(it)
     done = {"n": 0, "fail": 0}
+    bar = Progress(len(items), voice, every=25)
 
     async def worker():
         while not q.empty():
@@ -241,8 +344,7 @@ async def record(items, folder: Path, voice: str, index: dict, workers: int = 4)
                     continue
             index[key] = name
             done["n"] += 1
-            if done["n"] % 50 == 0:
-                print(f"  {done['n']} / {len(items)}")
+            bar.step(done)
 
     await asyncio.gather(*(worker() for _ in range(workers)))
     return done
@@ -256,10 +358,13 @@ def main(argv=None):
     ap.add_argument("--limit", type=int, default=0, help="MMS only: make at most this many new clips (a chunk)")
     ap.add_argument("--default", action="store_true", help="make this voice the app's first voice")
     ap.add_argument("--only", default="", help="record only the verse of these collections, comma separated (e.g. balagtasan)")
+    ap.add_argument("--again", action="store_true", help="cousin voices: record every word again (replaces the clips)")
+    ap.add_argument("--redo", default="", help="cousin voices: a redo.txt from review_cousins.html (lines: language<TAB>word)")
     a = ap.parse_args(argv)
     if a.voice == "cousins":
         for v in COUSINS:
-            main(["--vault", a.vault, "--voice", v] + (["--limit", str(a.limit)] if a.limit else []))
+            main(["--vault", a.vault, "--voice", v] + (["--limit", str(a.limit)] if a.limit else [])
+                 + (["--again"] if a.again else []) + (["--redo", a.redo] if a.redo else []))
         return
     mms = a.voice.startswith("mms")
     try:
@@ -281,13 +386,25 @@ def main(argv=None):
     only = {x.strip() for x in a.only.split(",") if x.strip()} or None
     items = cousin_texts(data, COUSINS[a.voice]) if a.voice in COUSINS else texts(data, only)
     print(f"Recording {len(items)} words, sentences and syllables with {voice} into {folder}")
-    if mms:
+    if a.voice in COUSINS:
+        lang = COUSINS[a.voice]
+        again = True if a.again else frozenset()
+        if a.redo:
+            marked = [ln.split("\t") for ln in Path(a.redo).read_text(encoding="utf-8").splitlines() if "\t" in ln]
+            again = frozenset(codes.audio_key(w) for L, w, *_ in marked if L.strip() == lang)
+            keys = {k for _, _, k in items}
+            items = [it for it in items if it[2] in again]
+            print(f"  {len(items)} marked {lang} words to record again" + ("" if again <= keys else " (some marked words are no longer in the vault)"))
+        done = record_mms(items, folder, voice, index, a.limit, cousin=lang, again=again, say_as=read_say_as(folder))
+    elif mms:
         done = record_mms(items, folder, voice, index, a.limit)
     else:
         done = asyncio.run(record(items, folder, voice, index))
     if a.voice not in COUSINS and (a.default or not idx.get("default")):
         idx["default"] = voice   # a second voice never replaces the first one unless asked
     idx_path.write_text(json.dumps(idx, ensure_ascii=False, indent=0), encoding="utf-8")
+    if a.voice in COUSINS:
+        print(f"Review page: {folder / 'review_cousins.html'} ({review_page(data, folder, idx)} clips)")
     print(f"Done: {done['n']} ready" + (f", {done['fail']} failed (run again to retry)" if done["fail"] else "") + ".")
     print("Now rebuild (run_browser.bat does it) and the app speaks with this voice, even offline.")
 

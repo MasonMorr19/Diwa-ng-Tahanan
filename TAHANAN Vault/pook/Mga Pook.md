@@ -17,6 +17,8 @@ verified: "no"
 
 ## How it works
 
+- **Language pook:** Tacloban, Pampanga and Cebu each hold a third pook ([[Catbalogan]], [[Angeles]], [[Carbon Market]]) whose three rooms teach words of that place's own language (Waray, Kapampangan, Bisaya). The 🔈 there plays that language's voice.
+
 - **A · three stations:** each pook has three small stations, numbered after its parent station: 29.1, 29.2, 29.3. The palace keeps its 182 numbers.
 - **C · rooms:** the three stations are rooms of a house: *pintuan* (door), *sala* (main room), *bintana* (window). You step in, sit, and look out.
 - **D · the seven stairs go on inside:** the first pook of a locus carries stairs I–III (be, live, think), the second carries IV–VI (imagine, reason, understand); the parent locus keeps VII (intend). A third pook, where a locus has one (a church or shrine), hangs from station VII and speaks in the contemplated aspect: what you *will* do.
@@ -54,6 +56,7 @@ verified: "no"
 | [[Siargao]] | [[Daku]] | barangay | 81.1–81.3 | bayan ng General Luna |
 | [[Tacloban]] | [[Anibong]] | nayon | 85.1–85.3 | lungsod ng Tacloban |
 | [[Tacloban]] | [[San Jose (Tacloban)]] | nayon | 88.1–88.3 | lungsod ng Tacloban |
+| [[Tacloban]] | [[Catbalogan]] | nayon | 91.1–91.3 | lalawigan ng Samar |
 | [[Laguna]] | [[Paciano Rizal]] | barangay | 92.1–92.3 | lungsod ng Calamba |
 | [[Laguna]] | [[Pansol]] | barangay | 95.1–95.3 | lungsod ng Calamba |
 | [[Maynila]] | [[Divisoria]] | nayon | 99.1–99.3 | lungsod ng Maynila |
@@ -61,8 +64,10 @@ verified: "no"
 | [[Maynila]] | [[Intramuros]] · San Agustin, Manila Cathedral, Fort Santiago | nayon | 105.1–105.3 | lungsod ng Maynila |
 | [[Pampanga]] | [[Cabambangan]] | barangay | 106.1–106.3 | bayan ng Bacolor |
 | [[Pampanga]] | [[Santa Lucia]] | barangay | 109.1–109.3 | lungsod ng San Fernando |
+| [[Pampanga]] | [[Angeles]] | nayon | 112.1–112.3 | lalawigan ng Pampanga |
 | [[Cebu]] | [[Pari-an]] | barangay | 113.1–113.3 | lungsod ng Cebu |
 | [[Cebu]] | [[Mactan]] | barangay | 116.1–116.3 | lungsod ng Lapu-Lapu |
+| [[Cebu]] | [[Carbon Market]] | nayon | 119.1–119.3 | lungsod ng Cebu |
 | [[Stockton]] | [[Lafayette Street]] | nayon | 127.1–127.3 | lungsod ng Stockton |
 | [[Stockton]] | [[Filipino Plaza]] | nayon | 130.1–130.3 | lungsod ng Stockton |
 | [[San Francisco]] | [[Kearny Street]] | nayon | 134.1–134.3 | lungsod ng San Francisco |
