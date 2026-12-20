@@ -14,7 +14,7 @@ made-by: "rehiyon"
 # More Bisaya words
 
 > [!noun] 🟫 Connection map
-> 72 more Bisaya words for the [[Bisaya]] wing, each one found both in the Austronesian Basic Vocabulary Database and in Wiktionary. Say the word and its Tagalog bridge aloud, and listen for the sound that moved.
+> 132 more Bisaya words for the [[Bisaya]] wing, each one found both in the Austronesian Basic Vocabulary Database and in Wiktionary. Say the word and its Tagalog bridge aloud, and listen for the sound that moved.
 
 ### Numbers
 
@@ -23,6 +23,8 @@ made-by: "rehiyon"
 | [[walo (Bis)|walo]] | [[walo]] | eight |
 | [[lima (Bis)|lima]] | [[lima]] | five |
 | [[pito (Bis)|pito]] | [[pito]] | seven |
+| [[una (Bis)|una]] | [[una]] | first |
+| [[siyam (Bis)|siyam]] | [[siyam]] | nine |
 
 ### Body
 
@@ -106,12 +108,75 @@ made-by: "rehiyon"
 | [[dalag (Bis)|dalag]] | [[dilaw]] | yellow |
 | [[init (Bis)|init]] | [[init]] | heat, warmth |
 | [[gabii (Bis)|gabii]] | [[gabi]] | night |
+| [[daan (Bis)|daan]] | [[luma]] | old |
+| [[gaan (Bis)|gaan]] | [[magaan]] | light (not heavy) |
+| [[pait (Bis)|pait]] | [[mapait]] | bitter |
+| [[ikaduha (Bis)|ikaduha]] | [[ikalawa]] | second |
+| [[lipay (Bis)|lipay]] | [[masaya]] | happy |
+
+### Everyday words
+
+| Bisaya | Tagalog | English |
+|---|---|---|
+| [[ani (Bis)|ani]] | [[ani]] | a harvest, crop |
+| [[sala (Bis)|sala]] | [[kasalanan]] | sin |
+| [[ubi (Bis)|ubi]] | [[ube]] | purple yam (Dioscorea alata) |
+| [[uma (Bis)|uma]] | [[bukid]] | farm |
+| [[bili (Bis)|bili]] | [[presyo]] | price |
+| [[buaya (Bis)|buaya]] | [[buwaya]] | crocodile |
+| [[ina (Bis)|ina]] | [[ina]] | mother |
+| [[talaba (Bis)|talaba]] | [[talaba]] | oyster |
+| [[sulat (Bis)|sulat]] | [[liham]] | a letter, a correspondence |
+| [[pusit (Bis)|pusit]] | [[pusit]] | squid |
+| [[bitin (Bis)|bitin]] | [[ahas]] | a snake |
+| [[baha (Bis)|baha]] | [[baha]] | flood |
+| [[batiis (Bis)|batiis]] | [[binti]] | leg |
+| [[bibi (Bis)|bibi]] | [[pato]] | a duck |
+| [[bulawan (Bis)|bulawan]] | [[ginto]] | gold (element) |
+| [[ayam (Bis)|ayam]] | [[aso]] | dog |
+| [[taytay (Bis)|taytay]] | [[tulay]] | a bridge |
+| [[sayaw (Bis)|sayaw]] | [[sayaw]] | a dance |
+| [[itik (Bis)|itik]] | [[pato]] | a duck |
+| [[gubat (Bis)|gubat]] | [[digmaan]] | war |
+| [[lugaw (Bis)|lugaw]] | [[lugaw]] | rice porridge (especially the plain one) |
+| [[uwak (Bis)|uwak]] | [[uwak]] | crow |
+| [[palad (Bis)|palad]] | [[palad]] | palm (of the hand) |
+| [[kalamay (Bis)|kalamay]] | [[asukal]] | sugar |
+| [[wahig (Bis)|wahig]] | [[ilog]] | A river |
+| [[labhanan (Bis)|labhanan]] | [[labada]] | laundry |
+| [[humay (Bis)|humay]] | [[palay]] | the grass, Oryza sativa |
+| [[sakay (Bis)|sakay]] | [[sakay]] | a ride |
+| [[tulay (Bis)|tulay]] | [[tulay]] | bridge |
+| [[hawak (Bis)|hawak]] | [[baywang]] | waist (body or clothing) |
+| [[amihanan (Bis)|amihanan]] | [[hilaga]] | north |
+| [[ihap (Bis)|ihap]] | [[bilang]] | a count |
+| [[kaluha (Bis)|kaluha]] | [[kambal]] | twin |
+| [[dapal (Bis)|dapal]] | [[palad]] | a palm |
+| [[buhatan (Bis)|buhatan]] | [[opisina]] | office |
 
 ### Actions
 
 | Bisaya | Tagalog | English |
 |---|---|---|
 | [[lakat (Bis)|lakat]] | [[lakad]] | walk |
+| [[balik (Bis)|balik]] | [[balik]] | to return |
+| [[pili (Bis)|pili]] | [[pili]] | to choose |
+| [[laba (Bis)|laba]] | [[hugas]] | to wash, to launder |
+| [[saka (Bis)|saka]] | [[akyat]] | to climb |
+| [[bulad (Bis)|bulad]] | [[tuyo]] | to dry, to sun-dry |
+| [[tambal (Bis)|tambal]] | [[lunas]] | to cure |
+| [[katawa (Bis)|katawa]] | [[tawa]] | to laugh |
+| [[lupad (Bis)|lupad]] | [[lipad]] | to fly |
+| [[hatag (Bis)|hatag]] | [[bigay]] | to give, to provide, to tender |
+| [[hulam (Bis)|hulam]] | [[hiram]] | to borrow, to lend |
+| [[palit (Bis)|palit]] | [[bili]] | to buy |
+| [[lumba (Bis)|lumba]] | *karera* | to race |
+| [[tulak (Bis)|tulak]] | [[tulak]] | to push |
+| [[tubag (Bis)|tubag]] | [[sagot]] | to answer |
+| [[higda (Bis)|higda]] | [[higa]] | to lie down |
+| [[sanday (Bis)|sanday]] | [[pahinga]] | to rest |
+| [[panaw (Bis)|panaw]] | [[lakbay]] | to travel, to voyage |
+| [[ambak (Bis)|ambak]] | [[talon]] | to jump |
 
 ### Small words
 
@@ -130,6 +195,7 @@ made-by: "rehiyon"
 
 ## Sources
 
+- [Austronesian Comparative Dictionary (Blust and Trussel), Cebuano forms (from Wolff 1972), read from the lexibank/acd CLDF copy on GitHub, 20 December 2026](https://acd.clld.org/languages/252)
 - [Austronesian Basic Vocabulary Database (Greenhill, Blust and Gray), Cebuano wordlist (language 153), CC BY 4.0, read from the lexibank/abvd CLDF copy on GitHub, 20 December 2026](https://abvd.eva.mpg.de/austronesian/language.php?id=153)
 - [Wiktionary, Cebuano entries, read through kaikki.org on 20 December 2026](https://kaikki.org/dictionary/Cebuano/)
 

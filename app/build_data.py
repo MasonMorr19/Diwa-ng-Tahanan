@@ -1018,6 +1018,9 @@ def build_regional(notes, vault: Path):
 POOK_FIELDS = ("room", "stair", "item", "meaning", "sounds", "imago", "statue", "action", "peg", "sentence", "reviewed")
 
 
+COUSIN_VOICE = {"Bisaya": "facebook/mms-tts-ceb", "Waray": "facebook/mms-tts-war", "Kapampangan": "facebook/mms-tts-pam"}
+
+
 def build_pook(notes):
     """Sub-loci (pook/, type "pook"): a barangay or nayon inside a locus, hanging from one
     station, with three rooms ("### 29.1 · Pintuan · To Be") that are full seals."""
@@ -1053,6 +1056,8 @@ def build_pook(notes):
             "nasa_tl": nm.group(1) if nm else strip_md(nasa), "nasa_en": nm.group(2) if nm else "",
             "geo": {"lat": float(lat) if lat not in (None, "") else None, "lon": float(lon) if lon not in (None, "") else None},
             "facts_html": md_to_html(facts), "rooms": rooms, "html": md_to_html(drop_title(n.body)),
+            # a language pook (rehiyon): its room words are read by that language's own recorded voice
+            "lang": str(m.get("lang", "") or ""), "voice": COUSIN_VOICE.get(str(m.get("lang", "") or ""), ""),
         })
     return sorted(out, key=lambda p: (p["parent_station"], p["name"]))
 

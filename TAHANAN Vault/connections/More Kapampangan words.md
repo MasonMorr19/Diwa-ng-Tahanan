@@ -14,7 +14,7 @@ made-by: "rehiyon"
 # More Kapampangan words
 
 > [!noun] 🟫 Connection map
-> 84 more Kapampangan words for the [[Kapampangan]] wing, each one found both in the Austronesian Basic Vocabulary Database and in Wiktionary. Say the word and its Tagalog bridge aloud, and listen for the sound that moved.
+> 114 more Kapampangan words for the [[Kapampangan]] wing, each one found both in the Austronesian Basic Vocabulary Database and in Wiktionary. Say the word and its Tagalog bridge aloud, and listen for the sound that moved.
 
 ### Numbers
 
@@ -109,6 +109,34 @@ made-by: "rehiyon"
 | [[bayu (Kap)|bayu]] | [[bago]] | new |
 | [[matua (Kap)|matua]] | [[matanda]] | old (of people) |
 | [[bengi (Kap)|bengi]] | [[gabi]] | night |
+| [[una (Kap)|una]] | [[una]] | first (ahead of others) |
+| [[mapait (Kap)|mapait]] | [[mapait]] | bitter |
+| [[wanan (Kap)|wanan]] | [[kanan]] | right (of direction) |
+
+### Everyday words
+
+| Kapampangan | Tagalog | English |
+|---|---|---|
+| [[balik (Kap)|balik]] | [[balik]] | return |
+| [[manuk (Kap)|manuk]] | [[manok]] | chicken |
+| [[baga (Kap)|baga]] | [[baga]] | lung |
+| [[tete (Kap)|tete]] | [[tulay]] | bridge |
+| [[bage (Kap)|bage]] | [[bagay]] | thing |
+| [[alun (Kap)|alun]] | [[alon]] | wave |
+| [[pusu (Kap)|pusu]] | [[puso]] | heart |
+| [[bayat (Kap)|bayat]] | [[bigat]] | weight |
+| [[sugat (Kap)|sugat]] | [[sugat]] | wound |
+| [[laban (Kap)|laban]] | [[laban]] | fight |
+| [[ulas (Kap)|ulas]] | [[kumot]] | blanket |
+| [[bitis (Kap)|bitis]] | [[paa]] | foot |
+| [[bunduk (Kap)|bunduk]] | [[bundok]] | mountain |
+| [[bayani (Kap)|bayani]] | [[bayani]] | hero |
+| [[saup (Kap)|saup]] | [[tulong]] | help |
+| [[kambal (Kap)|kambal]] | [[kambal]] | twin |
+| [[ugtu (Kap)|ugtu]] | [[tanghali]] | noon |
+| [[ayun (Kap)|ayun]] | [[lindol]] | earthquake |
+| [[bunsu (Kap)|bunsu]] | [[sanggol]] | baby |
+| [[kiyak (Kap)|kiyak]] | [[iyak]] | cry |
 
 ### Actions
 
@@ -120,6 +148,10 @@ made-by: "rehiyon"
 | [[tudtud (Kap)|tudtud]] | [[tulog]] | sleep |
 | [[kaue (Kap)|kaue]] | [[langoy]] | swim |
 | [[lakad (Kap)|lakad]] | [[lakad]] | walk |
+| [[abut (Kap)|abut]] | [[abot]] | to reach |
+| [[sake (Kap)|sake]] | [[sakay]] | to board, to embark, to ride |
+| [[minum (Kap)|minum]] | [[inom]] | to drink |
+| [[bisa (Kap)|bisa]] | [[gusto]] | want |
 
 ### Small words
 
@@ -139,9 +171,13 @@ made-by: "rehiyon"
 | [[nung (Kap)|nung]] | [[kung]] | if |
 | [[ampo (Kap)|ampo]] | [[at]] | and |
 | [[babo (Kap)|babo]] | *itaas* | above |
+| [[kayu (Kap)|kayu]] | [[kayo]] | you |
+| [[bigla (Kap)|bigla]] | [[bigla]] | suddenly |
+| [[kapilan (Kap)|kapilan]] | [[kailan]] | when |
 
 ## Sources
 
+- [Austronesian Comparative Dictionary (Blust and Trussel), Kapampangan forms (from Forman 1971), read from the lexibank/acd CLDF copy on GitHub, 20 December 2026](https://acd.clld.org/languages/291)
 - [Austronesian Basic Vocabulary Database (Greenhill, Blust and Gray), Kapampangan wordlist (language 33), CC BY 4.0, read from the lexibank/abvd CLDF copy on GitHub, 20 December 2026](https://abvd.eva.mpg.de/austronesian/language.php?id=33)
 - [Wiktionary, Kapampangan entries, read through kaikki.org on 20 December 2026](https://kaikki.org/dictionary/Kapampangan/)
 

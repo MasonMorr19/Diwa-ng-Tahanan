@@ -59,6 +59,7 @@ These are patterns to notice in the rows below, not rules that hold for every wo
 | [[lawas (War)|lawas]] | [[katawan]] | body |
 | [[tuhod (War)|tuhod]] | [[tuhod]] | knee |
 | [[sugbong (War)|sugbong]] | [[balikat]] | shoulder |
+| [[dila (War)|dila]] | [[dila]] | tongue |
 
 ### Sky, sea and land
 
@@ -99,6 +100,7 @@ These are patterns to notice in the rows below, not rules that hold for every wo
 | [[nuos (War)|nuos]] | [[pusit]] | squid |
 | [[yatot (War)|yatot]] | [[daga]] | rat |
 | [[kuto (War)|kuto]] | *kuto* | louse |
+| [[lawa (War)|lawa]] | *gagamba* | spider |
 
 ### People and family
 
@@ -123,6 +125,13 @@ These are patterns to notice in the rows below, not rules that hold for every wo
 | [[dalan (War)|dalan]] | [[daan]] | road, path |
 | [[tulay (War)|tulay]] | [[tulay]] | bridge |
 | [[luto (War)|luto]] | [[luto]] | to cook |
+
+### Everyday words
+
+| Waray | Tagalog | English |
+|---|---|---|
+| [[salog (War)|salog]] | [[ilog]] | river |
+| [[sakit (War)|sakit]] | [[sakit]] | sickness, pain |
 
 ### Describing words
 
@@ -153,6 +162,10 @@ These are patterns to notice in the rows below, not rules that hold for every wo
 | [[palit (War)|palit]] | [[bili]] | buy |
 | [[buhat (War)|buhat]] | [[gawa]] | work, do, make |
 | [[aram (War)|aram]] | [[alam]] | know |
+| [[liko (War)|liko]] | *liko* | turn |
+| [[ginhawa (War)|ginhawa]] | *hininga* | breathe |
+| [[tanom (War)|tanom]] | [[tanim]] | plant (something) |
+| [[kapot (War)|kapot]] | [[hawak]] | hold, grip |
 
 ### Small words
 
