@@ -55,5 +55,15 @@ class TestTingin(unittest.TestCase):
         self.assertIn('"rasad"', data)
 
 
+class TestPeaceGate(unittest.TestCase):
+    def test_four_doors_two_sources_each(self):
+        d = json.loads((ROOT / "app" / "data" / "app_data.json").read_text(encoding="utf-8"))["pintuan"]
+        self.assertEqual([x["lang"] for x in d["doors"]], ["Tagalog", "Tatar", "Bashkir", "Turkish"])
+        self.assertEqual([x["w"] for x in d["doors"]], ["kapayapaan", "тынычлык", "тыныслыҡ", "barış"])
+        for x in d["doors"]:
+            self.assertGreaterEqual(len(x["src"].split(" · ")), 2, x["w"])  # rule 10: two sources
+        self.assertEqual(sum(x["affix"] == "(none)" for x in d["doors"]), 1)  # the counterexample stays
+
+
 if __name__ == "__main__":
     unittest.main()
