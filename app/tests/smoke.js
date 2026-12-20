@@ -47,8 +47,12 @@ const ROUTES = ['', 'drill', 'forge', 'voice', 'study', 'exercises', 'nest', 'ma
   await page.goto(INDEX + '#/study'); await page.waitForTimeout(400);
   const box = page.locator('[data-t]').first();
   if (await box.count()) {
-    await box.check(); await page.reload(); await page.waitForTimeout(400);
-    if (!(await page.locator('[data-t]').first().isChecked())) errors.push('#/study: tick was not saved');
+    // wait for the tick to reach storage before reloading, then give the room time to draw again (slow CI runners)
+    await box.check(); await page.waitForTimeout(200); await page.reload();
+    await page.waitForSelector('[data-t]', { timeout: 5000 }).catch(() => {});
+    let kept = false;
+    for (let i = 0; i < 10 && !kept; i++) { kept = await page.locator('[data-t]').first().isChecked().catch(() => false); if (!kept) await page.waitForTimeout(200); }
+    if (!kept) errors.push('#/study: tick was not saved');
   }
   // clicking inside a room keeps your place on the page; a new room starts at the top
   await page.setViewportSize({ width: 1280, height: 700 });
@@ -103,6 +107,8 @@ const ROUTES = ['', 'drill', 'forge', 'voice', 'study', 'exercises', 'nest', 'ma
   // Kultura shelves; Balagtasan play button and own Panig; Balarila path; Salita drill status; Rose check health card
   await page.goto(INDEX + '#/kultura'); await page.waitForTimeout(300);
   if (!/Kuwento · stories/.test(await page.textContent('#view')) || /sentence-bank|drills \(/.test(await page.textContent('#view'))) errors.push('#/kultura: shelves missing or working folders shown');
+  await page.goto(INDEX + '#/rasad'); await page.waitForTimeout(300);
+  if (!(await page.$('#rRule')) || !(await page.$('#rCheck'))) errors.push('#/rasad: no rule box or check button');
   await page.goto(INDEX + '#/balagtasan'); await page.waitForTimeout(300);
   if (!(await page.$('#bPlay')) || !(await page.$('#bPanig'))) errors.push('#/balagtasan: no play button or own Panig box');
   await page.goto(INDEX + '#/grammar'); await page.waitForTimeout(300);

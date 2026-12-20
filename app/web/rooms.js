@@ -1062,11 +1062,12 @@ R.rehiyon = {
     const href = (o) => { const p = new URLSearchParams({ lang, theme, season, quiz: quiz ? '1' : '', dir: back ? 'back' : '', ...o }); [...p.keys()].forEach((k) => { if (!p.get(k)) p.delete(k); }); return '#/rehiyon' + (o.w ? '/' + encodeURIComponent(o.w) : '') + '?' + p; };
     const sel = (id, opts, cur, blank) => `<select id="${id}">${blank ? `<option value="">${blank}</option>` : ''}${opts.map((o) => `<option ${o === cur ? 'selected' : ''}>${esc(o)}</option>`).join('')}</select>`;
     const head = `<p class="eyebrow">Rehiyon · ${esc(lang)}</p><h1>Words from beyond Manila</h1>
-      <p class="sub">Each word with its sound, its meaning and its Tagalog bridge. Click the Tagalog to open that note in your vault. Quiz mode asks both ways: the word for its meaning, or the meaning for the word. 🔈 reads the word in this language's own recorded voice (Meta MMS) when the PC has made it; otherwise the Filipino voice reads it: close, but not a native speaker.</p>
+      <p class="sub">Each word with its sound, its meaning and its Tagalog bridge. Click the Tagalog to open that note in your vault. Quiz mode asks both ways: the word for its meaning, or the meaning for the word. 🔈 reads the word in this language's own recorded voice (Meta MMS) when the PC has made it (a Tagalog voice never reads these words, it would say them wrong). Marks like á show the stressed beat, from dictionaries (see the Stress marks note).</p>
       <div class="panel" style="margin-bottom:14px"><div class="row">${sel('rLang', langs, lang)}${sel('rTheme', themes, theme, 'All themes')}${seasons.length ? sel('rSeason', seasons, season, 'All seasons') : ''}
       <a class="btn ${quiz ? 'primary' : ''}" href="${href({ quiz: quiz ? '' : '1' })}">${quiz ? 'Back to the list' : 'Quiz me'}</a>${quiz ? `<a class="btn" href="${href({ dir: back ? '' : 'back' })}">${back ? `${esc(lang)} → meaning` : `meaning → ${esc(lang)}`}</a>` : ''}<span class="small muted">${list.length} words</span></div></div>`;
     const card = (w) => `<p class="eyebrow">${esc([w.pos, w.theme, w.season].filter(Boolean).join(' · '))}</p>
-      <h2>${esc(w.word)} ${ctx.spk(w.word, COUSIN_VOICE[w.lang])} <span class="muted small">${esc(w.sounds)}</span></h2>
+      <h2>${esc(w.accented || w.word)} ${ctx.spk(w.word, COUSIN_VOICE[w.lang])} <span class="muted small">${esc(w.sounds)}</span></h2>
+      ${w.accented ? `<p class="small muted">Stress marks: ${esc(w.stress_src)} (W Wiktionary, A ACD, B ABVD; see Stress marks)</p>` : ''}
       <p style="font-size:1.15rem">${esc(w.en)}</p>
       ${w.tl ? `<p>Tagalog: ${w.tl_note ? `<a class="wl" data-note="${esc(w.tl_note)}">${esc(w.tl)}</a>` : `<b>${esc(w.tl)}</b>`} ${ctx.spk(w.tl)} <span class="bay muted">${esc(textBay(w.tl))}</span></p>` : ''}
       ${w.root ? `<p class="small">Root: <b>${esc(w.root)}</b></p>` : ''}
@@ -1082,8 +1083,8 @@ R.rehiyon = {
       const opts = shuffle([ans, ...shuffle(list.filter((w) => w !== ans && w.en !== ans.en)).slice(0, 3)]);
       view.innerHTML = head + (back
         ? `<div class="panel" style="text-align:center"><p class="eyebrow">Which ${esc(lang)} word means this?</p><h1>${esc(ans.en)}</h1><p class="muted">${ans.tl ? 'Tagalog: ' + esc(ans.tl) : ''}</p>
-        <div class="row" style="justify-content:center;margin-top:12px">${opts.map((o, i) => `<button class="btn" data-i="${i}" style="font-size:calc(17px*var(--fz,1))">${esc(o.word)}</button>`).join('')}</div>`
-        : `<div class="panel" style="text-align:center"><p class="eyebrow">What does this mean?</p><h1>${esc(ans.word)} ${ctx.spk(ans.word, COUSIN_VOICE[ans.lang])}</h1><p class="muted">${esc(ans.sounds)}</p>
+        <div class="row" style="justify-content:center;margin-top:12px">${opts.map((o, i) => `<button class="btn" data-i="${i}" style="font-size:calc(17px*var(--fz,1))">${esc(o.accented || o.word)}</button>`).join('')}</div>`
+        : `<div class="panel" style="text-align:center"><p class="eyebrow">What does this mean?</p><h1>${esc(ans.accented || ans.word)} ${ctx.spk(ans.word, COUSIN_VOICE[ans.lang])}</h1><p class="muted">${esc(ans.sounds)}</p>
         <div class="row" style="justify-content:center;margin-top:12px">${opts.map((o, i) => `<button class="btn" data-i="${i}">${esc(o.en)}${o.tl ? ` <span class="muted small">(${esc(o.tl)})</span>` : ''}</button>`).join('')}</div>`)
         + `<div id="rRes" style="margin-top:14px"></div><a class="btn primary" href="${href({ n: Date.now() })}" style="margin-top:10px">Next</a></div>`;
       view.querySelectorAll('[data-i]').forEach((b) => { b.onclick = () => {
@@ -1095,7 +1096,7 @@ R.rehiyon = {
     } else {
       const cur = list.find((w) => w.name === arg) || list[0];
       view.innerHTML = head + `<div class="grid" style="grid-template-columns:minmax(200px,280px) minmax(0,1fr)">
-        <div class="panel"><div class="list">${list.map((w) => `<button class="${cur && w.name === cur.name ? 'on' : ''}" data-w="${esc(w.name)}">${esc(w.word)}<small>${esc(w.en)}</small></button>`).join('')}</div></div>
+        <div class="panel"><div class="list">${list.map((w) => `<button class="${cur && w.name === cur.name ? 'on' : ''}" data-w="${esc(w.name)}">${esc(w.accented || w.word)}<small>${esc(w.en)}</small></button>`).join('')}</div></div>
         <div class="panel">${cur ? card(cur) : '<p class="empty">No words match.</p>'}</div></div>`;
       view.querySelectorAll('[data-w]').forEach((b) => { b.onclick = () => { location.hash = href({ w: b.dataset.w }); }; });
     }
@@ -1113,11 +1114,11 @@ R.kultura = {
     // working folders (drill banks, the tree, single notes other rooms show) stay out; the rest sits on five shelves
     const skip = new Set(['baybayin', 'pegs', 'drills', 'sentence-bank', 'puno', 'grammar', 'loci', 'pook', 'study']);
     const SHELVES = [['Kuwento · stories', ['kuwento', 'stories', 'tula', 'bugtong', 'salawikain', 'sawikain', 'balagtasan']],
-      ['Kultura · culture and ideas', ['kultura', 'kaisipan', 'pahayag', 'aklatan', 'media']],
+      ['Kultura · culture and ideas', ['kultura', 'kaisipan', 'rasad', 'pahayag', 'aklatan', 'media']],
       ['Kasaysayan · history and peace', ['kasaysayan', 'diplomasya', 'side-wing']],
       ['Lugar · places', ['places', 'planned', 'rehiyon']],
       ['Ugnayan · connection maps', ['connections', 'pinsan']]];
-    const NAMES = { stories: 'Kuwentuhan · stories', kuwento: 'Kuwentuhan · stories', tula: 'Tula · poems', bugtong: 'Bugtong · riddles', sawikain: 'Sawikain · idioms', pahayag: 'Pahayag · sayings', diplomasya: 'Diplomasya · diplomacy', places: 'Places', planned: 'Planned loci', rehiyon: 'Rehiyon', connections: 'Connection maps', pinsan: 'Pinsan · cousin languages', kultura: 'Kultura', balagtasan: 'Balagtasan', aklatan: 'Aklatan · library', kaisipan: 'Kaisipan · ideas', salawikain: 'Salawikain · proverbs', kasaysayan: 'Kasaysayan · history', media: 'Media', 'side-wing': 'Side wings · War, Chinita, Rehiyon' };
+    const NAMES = { stories: 'Kuwentuhan · stories', kuwento: 'Kuwentuhan · stories', tula: 'Tula · poems', bugtong: 'Bugtong · riddles', sawikain: 'Sawikain · idioms', pahayag: 'Pahayag · sayings', diplomasya: 'Diplomasya · diplomacy', places: 'Places', planned: 'Planned loci', rehiyon: 'Rehiyon', connections: 'Connection maps', pinsan: 'Pinsan · cousin languages', kultura: 'Kultura', balagtasan: 'Balagtasan', aklatan: 'Aklatan · library', kaisipan: 'Kaisipan · ideas', rasad: 'Rasadkhana · Rose\'s Observatory', salawikain: 'Salawikain · proverbs', kasaysayan: 'Kasaysayan · history', media: 'Media', 'side-wing': 'Side wings · War, Chinita, Rehiyon' };
     const groups = Object.keys(col).filter((k) => !skip.has(k));
     const shelfOf = (k) => { const i = SHELVES.findIndex(([, ks]) => ks.includes(k)); return i < 0 ? SHELVES.length : i; };
     const shelves = SHELVES.map(([label, ks]) => [label, ks.filter((k) => col[k] && col[k].length && !skip.has(k))])
@@ -1155,6 +1156,67 @@ function mdSections(md) {
 function verseLines(lines) {
   return (lines || []).map((ln) => /^-\s+\*(.+?)\*\s+·\s+(.+)$/.exec(ln.trim())).filter(Boolean).map((m) => ({ tl: m[1], en: m[2] }));
 }
+/* ---------------- Rasadkhana ni Rose: derive the rule yourself ----------------
+   Evidence first, your own rule second, a test on new roots, then the grammarian's rule and the
+   word that breaks it. A star lights when you have written a rule and looked for its counterexample. */
+R.rasad = {
+  label: 'Rasadkhana', tl: 'derive it yourself',
+  render(ctx, arg) {
+    const { D, esc, view, spk, P } = ctx;
+    const all = (D.collections || {}).rasad || [];
+    const list = all.filter((n) => n.type === 'tuklas');
+    const hub = all.find((n) => n.type === 'hub');
+    const cur = list.find((x) => x.name === arg) || list[0];
+    if (!cur) { view.innerHTML = '<h1>Rasadkhana</h1><p class="sub">No puzzles yet. Add tuklas notes to rasad/ in the vault.</p>'; return; }
+    const sec = mdSections(cur.md);
+    const pick = (re) => sec[Object.keys(sec).find((k) => re.test(k))] || [];
+    const rows = pick(/^Mga halimbawa/i).filter((l) => /^\|/.test(l.trim()) && !/^\|\s*-/.test(l.trim())).map((l) => l.trim().replace(/^\||\|$/g, '').split('|').map((c) => c.trim()));
+    const head = rows.shift() || [];
+    const ex = verseLines(pick(/^Mga halimbawa/i));
+    const pred = pick(/^Hulaan/i).map((l) => /^-\s+(.+?)\s+::\s+(.+?)\s+·\s+(.+)$/.exec(l.trim())).filter(Boolean).map((m) => ({ q: m[1], a: m[2], en: m[3] }));
+    const prose = (re) => esc(pick(re).join(' ').trim()).replace(/\[\[([^\]|]+)(\|[^\]]+)?\]\]/g, '<a data-note="$1">$1</a>').replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\*(.+?)\*/g, '<i>$1</i>');
+    const key = 'r:' + cur.name;
+    const mine = ((P.teach || {})[key] || {});
+    const lit = (n) => { const t = (P.teach || {})['r:' + n] || {}; return !!(t.rule && t.counter); };
+    const norm = (t) => String(t || '').toLowerCase().replace(/[^a-z\u00f1 -]/g, '').replace(/\s+/g, ' ').trim();
+    const m = cur.meta || {};
+    view.innerHTML = `<p class="eyebrow">Rasadkhana ni Rose · Rose's Observatory</p><h1>Find the rule before anyone tells you</h1>
+    <p class="sub">Look at the evidence, then write the rule in your own words. Test it on new roots, compare it with the grammarian's, and then look for the word that breaks it. People who work a rule out for themselves keep arriving at the same answer, the way astronomers under one sky did.</p>
+    <p class="small">${list.map((x) => lit(x.name) ? '⭐' : '☆').join(' ')} <span class="muted">${list.filter((x) => lit(x.name)).length} of ${list.length} stars lit</span>${hub ? ` · <a data-note="${esc(hub.name)}">About the observatory</a>` : ''}</p>
+    <div class="grid" style="grid-template-columns:minmax(220px,280px) minmax(0,1fr)">
+      <div class="panel"><div class="list">${list.map((x) => `<button class="${x.name === cur.name ? 'on' : ''}" data-r="${esc(x.name)}">${lit(x.name) ? '⭐ ' : '☆ '}${esc((x.meta || {}).title_en || x.name)}<small>${esc((x.meta || {}).title_tl || '')} · ${esc((x.meta || {}).star || '')}</small></button>`).join('')}</div></div>
+      <div class="panel">
+        <p class="eyebrow">Tuklas · ${esc(m.star || '')}</p>
+        <h2 class="tlh">${esc(m.title_tl || cur.name)} <span class="muted" style="font-size:1rem">${esc(m.title_en || '')}</span></h2>
+        <h3>1 · The evidence</h3>
+        <table class="tbl"><thead><tr>${head.map((h) => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${rows.map((r) => `<tr>${r.map((c, i) => `<td>${i === 1 ? '<b class="tl-line">' + esc(c) + '</b> ' + spk(c) : esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>
+        ${ex.map((l) => `<p><span class="tl-line">${esc(l.tl)}</span> ${spk(l.tl)}<br><span class="muted small">${esc(l.en)}</span></p>`).join('')}
+        <label class="small" style="display:block;margin-top:12px"><b>2 · Your rule</b> <span class="muted">in your own words, as if you were explaining it to a friend.</span>
+          <textarea id="rRule" rows="3" style="width:100%;margin-top:4px">${esc(mine.rule || '')}</textarea></label>
+        <h3>3 · Test it</h3>
+        ${pred.map((x, i) => `<div class="row" style="margin:6px 0"><span>${esc(x.q)} →</span><input id="rP${i}" value="${esc((mine.pred || [])[i] || '')}" style="max-width:220px" placeholder="your form"><span class="small muted" id="rA${i}"></span></div>`).join('')}
+        <div class="row"><button class="btn" id="rCheck">Check my forms</button></div>
+        <details class="callout" id="rGram" style="margin-top:12px"><summary>4 · The grammarian's rule</summary><p>${prose(/^Ang tuntunin/i)}</p>
+          <label class="small" style="display:block;margin-top:8px"><b>Did yours match?</b> <span class="muted">what did you see that the grammarian said differently?</span>
+          <textarea id="rAfter" rows="2" style="width:100%;margin-top:4px">${esc(mine.after || '')}</textarea></label></details>
+        <details class="callout" id="rKontra" style="border-left-color:#c0675c"><summary>5 · The counterexample</summary><p>${prose(/^Kontra/i)}</p>
+          <label class="small" style="display:block;margin-top:8px"><b>Mend your rule</b> <span class="muted">one line: how would you change it now?</span>
+          <textarea id="rCounter" rows="2" style="width:100%;margin-top:4px">${esc(mine.counter || '')}</textarea></label></details>
+        <p class="small muted" style="margin-top:10px">${m.grammar ? `<a data-note="${esc(m.grammar)}">Grammar note: ${esc(m.grammar)}</a> · ` : ''}<a data-note="${esc(cur.name)}">Open the full note</a> for sources.</p>
+      </div></div>`;
+    const save = (k, v) => { P.teach = P.teach || {}; const t = P.teach[key] = P.teach[key] || {}; t[k] = v; t.date = new Date().toISOString().slice(0, 10); ctx.saveP(); };
+    document.getElementById('rRule').oninput = (e) => save('rule', e.target.value);
+    document.getElementById('rAfter').oninput = (e) => save('after', e.target.value);
+    document.getElementById('rCounter').oninput = (e) => save('counter', e.target.value);
+    pred.forEach((x, i) => { document.getElementById('rP' + i).oninput = (e) => { const p = ((P.teach || {})[key] || {}).pred || []; p[i] = e.target.value; save('pred', p); }; });
+    document.getElementById('rCheck').onclick = () => pred.forEach((x, i) => {
+      const ok = norm(document.getElementById('rP' + i).value) === norm(x.a);
+      document.getElementById('rA' + i).innerHTML = (ok ? '✓ ' : '✗ ') + `<b>${esc(x.a)}</b> ${spk(x.a)} · ${esc(x.en)}`;
+    });
+    view.querySelectorAll('[data-r]').forEach((b) => { b.onclick = () => { location.hash = '#/rasad/' + encodeURIComponent(b.dataset.r); }; });
+  },
+};
+
 R.balagtasan = {
   label: 'Balagtasan', tl: 'debate in verse',
   render(ctx, arg) {

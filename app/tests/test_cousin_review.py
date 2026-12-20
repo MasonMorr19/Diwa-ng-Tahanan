@@ -69,5 +69,30 @@ class ListeningCheck(unittest.TestCase):
         self.assertEqual(got, {("Waray", "amay"): ("amay", 1.0), ("Bisaya", "dahon"): ("daho", 0.6)})
 
 
+class StressMarks(unittest.TestCase):
+    """Stress read from dictionary marks, put on our spelling, and used for the beats of a redo."""
+    def setUp(self):
+        sys.path.insert(0, str(ROOT.parent / "tools" / "rehiyon"))
+        import make_stress
+        self.ms = make_stress
+
+    def test_reads_the_filipino_marks(self):
+        self.assertEqual(self.ms.stress_of("dáhon"), (1, False))
+        self.assertEqual(self.ms.stress_of("kamót"), (0, False))
+        self.assertEqual(self.ms.stress_of("banà"), (1, True))
+        self.assertEqual(self.ms.stress_of("dugóʔ"), (0, True))
+        self.assertIsNone(self.ms.stress_of("dahon"))
+
+    def test_marks_our_spelling(self):
+        self.assertEqual(self.ms.mark("dahon", 1, False), "dáhon")
+        self.assertEqual(self.ms.mark("bana", 1, True), "banà")
+        self.assertEqual(self.ms.mark("dugo", 0, True), "dugô")
+
+    def test_stress_moves_the_length(self):
+        import cousin_beats as cb
+        self.assertEqual(cb.stress_beats("asawa", cb.stress_of_marked("asáwa")), "a-sah-wa")
+        self.assertEqual(cb.stress_beats("dahon", cb.stress_of_marked("dáhon")), "dah-hon")
+
+
 if __name__ == "__main__":
     unittest.main()
