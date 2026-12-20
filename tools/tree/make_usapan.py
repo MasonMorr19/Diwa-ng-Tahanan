@@ -10,6 +10,8 @@ _data/tatoeba/tags.tsv. Only files carrying `made-by: tree` are overwritten.
 """
 import argparse, csv, sys
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # tools/, for auto_lines
+from auto_lines import keep_auto  # noqa: E402
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE)); sys.path.insert(0, str(HERE.parent.parent / "app"))
 from usapan_data import (SRC, FILLERS, REACTIONS, DIALOGUES, NOTES, DIALOGUE_SRC, SHORT_FORMS,
@@ -212,6 +214,7 @@ if __name__ == "__main__":
     changed = 0
     for p, txt in plan().items():
         old = p.read_text(encoding="utf-8") if p.exists() else None
+        txt = keep_auto(old, txt)  # keep hidden_links.py lines
         if old != txt:
             changed += 1
             if not a.check:

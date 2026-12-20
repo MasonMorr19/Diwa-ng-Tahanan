@@ -11,6 +11,8 @@ changes nothing.
 """
 import argparse, json, sys
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # tools/, for auto_lines
+from auto_lines import keep_auto  # noqa: E402
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
@@ -320,6 +322,7 @@ def main():
     changed = []
     for p, text in out.items():
         old = p.read_text(encoding="utf-8") if p.exists() else None
+        text = keep_auto(old, text)  # keep hidden_links.py lines
         if old == text:
             continue
         if old is not None and p.suffix == ".md" and MARK not in old:

@@ -15,6 +15,8 @@ Only files carrying `made-by: "rehiyon"` are overwritten.
 import argparse, sys
 from collections import Counter
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # tools/, for auto_lines
+from auto_lines import keep_auto  # noqa: E402
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
@@ -246,6 +248,7 @@ def main():
     changed = []
     for path, text in plan().items():
         old = path.read_text(encoding="utf-8") if path.exists() else None
+        text = keep_auto(old, text)  # keep hidden_links.py lines
         if old is not None and MARK not in old:
             sys.exit(f"refusing to overwrite a hand-written note: {path}")
         if old != text:

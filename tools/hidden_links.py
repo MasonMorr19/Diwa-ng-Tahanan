@@ -37,6 +37,7 @@ from collections import Counter, defaultdict, deque
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from auto_lines import AUTO_LINE, put_line  # noqa: E402
 from vault_health import DEFAULT_VAULT, HUB_TYPES, ROSE, read, resolve  # noqa: E402
 
 OUT_NOTE = "connections/Tulay - hidden links.md"
@@ -217,14 +218,12 @@ def report(vault):
 TEXT_WINGS = {"sentences", "sawikain", "salawikain", "bugtong", "tula", "pahayag",
               "kuwento", "balagtasan", "phrases"}
 CONTENT_CATS = {"noun", "verb", "descriptor", "adjective"}
-AUTO_KEYS = ("words-inside", "same-form")
 # Counterexamples found by reading the first run: the word note holds only one
 # of two common meanings, so a spelling match links the wrong word.
 # tayo = "we" vs note "build, set up"; puno = "full" vs "tree"; daan = "hundred"
 # vs "road"; talon = "waterfall" vs "jump"; gabi = "taro" vs "night";
 # bago = "before" vs "new".
 HOMOGRAPHS = {"tayo", "puno", "daan", "talon", "gabi", "bago"}
-AUTO_LINE = re.compile(r"^\s*[-*]\s+(?:%s)::.*\n?" % "|".join(AUTO_KEYS), re.M)
 
 # Hand-sorted from each note's own `en` field (ABVD / Wiktionary sources in the
 # notes). twin = same meaning, cousin = related meaning that drifted,
@@ -279,25 +278,6 @@ def plan(notes, core):
                 lines[k] = (f"- same-form:: [[{w}]] · Tagalog has the same spelling: "
                             f"{KIND_LABEL[kind]} · map [[Kambal at linlang]]")
     return lines
-
-
-def put_line(text, line):
-    """Drop old auto lines, then add `line` as the last line of ## Relations."""
-    text = AUTO_LINE.sub("", text)
-    if not line:
-        return text
-    m = re.search(r"^## Relations[^\n]*\n", text, re.M)
-    if not m:
-        block = "## Relations\n\n" + line + "\n\n"
-        pm = re.search(r"^## My palace", text, re.M)
-        if pm:
-            return text[:pm.start()] + block + text[pm.start():]
-        return text.rstrip("\n") + "\n\n" + block.rstrip("\n") + "\n"
-    nxt = re.search(r"^## ", text[m.end():], re.M)
-    end = m.end() + nxt.start() if nxt else len(text)
-    section = text[m.end():end].rstrip("\n")
-    tail = "\n\n" + text[end:] if nxt else "\n"
-    return text[:m.end()] + section + "\n" + line + tail
 
 
 def apply(vault, notes, core):
