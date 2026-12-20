@@ -408,6 +408,7 @@ def write_twins(vault, notes, core):
     L += ["## Why it matters\n\n",
           "Kapwa across islands: a visitor from Cebu who hears *gubat* thinks of war, a Tagalog speaker thinks of trees. "
           "Knowing the false friends is a small act of peace: you hear what the other person means, not what you expected.\n\n",
+          "Practise: [[ex-51 Linlang]] (which shore? two meanings, drifted cousins, a peace line).\n\n",
           "Peace word: [[kapayapaan]] · home: [[Rose]] · more: [[Cousin words]] · [[Mix-ups]] · [[Tulay - hidden links]]\n"]
     (vault / "connections/Kambal at linlang.md").write_text("".join(L), encoding="utf-8")
 

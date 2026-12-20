@@ -348,7 +348,7 @@ The **Major System** (`pegs/Major System.md`) maps sounds to digits in both Taga
 | Pacific crossings | the roads under the US loci: galleon, sakada, seasonal circuit (Alaska canneries ↔ California farms), organisers (Seattle → Stockton → Delano), memory (I-Hotel → Historic Filipinotown) |
 | Two Coasts (`places/`) | Pinellas Park ↔ Ontario |
 | Tulay · hidden links | the bridges not built yet (made by `tools/hidden_links.py`) |
-| Kambal at linlang | same spelling in a cousin language and Tagalog: true twin, drifted cousin or false friend (Bisaya *gubat* = war, Tagalog *gubat* = forest) |
+| Kambal at linlang | same spelling in a cousin language and Tagalog: true twin, drifted cousin or false friend (Bisaya *gubat* = war, Tagalog *gubat* = forest); practise with exercise ex-51 *Linlang* |
 
 ### Hidden links: keeping and finding connections
 

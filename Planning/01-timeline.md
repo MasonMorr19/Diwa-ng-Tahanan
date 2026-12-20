@@ -93,6 +93,7 @@ Also on 2026-12-08, outside the repo: RoBERTa-Tagalog and Ollama + Qwen 4B insta
 ## 2026-12-20
 
 - **Hidden links** (`tools/hidden_links.py`): looks at the vault without Rose to find wings that never meet, notes only Rose holds and surprising pairs; links 209 sentences, sayings and cousin words to their word notes; new maps *Tulay · hidden links* and *Kambal at linlang* (false friends such as Bisaya *gubat* = war).
+- **ex-51 Linlang**: false-friends exercise at Cebu (which shore? two meanings, drifted cousins, a peace line).
 
 ---
 

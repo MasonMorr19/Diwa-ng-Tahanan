@@ -75,4 +75,6 @@ Decide: twin, cousin or false friend, then add it to SAME_FORM_KIND in the tool.
 
 Kapwa across islands: a visitor from Cebu who hears *gubat* thinks of war, a Tagalog speaker thinks of trees. Knowing the false friends is a small act of peace: you hear what the other person means, not what you expected.
 
+Practise: [[ex-51 Linlang]] (which shore? two meanings, drifted cousins, a peace line).
+
 Peace word: [[kapayapaan]] · home: [[Rose]] · more: [[Cousin words]] · [[Mix-ups]] · [[Tulay - hidden links]]
