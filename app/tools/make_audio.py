@@ -29,6 +29,7 @@ import asyncio
 import json
 import re
 import sys
+import time
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent.parent
@@ -63,6 +64,27 @@ def mms_text(text: str, vocab=None) -> str:
 COUSIN_LEAD, COUSIN_TAIL, COUSIN_WORD_RATE, COUSIN_LINE_RATE = 0.15, 0.45, 0.85, 0.95
 
 
+
+class Progress:
+    """One live line per step: '  Waray 37 / 109 · 1 failed · about 2 min left'. Printed with
+    flush, so a visible window (or a log file) shows it as it happens."""
+    def __init__(self, total: int, label: str = "", every: int = 1):
+        self.total, self.label, self.every, self.t0, self.k = total, label, every, time.time(), 0
+
+    def step(self, done: dict, before: bool = False):
+        """before=True: called as item k starts, so k-1 are finished."""
+        self.k += 1
+        if self.k % self.every and self.k != self.total:
+            return
+        fin = self.k - 1 if before else self.k
+        left = ""
+        if fin:
+            secs = (time.time() - self.t0) / fin * (self.total - fin)
+            left = f" · about {int(secs // 60)} min {int(secs % 60)} s left" if fin < self.total else " · finished"
+        fail = f" · {done['fail']} failed" if done.get("fail") else ""
+        print(f"  {self.label + ' ' if self.label else ''}{self.k} / {self.total}{fail}{left}", flush=True)
+
+
 def read_say_as(folder: Path) -> dict:
     """say_as.tsv: lines 'lang<TAB>word<TAB>how to say it' (e.g. Waray  tiil  ti-il). The voice is
     given the spelling on the right; the clip is still filed under the word, so the app finds it."""
@@ -90,7 +112,9 @@ def record_mms(items, folder: Path, voice: str, index: dict, limit: int = 0, cou
     vocab, rate = set(tok.get_vocab()), model.config.sampling_rate
     say_as = say_as or {}
     done = {"n": 0, "fail": 0, "made": 0}
+    bar = Progress(len(items), cousin or voice, every=1 if cousin else 10)
     for kind, text, key in items:
+        bar.step(done, before=True)
         name = codes.audio_file(voice + "|" + key)
         path = folder / name
         redo = again is True or key in again
@@ -129,8 +153,6 @@ def record_mms(items, folder: Path, voice: str, index: dict, limit: int = 0, cou
                 continue
         index[key] = name
         done["n"] += 1
-        if done["n"] % 100 == 0:
-            print(f"  {done['n']} / {len(items)}")
     return done
 
 
@@ -301,6 +323,7 @@ async def record(items, folder: Path, voice: str, index: dict, workers: int = 4)
     for it in items:
         q.put_nowait(it)
     done = {"n": 0, "fail": 0}
+    bar = Progress(len(items), voice, every=25)
 
     async def worker():
         while not q.empty():
@@ -321,8 +344,7 @@ async def record(items, folder: Path, voice: str, index: dict, workers: int = 4)
                     continue
             index[key] = name
             done["n"] += 1
-            if done["n"] % 50 == 0:
-                print(f"  {done['n']} / {len(items)}")
+            bar.step(done)
 
     await asyncio.gather(*(worker() for _ in range(workers)))
     return done
