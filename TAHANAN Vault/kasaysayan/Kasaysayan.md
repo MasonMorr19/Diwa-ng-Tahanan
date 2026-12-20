@@ -23,6 +23,7 @@ verified: "no"
 | [[GomBurZa 1872]] | 1872 | [[Maynila]] (Bagumbayan) | three priests; Rizal's dedication |
 | [[Padre Mariano Sevilla]] | 1839–1923 | [[Bulacan]] (Bulakan) | exile, and the Flores de Mayo songs |
 | [[Aglipay 1902]] | 1898–1902 | [[Maynila]] | a Filipino church; respect across a split |
+| [[Mga Martir]] | 1637–1980 | [[Marilao]] (the shrine) | Lorenzo Ruiz, Pedro Calungsod, Kolbe, Romero: witnesses without weapons |
 | [[Bayan Ko]] | 1929 | [[Bulacan]] (the poet's Santa Maria) | a reading lesson: the caged bird |
 | [[Malolos Republic]] | 1899 | [[Bulacan]] (Barasoain Church) | home becomes nation |
 | [[Anakbayan]] | 1998– | [[Caloocan]] | *makibaka*, the *maki-* prefix |
