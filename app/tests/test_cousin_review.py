@@ -100,6 +100,14 @@ class StressMarks(unittest.TestCase):
         self.assertEqual(self.ms.mark("bana", 1, True), "banà")
         self.assertEqual(self.ms.mark("dugo", 0, True), "dugô")
 
+    def test_add_to_redo_keeps_marked_words(self):
+        import cousin_beats as cb
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "redo.txt"
+            p.write_text("Bisaya\tdahon\n", encoding="utf-8")
+            self.assertEqual(cb.add_to_redo(p, [("Bisaya", "dahon", "x", "y"), ("Waray", "asawa", "x", "y")]), 1)
+            self.assertEqual(p.read_text(encoding="utf-8"), "Bisaya\tdahon\nWaray\tasawa\n")
+
     def test_stress_moves_the_length(self):
         import cousin_beats as cb
         self.assertEqual(cb.stress_beats("asawa", cb.stress_of_marked("asáwa")), "a-sah-wa")

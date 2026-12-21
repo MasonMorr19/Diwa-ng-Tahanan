@@ -8,6 +8,7 @@ them, and the hand rows always win.
 
     py app/tools/cousin_beats.py          fill TAHANAN Vault/_audio/say_as.tsv (keeps every row there)
     py app/tools/cousin_beats.py --check  print hand rows next to what the rule gives
+    py app/tools/cousin_beats.py --restress all --add-to redo.txt   stress spellings for every word, queued to record
 
 Running it twice gives the same file. A word of one beat (ug, tun) is left as written.
 """
@@ -136,6 +137,16 @@ def restress(folder, data, redo_lines):
 
 
 
+def add_to_redo(path, rows):
+    """Append (lang, word, ...) rows to a redo.txt as 'lang<TAB>word', skipping words already there.
+    Returns how many were added."""
+    have = path.read_text(encoding="utf-8").splitlines() if path.is_file() else []
+    seen = {tuple(x.split("\t")[:2]) for x in have if "\t" in x}
+    new = [f"{L}\t{w}" for L, w, *_ in rows if (L, w) not in seen]
+    path.write_text("".join(x + "\n" for x in [x for x in have if x.strip()] + new), encoding="utf-8")
+    return len(new)
+
+
 def fill(folder, data):
     """Add a rule row for every cousin word that has no row yet. Returns (kept, added)."""
     import make_audio
@@ -162,6 +173,7 @@ if __name__ == "__main__":
     sys.path.insert(0, str(Path(__file__).parent))
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--check", action="store_true")
+    ap.add_argument("--add-to", default="", help="with --restress: add the respelled words to this redo.txt so they are recorded again")
     ap.add_argument("--restress", default="", help="a redo.txt: respell those words with the length on the stressed beat ('all' = every marked word)")
     a = ap.parse_args()
     folder = root / "TAHANAN Vault" / "_audio"
@@ -171,6 +183,8 @@ if __name__ == "__main__":
         for r in rows:
             print("\t".join(r))
         print(f"say_as.tsv: {len(rows)} marked words respelled by their stress")
+        if a.add_to:
+            print(f"{a.add_to}: {add_to_redo(Path(a.add_to), rows)} words added to record again")
     elif a.check:
         for line in (folder / "say_as.tsv").read_text(encoding="utf-8").splitlines():
             q = line.split("\t")
