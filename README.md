@@ -67,6 +67,7 @@ The numbers come from `python tools/vault_health.py` on 2026-12-09; the health c
 ```
 Diwa-ng-Tahanan/
 ├── README.md                 this file
+├── AGENTS.md                 short guide for coding agents (Codex, Claude Code): layout, checks, rules
 ├── .gitignore                built data, progress, zips, inbox and Obsidian workspace files stay out
 ├── .github/workflows/
 │   ├── health.yml            vault health report + app build + compile check, posted on every PR
