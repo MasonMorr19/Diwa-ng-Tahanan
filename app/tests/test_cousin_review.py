@@ -114,5 +114,19 @@ class StressMarks(unittest.TestCase):
         self.assertEqual(cb.stress_beats("dahon", cb.stress_of_marked("dáhon")), "dah-hon")
 
 
+
+
+class OtherWays(unittest.TestCase):
+    def test_ways_read_and_winner_saved(self):
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d)
+            (p / "ways.tsv").write_text("Bisaya\tbato\tbato|ba-to\nWaray\tug\tug\n", encoding="utf-8")
+            (p / "say_as.tsv").write_text("# head\nBisaya\tbato\tbah-to\nWaray\tbato\tbah-to\n", encoding="utf-8")
+            k = codes.audio_key("bato")
+            self.assertEqual(make_audio.read_ways(p / "ways.tsv", "Bisaya"), {k: ["bato", "ba-to"]})
+            make_audio.save_ways(p, "Bisaya", {k: ("bato", "ba-to")})
+            self.assertEqual((p / "say_as.tsv").read_text(encoding="utf-8"), "# head\nBisaya\tbato\tba-to\nWaray\tbato\tbah-to\n")
+
+
 if __name__ == "__main__":
     unittest.main()

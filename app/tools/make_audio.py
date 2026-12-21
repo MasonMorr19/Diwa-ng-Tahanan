@@ -74,6 +74,33 @@ ASR_LANG = {"Bisaya": "ceb", "Waray": "war", "Kapampangan": "pam"}
 GOOD_ENOUGH = 0.95   # stop trying takes once one is heard this well
 UNCLEAR = 0.85       # below this a clip gets ⚠ on the review page (a lost last sound scores ~0.77)
 
+# --ways: a word marked again although its spelling did not change gets other spellings and new seeds
+WAYS_TAKES = [(6, ""), (7, "-"), (8, ""), (9, "-")]
+
+
+def read_ways(path: Path, lang: str) -> dict:
+    """ways.tsv: lang<TAB>word<TAB>spelling|spelling. Word key -> the spellings to try."""
+    out = {}
+    for ln in path.read_text(encoding="utf-8").splitlines():
+        q = ln.split("\t")
+        if len(q) >= 3 and q[0] == lang:
+            out[codes.audio_key(q[1])] = [x for x in q[2].split("|") if x]
+    return out
+
+
+def save_ways(folder: Path, lang: str, won: dict):
+    """Write the spelling that was heard best back to say_as.tsv, so a later run repeats it."""
+    p, seen = folder / "say_as.tsv", set()
+    lines = p.read_text(encoding="utf-8").splitlines() if p.is_file() else []
+    for i, ln in enumerate(lines):
+        q = ln.split("\t")
+        if len(q) >= 3 and q[0] == lang and codes.audio_key(q[1]) in won:
+            key = codes.audio_key(q[1])
+            lines[i] = f"{lang}\t{q[1]}\t{won[key][1]}"
+            seen.add(key)
+    lines += [f"{lang}\t{w}\t{sp}" for k, (w, sp) in won.items() if k not in seen]
+    p.write_text("\n".join(lines) + "\n", encoding="utf-8")
+
 
 def plain_letters(text: str) -> str:
     """Only the letters of a word, lower case, no accents: what a listener should hear."""
@@ -207,7 +234,7 @@ def read_say_as(folder: Path) -> dict:
 
 
 def record_mms(items, folder: Path, voice: str, index: dict, limit: int = 0, cousin: str = "", takes=None,
-               again=frozenset(), say_as=None, check: bool = True):
+               again=frozenset(), say_as=None, check: bool = True, ways=None):
     """Same job as record(), with Meta's MMS voices on this computer (no internet after
     the first download, about 2-3 s a clip on a laptop). A clip already made is kept, unless its
     key is in `again` (or again is True: every clip). cousin = the Rehiyon language for a cousin
@@ -221,7 +248,7 @@ def record_mms(items, folder: Path, voice: str, index: dict, limit: int = 0, cou
     vocab, rate = set(tok.get_vocab()), model.config.sampling_rate
     say_as = say_as or {}
     judge = asr_judge(cousin) if cousin and check else None
-    checks = {}
+    checks, won = {}, {}
     done = {"n": 0, "fail": 0, "made": 0}
     bar = Progress(len(items), cousin or voice, every=1 if cousin else 10)
     for kind, text, key in items:
@@ -240,7 +267,10 @@ def record_mms(items, folder: Path, voice: str, index: dict, limit: int = 0, cou
                     model.speaking_rate = COUSIN_WORD_RATE if len(say.split()) <= 2 else COUSIN_LINE_RATE
                 best = None
                 base = model.speaking_rate
-                for seed, ending, *pace in ((takes or COUSIN_TAKES) if judge else [(0, "")]):
+                tries = [(say, "", t) for t in ((takes or COUSIN_TAKES) if judge else [(0, "")])]
+                if judge and ways and key in ways:
+                    tries = [(mms_text(sp, vocab), sp, t) for t in WAYS_TAKES for sp in ways[key]]
+                for say, spelling, (seed, ending, *pace) in tries:
                     if cousin:
                         model.speaking_rate = pace[0] if pace and len(say.split()) <= 2 else base
                     torch.manual_seed(seed)   # same text and seed, same clip
@@ -252,6 +282,8 @@ def record_mms(items, folder: Path, voice: str, index: dict, limit: int = 0, cou
                     heard, score = judge(np.concatenate([np.zeros(int(0.1 * rate)), w, np.zeros(int(0.3 * rate))]), rate, text)
                     if best is None or score > best[2]:
                         best = (w, heard, score, f"{seed}{ending}" + (f"@{pace[0]}" if pace else ""))
+                        if spelling:
+                            won[key] = (text, spelling)
                     if score >= GOOD_ENOUGH:
                         break
                 wav = best[0]
@@ -282,6 +314,8 @@ def record_mms(items, folder: Path, voice: str, index: dict, limit: int = 0, cou
         done["n"] += 1
     if checks:
         write_checks(folder, cousin, checks)
+        if won:
+            save_ways(folder, cousin, won)
         low = sum(1 for _, s, _ in checks.values() if s < UNCLEAR)
         print(f"  listening check: {len(checks)} heard, {low} still unclear (marked ⚠ on the review page)", flush=True)
     return done
@@ -500,13 +534,14 @@ def main(argv=None):
     ap.add_argument("--no-check", action="store_true", help="cousin voices: skip the listening check (one take per word)")
     ap.add_argument("--red", action="store_true",
                     help="cousin voices: record again every word still marked ⚠ (red) on the review page, with 24 takes each")
+    ap.add_argument("--ways", default="", help="cousin voices, with --redo: a ways.tsv of other spellings to try (lang<TAB>word<TAB>a|b|c)")
     ap.add_argument("--redo", default="", help="cousin voices: a redo.txt from review_cousins.html (lines: language<TAB>word)")
     a = ap.parse_args(argv)
     if a.voice == "cousins":
         for v in COUSINS:
             main(["--vault", a.vault, "--voice", v] + (["--limit", str(a.limit)] if a.limit else [])
                  + (["--again"] if a.again else []) + (["--redo", a.redo] if a.redo else [])
-                 + (["--red"] if a.red else []) + (["--no-check"] if a.no_check else []))
+                 + (["--red"] if a.red else []) + (["--ways", a.ways] if a.ways else []) + (["--no-check"] if a.no_check else []))
         return
     mms = a.voice.startswith("mms")
     try:
@@ -543,7 +578,8 @@ def main(argv=None):
             items = [it for it in items if it[2] in again]
             print(f"  {len(items)} {lang} words still unclear (red), recording again with up to {len(RED_TAKES)} takes each")
         done = record_mms(items, folder, voice, index, a.limit, cousin=lang, again=again, say_as=read_say_as(folder),
-                          check=not a.no_check, takes=RED_TAKES if a.red else None)
+                          check=not a.no_check, takes=RED_TAKES if a.red else None,
+                          ways=read_ways(Path(a.ways), lang) if a.ways else None)
     elif mms:
         done = record_mms(items, folder, voice, index, a.limit)
     else:
