@@ -67,6 +67,7 @@ The numbers come from `python tools/vault_health.py` on 2026-12-09; the health c
 ```
 Diwa-ng-Tahanan/
 ├── README.md                 this file
+├── AGENTS.md                 short guide for coding agents (Codex, Claude Code): layout, checks, rules
 ├── .gitignore                built data, progress, zips, inbox and Obsidian workspace files stay out
 ├── .github/workflows/
 │   ├── health.yml            vault health report + app build + compile check, posted on every PR
@@ -746,7 +747,7 @@ node app/tests/overlap.js                     # no text on top of other text, de
 
 ## Privacy, sources and licences
 
-**This repository is private.** It holds personal notes (Rose, Belle, `people/`), plus `rehiyon/` and `_media/`, whose words and pictures come from other people's posts. A public copy must leave out:
+**This repository is public** (the owner's choice, 2026-12-21). It holds personal notes (Rose, Belle, `people/`), plus `rehiyon/` and `_media/`, whose words and pictures come from other people's posts. A public copy must leave out:
 
 `TAHANAN Vault/people/` · `TAHANAN Vault/rehiyon/` · `TAHANAN Vault/_media/` · `TAHANAN Vault/_audio/` (optional) · personal lines about Rose and Belle
 
