@@ -29,7 +29,7 @@ Bisaya	bato	nato	0.825	8
 Bisaya	bibi	ni ni	0.500	7-
 Bisaya	bili	li	0.767	7-
 Bisaya	bitin	mitin	0.860	0
-Bisaya	buaya	buhang hiya	0.767	1
+Bisaya	buaya	buhaya	0.936	2-
 Bisaya	bug-at	bulungatan	0.617	2-
 Bisaya	bugas	bogaj	0.570	7-
 Bisaya	buhatan	bulhatan	0.953	0-
@@ -64,7 +64,7 @@ Bisaya	gaan	laan	0.825	1
 Bisaya	gabii	gang bini	0.688	1
 Bisaya	gabon	ngalbon	0.883	0
 Bisaya	gahapon	lahagpon	0.860	8
-Bisaya	gamay	nama	0.617	0
+Bisaya	gamay	amay	0.922	1
 Bisaya	giunsa	giauni sa	0.900	1
 Bisaya	gubat	oba	0.864	0
 Bisaya	gugma	mungma	0.809	9-
@@ -74,7 +74,7 @@ Bisaya	halas	alas	0.922	0
 Bisaya	hangin	angin	0.936	1
 Bisaya	hatag	atan	0.617	8
 Bisaya	hawak	anwak	0.860	4@0.65
-Bisaya	higala	kinngahola	0.738	2-
+Bisaya	higala	cigala	0.967	4-@0.75
 Bisaya	higda	inda	0.767	6
 Bisaya	hilom	iolumo	0.532	0-
 Bisaya	hubog	ot bog	0.720	7-
@@ -84,9 +84,9 @@ Bisaya	ihap	ihan	0.675	8
 Bisaya	ikaduha	ikan doha	0.860	2-@0.65
 Bisaya	ikaw	kikaw	0.922	9-
 Bisaya	ilaga	ielaga	0.936	0@0.65
-Bisaya	ilong	dilono	0.659	0-
+Bisaya	ilong	elon	1.000	0@0.75
 Bisaya	ina	ina	1.000	5-@0.75
-Bisaya	inahan	ichna harn	0.710	1
+Bisaya	inahan	isnahan	0.946	0
 Bisaya	init	tihanit	0.809	0
 Bisaya	inom	ninon	0.617	7-
 Bisaya	isda	isna	0.675	7-
@@ -97,10 +97,10 @@ Bisaya	kahoy	flhyn	0.430	9-
 Bisaya	kalamay	kalang may	0.912	5-@0.75
 Bisaya	kalayo	calayo	0.988	7-
 Bisaya	kalinaw	kalihunaw	0.912	0-
-Bisaya	kalipay	sanghiong pay	0.668	1
+Bisaya	kalipay	kahuli pay	0.912	5-@0.75
 Bisaya	kaluha	kanluha	0.946	2-@0.65
 Bisaya	kaluoy	taluoy	0.883	7-
-Bisaya	kami	a ghal mil	0.500	2-
+Bisaya	kami	kahomi	0.860	5@0.75
 Bisaya	kan-on	anon	0.922	1
 Bisaya	kana	gana	0.825	6
 Bisaya	kanus-a	fanulsa	0.838	7-
@@ -109,39 +109,39 @@ Bisaya	kapoy	trapoi	0.532	6
 Bisaya	karon	caron	0.860	0-
 Bisaya	kasingkasing	pangsing kasing	0.892	0@0.65
 Bisaya	katawa	cataoa	0.670	2-
-Bisaya	kilat	kila	0.772	0
+Bisaya	kilat	kiratl	0.878	1-@0.75
 Bisaya	kini	cni	0.779	9-
 Bisaya	kinsa	kinesa	0.936	5-@0.75
 Bisaya	kumusta	unmusata	0.860	2-
-Bisaya	laba	flanda	0.570	0-
+Bisaya	laba	lanba	0.922	1-@0.75
 Bisaya	labhanan	nabahanan	0.876	1
 Bisaya	lakat	plancat	0.767	0
-Bisaya	lakaw	laca	0.618	0
-Bisaya	lami	an nin	0.461	1
+Bisaya	lakaw	ankaw	0.860	3@0.65
+Bisaya	lami	lana mi	0.860	3@0.75
 Bisaya	lamok	kangok	0.682	0-
 Bisaya	langgam	angadan	0.944	4@0.75
 Bisaya	langit	langit	1.000	2-
 Bisaya	lapad	lapad	1.000	1
-Bisaya	layo	kay kayo	0.682	0
+Bisaya	layo	ayo	1.000	0-@0.65
 Bisaya	likod	itnonna	0.233	9-
 Bisaya	lima	flima	0.922	4@0.65
 Bisaya	liog	plia jon	0.532	0
-Bisaya	lipay	ehapay	0.682	1
+Bisaya	lipay	ipai	0.923	5-@0.75
 Bisaya	lugaw	logaw	0.860	1
-Bisaya	lumba	unba	0.767	0
+Bisaya	lumba	ulu ba	0.860	0-@0.65
 Bisaya	lungsod	ngonwisod	0.738	1
 Bisaya	lunhaw	nunhaw	0.883	0-
 Bisaya	lupad	lugpad	0.936	0
 Bisaya	maayo	maanyo	0.936	1
 Bisaya	maayong buntag	maayong buntag	1.000	0
 Bisaya	maayong gabii	maayong gabii	1.000	6
-Bisaya	mata	galina	0.430	0
+Bisaya	mata	mahita	0.860	5@0.75
 Bisaya	mingaw	mihungaw	0.900	1
 Bisaya	naa	naa	1.000	1
 Bisaya	napulo	nagpulo	0.946	0-
 Bisaya	ngalan	ngalan	1.000	1
 Bisaya	ngano	ngano	1.000	0-
-Bisaya	ngipon	pia n ni i g don	0.629	0
+Bisaya	ngipon	ngipon	1.000	1
 Bisaya	nindot	lirdota	0.581	0-
 Bisaya	nipis	nini	0.617	8
 Bisaya	oo	lor	0.919	5-@0.75
@@ -150,7 +150,7 @@ Bisaya	pait	peita	0.617	0-
 Bisaya	pako	ngakon	0.570	7-
 Bisaya	palad	palad	1.000	4@0.75
 Bisaya	palihug	palihog	0.787	7-
-Bisaya	palit	laritel	0.350	0-
+Bisaya	palit	calit	0.860	1
 Bisaya	panaw	anaw	0.922	1@0.65
 Bisaya	panit	pahanit	0.883	1
 Bisaya	pasaylo	pangsayelo	0.876	1
@@ -160,12 +160,12 @@ Bisaya	pito	iton	0.675	9-
 Bisaya	pula	bula	0.858	7-
 Bisaya	pusit	ohil	0.306	7-
 Bisaya	puti	pci	0.550	9-
-Bisaya	saka	saira	0.617	0-
+Bisaya	saka	saga	0.939	0-@0.65
 Bisaya	sakay	sah	0.500	6
 Bisaya	sala	salala	0.860	0
 Bisaya	salamat	sanlan mat	0.912	0
 Bisaya	sanday	sahnay	0.883	6
-Bisaya	sanga	sana	0.772	0-
+Bisaya	sanga	sanga	1.000	0
 Bisaya	sayaw	sanyaw	0.936	3-@0.75
 Bisaya	sila	sila	1.000	1
 Bisaya	silingan	silinan	0.953	0
@@ -174,15 +174,15 @@ Bisaya	siyam	sian	0.617	6
 Bisaya	suba	sulva	0.882	6
 Bisaya	sulat	solat	0.974	5@0.65
 Bisaya	sulti	sulti	1.000	4@0.75
-Bisaya	taas	nas	0.700	0
+Bisaya	taas	taras	0.922	4@0.65
 Bisaya	tabang	albang	0.883	2-
-Bisaya	talaba	naylanan	0.550	0-
+Bisaya	talaba	tangalaba	0.860	2-@0.65
 Bisaya	tambal	finbal	0.650	6
 Bisaya	tan-aw	fana	0.617	6
-Bisaya	tanan	fan	0.650	1
+Bisaya	tanan	tananan	0.883	0-
 Bisaya	tawo	aw	0.782	7-
 Bisaya	taytay	lca	0.306	6
-Bisaya	tigulang	sigula lang	0.844	1
+Bisaya	tigulang	tingulang	0.959	1
 Bisaya	tindahan	tin dahan	1.000	2-@0.65
 Bisaya	tiyan	tiian	0.860	0
 Bisaya	tubag	oman	0.306	8
@@ -200,7 +200,7 @@ Bisaya	ulan	ulan	1.000	1
 Bisaya	uli	li	0.860	8
 Bisaya	ulo	olo	0.993	0
 Bisaya	uma	ulma	0.900	6
-Bisaya	una	nala	0.550	0-
+Bisaya	una	na	0.860	2-
 Bisaya	unom	una hulo	0.532	0-
 Bisaya	unsa	ohsa	0.650	0-
 Bisaya	upat	uat	0.900	5-@0.65
@@ -210,7 +210,7 @@ Bisaya	uyab	yaun	0.350	7-
 Bisaya	wahig	wayhid	0.802	1
 Bisaya	wala	wahala	0.860	0-
 Bisaya	walay sapayan	waholay sapayan	0.946	1
-Bisaya	walo	lalo	0.825	0
+Bisaya	walo	wahalo	0.860	1
 Bisaya	yuta	caota	0.611	1
 Kapampangan	abias	kalbias	0.883	2-
 Kapampangan	abut	kambu	0.617	7-
@@ -218,13 +218,13 @@ Kapampangan	aku	akul	0.750	6
 Kapampangan	aldo	veldon	0.570	7-
 Kapampangan	ali	alir	0.750	0-
 Kapampangan	alun	rallun	0.860	0
-Kapampangan	ampo	umpon	0.617	2-
+Kapampangan	ampo	kamu po	0.860	1
 Kapampangan	anak	kanak	0.922	0-
 Kapampangan	anam	anam	1.000	3@0.75
 Kapampangan	angin	kang nin	0.883	0
 Kapampangan	anta	antal	0.968	1
 Kapampangan	apat	kagpat	0.860	2-
-Kapampangan	api	lape	0.550	0-
+Kapampangan	api	agpi	0.900	3@0.75
 Kapampangan	apulu	apolu	0.943	6
 Kapampangan	arung	karung	0.936	5-@0.65
 Kapampangan	aríya	alriya	0.936	3@0.75
@@ -234,7 +234,7 @@ Kapampangan	asu	agsu	0.900	5-@0.65
 Kapampangan	ataul	at tamul	0.883	2@0.75
 Kapampangan	ate	atte	0.900	5@0.65
 Kapampangan	atlu	masilu	0.720	0@0.75
-Kapampangan	ayun	eyun	0.825	0
+Kapampangan	ayun	kayun	0.922	0
 Kapampangan	ayup	kayu	0.675	8
 Kapampangan	babai	ba mami	0.659	0-
 Kapampangan	babo	ban bo	0.922	4-@0.75
@@ -243,15 +243,15 @@ Kapampangan	bage	mager	0.617	7-
 Kapampangan	bagiu / bagyu	bagi upag yu	0.617	6
 Kapampangan	balas	balas	1.000	0
 Kapampangan	bale	ban le	0.922	2-
-Kapampangan	balik	walit	0.570	2-
+Kapampangan	balik	ban lik	0.936	0
 Kapampangan	balugbug	daanugudbug	0.742	1
 Kapampangan	banua	banua	1.000	1
 Kapampangan	batu	bangtu	0.860	0
 Kapampangan	batuin	ban tuin	0.946	1
-Kapampangan	bayani	bayang i	0.796	1
+Kapampangan	bayani	bagyani	0.946	0-
 Kapampangan	bayat	baliat	0.899	0-@0.75
 Kapampangan	bayu	bayu	1.000	0-
-Kapampangan	bengi	meangi	0.809	2-
+Kapampangan	bengi	lengi	0.860	0-
 Kapampangan	bigla	bing nilad	0.650	7-
 Kapampangan	bisa	binsa	0.922	0-
 Kapampangan	bitaul / bitawul	bitaun bitaul	0.767	7-
@@ -259,9 +259,9 @@ Kapampangan	bitis	beledi	0.405	8
 Kapampangan	buak	buan	0.862	1-@0.75
 Kapampangan	bulan	bulan	1.000	1
 Kapampangan	bulung	bulung	1.000	1
-Kapampangan	bunduk	bundu	0.786	0
+Kapampangan	bunduk	munduk	0.883	0-
 Kapampangan	bunsu	bansu	0.860	1
-Kapampangan	buntuk	buntu	0.786	0
+Kapampangan	buntuk	buntuk	1.000	5-@0.75
 Kapampangan	dalan	dalan	1.000	6
 Kapampangan	danum	danum	1.000	0
 Kapampangan	datang	datang	1.000	0
@@ -275,7 +275,7 @@ Kapampangan	gabun	gamun	0.860	0
 Kapampangan	gamat	da mat	0.860	1
 Kapampangan	gambul	gla mubul	0.900	3@0.75
 Kapampangan	ganakâ	gana ka	1.000	0-
-Kapampangan	gintû	king tu	0.809	0
+Kapampangan	gintû	ging tu	0.936	1
 Kapampangan	gulut	drua lut	0.767	1
 Kapampangan	gulísak	lulisak	0.900	1
 Kapampangan	gósu	posu	0.825	7-
@@ -289,7 +289,7 @@ Kapampangan	ipan	ipan	1.000	0
 Kapampangan	ita	ita	1.000	0-
 Kapampangan	itamu	ita ke mu	0.883	0
 Kapampangan	iya	iya	1.000	4-@0.75
-Kapampangan	kaladuâ	kaladunga	0.762	2-
+Kapampangan	kaladuâ	kagladua	0.953	2-
 Kapampangan	kalinguan	kadlinguan	0.963	0
 Kapampangan	kalúlû	kanlu lu	0.946	3-@0.75
 Kapampangan	kambal	kammubal	0.900	2-
@@ -299,7 +299,7 @@ Kapampangan	karayum	kalad yum	0.860	0-
 Kapampangan	katutúbû	kadtutubu	0.959	3-@0.75
 Kapampangan	kaue	kanu e	0.922	1
 Kapampangan	kayu	kalyu	0.922	1
-Kapampangan	kera	kena	0.675	2-
+Kapampangan	kera	kera	1.000	4@0.65
 Kapampangan	kildap	kildap	1.000	5-@0.75
 Kapampangan	kilábut	kilabut	1.000	1
 Kapampangan	kislap	kisilap	0.946	0
@@ -328,7 +328,7 @@ Kapampangan	maragul	marakuul	0.860	0
 Kapampangan	marayu	marayu	1.000	1
 Kapampangan	marimla	marimg la	0.953	2-
 Kapampangan	mata	makta	0.922	2-
-Kapampangan	matua	matura	0.786	0-
+Kapampangan	matua	maktua	0.936	2-
 Kapampangan	matuling	magtuling	0.959	0-
 Kapampangan	maté	ma te	1.000	0
 Kapampangan	mayap	mayiap	0.936	0
@@ -344,7 +344,7 @@ Kapampangan	nobiémbri	no bilen bri	0.889	0-
 Kapampangan	nung	nung	1.000	4-@0.75
 Kapampangan	násî	nasi	1.000	1
 Kapampangan	oktúbri	poktubari	0.912	1
-Kapampangan	pago	pamon	0.617	1
+Kapampangan	pago	pango	0.922	4@0.65
 Kapampangan	pampang	pampang	1.000	2@0.75
 Kapampangan	pangadî	pangadi	1.000	0
 Kapampangan	pantiun	pantigun	0.953	2@0.75
@@ -374,11 +374,11 @@ Kapampangan	tun	kun	0.767	6
 Kapampangan	turû	ituru	0.922	4-@0.65
 Kapampangan	tágan	tangnan	0.883	0
 Kapampangan	tákut	takut	1.000	0
-Kapampangan	tíman	itikuman	0.838	0
+Kapampangan	tíman	ti man	1.000	0
 Kapampangan	ualu	kunalu	0.860	0
 Kapampangan	ugtu	buntu	0.767	0@0.75
-Kapampangan	ulap	puli lap	0.809	2-
-Kapampangan	ulas	uanu las	0.809	0-
+Kapampangan	ulap	purlap	0.860	2-
+Kapampangan	ulas	bulas	0.922	0
 Kapampangan	una	buna	0.900	0
 Kapampangan	uniab / unyab	unilab uniab	0.738	5-@0.75
 Kapampangan	uran	puran	0.922	0
@@ -388,16 +388,16 @@ Kapampangan	ílug	i lub	0.675	1
 Waray	adlaw	diaw	0.767	7-
 Waray	amay	ungay	0.611	0
 Waray	anak	halayrat	0.383	2-
-Waray	ano	calnor	0.617	0
+Waray	ano	anno	0.900	2@0.75
 Waray	aram	ngarangmo	0.581	9-
 Waray	asawa	tosangwa	0.731	6
-Waray	asin	cin	0.700	0
+Waray	asin	ngasin	0.860	5@0.75
 Waray	aso	zom	0.383	0
 Waray	ayam	irme	0.325	8
 Waray	babaye	babahin	0.431	2-
 Waray	bag-o	banggo	0.860	1
-Waray	baktin	pagtin	0.767	0-
-Waray	balay	panglay	0.767	0
+Waray	baktin	bakdin	0.883	3-@0.75
+Waray	balay	banglay	0.883	0
 Waray	banwa	banhwa	0.936	0
 Waray	bato	banto	0.922	1
 Waray	bitoon	bintoon	0.946	1
@@ -411,13 +411,13 @@ Waray	dako	daw ko	0.922	0
 Waray	dalan	dalan	1.000	5-@0.65
 Waray	dampog	kampog	0.883	0-
 Waray	danaw	danlaw	0.936	0-
-Waray	diin	dingyan	0.532	0
+Waray	diin	dilin	0.922	0
 Waray	dila	dingla	0.860	0
 Waray	diri	vinri	0.767	6
 Waray	dugo	dugo	1.000	1-@0.75
 Waray	duha	duhan	0.772	7-
 Waray	gamot	gan mot	0.936	0
-Waray	gatos	naltos	0.809	0
+Waray	gatos	gangtos	0.883	2@0.75
 Waray	ginhawa	vingal wat	0.588	0-
 Waray	halaba	hanlan nga	0.617	1
 Waray	halas	hanglas	0.883	1
@@ -429,11 +429,11 @@ Waray	hiya	hiiya	0.922	0-@0.65
 Waray	ikaw	tikaw	0.922	1
 Waray	ini	nini	0.900	3@0.75
 Waray	inom	inum	0.983	0-
-Waray	irong	ilon	0.689	1
+Waray	irong	dirong	0.936	0
 Waray	iroy	terroyi	0.532	7-
 Waray	isda	igan	0.500	7-
-Waray	itom	dito ajom	0.767	0
-Waray	kami	tangmi	0.720	1
+Waray	itom	hi tom	0.922	3-@0.75
+Waray	kami	kajmi	0.922	4@0.65
 Waray	kamot	kammod	0.659	0
 Waray	kaon	daon	0.825	4@0.65
 Waray	kapot	kamnon	0.532	0
@@ -458,7 +458,7 @@ Waray	mabug-at	magbungat	0.912	1
 Waray	manok	mangno	0.659	1
 Waray	mata	ngay la	0.430	1
 Waray	maupay	mgaubay	0.838	7-
-Waray	napulo	ngan burngulo	0.689	0
+Waray	napulo	ngan punlo	0.860	0
 Waray	ngaran	ngan ran	0.946	0
 Waray	nuos	nuos	1.000	3@0.75
 Waray	palit	panglit	0.883	0
@@ -473,14 +473,14 @@ Waray	sugbong	sugbong	1.000	1
 Waray	talinga	talinga	1.000	0
 Waray	tamsi	tamci	0.710	2-
 Waray	tanom	tanlom	0.936	1
-Waray	tawa	tanwan	0.710	0-
+Waray	tawa	tangwa	0.860	0
 Waray	tawo	tangwo	0.860	0-
 Waray	tiil	ti in	0.709	9-
 Waray	tindog	bindog	0.883	0
-Waray	tiyan	tihian	0.809	1
+Waray	tiyan	tigyan	0.936	0-
 Waray	tubig	tungbig	0.883	0
 Waray	tuhod	tuhon	0.710	1
-Waray	tul-an	tualang	0.733	2-
+Waray	tul-an	tulan	1.000	1-@0.75
 Waray	tulay	tulay	1.000	7-
 Waray	tulo	tunlo	0.922	0-
 Waray	turog	turog	1.000	1
