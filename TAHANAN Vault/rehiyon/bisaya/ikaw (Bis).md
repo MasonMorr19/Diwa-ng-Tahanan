@@ -42,6 +42,7 @@ Simply the same.
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[ikaw]]
+- tl-uses:: [[M01 Miss na kita]], [[M02 Tubig para sa lahat]], [[M03 Ngayon]] · where Tagalog uses [[ikaw]]
 
 ## My palace
 

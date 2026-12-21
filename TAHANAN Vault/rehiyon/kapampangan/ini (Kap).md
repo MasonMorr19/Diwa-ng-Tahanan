@@ -38,6 +38,7 @@ Kapampangan **ini** = Tagalog [[ito]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[ito]]
+- tl-uses:: [[Usapan - Short spoken forms]] · where Tagalog uses [[ito]]
 
 ## My palace
 

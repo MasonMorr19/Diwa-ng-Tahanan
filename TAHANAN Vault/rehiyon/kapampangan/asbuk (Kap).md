@@ -38,6 +38,7 @@ Kapampangan **asbuk** = Tagalog [[bibig]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[bibig]]
+- tl-uses:: [[Bugtong - Isang balong malalim]], [[B03 Salita o Gawa]] · where Tagalog uses [[bibig]]
 
 ## My palace
 

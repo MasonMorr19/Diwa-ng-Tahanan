@@ -38,6 +38,7 @@ Kapampangan **minum** = Tagalog [[inom]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[inom]]
+- tl-uses:: [[Iinumin mo ang tubig]], [[Ininom ni Rose ang tsaa]], [[Umiinom ka ng tubig]] · where Tagalog uses [[inom]]
 
 ## My palace
 

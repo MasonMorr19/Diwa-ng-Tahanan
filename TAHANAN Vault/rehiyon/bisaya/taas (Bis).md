@@ -38,6 +38,7 @@ Bisaya **taas** = Tagalog [[mataas]]
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[mataas]]
+- tl-uses:: [[Bugtong - Bumili ako ng alipin]], [[K06 Kung Bakit Mataas ang Langit]], [[Long high tall]] · where Tagalog uses [[mataas]]
 
 ## My palace
 

@@ -35,6 +35,7 @@ Bisaya **tugnaw** = Tagalog [[lamig]]
 - wing:: [[Bisaya]]
 - tl-note:: [[lamig]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[Ang lamig dito]], [[Madilim at malamig ang gabi]], [[Madilim at malamig sa loob ng ilog]] · where Tagalog uses [[lamig]]
 
 ## My palace
 

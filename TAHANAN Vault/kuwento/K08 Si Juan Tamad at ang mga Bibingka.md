@@ -64,3 +64,4 @@ Juan's mother sends him to sell rice cakes in town. He dawdles, eats some, and a
 - locus:: [[Cabagan]]
 - connect:: [[Palay at bigas]] · [[palay]]
 - person:: [[Rose]]
+- words-inside:: [[bibingka]] · auto: same spelling, check the meaning

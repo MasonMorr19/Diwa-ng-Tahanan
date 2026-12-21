@@ -38,6 +38,7 @@ Kapampangan **kiyak** = Tagalog [[iyak]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[iyak]]
+- tl-uses:: [[mababaw ang luha]] · where Tagalog uses [[iyak]]
 
 ## My palace
 

@@ -42,6 +42,7 @@ Simply the same.
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[mapait]]
+- tl-uses:: [[Flavours]] · where Tagalog uses [[mapait]]
 
 ## My palace
 

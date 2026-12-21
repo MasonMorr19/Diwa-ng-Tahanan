@@ -35,6 +35,7 @@ Bisaya **ugma** = Tagalog [[bukas]]
 - wing:: [[Bisaya]]
 - tl-note:: [[bukas]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[bukas ang palad]], [[Dakilang Asal - Huwag ipagpabukas]], [[Aakyat tayo sa bundok bukas]] · where Tagalog uses [[bukas]]
 
 ## My palace
 

@@ -38,6 +38,7 @@ Kapampangan **ampo** = Tagalog [[at]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[at]]
+- tl-uses:: [[Madilim at malamig sa loob ng ilog]], [[Magpinsan ang Tagalog at ang Kapampangan]], [[Matamis at malambot ang buko pie]] · where Tagalog uses [[at]]
 
 ## My palace
 

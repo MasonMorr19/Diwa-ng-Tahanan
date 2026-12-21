@@ -42,6 +42,7 @@ Waray keeps the *l*: *bulan* / *buwan*.
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[buwan]]
+- tl-uses:: [[Bugtong - Kabiyak na niyog]], [[nagbibilang ng poste]], [[K06 Kung Bakit Mataas ang Langit]] · where Tagalog uses [[buwan]]
 
 ## My palace
 

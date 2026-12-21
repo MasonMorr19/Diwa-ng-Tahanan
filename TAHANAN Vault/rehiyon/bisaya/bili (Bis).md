@@ -42,6 +42,8 @@ Mix-up! In Tagalog *bili* means buy.
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[presyo]]
+- same-form:: [[bili]] · Tagalog has the same spelling: cousin, meaning drifted · map [[Kambal at linlang]]
+- tl-uses:: [[B08 Sahod o Dangal]] · where Tagalog uses [[presyo]]
 
 ## My palace
 

@@ -38,6 +38,7 @@ Kapampangan **bunduk** = Tagalog [[bundok]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[bundok]]
+- tl-uses:: [[Bugtong - Tatlong bundok]], [[Aakyat tayo sa bundok bukas]], [[K12 Papuntang Sagada]] · where Tagalog uses [[bundok]]
 
 ## My palace
 

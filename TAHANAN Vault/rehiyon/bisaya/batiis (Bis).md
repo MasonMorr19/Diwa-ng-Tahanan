@@ -38,6 +38,7 @@ Bisaya **batiis** = Tagalog [[binti]]
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[binti]]
+- tl-uses:: [[Bugtong - Dalawang magkaibigan]] · where Tagalog uses [[binti]]
 
 ## My palace
 

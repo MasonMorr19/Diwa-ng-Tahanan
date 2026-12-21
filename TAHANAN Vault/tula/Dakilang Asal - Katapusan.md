@@ -61,3 +61,4 @@ The book's closing lines: character (*asal*, *ugali*) counts for more than age o
 - salita:: [[bata]], [[matanda]], [[mayaman]], [[turo]]
 - hub:: [[Dakilang Asal]]
 - person:: [[Rose]]
+- words-inside:: [[mahal]], [[malakas]] · auto: same spelling, check the meaning

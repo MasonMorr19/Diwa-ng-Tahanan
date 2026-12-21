@@ -73,8 +73,12 @@ Diwa-ng-Tahanan/
 │   └── app.yml               unit tests + offline Playwright smoke test of every room
 ├── tools/
 │   ├── vault_health.py       counts notes, links, stations, steps to Rose, weak and broken links
+│   ├── hidden_links.py       the connection keeper: wing blind spots, surprising pairs, words only Rose holds; --apply adds safe links
 │   ├── fetch_sources.py      refreshes the PSGC list and barangay outlines, cut to the palace towns
 │   ├── gulong/               gulong_data.py + make_gulong.py: the memory wheel notes and _data/gulong/gulong.json
+│   ├── butas/                make_butas.py: the Butas gap drill, _data/butas/butas.json from the Tatoeba bank
+│   ├── saksi/                make_corpus.py: word and word-pair counts from the Tatoeba bank for the Tatlong Saksi room
+│   ├── tingin/               make_tingin.py: Philippine rows of the learningarena/Anthropology set for the private Tingin room (harm list dropped)
 │   ├── larawan/              make_prompts.py (vault → _data/larawan/prompts.json), generate.py + larawan.bat (all pictures, made once), serve.py + larawan_live.bat (on the spot)
 │   ├── storymap/             content.py + build_storymap.py: the StoryMap page (app/web/storymap.html), make_world.py for app/web/map/world.js
 │   ├── build_phone.py        builds the phone copies (private, and public with --public), bumps tools/phone/VERSION
@@ -169,7 +173,7 @@ To move your practice progress, use **export progress** in the browser app. That
 | `sawikain/` | 36 | `idiom`, `hub` | 35 idioms (*butas ang bulsa*, *balat-sibuyas*, *ningas-kugon* …): the word-for-word picture, what it means from the inside, who says it to whom, an example and two or more sources each |
 | `pahayag/` | 19 | `pahayag`, `hub` | 18 culture-bound expressions (*bahala na*, *utang na loob*, *pakikisama*, *tampo*, *lambing*, *gigil*, *tao po* …) where a dictionary gloss fails, plus a list of ones still waiting for a second source |
 | `connections/` | 18 | `map` | Pacific crossings, Paggawa at puhunan, Dialectics, Opposites, Root families, Sound twins, Peg words, Cousin words, Landscape words, Peace thread, Diplomacy web, Hapag web, Mix-ups, Loanword roads, Respect ladder, Time river, Feelings compass |
-| `kultura/` | 20 | `culture`, `hub` | kapwa, loob, the pakikipagkapwa ladder, dap-ay, bodong, sandugo, rice, calendars, hudhud, houses, food and care, the Filipino year, *pamahiin* (beliefs elders pass on) |
+| `kultura/` | 21 | `culture`, `hub` | kapwa, loob, the pakikipagkapwa ladder, dap-ay, bodong, sandugo, rice, calendars, hudhud, houses, food and care, the Filipino year, *pamahiin* (beliefs elders pass on), *pananampalataya* (faith in everyday words) |
 | `diplomasya/` | 10 | `diplomacy` | public, people-to-people, economic and defence diplomacy, destination image, Moro diplomacy, envoys, peace with Japan |
 | `kuwento/` | 50 | `story` | companions for 39 Joi Barrios stories (own summaries, words, questions), 8 short stories of my own written mostly from words you already have (M01–M10; M04–M10 walk through Filipino America), and the Kuwentuhan hub |
 | `chains/` | 14 | `chain` | links between loci (fixed, reversed or fluid) that feed the Chain module |
@@ -180,6 +184,9 @@ To move your practice progress, use **export progress** in the browser app. That
 | `rehiyon/` | 500 | `regional-word` | Kapampangan wing: 173 words (59 from posts + 114 sourced), the Limbúlan seasons, *Rice in 12 languages* (private); **Bisaya wing**: 213 Cebuano words with Tagalog cousins and the `Bisaya` hub; **Waray wing**: 109 words and the `Waray` hub |
 | `baybayin/`, `pegs/` | 3 | `script`, `peg-system` | Baybayin chart and practice; the Tagalog and English Major System |
 | `_data/tatoeba/` | | | `tags.tsv`: 9,381 English–Tagalog pairs with grammar tags and vault-word links (351 added 2026-12-07 from the LASER copy of the Tatoeba test set, tagged by `tools/tatoeba_tagger.py`) |
+| `_data/butas/` | | | `butas.json`: the Butas gap drill (sets, rules, 1,147 gaps), made by `tools/butas/make_butas.py`; never edit by hand |
+| `_data/saksi/` | | | `corpus.json`: how often each word (6,657) and each word pair (23,088) appears in the 9,379 Tatoeba sentences, the crowd witness of the Tatlong Saksi room. Made by `tools/saksi/make_corpus.py`; never edit by hand |
+| `_data/tingin/` | | | `tingin.json`: 70 old-ethnography rows about the Philippines from *learningarena/Anthropology* (Apache-2.0), out of 143 Philippine rows; 73 that measure bodies or rank people were dropped and never kept. Made by `tools/tingin/make_tingin.py --src <parquet>`; **private copy only** |
 | `_fonts/` | | | Noto Sans Tagalog, Hanunoo, Buhid and Tagbanwa + `tahanan-fonts.css` |
 | `_media/` | | | pictures for the Rehiyon wing (private) |
 | `_templates/` | 4 | | Grammar rule, Locus, Sentence, Word |
@@ -300,11 +307,15 @@ The **Major System** (`pegs/Major System.md`) maps sounds to digits in both Taga
 | **Phrase sets** | `phrases/`, `Phrase Bank` | Casual vs polite (*po*) pairs in 16 situations, plus 32 sets with *Say it in beats*. The December photo batch added **Just now and later** (*kakauwi ko lang*, *kanina pa ako rito*, *sa susunod na lang*), **Words of strength** (*Huwag kang mag-alala. Kasama mo ako.*), **Hugot lines** (nine lines pulled from the heart, each a grammar lesson), **Sweets and kilig lines** (halo-halo, taho, leche flan, ube halaya, bibingka and four food puns) and **Love in the Visayas** (Cebuano and Hiligaynon next to Tagalog). Practice: `ex-41`. |
 | **Exercises** | `exercises/`, `Exercise Map` | 49 exercises, each tied to a locus and a list of rules. |
 | **Study guides** | `study/` | S01–S10 (S10 *Praxis*: reflect, act, reflect again): goals, minutes, tick-off tasks, *Check yourself* fold-outs, beats and an Obsidian canvas map. |
-| **Culture** | `kultura/` | Kapwa and loob, peace pacts, rice, calendars, houses, *Kain tayo* (food and care), province life, the market and sari-sari store, courtship and feasts, and *Mga pamahiin* (tikbalang weddings, no whistling at night, salt and itchy palms: inside view first, two sources each). Vlog references are listed by title in `Vlog sources`. |
+| **Culture** | `kultura/` | Kapwa and loob, peace pacts, rice, calendars, houses, *Kain tayo* (food and care), province life, the market and sari-sari store, courtship and feasts, and *Mga pamahiin* (tikbalang weddings, no whistling at night, salt and itchy palms: inside view first, two sources each). *Pananampalataya* puts the faith words (*Diyos, Hesus, Bibliya, kapilya, kandila, Muslim, templo*) into daily speech and the feast months, gives the 2020 census picture of many faiths, and ends on the Bangsamoro peace (2014 agreement, 2019 vote). The month words in *Mga petsa* now link to their word notes. Vlog references are listed by title in `Vlog sources`. |
 | **Diplomacy** | `diplomasya/`, `connections/Diplomacy web` | Every locus has a diplomacy thread, from war to treaty. |
 | **Stories** | `kuwento/`, `Kuwentuhan` | Companion notes for 39 stories, beginner to advanced: own summary, key words, grammar and questions. No book text. Plus M01 *Miss na kita*, M02 *Tubig para sa lahat* and M03 *Ngayon*: beginner stories built from vault words (*ngayon, tubig, ikaw, miss*), each showing what share of its words you already know. |
 | **Balagtasan** | `balagtasan/`, `connections/Dialectics` | Debates in verse: *Ilog o Dagat, Umaga o Gabi, Salita o Gawa, Sarili o Kapwa, Tinapay o Rosas, Galit o Patawad, Kahapon o Bukas*, and from the labour wing *Sahod o Dangal, Lupa o Puhunan, Reporma o Rebolusyon* (synthesis: peace with justice), and from Rose's Observatory *Isip o Puso* (Ṭūsī and Qūnawī; synthesis: *karunungan*). Write your own synthesis before the lakandiwa speaks. The hub explains thesis → antithesis → synthesis (Hegel, Marx) honestly. |
 | **Rasadkhana** | `rasad/` (`tuklas` notes) | Rose's Observatory: *derive the rule yourself*. See five forms, write the rule in your own words, test it on two new roots, then open the grammarian's rule and the counterexample and mend yours. A star lights for each puzzle once you have a rule and a mended rule. Three puzzles so far: *-um-*, the linker *na/-ng*, the future (*kakain*). Add more by copying a `Tuklas` note. |
+| **Butas** | `_data/butas/butas.json` (made by `tools/butas/make_butas.py`) | The gap drill: 1,147 real Tatoeba sentences with one small word hidden, and the English shown so there is one meaning. You pick from the words learners really confuse: *ang · ng · sa* before a noun, *si · ni · kay* before a name, *ng · nang*, and the three aspect forms when a time word (*kahapon, araw-araw, bukas*) settles it. A wrong answer shows the rule and links the grammar note. Spaced in boxes (0, 1, 2, 4, 8, 16 days) with the same new-cards-a-day cap as the drill. **Two answers fit?** saves the sentence for checking. No AI model yet: the RoBERTa ranking from the lab runbook can reorder the choices later on the PC. |
+| **Tatlong Saksi** | `_data/saksi/corpus.json` + the vault's words and verb forms | *Three witnesses* for a sentence you made, or one an AI drafted, before it goes into the vault. All offline. **1 The rules:** a marker twice, *si/ni/kay* before something that is not a name, *ang/ng* before a name, *ng* before a verb (maybe *nang*), and a verb form that clashes with a time word (*kakain … kahapon* is red; the progressive and the *-um-* infinitive only get amber, because *Umaalis ako bukas* and *Gusto kong bumalik ka bukas* are right). **2 The crowd:** which word pairs were heard in Tatoeba, and words nobody knows. **3 The meaning:** do the vault glosses of your words show up in your English? Green, amber or red for each; a sentence still stays ⚠️ until a speaker says yes. **Ask a speaker first** lists the 30 vault sentences (not from Tatoeba, not checked) the witnesses are least sure of; **Save for a speaker** keeps your own. Checked against the 1,166 Tatoeba sentences: 0 reds, 23 ambers. RoBERTa and LaBSE can join later as a fourth and fifth witness on the PC. |
+| **Pintuan ng Kapayapaan** | `rasad/Pintuan ng Kapayapaan.md` (type `gate`; its table is the master) | *The Peace Gate*, where this palace meets BashTat's three Minds: *kapayapaan* · Tatar *тынычлык* · Bashkir *тыныслыҡ* · Turkish *barış*, each with its root, ending, a sourced example and two or more sources. Three are "calm + an ending" (*payapa*, *тыныч*, *тыныс*); *barış* is the counterexample. A small quiz opens each door. In both phone copies; BashTat has the same gate with recorded voices. |
+| **Tingin ng Dayuhan** (private) | `_data/tingin/tingin.json` + hub `tingin/Tingin ng Dayuhan.md` | *The outsider's gaze*: an old sentence about Filipinos, always shown as a quote with its dataset row, never as a fact. You choose **emic or etic**, write **what Rose would say** back (saved in your progress), then see its OCM branch and the kapwa and loob notes. The public phone build drops the rows, the hub and its index entry and asserts that none is left, and the room hides itself there. |
 | **Proverbs** | `salawikain/` | One *salawikain* per locus as its seal, e.g. Marilao: *Ang sakit ng kalingkingan, damdam ng buong katawan*. |
 | **History** | `kasaysayan/`, `Kasaysayan` | Rizal (born in Calamba, Laguna), the Katipunan (founded in Tondo, Maynila; monument in Caloocan), the Malolos Republic (Bulacan), Anakbayan (*makibaka* and the *maki-* prefix) and Bread and Roses, the rose that Rose binds. **Bayan Ko** (1929 words, public domain; the music is not included) is a line-by-line reading lesson. Two more reading lessons in old spelling (*ng̃, mg̃a*): **Dalawang Magbubukid** (1913, two farmers argue about land) and **Dilim at Kaliwanagan** (*Banaag at Sikat* ch. XXX, 1906, two friends argue about wealth and how history moves). **The labour arc** runs from the 1902 printers' union and the first *Mayo Uno* (1903) through Lope K. Santos (born in Pasig, father of Filipino grammar), the 1930 party in Tondo, the Hukbalahap (Pampanga), three land reform laws, the 1968 split and the 1974 settlement to the peace talks since 1986. The second walk adds the **Laguna Copperplate Inscription** (900 CE, the oldest Philippine writing: a debt forgiven before witnesses) and **Mactan 1521**. **The Church in the Katipunan years** (*Ang Simbahan at ang Katipunan*, 2026-12-20): a brotherhood of prayer crushed in 1841 (Hermano Pule), three priests executed in 1872 (GomBurZa, to whom Rizal dedicated *El Filibusterismo*), a Bulacan priest exiled who wrote the Flores de Mayo songs (Fr. Mariano Sevilla), and the revolution's chaplain who became the first bishop of a Filipino church (Aglipay, 1902). Following Ileto, the overview shows the Katipunan speaking in the words of the *pasyon*; KKK here is always the Katipunan. **Mga Martir** (*martir* is from the Greek for *witness*) remembers four Catholics who gave their lives without striking back: San Lorenzo Ruiz (Binondo → Nagasaki, 1637), San Pedro Calungsod (Guam, 1672), St Maximilian Kolbe (Auschwitz, 1941, whose cell is copied in the shrine's Little Poland museum) and St Óscar Romero (San Salvador, 1980), each from two sources, with a note on what such stories can miss. Where sides disagree, both readings are given and party texts are only described. Shows in Kultura and on the Mapa timeline. |
 | **Library** | `aklatan/`, `Aklatan` | 19 sources in three rights tiers: *quote* (public domain), *summary* (own words only) and *describe* (party documents, attributed, never reprinted, always beside the rival party's account). |
@@ -343,6 +354,34 @@ The **Major System** (`pegs/Major System.md`) maps sounds to digits in both Taga
 | Feelings compass | *loob* feelings: toward others, inside, rising, falling |
 | Pacific crossings | the roads under the US loci: galleon, sakada, seasonal circuit (Alaska canneries ↔ California farms), organisers (Seattle → Stockton → Delano), memory (I-Hotel → Historic Filipinotown) |
 | Two Coasts (`places/`) | Pinellas Park ↔ Ontario |
+| Katawan ng wika | the body in sayings: 26 idioms and proverbs hung on 14 body words (*ulo, dila, mukha, palad, loob*…), ending on the little-finger proverb (kapwa) |
+| Tulay · hidden links | the bridges not built yet (made by `tools/hidden_links.py`) |
+| Kambal at linlang | same spelling in a cousin language and Tagalog: true twin, drifted cousin or false friend (Bisaya *gubat* = war, Tagalog *gubat* = forest); practise with exercise ex-51 *Linlang* |
+
+### Hidden links: keeping and finding connections
+
+Rose links to almost every note, so "everything is within 3 steps of Rose" is always true and hides how the wings meet each other. `tools/hidden_links.py` takes Rose and the index notes out for a moment and looks at what is left:
+
+- **Wing blind spots.** How many direct links join each pair of folders. On 2026-12-20, 300 of 435 wing pairs had none (for example `rehiyon` ↔ `sentences`, `kuwento` ↔ `rehiyon`), and the idioms, poems and proverbs touched only one or two other wings.
+- **Notes only Rose holds.** Without Rose the vault falls into 245 pieces; 235 notes (mostly words such as the months and *Diyos*) hang on Rose alone.
+- **Surprising pairs.** Two notes in different wings that share rare words but sit 3 or more steps apart.
+
+`--apply` adds only two kinds of line, rebuilt from scratch each run (running it twice changes nothing):
+
+- `- words-inside:: [[w]]` in sentences, idioms, proverbs, riddles, poems, stories, debates and phrases, for content words written in *italics* that have their own word note. Words whose note holds only one of two common meanings (*tayo*, *puno*, *daan*, *talon*, *gabi*, *bago*) are skipped: these were the counterexamples on the first run.
+- `- same-form:: [[w]]` in a Bisaya, Waray or Kapampangan word spelled exactly like a Tagalog word, sorted by hand into true twin, cousin or false friend in `connections/Kambal at linlang.md`.
+
+- `- tl-uses:: [[note]]` in a Bisaya, Waray or Kapampangan word: up to three Tagalog riddles, idioms, sayings or sentences that use its Tagalog bridge word (riddles first). This is the bridge from the cousin languages to the Tagalog text wings, which never met before.
+
+Hand-made bridges use `- tulay:: [[other note]] · why`. Every generator (`tools/tree/*`, `tools/rehiyon/*`, `tools/gulong/*`) passes the note on disk through `tools/auto_lines.py` before it rebuilds a note, so the auto lines **and your tulay lines** survive a rebuild. `--check` fails CI if a bridge link breaks or the auto lines are out of date.
+
+**Cousin sentences.** `tools/rehiyon/make_island_sentences.py` writes *Bisaya sentences*, *Kapampangan sentences* and *Waray sentences* in `rehiyon/`: the example sentences Wiktionary gives for the cousin words already in the vault (56 Bisaya, 23 Kapampangan, 1 Waray), each with its English, the word note and the Tagalog bridge word. The data is kept in `tools/rehiyon/wiktionary_examples.json` so it rebuilds offline; `--fetch` refreshes it from kaikki.org. Waray is thin on Wiktionary: that gap is written in the note, not filled with guesses. First hand bridge: Kapampangan *Tau pu?* ↔ Tagalog *Tao po?* (at the gate).
+
+```sh
+python3 tools/hidden_links.py                   # report
+python3 tools/hidden_links.py --apply --write   # add safe links, rebuild the two map notes
+python3 tools/hidden_links.py --check           # what CI runs
+```
 
 
 ### The Tagalog Tree
@@ -651,7 +690,7 @@ Hermes writes **only** to `TAHANAN Vault/_drafts/hermes/`; drafts are merged by 
 
 | Workflow | Runs | Fails when |
 |---|---|---|
-| **Health check** (`health.yml`) | `tools/vault_health.py`, `app/build_data.py`, `py_compile` on all Python, `node --check` on all JS. Posts the report on the PR. | front matter is left unclosed, two notes share a name, a note shape the app reads is broken, or the build or compile fails. Broken links and weak notes are reported, not failed. |
+| **Health check** (`health.yml`) | `tools/vault_health.py`, `tools/hidden_links.py --check`, `app/build_data.py`, `py_compile` on all Python, `node --check` on all JS. Posts the report on the PR. | front matter is left unclosed, two notes share a name, a note shape the app reads is broken, or the build or compile fails. Broken links and weak notes are reported, not failed. |
 | **App** (`app.yml`) | `python -m unittest discover app/tests` and `tools/monthsary`, a full build, then `node app/tests/smoke.js`: headless Chromium opens every room offline; then `node app/tests/fit.js`: every room fits phone and tablet screens; then `node app/tests/overlap.js`: no text overlaps other text. | any test or room fails |
 
 The health report covers:
@@ -668,6 +707,7 @@ Run it locally:
 
 ```sh
 python3 tools/vault_health.py                 # report in the terminal
+python3 tools/hidden_links.py --check         # bridges intact, auto links up to date
 python3 -m unittest discover app/tests        # unit tests
 python3 app/build_data.py                     # build + Rose check
 node app/tests/smoke.js                       # needs `npm i playwright` and Chromium

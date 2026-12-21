@@ -38,6 +38,7 @@ Kapampangan **ninu** = Tagalog [[sino]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[sino]]
+- tl-uses:: [[Sino ang mga unang dumating]], [[Sino ang nagtatag ng Katipunan]], [[Sino ang nandiyan]] · where Tagalog uses [[sino]]
 
 ## My palace
 

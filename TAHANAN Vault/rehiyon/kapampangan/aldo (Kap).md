@@ -38,6 +38,7 @@ Kapampangan **aldo** = Tagalog [[araw]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[araw]]
+- tl-uses:: [[Bugtong - Ginto sa kalangitan]], [[Bugtong - Sa araw ay bungbong]], [[bungang-araw]] · where Tagalog uses [[araw]]
 
 ## My palace
 

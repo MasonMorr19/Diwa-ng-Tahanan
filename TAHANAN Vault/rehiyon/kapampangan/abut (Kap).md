@@ -38,6 +38,7 @@ Kapampangan **abut** = Tagalog [[abot]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[abot]]
+- tl-uses:: [[Bugtong - Baka ko sa Bataan]], [[Pakiabot ng kanin]] · where Tagalog uses [[abot]]
 
 ## My palace
 

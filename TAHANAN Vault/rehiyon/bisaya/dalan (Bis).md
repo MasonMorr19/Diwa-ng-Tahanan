@@ -35,6 +35,7 @@ Bisaya keeps the *l* that Tagalog lost: *dalan* / *daan*.
 - wing:: [[Bisaya]]
 - tl-note:: [[daan]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[Alam ni Rose ang daan pauwi]], [[Dadaan ba tayo sa Park o sa Gandy]], [[Kumain kami tapos naglakad kami sa daan ng mga niyog]] · where Tagalog uses [[daan]]
 
 ## My palace
 

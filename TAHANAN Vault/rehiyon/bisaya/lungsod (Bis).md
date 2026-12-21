@@ -35,6 +35,8 @@ The same word as Tagalog *lungsod*, but in Bisaya it means any town.
 - wing:: [[Bisaya]]
 - tl-note:: [[bayan]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- same-form:: [[lungsod]] · Tagalog has the same spelling: true twin, same meaning · map [[Kambal at linlang]]
+- tl-uses:: [[Iniisip niya ang bayan araw-araw]], [[Malaking bayan ang Tondo noon]], [[Nagsalita sila sa radyo para sa bayan]] · where Tagalog uses [[bayan]]
 
 ## My palace
 

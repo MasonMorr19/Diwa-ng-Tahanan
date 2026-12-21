@@ -72,3 +72,4 @@ The synthesis is one small word: *at* (and) in place of *o* (or). Material needs
 - grammar:: [[connectors]], [[negation]]
 - opposite:: [[tinapay]] ↔ [[rosas]] · map [[Opposites]]
 - peace-thread:: [[kapayapaan]]
+- words-inside:: [[bahay]], [[buhay]], [[dahilan]], [[gitna]], [[pagkain]], [[pahinga]], [[sabi]], [[sagot]], [[sahod]], [[tula]] · auto: same spelling, check the meaning

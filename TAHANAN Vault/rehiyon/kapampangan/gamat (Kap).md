@@ -38,6 +38,7 @@ Kapampangan **gamat** = Tagalog [[kamay]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[kamay]]
+- tl-uses:: [[mabigat ang kamay]], [[Dakilang Asal - Pagbangon mo]], [[Dakilang Asal - Pagkagising mo]] · where Tagalog uses [[kamay]]
 
 ## My palace
 

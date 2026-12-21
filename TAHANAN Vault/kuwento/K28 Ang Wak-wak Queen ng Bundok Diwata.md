@@ -63,3 +63,4 @@ Wendell, student leader and editor, joins the underground movement and becomes K
 - words:: [[bundok]], [[kasama]], [[maganda]], [[tawa]]
 - locus:: [[Siargao]]
 - person:: [[Rose]]
+- words-inside:: [[diwata]] · auto: same spelling, check the meaning

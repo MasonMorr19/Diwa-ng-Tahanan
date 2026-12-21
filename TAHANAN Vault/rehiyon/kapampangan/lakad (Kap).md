@@ -42,6 +42,7 @@ Simply the same.
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[lakad]]
+- tl-uses:: [[makati ang paa]], [[takipsilim]], [[Kumain kami tapos naglakad kami sa daan ng mga niyog]] · where Tagalog uses [[lakad]]
 
 ## My palace
 

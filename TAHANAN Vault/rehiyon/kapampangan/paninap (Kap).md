@@ -54,6 +54,7 @@ Accents in the forms come from the post; a final glottal mark (â î û) may hav
 
 - wing:: [[Kapampangan]]
 - tl-note:: [[panaginip]] · map [[Cousin words]]
+- tl-uses:: [[bangungot]], [[Napanaginipan ko ang singsing kagabi]], [[Sweets and kilig lines]] · where Tagalog uses [[panaginip]]
 
 ## My palace
 

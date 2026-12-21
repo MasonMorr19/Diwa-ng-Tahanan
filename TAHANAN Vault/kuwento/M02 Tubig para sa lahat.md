@@ -73,3 +73,4 @@ verified: "no"
 - locus:: [[Bulacan]]
 - person:: [[Rose]], [[Belle]]
 - peace-thread:: [[kapayapaan]]
+- words-inside:: [[anak]], [[bata]], [[mainit]], [[sabi]], [[tanong]] · auto: same spelling, check the meaning

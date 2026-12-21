@@ -42,6 +42,7 @@ Mix-up! In Tagalog *daan* means road.
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[luma]]
+- same-form:: [[daan]] · Tagalog has the same spelling: false friend, different meaning · map [[Kambal at linlang]]
 
 ## My palace
 

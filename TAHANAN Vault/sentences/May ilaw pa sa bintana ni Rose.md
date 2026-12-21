@@ -34,3 +34,4 @@ verified: "no"
 - uses:: [[may-wala]], [[pa]], [[ilaw]]
 - locus:: [[Caloocan]]
 - person:: [[Rose]]
+- words-inside:: [[bintana]] · auto: same spelling, check the meaning

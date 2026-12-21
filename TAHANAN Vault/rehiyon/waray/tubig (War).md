@@ -42,6 +42,7 @@ Simply the same.
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[tubig]]
+- tl-uses:: [[Bugtong - Bibingka ng hari]], [[Bugtong - Langit sa itaas]], [[isulat sa tubig]] · where Tagalog uses [[tubig]]
 
 ## My palace
 

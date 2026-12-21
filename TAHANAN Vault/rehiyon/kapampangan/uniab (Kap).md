@@ -55,6 +55,7 @@ Accents in the forms come from the post; a final glottal mark (â î û) may hav
 - tl-word:: [[hugas]]
 - wing:: [[Kapampangan]]
 - tl-note:: [[hugas]] · map [[Cousin words]]
+- tl-uses:: [[Hinugasan ni Rose ang mga pinggan]], [[Huhugasan ko ang mga plato pagkatapos kumain]], [[At the table]] · where Tagalog uses [[hugas]]
 
 ## My palace
 

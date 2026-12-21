@@ -35,6 +35,7 @@ Same word as Tagalog, from Spanish *¿cómo está?*
 - wing:: [[Bisaya]]
 - tl-note:: [[kumusta]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[Kumusta ka na]] · where Tagalog uses [[kumusta]]
 
 ## My palace
 

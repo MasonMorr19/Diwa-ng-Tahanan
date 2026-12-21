@@ -41,6 +41,7 @@ Waray **unom** = Tagalog [[anim]]
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[anim]]
+- tl-uses:: [[Numbers 1 to 10]] · where Tagalog uses [[anim]]
 
 ## My palace
 

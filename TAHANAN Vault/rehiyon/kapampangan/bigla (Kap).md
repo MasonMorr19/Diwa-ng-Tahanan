@@ -42,6 +42,7 @@ Simply the same.
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[bigla]]
+- tl-uses:: [[Hugot lines]], [[Manner words]] · where Tagalog uses [[bigla]]
 
 ## My palace
 

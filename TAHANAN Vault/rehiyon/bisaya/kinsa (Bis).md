@@ -35,6 +35,7 @@ Bisaya **kinsa** = Tagalog [[sino]]
 - wing:: [[Bisaya]]
 - tl-note:: [[sino]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[Sino ang mga unang dumating]], [[Sino ang nagtatag ng Katipunan]], [[Sino ang nandiyan]] · where Tagalog uses [[sino]]
 
 ## My palace
 

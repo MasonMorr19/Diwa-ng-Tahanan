@@ -38,6 +38,7 @@ Bisaya **tubag** = Tagalog [[sagot]]
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[sagot]]
+- tl-uses:: [[B03 Salita o Gawa]], [[B05 Tinapay o Rosas]], [[B10 Reporma o Rebolusyon]] · where Tagalog uses [[sagot]]
 
 ## My palace
 

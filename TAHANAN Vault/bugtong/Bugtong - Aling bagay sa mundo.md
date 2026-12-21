@@ -51,3 +51,4 @@ Riddles start with *Bugtong-bugtong!* and the listener answers *Ano ito?* (What 
 - sanga:: [[Sanga 10 - Hayop at halaman]] (10.2 Hayop sa gubat at dagat · Wild and sea creatures)
 - hub:: [[Mga Bugtong]]
 - person:: [[Rose]]
+- words-inside:: [[bagay]], [[hayop]], [[mundo]] · auto: same spelling, check the meaning

@@ -43,6 +43,7 @@ Waray keeps the *l*: *adlaw* / *araw*.
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[araw]]
+- tl-uses:: [[Bugtong - Ginto sa kalangitan]], [[Bugtong - Sa araw ay bungbong]], [[bungang-araw]] · where Tagalog uses [[araw]]
 
 ## My palace
 

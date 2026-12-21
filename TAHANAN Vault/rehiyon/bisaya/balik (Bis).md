@@ -42,6 +42,7 @@ Simply the same.
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[balik]]
+- tl-uses:: [[Babalik ako]], [[Babalik sila sa bagong I-Hotel]], [[Babalikan ko ang Pasig]] · where Tagalog uses [[balik]]
 
 ## My palace
 

@@ -38,6 +38,7 @@ Waray **yatot** = Tagalog [[daga]]
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[daga]]
+- tl-uses:: [[daga sa dibdib]] · where Tagalog uses [[daga]]
 
 ## My palace
 

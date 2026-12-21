@@ -42,6 +42,8 @@ Mix-up! In Tagalog *ulap* is a cloud.
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[hamog]]
+- same-form:: [[ulap]] · Tagalog has the same spelling: cousin, meaning drifted · map [[Kambal at linlang]]
+- tl-uses:: [[Malamig ang hamog sa umaga]], [[M04 Ang unang paglapag]] · where Tagalog uses [[hamog]]
 
 ## My palace
 

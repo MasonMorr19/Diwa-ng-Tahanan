@@ -35,6 +35,7 @@ Bisaya **gamay** = Tagalog [[maliit]]
 - wing:: [[Bisaya]]
 - tl-note:: [[maliit]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[Napakaliit ng tarsier pero malalaki ang mga mata nito]], [[M05 Si Manong sa kainan]], [[M09 Ang nayon sa latian]] · where Tagalog uses [[maliit]]
 
 ## My palace
 

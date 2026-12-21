@@ -38,3 +38,4 @@ Frank Lynch called it Smooth Interpersonal Relations. Enriquez says it is one le
 - sanga:: [[Sanga 30 - Agham-tao]] (30.3 Mga konseptong Pilipino · Filipino value concepts)
 - salita:: [[sama]], [[kapwa]]
 - hub:: [[Pahayag]]
+- words-inside:: [[trabaho]] · auto: same spelling, check the meaning

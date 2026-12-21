@@ -35,6 +35,7 @@ Same as Tagalog.
 - wing:: [[Bisaya]]
 - tl-note:: [[dagat]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[Bugtong - Sa araw ay bungbong]], [[Bugtong - Tatlong bundok]], [[May malaking bato sa tabi ng dagat]] · where Tagalog uses [[dagat]]
 
 ## My palace
 

@@ -43,6 +43,7 @@ Simply the same.
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[ikaw]]
+- tl-uses:: [[M01 Miss na kita]], [[M02 Tubig para sa lahat]], [[M03 Ngayon]] · where Tagalog uses [[ikaw]]
 
 ## My palace
 

@@ -36,3 +36,4 @@ verified: "no"
 - uses:: [[connectors]], [[pero]], [[lamig]], [[init]], [[tsaa]], [[labas]]
 - locus:: [[Baguio]]
 - person:: [[Rose]]
+- words-inside:: [[mainit]], [[malamig]] · auto: same spelling, check the meaning

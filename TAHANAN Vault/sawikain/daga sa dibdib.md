@@ -38,3 +38,4 @@ What you feel before a test, a speech or meeting someone's parents.
 - salita:: [[takot]], [[dalaw]]
 - hub:: [[Sawikain]]
 - person:: [[Rose]]
+- words-inside:: [[daga]], [[pamilya]] · auto: same spelling, check the meaning

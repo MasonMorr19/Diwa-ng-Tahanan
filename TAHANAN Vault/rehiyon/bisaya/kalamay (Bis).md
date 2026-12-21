@@ -38,6 +38,7 @@ Bisaya **kalamay** = Tagalog [[asukal]]
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[asukal]]
+- tl-uses:: [[Matamis ang asukal pero mabigat ang trabaho]], [[M10 Ang sulat ng sakada]] · where Tagalog uses [[asukal]]
 
 ## My palace
 

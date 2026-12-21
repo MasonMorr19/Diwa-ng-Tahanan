@@ -44,6 +44,7 @@ Accents in the forms come from the post; a final glottal mark (â î û) may hav
 - wing:: [[Kapampangan]]
 - tl-note:: [[Oktubre]] · map [[Cousin words]]
 - season:: [[Limbúlan]]
+- tl-uses:: [[Dadalawin namin ang Morro Bay sa Oktubre]], [[Dumating sila noong Oktubre, kaya mahalaga ang Oktubre]] · where Tagalog uses [[Oktubre]]
 
 ## My palace
 

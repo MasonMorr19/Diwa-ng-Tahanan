@@ -38,6 +38,7 @@ Kapampangan **bengi** = Tagalog [[gabi]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[gabi]]
+- tl-uses:: [[Bugtong - Dumaan si Ulikba]], [[takipsilim]], [[Ipagluluto kita ng adobo mamayang gabi]] · where Tagalog uses [[gabi]]
 
 ## My palace
 

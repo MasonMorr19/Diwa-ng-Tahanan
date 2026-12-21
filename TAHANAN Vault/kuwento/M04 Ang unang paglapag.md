@@ -81,3 +81,4 @@ On 18 October 1587 the galleon *Nuestra Señora de Buena Esperanza* anchored in 
 - locus:: [[Morro Bay]]
 - walk:: [[Amerika]]
 - person:: [[Rose]]
+- words-inside:: [[loob]], [[malamig]], [[malayo]], [[mula]], [[ngayon]], [[sabi]], [[tabi]], [[utang]] · auto: same spelling, check the meaning

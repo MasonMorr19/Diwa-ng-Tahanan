@@ -42,6 +42,7 @@ Simply the same.
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[apat]]
+- tl-uses:: [[Bugtong - Dalawang patukod-langit]], [[Numbers 1 to 10]] · where Tagalog uses [[apat]]
 
 ## My palace
 

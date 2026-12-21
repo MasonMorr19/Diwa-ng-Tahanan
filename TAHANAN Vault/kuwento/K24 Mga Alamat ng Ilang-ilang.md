@@ -66,3 +66,4 @@ Three versions of how the fragrant ylang-ylang got its name: one from a 1908 arc
 - locus:: [[Cabagan]]
 - connect:: [[bulaklak]] · compare [[K29 Ang Nagbabagong Kuwento nina Malakas at Maganda]]
 - person:: [[Rose]]
+- words-inside:: [[alamat]] · auto: same spelling, check the meaning

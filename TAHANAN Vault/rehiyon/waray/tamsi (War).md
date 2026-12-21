@@ -38,6 +38,7 @@ Waray **tamsi** = Tagalog [[ibon]]
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[ibon]]
+- tl-uses:: [[Kapag dumating ang ibong kiling magtatanim na ang mga tao]], [[K04 Alamat ng Bayabas]], [[K07 Ang Babaeng Nagpapakain sa mga Ibon]] · where Tagalog uses [[ibon]]
 
 ## My palace
 

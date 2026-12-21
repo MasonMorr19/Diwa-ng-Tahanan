@@ -43,6 +43,7 @@ Simply the same.
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[dagat]]
+- tl-uses:: [[Bugtong - Sa araw ay bungbong]], [[Bugtong - Tatlong bundok]], [[May malaking bato sa tabi ng dagat]] · where Tagalog uses [[dagat]]
 
 ## My palace
 

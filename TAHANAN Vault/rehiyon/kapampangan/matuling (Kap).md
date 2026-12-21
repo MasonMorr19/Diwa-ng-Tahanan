@@ -38,6 +38,7 @@ Kapampangan **matuling** = Tagalog [[itim]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[itim]]
+- tl-uses:: [[Bugtong - Dalawang batong itim]] · where Tagalog uses [[itim]]
 
 ## My palace
 

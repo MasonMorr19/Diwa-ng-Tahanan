@@ -38,6 +38,7 @@ Kapampangan **bisa** = Tagalog [[gusto]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[gusto]]
+- tl-uses:: [[Ano ang gusto mo Rose]], [[Gusto ko sanang bumili ng strawberry]], [[Gusto kong kumain]] · where Tagalog uses [[gusto]]
 
 ## My palace
 

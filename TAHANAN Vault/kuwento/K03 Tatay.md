@@ -64,3 +64,4 @@ A family throws a 75th birthday party for Tatay Bien: paella, a streamer, a prog
 - locus:: [[Bulacan]]
 - connect:: family words: [[Family words]] · [[Kapwa - shared self]] (hindi ibang-tao)
 - person:: [[Rose]]
+- words-inside:: [[tatay]] · auto: same spelling, check the meaning

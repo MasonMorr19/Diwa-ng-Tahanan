@@ -37,3 +37,4 @@ Dry cogon grass flares up and dies quickly. Used about projects, resolutions and
 - sanga:: [[Sanga 02 - Damdamin at loob]] (02.4 Loob at pagkatao · Inner self and character)
 - salita:: [[apoy]], [[aral]]
 - hub:: [[Sawikain]]
+- words-inside:: [[Tagalog]] · auto: same spelling, check the meaning

@@ -42,6 +42,7 @@ Mix-up! In Tagalog *sala* means living room, main room.
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[kasalanan]]
+- same-form:: [[sala]] · Tagalog has the same spelling: false friend, different meaning · map [[Kambal at linlang]]
 
 ## My palace
 

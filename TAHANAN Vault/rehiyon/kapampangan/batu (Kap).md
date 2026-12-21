@@ -38,6 +38,7 @@ Kapampangan **batu** = Tagalog [[bato]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[bato]]
+- tl-uses:: [[itaga sa bato]], [[May malaking bato sa tabi ng dagat]], [[M04 Ang unang paglapag]] · where Tagalog uses [[bato]]
 
 ## My palace
 

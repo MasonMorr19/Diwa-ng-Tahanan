@@ -37,3 +37,4 @@ Worried words about someone who is not eating.
 - sanga:: [[Sanga 01 - Katawan at kalusugan]] (01.1 Bahagi ng katawan · Body parts)
 - salita:: [[kain]]
 - hub:: [[Sawikain]]
+- words-inside:: [[balat]] · auto: same spelling, check the meaning

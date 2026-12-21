@@ -73,3 +73,4 @@ The real letters between al-Qūnawī and al-Ṭūsī did not end with a winner. 
 - grammar:: [[um-pattern]], [[linker]], [[negation]]
 - opposite:: [[isip]] ↔ [[puso]] · map [[Opposites]]
 - peace-thread:: [[kapayapaan]]
+- words-inside:: [[ilaw]], [[tahimik]], [[totoo]] · auto: same spelling, check the meaning

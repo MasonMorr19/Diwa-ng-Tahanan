@@ -81,3 +81,4 @@ Saint Malo was most likely settled by Filipino sailors who left the Manila galle
 - locus:: [[Saint Malo]]
 - walk:: [[Amerika]]
 - person:: [[Rose]]
+- words-inside:: [[alaala]], [[araw]], [[maalat]], [[maliit]], [[ngayon]], [[pamilya]], [[sabi]] · auto: same spelling, check the meaning

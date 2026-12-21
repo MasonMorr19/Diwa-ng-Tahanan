@@ -33,3 +33,4 @@ verified: "no"
 - uses:: [[ligo]], [[bukal]], [[init]], [[linker]]
 - locus:: [[Laguna]]
 - person:: [[Rose]]
+- words-inside:: [[mainit]] · auto: same spelling, check the meaning

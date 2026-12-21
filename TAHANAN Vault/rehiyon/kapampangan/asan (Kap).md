@@ -38,6 +38,7 @@ Kapampangan **asan** = Tagalog [[isda]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[isda]]
+- tl-uses:: [[Bugtong - Isda ko sa Mariveles]], [[Kinain ko ang isda]], [[Kumain ako ng isda]] · where Tagalog uses [[isda]]
 
 ## My palace
 

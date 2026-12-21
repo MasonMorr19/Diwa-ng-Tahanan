@@ -35,6 +35,7 @@ Bisaya **suba** = Tagalog [[ilog]]
 - wing:: [[Bisaya]]
 - tl-note:: [[ilog]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[namamangka sa dalawang ilog]], [[Ang tulog na hipon, tinatangay ng agos]], [[Galing sa lawa ang ilog ng Pasig]] · where Tagalog uses [[ilog]]
 
 ## My palace
 

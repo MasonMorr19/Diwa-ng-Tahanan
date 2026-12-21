@@ -33,3 +33,4 @@ verified: "no"
 - uses:: [[bayan]], [[linker]], [[time-markers]], [[Tondo]]
 - locus:: [[Maynila]]
 - person:: [[Rose]]
+- words-inside:: [[malaki]] · auto: same spelling, check the meaning

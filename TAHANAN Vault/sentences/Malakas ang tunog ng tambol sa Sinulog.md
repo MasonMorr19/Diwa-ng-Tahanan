@@ -34,3 +34,4 @@ verified: "no"
 - uses:: [[tunog]], [[tambol]]
 - locus:: [[Cebu]]
 - person:: [[Rose]]
+- words-inside:: [[malakas]] · auto: same spelling, check the meaning

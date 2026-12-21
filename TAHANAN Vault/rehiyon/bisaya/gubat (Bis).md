@@ -42,6 +42,8 @@ Mix-up! In Tagalog *gubat* means forest.
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[digmaan]]
+- same-form:: [[gubat]] · Tagalog has the same spelling: false friend, different meaning · map [[Kambal at linlang]]
+- tl-uses:: [[Nagkasundo ang dalawang bansa pagkatapos ng digmaan]], [[Nasa Washington ang pamahalaan noong digmaan]], [[Walang digmaan dito]] · where Tagalog uses [[digmaan]]
 
 ## My palace
 

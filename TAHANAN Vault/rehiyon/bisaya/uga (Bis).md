@@ -38,6 +38,7 @@ Bisaya **uga** = Tagalog [[tuyo]]
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[tuyo]]
+- tl-uses:: [[Bugtong - Nang ibaba ko]] · where Tagalog uses [[tuyo]]
 
 ## My palace
 
