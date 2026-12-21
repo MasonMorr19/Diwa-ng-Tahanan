@@ -1,14 +1,15 @@
-"""Stress marks for every Bisaya, Waray and Kapampangan word, from dictionaries that mark them.
+"""Stress marks for every Bisaya, Waray, Kapampangan and Tagalog word, from dictionaries that mark them.
 
     python3 tools/rehiyon/make_stress.py                # fetch sources (once) and write the note
     python3 tools/rehiyon/make_stress.py --src /tmp/x   # use downloaded copies in /tmp/x/{kk,acd,abvd}
 
-Writes "TAHANAN Vault/rehiyon/Stress marks.md" (made-by: "stress"): a table with each word, the
+Writes "TAHANAN Vault/rehiyon/Stress marks.md" and "grammar/Tagalog stress marks.md" (made-by: "stress"): a table with each word, the
 word with its marks, the stressed beat and which sources say so. The app shows the marked word on
 the Rehiyon cards; the clip is still filed under the plain word.
 
 Sources (each marks stress with an accent; one vote each):
-  W  Wiktionary, via kaikki.org (canonical head form, e.g. dáhon)
+  W  Wiktionary, via kaikki.org (canonical head form, e.g. dáhon; for Tagalog, where an unmarked
+     head means malumay, the /phonemic/ pronunciation: /ˈbahaj/ = báhay)
   A  ACD, Austronesian Comparative Dictionary (Blust & Trussel), CLDF lexibank/acd
   B  ABVD, Austronesian Basic Vocabulary Database, CLDF lexibank/abvd
 A mark is shown when 2+ sources agree ("2 sources"), or when only one source has the word
@@ -36,8 +37,11 @@ ROOT = HERE.parent.parent
 VAULT = ROOT / "TAHANAN Vault"
 OUT = VAULT / "rehiyon" / "Stress marks.md"
 UA = {"User-Agent": "DiwaStudyApp/1.0 (personal language-learning notes)"}
-KK = {"Bisaya": "Cebuano", "Waray": "Waray-Waray", "Kapampangan": "Kapampangan"}
-CLDF_LANG = {"Bisaya": ("Cebuano",), "Waray": ("Waray-Waray", "Samar-Leyte"), "Kapampangan": ("Kapampangan",)}
+KK = {"Bisaya": "Cebuano", "Waray": "Waray-Waray", "Kapampangan": "Kapampangan", "Tagalog": "Tagalog"}
+CLDF_LANG = {"Bisaya": ("Cebuano",), "Waray": ("Waray-Waray", "Samar-Leyte"), "Kapampangan": ("Kapampangan",),
+             "Tagalog": ("Tagalog",)}
+COUSINS = ("Bisaya", "Waray", "Kapampangan")
+OUT_TL = VAULT / "grammar" / "Tagalog stress marks.md"
 URLS = {
     "kk": "https://kaikki.org/dictionary/{0}/kaikki.org-dictionary-{1}.jsonl",
     "acd": "https://raw.githubusercontent.com/lexibank/acd/main/cldf/{0}",
@@ -125,12 +129,37 @@ def wiktionary(src: Path, lang: str, words: dict):
         if key not in words:
             continue
         gl = " ".join(g for s in e.get("senses", []) for g in s.get("glosses", [])).lower()
+        found = False
         for f in e.get("forms", []):
             if "canonical" in f.get("tags", []) and letters(f["form"]) == key:
                 st = stress_of(f["form"])
                 if st:
                     out.setdefault(key, []).append((*st, gl))
+                    found = True
+        if not found and lang == "Tagalog":
+            # Tagalog Wiktionary leaves the head of a malumay word unmarked (báhay is written
+            # bahay) and gives its stress in the pronunciation, so read it from there instead.
+            for snd in e.get("sounds", []):
+                st = stress_of_ipa(snd.get("ipa", ""))
+                if st:
+                    out.setdefault(key, []).append((*st, gl))
+                    break
     return out
+
+
+def stress_of_ipa(ipa: str):
+    """(stressed vowel counted from the end, glottal ending) from a phonemic transcription:
+    '/ˈbahaj/' -> (1, False), '/kapajaˈpaʔan/' -> (1, False), '/suŋˈkaʔ/' -> (0, True).
+    Only /phonemic/ forms are read; a word of one vowel or with no stress mark gives None."""
+    m = re.fullmatch(r"\s*/([^/]+)/\s*", ipa or "")
+    if not m or "ˈ" not in m.group(1):
+        return None
+    t = m.group(1).split(",")[0].strip()
+    head, _, tail = t.partition("ˈ")
+    vowels_after = [c for c in tail if c in VOW]
+    if not vowels_after or len([c for c in head if c in VOW]) + len(vowels_after) < 2:
+        return None
+    return len(vowels_after) - 1, t.rstrip().endswith("ʔ")
 
 
 def cldf(src: Path, name: str, lang: str, words: dict):
@@ -159,7 +188,7 @@ def pick(cands, en: str):
     if not cands:
         return None
     words = [w for w in re.findall(r"[a-z]+", en.lower()) if len(w) > 2]
-    fit = [c for c in cands if any(w in c[2] for w in words)]
+    fit = [c for c in cands if any(re.search(rf"\b{w}\b", c[2]) for w in words)]   # 'tired', not 'tiredness'
     pool = fit or cands
     best = Counter((b, g) for b, g, _ in pool).most_common()
     if not fit and len(best) > 1 and best[0][1] == best[1][1]:
@@ -204,6 +233,7 @@ def rows_for(src: Path, regional):
 
 
 def note(rows) -> str:
+    rows = [r for r in rows if r[0] in COUSINS]
     n2 = sum(1 for *_, m, a, _ in rows if m and len(a) >= 2)
     n1 = sum(1 for *_, m, a, _ in rows if m and len(a) == 1)
     n0 = len(rows) - n2 - n1
@@ -231,12 +261,52 @@ made-by: "stress"
 {n2} words have marks from 2 or more sources, {n1} from 1 source, {n0} have none yet.
 """
     body = []
-    for lang in KK:
+    for lang in COUSINS:
         body += [f"\n## {lang}\n", "| Word | With marks | Sources | Note |", "|---|---|---|---|"]
         for L, r, word, marked, agree, why in rows:
             if L == lang:
                 body.append(f"| [[{r['name']}\\|{word}]] | {marked or '—'} | {agree or '—'} | {why} |")
     return head + "\n".join(body) + "\n"
+
+
+def note_tl(rows) -> str:
+    """The Tagalog list (grammar/Tagalog stress marks.md), in the same table shape."""
+    rows = [r for r in rows if r[0] == "Tagalog"]
+    n2 = sum(1 for *_, m, a, _ in rows if m and len(a) >= 2)
+    n1 = sum(1 for *_, m, a, _ in rows if m and len(a) == 1)
+    head = f"""---
+type: "map"
+cat: "grammar"
+tags:
+  - g/grammar
+  - tunog
+verified: "no"
+made-by: "stress"
+---
+
+# Tagalog stress marks
+
+> [!grammar] 🔊 Tuldik: where the weight falls
+> Tagalog writes stress with three marks (*tuldik*), taught in school though left out in everyday writing: *pahilís* (´) on the stressed beat, *paiwà* (`) for *malumì*, *pakupyâ* (^) for *maragsâ*. *bu**ká**s* (tomorrow) and ***bu**kas* (open) are told apart only by the stress. [[Rose]] reads them at a glance.
+
+**The four kinds.** *malumay*: stress on the beat before the last, no catch (*báhay*). *mabilís*: stress on the last beat (*kamáy*). *malumì*: beat before the last, ends in a catch in the throat (*batà*). *maragsâ*: last beat, ends in a catch (*dugô*). The last two are the glottal stop that plain spelling hides.
+
+**Where they come from.** Three dictionaries that mark stress, one vote each: **W** Wiktionary (kaikki.org), **A** the Austronesian Comparative Dictionary (from Panganiban 1966 and English 1986), **B** the Austronesian Basic Vocabulary Database. Shown when two agree, or when only one has the word (*1 source*). When they disagree, no mark is shown and the readings are listed. See also [[Stress marks]] for the cousin languages.
+
+{n2} words have marks from 2 or more sources, {n1} from 1 source, {len(rows) - n2 - n1} have none yet.
+
+| Word | With marks | Sources | Note |
+|---|---|---|---|
+"""
+    return head + "\n".join(f"| [[{r['name']}\\|{word}]] | {marked or '—'} | {agree or '—'} | {why} |"
+                             for _, r, word, marked, agree, why in rows) + "\n"
+
+
+def tagalog_from_vault():
+    sys.path.insert(0, str(ROOT / "app"))
+    import build_data
+    return [{"lang": "Tagalog", "name": w["name"], "word": w["tl"], "en": w["en"]}
+            for w in build_data.build(VAULT)["words"]]
 
 
 def regional_from_vault():
@@ -251,10 +321,12 @@ def main():
     a = ap.parse_args()
     src = Path(a.src)
     fetch(src)
-    rows = rows_for(src, regional_from_vault())
+    rows = rows_for(src, regional_from_vault() + tagalog_from_vault())
     OUT.write_text(note(rows), encoding="utf-8")
-    c = Counter(("2+" if len(ag) >= 2 else "1") if m else "none" for *_, m, ag, _ in rows)
-    print(f"wrote {OUT.relative_to(ROOT)}: {len(rows)} words, {dict(c)}")
+    OUT_TL.write_text(note_tl(rows), encoding="utf-8")
+    for name, langs in (("cousins", COUSINS), ("Tagalog", ("Tagalog",))):
+        c = Counter(("2+" if len(ag) >= 2 else "1") if m else "none" for L, _, _, m, ag, _ in rows if L in langs)
+        print(f"{name}: {dict(c)}")
 
 
 if __name__ == "__main__":

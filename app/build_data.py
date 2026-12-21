@@ -1018,10 +1018,11 @@ def build_regional(notes, vault: Path):
     return sorted(out, key=lambda w: (w["lang"], w["name"].lower()))
 
 
-def stress_marks(notes):
-    """{regional note name: (word with stress marks, sources)} from rehiyon/Stress marks.md, whose
-    rows read | [[note|word]] | dáhon | AW | note |. A row without a mark gives nothing."""
-    n = notes.get("Stress marks")
+def stress_marks(notes, source="Stress marks"):
+    """{note name: (word with stress marks, sources)} from rehiyon/Stress marks.md (cousin words)
+    or grammar/Tagalog stress marks.md, whose rows read | [[note|word]] | dáhon | AW | note |.
+    A row without a mark gives nothing."""
+    n = notes.get(source)
     out = {}
     if not n:
         return out
@@ -1298,6 +1299,9 @@ def build(vault: Path):
     exercises = build_exercises(notes)
     grammar = build_grammar(notes)
     words = build_words(notes)
+    tl_marks = stress_marks(notes, "Tagalog stress marks")
+    for w in words:
+        w["accented"], w["stress_src"] = tl_marks.get(w["name"], ("", ""))
     auto_tag_sentences(sentences, loci, words)
     people = build_people(notes)
     chains = build_simple(notes, "chain", ["from", "to", "resonance", "kind", "rose"])
