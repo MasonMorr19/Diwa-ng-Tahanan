@@ -8,7 +8,9 @@ Three skills that teach Hermes Agent (Nous Research) how this vault works, so it
 | `tahanan-tutor` | palace walk, phrase quiz, a short chat in Tagalog, word of the day |
 | `tahanan-inbox` | screenshots or links → draft phrase sets, word notes and sentences |
 
-## Set up (Windows, once)
+## BLUE ATLAS agent workshop
+
+The [shared operational workflow](https://github.com/MasonMorr19/BashTat-Palace/blob/main/docs/blue-atlas-agent-workflow.md)\nconnects Qwen (language), Claude (dialogue/audio planning), ChatGPT/Codex\n(staging), and Peace Bot (independent cultural review), with optional Sauna/Kimi\nresearch. Memory Palace Bot is a planned status/learning channel; Claude Bot\nhas a separate [Claude Code Telegram guide](https://github.com/MasonMorr19/BashTat-Palace/blob/main/docs/telegram-claude-bot.md).\nThe [Hermes container guide](https://github.com/MasonMorr19/BashTat-Palace/blob/main/docs/hermes-peace-bot.md)\ncovers Windows, Debian and Fedora. One token per gateway. All current Workbench\nhandoffs are manual; the vault remains the master, and agent drafts stay\nseparate until human review. Staging approval is never permission to record,\nspend or publish.\n\n## Set up (Windows, once)
 
 1. Install **Hermes Desktop** for Windows from the Hermes Agent website, or in PowerShell: `iex (irm https://hermes-agent.nousresearch.com/install.ps1)`.
 2. Run `hermes setup` and choose a model. Use a strong model for Tagalog; small local models make many mistakes.
@@ -17,7 +19,7 @@ Three skills that teach Hermes Agent (Nous Research) how this vault works, so it
    ```yaml
    skills:
      external_dirs:
-       - C:/Users/morri/Desktop/tahanan_vault/hermes/skills
+       - C:/path/to/Diwa-ng-Tahanan/hermes/skills
      write_approval: true
    ```
 
