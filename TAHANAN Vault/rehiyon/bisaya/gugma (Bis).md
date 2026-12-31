@@ -35,6 +35,7 @@ Bisaya **gugma** = Tagalog [[mahal]]
 - wing:: [[Bisaya]]
 - tl-note:: [[mahal]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[basta]], [[lambing]], [[Dakilang Asal - Ang iyong hininga]] · where Tagalog uses [[mahal]]
 
 ## My palace
 

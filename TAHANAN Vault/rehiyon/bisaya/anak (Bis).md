@@ -42,6 +42,7 @@ Simply the same.
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[anak]]
+- tl-uses:: [[Bugtong - Ang anak ay nakaupo na]], [[M02 Tubig para sa lahat]], [[M10 Ang sulat ng sakada]] · where Tagalog uses [[anak]]
 
 ## My palace
 

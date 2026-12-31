@@ -42,6 +42,7 @@ Simply the same.
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[lima]]
+- tl-uses:: [[Bugtong - Hindi madangkal]], [[Masayang-masaya ang limang magkakaibigan]], [[Numbers 1 to 10]] · where Tagalog uses [[lima]]
 
 ## My palace
 

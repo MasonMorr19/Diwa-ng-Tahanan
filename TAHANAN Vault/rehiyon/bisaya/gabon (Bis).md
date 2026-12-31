@@ -38,6 +38,7 @@ Bisaya **gabon** = Tagalog [[hamog]]
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[hamog]]
+- tl-uses:: [[Malamig ang hamog sa umaga]], [[M04 Ang unang paglapag]] · where Tagalog uses [[hamog]]
 
 ## My palace
 

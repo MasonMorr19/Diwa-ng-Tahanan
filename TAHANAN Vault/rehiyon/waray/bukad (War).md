@@ -38,6 +38,7 @@ Waray **bukad** = Tagalog [[bulaklak]]
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[bulaklak]]
+- tl-uses:: [[Ang bango ng mga bulaklak]], [[Mamumulaklak ang mga rosas sa Abril]], [[K24 Mga Alamat ng Ilang-ilang]] · where Tagalog uses [[bulaklak]]
 
 ## My palace
 

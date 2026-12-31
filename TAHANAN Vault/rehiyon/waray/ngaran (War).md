@@ -42,6 +42,7 @@ Waray **ngaran** = Tagalog [[pangalan]]
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[pangalan]]
+- tl-uses:: [[Historic Filipinotown ang pangalan ng lugar na ito]], [[Usapan - Po at opo]] · where Tagalog uses [[pangalan]]
 
 ## My palace
 

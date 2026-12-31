@@ -1,0 +1,420 @@
+{
+ "Bisaya": {
+  "source": "https://kaikki.org/dictionary/Cebuano/",
+  "read": "20 December 2026",
+  "rows": [
+   [
+    "ako",
+    "ako ang nikaon",
+    "I am the one who ate"
+   ],
+   [
+    "ako",
+    "ako/akong gipalit ang sinina",
+    "The dress was bought by me/I bought the dress"
+   ],
+   [
+    "ako",
+    "anak ko sa Ginoo",
+    "I am a child of God"
+   ],
+   [
+    "ako",
+    "nipalit ko sa sinina",
+    "I bought the dress"
+   ],
+   [
+    "asa",
+    "Asa nimo gipalit ang sapatos?",
+    "Where did you buy the shoes?"
+   ],
+   [
+    "bukid",
+    "Naa siya sa bukid.",
+    "She is on the mountain."
+   ],
+   [
+    "daghan",
+    "Daghana nimo'g sakyanan!",
+    "You have plenty of vehicles!"
+   ],
+   [
+    "dili",
+    "Gidili ang pagpangihi dinhi",
+    "it is forbidden to urinate here"
+   ],
+   [
+    "dili",
+    "dili ako, ikaw",
+    "it's not me, but you"
+   ],
+   [
+    "dili",
+    "dili ka manghilabot",
+    "don't ever meddle with things"
+   ],
+   [
+    "dili",
+    "dili ko ana",
+    "I don't like that"
+   ],
+   [
+    "dili",
+    "dili siya moadto",
+    "he will not go"
+   ],
+   [
+    "dugo",
+    "Misurok akong dugo.",
+    "My blood boiled."
+   ],
+   [
+    "duha",
+    "\"Asa imo ani?\" — \"Akoa na ang duha.\"",
+    "\"Which of these are yours?\" — \"Both are mine.\""
+   ],
+   [
+    "giunsa",
+    "Giunsa man na nimo paggunit? Matagak unya na.",
+    "What [how] are you doing with that grip? It might fall later."
+   ],
+   [
+    "giunsa",
+    "Giunsa man niya pagkapresidente nga bogo man unta to siya?",
+    "How did he manage to become president when he was supposed to be a fool?"
+   ],
+   [
+    "giunsa",
+    "Giunsa nimo ang makina? Nganong nag-aso man kini?",
+    "What did you do to the machine? Why is it smoking?"
+   ],
+   [
+    "giunsa",
+    "Giunsa nimo pag-abli ang pultahan sa bunker?",
+    "How did you open the bunker door?"
+   ],
+   [
+    "hain",
+    "Hain na man tong bataa?",
+    "Where is that kid right now?"
+   ],
+   [
+    "hain",
+    "Hain na man tong imong gisaad nga pinaskohan?",
+    "Now where is that Christmas gift you promised me?"
+   ],
+   [
+    "hain",
+    "Hain niini ang imong pilion?",
+    "Which of these will you choose?"
+   ],
+   [
+    "halas",
+    "'Tuay halas sa kahoy.",
+    "There is a snake in the tree."
+   ],
+   [
+    "ikaduha",
+    "Ang ikaduha sauna kay nidaog karong tuiga.",
+    "The previous second placer won first place this year."
+   ],
+   [
+    "ikaduha",
+    "Ikaduhang adlaw sa Hunyo",
+    "Second day of June"
+   ],
+   [
+    "ikaduha",
+    "Sa ikaduhang pagbagting.",
+    "On the second ringing."
+   ],
+   [
+    "init",
+    "Init kaayo ang adlaw diri sa Sugbo.",
+    "The weather is very hot here in Cebu."
+   ],
+   [
+    "isda",
+    "Isugba ba kining isda?",
+    "Shall this fish be grilled?"
+   ],
+   [
+    "kinsa",
+    "Kinsa (ka)na siya?",
+    "Who is he/she?"
+   ],
+   [
+    "langit",
+    "Adunay Diyos sa langit.",
+    "There is a God in heaven."
+   ],
+   [
+    "maayo",
+    "Gilimpiyohan og maayo.",
+    "It was cleaned well."
+   ],
+   [
+    "naa",
+    "Naa diay ka'y sakyanan?",
+    "Oh, so you have a car?"
+   ],
+   [
+    "ngano",
+    "Ngano diay na siya?",
+    "Why is s/he like that?"
+   ],
+   [
+    "pait",
+    "pait nga kinabuhi",
+    "a harsh life"
+   ],
+   [
+    "palit",
+    "Mopalit ko og regalo para kang Lolo.",
+    "I will buy a gift for Grandpa."
+   ],
+   [
+    "pito",
+    "Pito ka buok ang namatay sa disgrasya.",
+    "Seven died in the accident."
+   ],
+   [
+    "tan-aw",
+    "Tan-aw sa gilaktan mo.",
+    "Watch your step."
+   ],
+   [
+    "tan-aw",
+    "Unsay tan-aw mo sa dagan ron sa ekonomiya?",
+    "What is your opinion on the current economic condition?"
+   ],
+   [
+    "tawo",
+    "Walay tawo sa balay.",
+    "There's no one left at home."
+   ],
+   [
+    "tawo",
+    "tawo ni Marcos",
+    "Marcos' men"
+   ],
+   [
+    "tugnaw",
+    "Tugnaw dinhi sa Baguio.",
+    "It is cold here in Baguio."
+   ],
+   [
+    "ug",
+    "ikaw ug siya",
+    "you and him/her"
+   ],
+   [
+    "ug",
+    "pritohon ug tulahon, pariha ra nako",
+    "deep fried or stewed, it's all the same to me"
+   ],
+   [
+    "ug",
+    "punita ug ilabay",
+    "pick it up and throw it away"
+   ],
+   [
+    "una",
+    "Ang Mercury ang unang planeta gikan sa adlaw.",
+    "Mercury is the first planet from the sun."
+   ],
+   [
+    "una",
+    "Dugay na mi naka-uli kay, una, late na man kaayo naabot ang amoang drayber, ikaduha,...",
+    "We didn't arrive home early because, first, our driver arrived very late to take us home, second,..."
+   ],
+   [
+    "una",
+    "Mao ni ang pinakauna nakong sakay sa eroplano.",
+    "This is my very first time on a plane."
+   ],
+   [
+    "una",
+    "Siya ang pinakauna nga na-abot.",
+    "He was the very first to arrive."
+   ],
+   [
+    "una",
+    "Una si Juan, ikaduha si Maria.",
+    "First is John, second is Mary."
+   ],
+   [
+    "unsa",
+    "Unsa ang imong kinahanglan?",
+    "What do you need?"
+   ],
+   [
+    "unsa",
+    "Unsa nga eskwelahan ka nanggikan?",
+    "Which school do you came from?"
+   ],
+   [
+    "usa",
+    "Person 1: kani?",
+    "is this the one?"
+   ],
+   [
+    "usa",
+    "Person 2: katong usa",
+    "no, the other one"
+   ],
+   [
+    "usa",
+    "dinhi siya usang adlaw",
+    "he was here the other day"
+   ],
+   [
+    "wahig",
+    "Milatas ang mga manggugubat sa mabul-ogong sulog sa wahig.",
+    "The warriors crossed the sharp, swift current of the river."
+   ],
+   [
+    "wala",
+    "mawala unta ang kalisdanan sa kinabuhi",
+    "I wish all the hardships of life would disappear"
+   ],
+   [
+    "wala",
+    "nawala iyang pitaka",
+    "he lost his wallet"
+   ]
+  ]
+ },
+ "Kapampangan": {
+  "source": "https://kaikki.org/dictionary/Kapampangan/",
+  "read": "20 December 2026",
+  "rows": [
+   [
+    "abut",
+    "Eku pa ayabutan.",
+    "I can’t grasp the meaning yet."
+   ],
+   [
+    "ampo",
+    "Asu ampo pusa ampo nanuman ing maralas sesesen dareng tau.",
+    "Many people are raising dogs and/or cats, or any other."
+   ],
+   [
+    "baga",
+    "Alineman ata nung baga?",
+    "It's not like that, I think... Is it?"
+   ],
+   [
+    "baga",
+    "Baga makanita yane?",
+    "It's kind of like that, right?"
+   ],
+   [
+    "baga",
+    "Kalupa ne nung baga?",
+    "I think s/he looks like him/her. Is s/he like...?"
+   ],
+   [
+    "baga",
+    "Sanung masanting kareni nung baga?",
+    "Which one do you think is the best?"
+   ],
+   [
+    "bisa",
+    "Bisa kung mangan.",
+    "I want to eat."
+   ],
+   [
+    "ikayu",
+    "Ikayu komusta nakayo?",
+    "How about you guys, how are you all?"
+   ],
+   [
+    "iya",
+    "Ining talukbung aining iyang gawa ning kayang apu.",
+    "This veil is the very same one which her grandmother made."
+   ],
+   [
+    "kayu",
+    "Mangan kayu pu.",
+    "Eat, Sir/Ma'am."
+   ],
+   [
+    "kayu",
+    "Mekeni kayu pu.",
+    "Come on in, Sir/Ma'am."
+   ],
+   [
+    "marayu",
+    "Marayu naneng akuwa ita.",
+    "It's impossible for him/her to win."
+   ],
+   [
+    "nung",
+    "Nung bengi, luluwal lareng batuin.",
+    "At night, the stars come out."
+   ],
+   [
+    "nung",
+    "Nung munta ka, tuki ku.",
+    "If you will go, I will come with."
+   ],
+   [
+    "nung",
+    "Sabian mu nung ninu ika.",
+    "Tell me who you are."
+   ],
+   [
+    "nung",
+    "Tabalu nung nonka.",
+    "I don't know where you are."
+   ],
+   [
+    "nung",
+    "Tabalu nung numanu.",
+    "I don't know what should I do."
+   ],
+   [
+    "tau",
+    "Ikamung tau ku at alanang aliwa pa.",
+    "You're my girlfriend/boyfriend and no one else."
+   ],
+   [
+    "tau",
+    "Kasal ne king tau na.",
+    "S/he's already married to his/her girlfriend/boyfriend."
+   ],
+   [
+    "tau",
+    "Pangakayaldawanang magtau ka?",
+    "Will you be preparing food and inviting guests for your birthday?"
+   ],
+   [
+    "tau",
+    "Pasensia na, tau kumu.",
+    "I'm sorry, I'm only a human."
+   ],
+   [
+    "tau",
+    "Tau pu? Atin pung tau kene?.",
+    "Is anyone here? Is somebody here?"
+   ],
+   [
+    "tau",
+    "Tinalanga lareng tau pangabanwa.",
+    "People look above the sky."
+   ]
+  ]
+ },
+ "Waray": {
+  "source": "https://kaikki.org/dictionary/Waray-Waray/",
+  "read": "20 December 2026",
+  "rows": [
+   [
+    "sangkay",
+    "Damo it akon sangkay ha Syudad han Tacloban.",
+    "I have many friends in Tacloban City"
+   ]
+  ]
+ }
+}

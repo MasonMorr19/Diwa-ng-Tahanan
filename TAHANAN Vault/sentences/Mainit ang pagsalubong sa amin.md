@@ -32,3 +32,4 @@ verified: "no"
 - uses:: [[pag-nouns]], [[salubong]], [[init]], [[sa-pronouns]]
 - locus:: [[Tacloban]]
 - person:: [[Rose]]
+- words-inside:: [[mainit]] · auto: same spelling, check the meaning

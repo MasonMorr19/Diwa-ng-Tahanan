@@ -35,6 +35,7 @@ Bisaya **tabang** = Tagalog [[tulong]]
 - wing:: [[Bisaya]]
 - tl-note:: [[tulong]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[bukal sa loob]], [[matigas ang katawan]], [[Kanino sila humingi ng tulong]] · where Tagalog uses [[tulong]]
 
 ## My palace
 

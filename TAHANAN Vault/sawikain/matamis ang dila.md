@@ -39,3 +39,4 @@ Can be teasing or a warning: sweet words that may not be sincere. Often said abo
 - salita:: [[matamis]], [[paniwala]]
 - hub:: [[Sawikain]]
 - person:: [[Rose]]
+- words-inside:: [[dila]], [[sabi]] · auto: same spelling, check the meaning

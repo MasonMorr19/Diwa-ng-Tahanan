@@ -38,6 +38,7 @@ Kapampangan **angin** = Tagalog [[hangin]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[hangin]]
+- tl-uses:: [[Bugtong - Heto na, heto na]], [[Maalat at mabasa ang hangin]], [[M09 Ang nayon sa latian]] · where Tagalog uses [[hangin]]
 
 ## My palace
 

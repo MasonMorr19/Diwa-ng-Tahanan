@@ -81,3 +81,4 @@ Most of the International Hotel's last tenants were elderly Filipino and Chinese
 - locus:: [[San Francisco]]
 - walk:: [[Amerika]]
 - person:: [[Rose]]
+- words-inside:: [[braso]], [[malamig]], [[malayo]], [[matanda]], [[pamilya]] · auto: same spelling, check the meaning

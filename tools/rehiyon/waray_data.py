@@ -27,7 +27,7 @@ SHORT = {"A1": "ABVD Waray-Waray list", "A2": "ABVD Samar-Leyte list", "C": "Aus
 
 THEMES = {
     "numbers": "Numbers", "body": "The body", "nature": "Sky, sea and land", "animals": "Animals",
-    "people": "People and family", "home": "Home and road", "describing": "Describing words",
+    "people": "People and family", "home": "Home and road", "everyday": "Everyday words", "describing": "Describing words",
     "actions": "Actions", "small": "Small words",
 }
 
@@ -142,4 +142,14 @@ WORDS = [
     ("diri", "no, not", "hindi", "adv", "small", "W J", ""),
     ("waray", "nothing, none", "wala", "pron", "small", "W P", "The language is named after this word."),
     ("ug", "and", "at", "conj", "small", "A1 W", ""),
+    # round two (20 December 2026): in both the Austronesian Comparative Dictionary and Wiktionary
+    ("salog", "river", "ilog", "noun", "everyday", "C W", ""),
+    # round two: in the ABVD Waray-Waray list and the Austronesian Comparative Dictionary
+    ("liko", "turn", "liko", "verb", "actions", "A1 C", "Simply the same."),
+    ("ginhawa", "breathe", "hininga", "verb", "actions", "A1 C", "Mix-up! In Tagalog *ginhawa* is relief, ease."),
+    ("dila", "tongue", "dila", "noun", "body", "A1 C", "Simply the same."),
+    ("tanom", "plant (something)", "tanim", "verb", "actions", "A1 C", ""),
+    ("kapot", "hold, grip", "hawak", "verb", "actions", "A1 C", ""),
+    ("lawa", "spider", "gagamba", "noun", "animals", "A1 C", "Mix-up! In Tagalog *lawa* is a lake (Waray: *danaw*)."),
+    ("sakit", "sickness, pain", "sakit", "noun", "everyday", "A1 A2 C", "Simply the same."),
 ]

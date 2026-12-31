@@ -64,3 +64,4 @@ Lucia lives in a crowded corner of town of patched-together houses and dripping 
 - locus:: [[Pasig]]
 - connect:: [[Family words]]
 - person:: [[Rose]]
+- words-inside:: [[sampaguita]] · auto: same spelling, check the meaning

@@ -39,3 +39,4 @@ Note: two meanings.
 - sanga:: [[Sanga 15 - Trabaho at hanapbuhay]] (15.2 Sa trabaho · At work)
 - salita:: [[gawa]]
 - hub:: [[Sawikain]]
+- words-inside:: [[bahay]], [[kamay]], [[mabigat]] · auto: same spelling, check the meaning

@@ -35,6 +35,7 @@ Bisaya **tulo** = Tagalog [[tatlo]]
 - wing:: [[Bisaya]]
 - tl-note:: [[tatlo]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[tatlong pulang rosas]], [[Numbers 1 to 10]] · where Tagalog uses [[tatlo]]
 
 ## My palace
 

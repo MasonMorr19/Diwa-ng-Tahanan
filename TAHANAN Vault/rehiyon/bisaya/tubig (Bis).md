@@ -35,6 +35,7 @@ Same as Tagalog.
 - wing:: [[Bisaya]]
 - tl-note:: [[tubig]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[Bugtong - Bibingka ng hari]], [[Bugtong - Langit sa itaas]], [[isulat sa tubig]] · where Tagalog uses [[tubig]]
 
 ## My palace
 

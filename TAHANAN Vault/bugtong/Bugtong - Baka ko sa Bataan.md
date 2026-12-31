@@ -52,3 +52,4 @@ Riddles start with *Bugtong-bugtong!* and the listener answers *Ano ito?* (What 
 - sanga:: [[Sanga 09 - Panahon at langit]] (09.1 Panahon · Weather)
 - hub:: [[Mga Bugtong]]
 - person:: [[Rose]]
+- words-inside:: [[abot]], [[baka]] · auto: same spelling, check the meaning

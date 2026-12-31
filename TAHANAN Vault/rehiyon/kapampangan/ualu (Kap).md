@@ -38,6 +38,7 @@ Kapampangan **ualu** = Tagalog [[walo]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[walo]]
+- tl-uses:: [[Numbers 1 to 10]] · where Tagalog uses [[walo]]
 
 ## My palace
 

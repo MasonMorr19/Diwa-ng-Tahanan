@@ -39,3 +39,4 @@ Not money: a kindness received creates a lasting bond, repaid over years. Enriqu
 - salita:: [[utang]], [[loob]]
 - hub:: [[Pahayag]]
 - person:: [[Rose]]
+- words-inside:: [[malaki]], [[pamilya]] · auto: same spelling, check the meaning

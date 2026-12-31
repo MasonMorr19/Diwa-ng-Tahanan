@@ -37,3 +37,4 @@ News and hospital talk about a patient fighting for life.
 - sanga:: [[Sanga 01 - Katawan at kalusugan]] (01.3 Sakit at lunas · Illness and cure)
 - salita:: [[buhay]], [[ospital]]
 - hub:: [[Sawikain]]
+- words-inside:: [[pasyente]] · auto: same spelling, check the meaning

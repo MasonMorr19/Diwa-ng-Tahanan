@@ -66,3 +66,4 @@ Where does the dugong come from? A wife beaten by an idle, gambling husband runs
 - locus:: [[Palawan]]
 - connect:: dugongs still live off northern Palawan · [[alon]]
 - person:: [[Rose]]
+- words-inside:: [[dagat]], [[reyna]] · auto: same spelling, check the meaning

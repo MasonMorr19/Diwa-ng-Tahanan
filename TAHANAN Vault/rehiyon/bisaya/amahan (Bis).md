@@ -35,6 +35,7 @@ Also *tatay* and *papa*.
 - wing:: [[Bisaya]]
 - tl-note:: [[tatay]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[haligi ng tahanan]], [[Dakilang Asal - Pagkagising mo]], [[Galing sa panaderya si Tatay]] · where Tagalog uses [[tatay]]
 
 ## My palace
 

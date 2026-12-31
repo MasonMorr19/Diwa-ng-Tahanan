@@ -34,3 +34,4 @@ verified: "no"
 - uses:: [[sino]], [[tatag]], [[Katipunan]]
 - locus:: [[Maynila]]
 - person:: [[Rose]]
+- words-inside:: [[kasama]] · auto: same spelling, check the meaning

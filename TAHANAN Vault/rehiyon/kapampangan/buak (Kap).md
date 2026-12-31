@@ -38,6 +38,7 @@ Kapampangan **buak** = Tagalog [[buhok]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[buhok]]
+- tl-uses:: [[Bugtong - Tubo sa punso]], [[Dakilang Asal - Pagbangon mo]], [[Long high tall]] · where Tagalog uses [[buhok]]
 
 ## My palace
 

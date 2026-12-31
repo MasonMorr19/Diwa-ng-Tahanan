@@ -35,6 +35,7 @@ Said when someone leaves: *Amping!*
 - wing:: [[Bisaya]]
 - tl-note:: [[ingat]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[Iingatan natin ang mga natitirang gusali]], [[Ingat ka palagi Rose]], [[K30 Ang Babaeng Nakaputi sa Balete Drive]] · where Tagalog uses [[ingat]]
 
 ## My palace
 

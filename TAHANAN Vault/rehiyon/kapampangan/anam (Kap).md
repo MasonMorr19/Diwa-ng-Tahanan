@@ -38,6 +38,7 @@ Kapampangan **anam** = Tagalog [[anim]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[anim]]
+- tl-uses:: [[Numbers 1 to 10]] · where Tagalog uses [[anim]]
 
 ## My palace
 

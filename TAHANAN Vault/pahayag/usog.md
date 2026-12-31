@@ -39,3 +39,4 @@ Elders say *pwera usog* and touch the baby with saliva to undo it. A belief, tol
 - sanga:: [[Sanga 20 - Pananampalataya at paniniwala]] (20.2 Espiritu at pamahiin · Spirits and superstitions)
 - salita:: [[pamahiin]]
 - hub:: [[Pahayag]]
+- words-inside:: [[bata]] · auto: same spelling, check the meaning

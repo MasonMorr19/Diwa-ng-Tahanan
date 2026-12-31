@@ -38,6 +38,7 @@ Waray **diin** = Tagalog [[saan]]
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[saan]]
+- tl-uses:: [[Saan nagsisimula ang ilog]], [[Saan nagtitipon ang mga Pilipino sa Juneau]], [[Saan nanggaling ang mga Manilamen]] · where Tagalog uses [[saan]]
 
 ## My palace
 

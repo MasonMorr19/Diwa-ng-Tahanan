@@ -35,3 +35,4 @@ verified: "no"
 - person:: [[Rose]]
 - locus:: [[Zambales]]
 - source:: [[Buhay probinsya - province life]]
+- words-inside:: [[bangus]], [[kilo]] · auto: same spelling, check the meaning

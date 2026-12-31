@@ -39,3 +39,4 @@ Linked to *lakas ng loob*, which Enriquez lists as a Filipino value: courage whe
 - salita:: [[loob]], [[tapang]]
 - hub:: [[Sawikain]]
 - person:: [[Rose]]
+- words-inside:: [[malakas]] · auto: same spelling, check the meaning

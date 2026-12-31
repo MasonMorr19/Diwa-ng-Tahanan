@@ -35,6 +35,7 @@ The heart you feel with, doubled: *kasing-kasing*.
 - wing:: [[Bisaya]]
 - tl-note:: [[puso]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[K25 Kerida]], [[M08 Ang larawan sa pader]], [[B01 Ilog o Dagat]] · where Tagalog uses [[puso]]
 
 ## My palace
 

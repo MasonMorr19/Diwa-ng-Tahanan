@@ -38,6 +38,7 @@ Waray **halaba** = Tagalog [[mahaba]]
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[mahaba]]
+- tl-uses:: [[Mahaba ang ilog Pasig]], [[Long high tall]] · where Tagalog uses [[mahaba]]
 
 ## My palace
 

@@ -37,6 +37,7 @@ Doubled, *hilom-hilom* is silence all the way: being completely still. Tagalog *
 - tl-note:: [[tahimik]] · map [[Bisaya cousins]]
 - phrases:: [[Love in the Visayas]]
 - locus:: [[Cebu]]
+- tl-uses:: [[Pinakatahimik ang bahay sa gabi]], [[tahimik na tahanan]], [[M03 Ngayon]] · where Tagalog uses [[tahimik]]
 
 ## My palace
 

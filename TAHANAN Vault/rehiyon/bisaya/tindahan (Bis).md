@@ -35,6 +35,7 @@ Same as Tagalog.
 - wing:: [[Bisaya]]
 - tl-note:: [[tindahan]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[Shopping lines]], [[Where I am]] · where Tagalog uses [[tindahan]]
 
 ## My palace
 

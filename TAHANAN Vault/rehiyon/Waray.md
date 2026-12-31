@@ -45,7 +45,7 @@ From Wikibooks (Wikijunior: Languages/Waray). Each phrase rests on that one page
 
 ## The words
 
-101 words, every one in two or more sources: numbers (12), the body (13), sky, sea and land (20), animals (10), people and family (10), home and road (4), describing words (7), actions (13), small words (12). All of them, grouped by theme and set beside Tagalog: [[Waray cousins]].
+109 words, every one in two or more sources: numbers (12), the body (14), sky, sea and land (20), animals (11), people and family (10), home and road (4), everyday words (2), describing words (7), actions (17), small words (12). All of them, grouped by theme and set beside Tagalog: [[Waray cousins]].
 
 ## Waiting for a second source
 

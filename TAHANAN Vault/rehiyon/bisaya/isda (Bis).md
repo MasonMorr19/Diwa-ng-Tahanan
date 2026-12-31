@@ -42,6 +42,7 @@ Simply the same.
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[isda]]
+- tl-uses:: [[Bugtong - Isda ko sa Mariveles]], [[Kinain ko ang isda]], [[Kumain ako ng isda]] · where Tagalog uses [[isda]]
 
 ## My palace
 

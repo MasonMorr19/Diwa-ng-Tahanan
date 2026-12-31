@@ -38,6 +38,7 @@ Bisaya **bukog** = Tagalog [[buto]]
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[buto]]
+- tl-uses:: [[K20 Kung Bakit Nasa Labas ang Buto ng Kasoy]] · where Tagalog uses [[buto]]
 
 ## My palace
 

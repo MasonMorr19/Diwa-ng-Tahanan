@@ -37,3 +37,4 @@ verified: "no"
 - person:: [[Rose]]
 - locus:: [[Cabagan]]
 - source:: [[Kain tayo - food and care]]
+- words-inside:: [[bata]] · auto: same spelling, check the meaning

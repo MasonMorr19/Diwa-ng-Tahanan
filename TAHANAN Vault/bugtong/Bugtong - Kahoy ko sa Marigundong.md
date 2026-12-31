@@ -51,3 +51,4 @@ Riddles start with *Bugtong-bugtong!* and the listener answers *Ano ito?* (What 
 - sanga:: [[Sanga 10 - Hayop at halaman]] (10.1 Alagang hayop · Farm animals and pets)
 - hub:: [[Mga Bugtong]]
 - person:: [[Rose]]
+- words-inside:: [[dahon]], [[kahoy]] · auto: same spelling, check the meaning

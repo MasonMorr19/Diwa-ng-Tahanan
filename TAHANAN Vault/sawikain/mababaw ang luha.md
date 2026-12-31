@@ -37,3 +37,4 @@ Fond teasing for someone who cries at films and weddings.
 - sanga:: [[Sanga 02 - Damdamin at loob]] (02.1 Saya at lungkot · Joy and sorrow)
 - salita:: [[iyak]]
 - hub:: [[Sawikain]]
+- words-inside:: [[luha]], [[pelikula]] · auto: same spelling, check the meaning

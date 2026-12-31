@@ -64,3 +64,4 @@ Birds and land animals prepare for war and each side asks the bat to join. The b
 - locus:: [[Baguio]]
 - connect:: peace pact: [[Bodong]] · [[Diplomasya]] · [[Peace thread]] · the ladder: [[Pakikipagkapwa ladder]] (the bat never climbs past rung 1)
 - person:: [[Rose]]
+- words-inside:: [[kaibigan]], [[paniki]] · auto: same spelling, check the meaning

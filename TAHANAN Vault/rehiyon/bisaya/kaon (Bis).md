@@ -35,6 +35,7 @@ Bisaya **kaon** = Tagalog [[kain]]
 - wing:: [[Bisaya]]
 - tl-note:: [[kain]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[buto't balat]], [[Kapag may tiyaga, may nilaga]], [[Bigas ang binibili kanin ang kinakain]] · where Tagalog uses [[kain]]
 
 ## My palace
 

@@ -37,3 +37,4 @@ The picture is a student bent over a gas lamp until the brows singe. Parents say
 - sanga:: [[Sanga 18 - Pag-aaral at wika]] (18.1 Paaralan · School)
 - salita:: [[aral]]
 - hub:: [[Sawikain]]
+- words-inside:: [[Tagalog]] · auto: same spelling, check the meaning

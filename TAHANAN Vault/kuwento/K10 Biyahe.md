@@ -64,3 +64,4 @@ Jose crosses Manila by tricycle, jeepney, train and on foot to reach the airport
 - locus:: [[Tacloban]]
 - connect:: homecoming: [[Tacloban]] (Return) · [[Felipe Agoncillo]] (another Filipino in Hong Kong)
 - person:: [[Rose]]
+- words-inside:: [[biyahe]] · auto: same spelling, check the meaning

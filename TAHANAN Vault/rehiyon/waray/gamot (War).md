@@ -41,6 +41,7 @@ Mix-up! In Waray *gamot* is a root; in Tagalog *gamot* is medicine.
 - wing:: [[Waray]]
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
+- same-form:: [[gamot]] · Tagalog has the same spelling: cousin, meaning drifted · map [[Kambal at linlang]]
 
 ## My palace
 

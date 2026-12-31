@@ -81,3 +81,4 @@ Larry Itliong arrived in 1929, worked summers in the Alaska salmon canneries and
 - locus:: [[Delano]]
 - walk:: [[Amerika]]
 - person:: [[Rose]]
+- words-inside:: [[mababa]], [[mainit]], [[malamig]], [[sabi]] · auto: same spelling, check the meaning

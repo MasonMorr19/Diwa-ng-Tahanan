@@ -42,6 +42,7 @@ Tagalog *l*, Kapampangan *r*: *ulan* / *uran*.
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[ulan]]
+- tl-uses:: [[Bugtong - Baston ni Adan]], [[Nagbabasa si Rose habang umuulan]], [[M03 Ngayon]] · where Tagalog uses [[ulan]]
 
 ## My palace
 

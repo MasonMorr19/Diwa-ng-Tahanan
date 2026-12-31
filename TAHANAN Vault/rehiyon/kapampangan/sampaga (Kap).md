@@ -58,6 +58,7 @@ Accents in the forms come from the post; a final glottal mark (â î û) may hav
 
 - tl-word:: [[rosas]]
 - wing:: [[Kapampangan]]
+- tl-uses:: [[Bibilhin ko ang pulang rosas]], [[Binigyan ko si Rose ng rosas]], [[Ilang rosas ang binili mo]] · where Tagalog uses [[rosas]]
 
 ## My palace
 

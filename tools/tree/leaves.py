@@ -69,7 +69,7 @@ LEAVES = {
  "19.2": "laro basketbol langoy baraha",
  "19.3": "pista handaan parol diwang lechon",
  "19.4": "kwento kuwentuhan larawan balatkayo",
- "20.1": "simbahan panalangin langit kaluluwa",
+ "20.1": "simbahan panalangin langit kaluluwa awa habag dambana",
  "20.2": "multo tikbalang pamahiin malas",
  "21.1": "isinilang kabataan matanda buhay",
  "21.2": "kabaong nitso sementeryo yumao alaala limot",

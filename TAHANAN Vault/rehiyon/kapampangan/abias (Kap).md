@@ -42,6 +42,7 @@ Accents in the forms come from the post; a final glottal mark (â î û) may hav
 
 - wing:: [[Kapampangan]]
 - tl-note:: [[bigas]] · map [[Cousin words]]
+- tl-uses:: [[Bigas ang binibili kanin ang kinakain]], [[B08 Sahod o Dangal]], [[B09 Lupa o Puhunan]] · where Tagalog uses [[bigas]]
 
 ## My palace
 

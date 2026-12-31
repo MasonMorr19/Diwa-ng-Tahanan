@@ -38,6 +38,7 @@ Kapampangan **batuin** = Tagalog [[bituin]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[bituin]]
+- tl-uses:: [[Bugtong - Nagsabog ako]], [[B02 Umaga o Gabi]], [[B11 Isip o Puso]] · where Tagalog uses [[bituin]]
 
 ## My palace
 

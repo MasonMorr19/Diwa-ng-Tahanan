@@ -34,3 +34,4 @@ verified: "no"
 - uses:: [[nasa]], [[position-words]], [[niyog]], [[possession]]
 - locus:: [[Palawan]]
 - person:: [[Rose]]
+- words-inside:: [[tsinelas]] · auto: same spelling, check the meaning

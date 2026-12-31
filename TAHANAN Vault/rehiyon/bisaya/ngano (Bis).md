@@ -35,6 +35,7 @@ Bisaya **ngano** = Tagalog [[bakit]]
 - wing:: [[Bisaya]]
 - tl-note:: [[bakit]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[Bakit bukas pa ang ilaw]], [[Bakit masaya si Rose]], [[Bakit sila pinaalis]] · where Tagalog uses [[bakit]]
 
 ## My palace
 

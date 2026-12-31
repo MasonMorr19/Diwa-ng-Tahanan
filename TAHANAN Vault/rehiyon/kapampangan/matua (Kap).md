@@ -38,6 +38,7 @@ Kapampangan **matua** = Tagalog [[matanda]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[matanda]]
+- tl-uses:: [[Dakilang Asal - Katapusan]], [[Magtatayo sila ng bahay para sa matatanda]], [[M05 Si Manong sa kainan]] · where Tagalog uses [[matanda]]
 
 ## My palace
 

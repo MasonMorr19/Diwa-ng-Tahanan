@@ -26,6 +26,7 @@ route::
 
 ## Relations
 
+- pook:: [[San Gabriel]] (Barasoain) · [[Poblacion (Santa Maria)]] (the basilica) · [[San Jose (Bulakan)]] (Asuncion church)
 - salawikain:: [[Kapag may tiyaga, may nilaga]]
 - balagtasan:: [[B04 Sarili o Kapwa]]
 - history:: [[Malolos Republic]]

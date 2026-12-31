@@ -38,6 +38,7 @@ Waray **amay** = Tagalog [[ama]]
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[ama]]
+- tl-uses:: [[Dakilang Asal - Pagkagising mo]], [[Pilipino ang ama at Lingít ang ina, kaya dalawa ang kultura nila]] · where Tagalog uses [[ama]]
 
 ## My palace
 

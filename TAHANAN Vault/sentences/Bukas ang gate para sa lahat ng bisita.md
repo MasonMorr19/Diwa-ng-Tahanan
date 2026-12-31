@@ -35,3 +35,4 @@ verified: "no"
 - person:: [[Rose]]
 - locus:: [[Boracay]]
 - source:: [[Buhay probinsya - province life]]
+- words-inside:: [[bukas]] · auto: same spelling, check the meaning

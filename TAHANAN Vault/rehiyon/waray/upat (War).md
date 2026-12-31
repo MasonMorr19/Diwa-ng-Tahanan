@@ -40,6 +40,7 @@ Waray **upat** = Tagalog [[apat]]
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[apat]]
+- tl-uses:: [[Bugtong - Dalawang patukod-langit]], [[Numbers 1 to 10]] · where Tagalog uses [[apat]]
 
 ## My palace
 

@@ -38,6 +38,7 @@ Kapampangan **maragul** = Tagalog [[malaki]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[malaki]]
+- tl-uses:: [[utang na loob]], [[Malaking bayan ang Tondo noon]], [[B08 Sahod o Dangal]] · where Tagalog uses [[malaki]]
 
 ## My palace
 

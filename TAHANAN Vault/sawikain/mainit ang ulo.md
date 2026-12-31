@@ -37,3 +37,4 @@ Warning to others: stay away, he's in a mood. Often temporary.
 - sanga:: [[Sanga 02 - Damdamin at loob]] (02.2 Takot, galit, hiya · Fear, anger, shame)
 - salita:: [[ulo]], [[init]], [[gutom]]
 - hub:: [[Sawikain]]
+- words-inside:: [[mainit]] · auto: same spelling, check the meaning

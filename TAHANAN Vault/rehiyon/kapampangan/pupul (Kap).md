@@ -56,6 +56,7 @@ Accents in the forms come from the post; a final glottal mark (â î û) may hav
 - tl-word:: [[tanim]]
 - wing:: [[Kapampangan]]
 - season:: [[Limbúlan]]
+- tl-uses:: [[Magtatanim kami ng rosas]], [[Nagtanim si Lola ng kalabasa]], [[Nagtanim si Rose ng rosas]] · where Tagalog uses [[tanim]]
 
 ## My palace
 

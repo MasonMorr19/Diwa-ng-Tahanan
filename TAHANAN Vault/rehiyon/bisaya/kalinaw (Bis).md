@@ -35,6 +35,7 @@ The Bisaya word for peace, calm water and a calm heart ⚠️.
 - wing:: [[Bisaya]]
 - tl-note:: [[kapayapaan]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[Ang hindi lumingon sa pinanggalingan ay hindi makararating sa paroroonan]], [[Ang kita sa bula, sa bula rin mawawala]], [[Ang mabigat ay gumagaan kung pinagtutulungan]] · where Tagalog uses [[kapayapaan]]
 
 ## My palace
 

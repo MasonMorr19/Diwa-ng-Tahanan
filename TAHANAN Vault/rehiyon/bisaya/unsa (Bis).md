@@ -35,6 +35,7 @@ Bisaya **unsa** = Tagalog [[ano]]
 - wing:: [[Bisaya]]
 - tl-note:: [[ano]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[Ano ang gusto mo Rose]], [[Ano ang ibig sabihin ng pamana]], [[Ano ang niluto ni Rose]] · where Tagalog uses [[ano]]
 
 ## My palace
 

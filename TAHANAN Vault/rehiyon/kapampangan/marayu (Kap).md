@@ -38,6 +38,7 @@ Kapampangan **marayu** = Tagalog [[malayo]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[malayo]]
+- tl-uses:: [[Bugtong - Dalawang batong itim]], [[Kahit malayo ang Cebu kapwa ko ang mga Bisaya]], [[M04 Ang unang paglapag]] · where Tagalog uses [[malayo]]
 
 ## My palace
 

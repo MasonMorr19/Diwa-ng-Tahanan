@@ -37,3 +37,4 @@ Someone with no job walks the streets with nothing to do but count electric post
 - sanga:: [[Sanga 15 - Trabaho at hanapbuhay]] (15.2 Sa trabaho · At work)
 - salita:: [[trabaho]], [[hanap]]
 - hub:: [[Sawikain]]
+- words-inside:: [[buwan]] · auto: same spelling, check the meaning

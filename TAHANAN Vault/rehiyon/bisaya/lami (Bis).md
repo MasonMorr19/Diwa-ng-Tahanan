@@ -35,6 +35,7 @@ Bisaya **lami** = Tagalog [[masarap]]
 - wing:: [[Bisaya]]
 - tl-note:: [[masarap]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[Bugtong - Dalawang balahibuhin]], [[Mainit at masarap ang pansit sa kainan]], [[Masarap po ang luto ni Rose]] · where Tagalog uses [[masarap]]
 
 ## My palace
 

@@ -61,3 +61,4 @@ The house shows the *loob* of the people inside: order outside, gentleness insid
 - salita:: [[bahay]], [[salamin]], [[buhay]], [[turo]]
 - hub:: [[Dakilang Asal]]
 - person:: [[Rose]]
+- words-inside:: [[loob]], [[maayos]], [[malakas]] · auto: same spelling, check the meaning

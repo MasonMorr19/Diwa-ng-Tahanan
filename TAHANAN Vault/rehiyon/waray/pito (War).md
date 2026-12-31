@@ -44,6 +44,7 @@ Simply the same. (Wiktionary also lists *pito*, to blow a whistle.)
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[pito]]
+- tl-uses:: [[Bugtong - Isang bayabas]], [[Numbers 1 to 10]] · where Tagalog uses [[pito]]
 
 ## My palace
 

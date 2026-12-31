@@ -38,6 +38,7 @@ Waray **dampog** = Tagalog [[ulap]]
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[ulap]]
+- tl-uses:: [[Weather]] · where Tagalog uses [[ulap]]
 
 ## My palace
 

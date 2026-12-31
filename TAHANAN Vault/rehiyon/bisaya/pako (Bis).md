@@ -37,6 +37,7 @@ Bisaya **pako** = Tagalog *pakpak*
 - wing:: [[Bisaya]]
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
+- same-form:: [[pako]] · Tagalog has the same spelling: false friend, different meaning · map [[Kambal at linlang]]
 
 ## My palace
 

@@ -38,6 +38,7 @@ Kapampangan **malati** = Tagalog [[maliit]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[maliit]]
+- tl-uses:: [[Napakaliit ng tarsier pero malalaki ang mga mata nito]], [[M05 Si Manong sa kainan]], [[M09 Ang nayon sa latian]] · where Tagalog uses [[maliit]]
 
 ## My palace
 

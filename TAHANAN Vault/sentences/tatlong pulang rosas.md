@@ -33,3 +33,4 @@ verified: "no"
 - person:: [[Rose]]
 - locus:: [[Cabagan]]
 - source:: [[Rose Practice Sentences]]
+- words-inside:: [[tatlo]] · auto: same spelling, check the meaning

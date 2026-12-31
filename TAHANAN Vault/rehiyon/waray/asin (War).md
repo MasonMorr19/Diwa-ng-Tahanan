@@ -43,6 +43,7 @@ Simply the same.
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[asin]]
+- tl-uses:: [[Usapan - Short dialogues]] · where Tagalog uses [[asin]]
 
 ## My palace
 

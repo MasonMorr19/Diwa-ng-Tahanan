@@ -42,6 +42,7 @@ Simply the same.
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[pula]]
+- tl-uses:: [[Bibilhin ko ang pulang rosas]], [[tatlong pulang rosas]], [[M08 Ang larawan sa pader]] · where Tagalog uses [[pula]]
 
 ## My palace
 

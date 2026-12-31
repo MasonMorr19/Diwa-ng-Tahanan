@@ -39,6 +39,7 @@ Waray **lakat** = Tagalog [[lakad]]
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[lakad]]
+- tl-uses:: [[makati ang paa]], [[takipsilim]], [[Kumain kami tapos naglakad kami sa daan ng mga niyog]] · where Tagalog uses [[lakad]]
 
 ## My palace
 

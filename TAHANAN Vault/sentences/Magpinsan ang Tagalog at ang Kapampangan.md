@@ -36,3 +36,4 @@ verified: "no"
 - uses:: [[pinsan]], [[Kapampangan]], [[Cousin words]]
 - locus:: [[Pampanga]]
 - person:: [[Rose]]
+- words-inside:: [[Tagalog]] · auto: same spelling, check the meaning

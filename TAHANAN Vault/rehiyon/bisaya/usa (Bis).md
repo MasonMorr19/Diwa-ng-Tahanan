@@ -35,6 +35,7 @@ Bisaya **usa** = Tagalog [[isa]]
 - wing:: [[Bisaya]]
 - tl-note:: [[isa]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[Magkano po ang isang kilo ng alimango]], [[Numbers 1 to 10]] · where Tagalog uses [[isa]]
 
 ## My palace
 

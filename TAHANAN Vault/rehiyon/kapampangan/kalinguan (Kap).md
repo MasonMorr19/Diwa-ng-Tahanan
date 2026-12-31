@@ -50,6 +50,7 @@ Accents in the forms come from the post; a final glottal mark (â î û) may hav
 
 - wing:: [[Kapampangan]]
 - tl-note:: [[limot]] · map [[Cousin words]]
+- tl-uses:: [[tampo]], [[Hindi kita makakalimutan]], [[Hindi natin kakalimutan ang Saint Malo]] · where Tagalog uses [[limot]]
 
 ## My palace
 

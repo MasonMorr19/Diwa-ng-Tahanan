@@ -36,3 +36,4 @@ verified: "no"
 - person:: [[Rose]]
 - locus:: [[Pasig]]
 - source:: [[Phrase Bank]]
+- words-inside:: [[tabi]] · auto: same spelling, check the meaning

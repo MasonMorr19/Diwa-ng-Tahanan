@@ -72,3 +72,4 @@ sarili · [[kapwa]] · [[loob]] · [[hapag]] · [[alaga]] · [[tahanan]] · [[la
 - grammar:: [[commands]], [[negation]], [[ang-pronouns]]
 - opposite:: sarili ↔ [[kapwa]] · map [[Opposites]]
 - peace-thread:: [[kapayapaan]]
+- words-inside:: [[katawan]], [[pagod]], [[payapa]], [[sakit]], [[sarili]] · auto: same spelling, check the meaning

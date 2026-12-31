@@ -57,6 +57,7 @@ Accents in the forms come from the post; a final glottal mark (â î û) may hav
 
 - wing:: [[Kapampangan]]
 - tl-note:: [[takot]] · map [[Cousin words]]
+- tl-uses:: [[daga sa dibdib]], [[K05 Ahas]], [[K18 Ang Sapot sa Kanyang mga Mata]] · where Tagalog uses [[takot]]
 
 ## My palace
 

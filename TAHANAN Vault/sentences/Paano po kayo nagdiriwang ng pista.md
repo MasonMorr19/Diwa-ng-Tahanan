@@ -33,3 +33,4 @@ verified: "no"
 - uses:: [[paano]], [[respect-pronouns]], [[pista]], [[sound-changes]]
 - locus:: [[Bohol]]
 - person:: [[Rose]]
+- words-inside:: [[diwang]] · auto: same spelling, check the meaning

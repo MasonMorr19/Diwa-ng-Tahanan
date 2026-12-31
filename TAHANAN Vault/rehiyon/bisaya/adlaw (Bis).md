@@ -35,6 +35,7 @@ Bisaya **adlaw** = Tagalog [[araw]]
 - wing:: [[Bisaya]]
 - tl-note:: [[araw]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[Bugtong - Ginto sa kalangitan]], [[Bugtong - Sa araw ay bungbong]], [[bungang-araw]] · where Tagalog uses [[araw]]
 
 ## My palace
 

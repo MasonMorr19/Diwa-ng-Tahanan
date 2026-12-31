@@ -38,6 +38,7 @@ Waray **lawas** = Tagalog [[katawan]]
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[katawan]]
+- tl-uses:: [[matigas ang katawan]], [[Ang sakit ng kalingkingan, damdam ng buong katawan]], [[B04 Sarili o Kapwa]] · where Tagalog uses [[katawan]]
 
 ## My palace
 

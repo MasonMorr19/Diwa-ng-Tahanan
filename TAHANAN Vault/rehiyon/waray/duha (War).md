@@ -45,6 +45,7 @@ Same word as Bisaya *duha*.
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[dalawa]]
+- tl-uses:: [[Bugtong - Dalawa kong kahon]], [[M11 Ang bulwagan]], [[B09 Lupa o Puhunan]] · where Tagalog uses [[dalawa]]
 
 ## My palace
 

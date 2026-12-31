@@ -37,3 +37,4 @@ Said with a smile about yourself or a party starting an hour late. Some people d
 - sanga:: [[Sanga 11 - Oras at kalendaryo]] (11.3 Noon at mamaya · Before, now and later)
 - salita:: [[oras]]
 - hub:: [[Pahayag]]
+- words-inside:: [[kasal]] · auto: same spelling, check the meaning

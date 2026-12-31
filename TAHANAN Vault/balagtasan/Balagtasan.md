@@ -48,6 +48,7 @@ Sources: Wikipedia, "Balagtasan" and "Huseng Batute" (read 2026-12-07); Inquirer
 | [[B08 Sahod o Dangal]] | [[sahod]] | [[dangal]] | [[paggawa]] | [[Boracay]] |
 | [[B09 Lupa o Puhunan]] | [[lupa]] | [[puhunan]] | [[ani]] | [[Cabagan]] |
 | [[B10 Reporma o Rebolusyon]] | [[reporma]] | [[rebolusyon]] | [[kapayapaan]] | [[Marilao]] |
+| [[B11 Isip o Puso]] | [[isip]] | [[puso]] | [[karunungan]] | [[Pasig]] |
 
 ## Thesis, antithesis, synthesis
 

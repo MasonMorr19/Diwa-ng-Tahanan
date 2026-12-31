@@ -38,6 +38,7 @@ Kapampangan **ayup** = Tagalog [[ibon]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[ibon]]
+- tl-uses:: [[Kapag dumating ang ibong kiling magtatanim na ang mga tao]], [[K04 Alamat ng Bayabas]], [[K07 Ang Babaeng Nagpapakain sa mga Ibon]] · where Tagalog uses [[ibon]]
 
 ## My palace
 

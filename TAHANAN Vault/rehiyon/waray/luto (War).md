@@ -42,6 +42,7 @@ Simply the same.
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[luto]]
+- tl-uses:: [[Ano ang niluto ni Rose]], [[Gusto niyang magluto]], [[Ipagluluto kita ng adobo mamayang gabi]] · where Tagalog uses [[luto]]
 
 ## My palace
 

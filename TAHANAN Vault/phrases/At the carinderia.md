@@ -54,3 +54,4 @@ Written for the vault from everyday Filipino table talk; wording is mine. ⚠️
 - table:: [[Hapag web]], [[Kain tayo - food and care]]
 - locus:: [[Caloocan]]
 - person:: [[Rose]]
+- words-inside:: [[sinigang]] · auto: same spelling, check the meaning

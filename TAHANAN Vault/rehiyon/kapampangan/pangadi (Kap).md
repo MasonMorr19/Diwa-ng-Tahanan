@@ -58,6 +58,7 @@ Accents in the forms come from the post; a final glottal mark (â î û) may hav
 
 - wing:: [[Kapampangan]]
 - tl-note:: [[panalangin]] · map [[Cousin words]]
+- tl-uses:: [[Nagdarasal si Nanay bago matulog]] · where Tagalog uses [[panalangin]]
 
 ## My palace
 

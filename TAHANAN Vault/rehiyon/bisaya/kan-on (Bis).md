@@ -35,6 +35,7 @@ Bisaya **kan-on** = Tagalog [[kanin]]
 - wing:: [[Bisaya]]
 - tl-note:: [[kanin]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[Bigas ang binibili kanin ang kinakain]], [[Kumakain siya ng kanin]], [[Pakiabot ng kanin]] · where Tagalog uses [[kanin]]
 
 ## My palace
 

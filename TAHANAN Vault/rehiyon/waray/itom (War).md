@@ -39,6 +39,7 @@ Waray **itom** = Tagalog [[itim]]
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[itim]]
+- tl-uses:: [[Bugtong - Dalawang batong itim]] · where Tagalog uses [[itim]]
 
 ## My palace
 

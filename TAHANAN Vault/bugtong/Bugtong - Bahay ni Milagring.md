@@ -51,3 +51,4 @@ Riddles start with *Bugtong-bugtong!* and the listener answers *Ano ito?* (What 
 - sanga:: [[Sanga 05 - Pagkain at inumin]] (05.4 Pagluluto · Cooking)
 - hub:: [[Mga Bugtong]]
 - person:: [[Rose]]
+- words-inside:: [[bahay]] · auto: same spelling, check the meaning

@@ -64,3 +64,4 @@ Carla sees a thread in the corner of her eye that will not wash away. A frighten
 - locus:: [[Marilao]]
 - connect:: the hospital locus: [[Marilao]] · [[Loob - the inner self]] (lakas ng loob)
 - person:: [[Rose]]
+- words-inside:: [[mata]] · auto: same spelling, check the meaning

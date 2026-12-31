@@ -64,3 +64,4 @@ Sandra, a domestic worker abroad, cannot find her keys. She carries one for ever
 - locus:: [[Pinellas Park]]
 - connect:: [[Two Coasts]] · migrant work: [[People-to-people diplomacy]]
 - person:: [[Rose]]
+- words-inside:: [[susi]] · auto: same spelling, check the meaning

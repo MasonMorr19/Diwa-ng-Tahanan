@@ -44,6 +44,7 @@ Tagalog *s*, Waray *h*: *siya* → *hiya*. Not Tagalog *hiya* (shame)!
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[siya]]
+- same-form:: [[hiya]] · Tagalog has the same spelling: false friend, different meaning · map [[Kambal at linlang]]
 
 ## My palace
 

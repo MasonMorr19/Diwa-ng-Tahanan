@@ -46,6 +46,7 @@ Accents in the forms come from the post; a final glottal mark (â î û) may hav
 
 - wing:: [[Kapampangan]]
 - tl-note:: [[pamahiin]] · map [[Cousin words]]
+- tl-uses:: [[pagpag]], [[usog]] · where Tagalog uses [[pamahiin]]
 
 ## My palace
 

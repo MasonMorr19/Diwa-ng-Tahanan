@@ -35,6 +35,7 @@ Bisaya **upat** = Tagalog [[apat]]
 - wing:: [[Bisaya]]
 - tl-note:: [[apat]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[Bugtong - Dalawang patukod-langit]], [[Numbers 1 to 10]] · where Tagalog uses [[apat]]
 
 ## My palace
 

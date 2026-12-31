@@ -38,6 +38,7 @@ Kapampangan **buntuk** = Tagalog [[ulo]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[ulo]]
+- tl-uses:: [[mainit ang ulo]], [[matalas ang ulo]], [[matigas ang ulo]] · where Tagalog uses [[ulo]]
 
 ## My palace
 

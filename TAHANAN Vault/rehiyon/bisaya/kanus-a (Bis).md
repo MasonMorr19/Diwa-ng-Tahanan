@@ -35,6 +35,7 @@ Bisaya **kanus-a** = Tagalog [[kailan]]
 - wing:: [[Bisaya]]
 - tl-note:: [[kailan]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[Kahit kailan nandito lang ako]], [[Kailan bumalik ang pamahalaan sa Maynila]], [[Kailan dumating ang mga unang sakada]] · where Tagalog uses [[kailan]]
 
 ## My palace
 

@@ -54,6 +54,7 @@ Accents in the forms come from the post; a final glottal mark (â î û) may hav
 
 - tl-word:: [[bundok]]
 - wing:: [[Kapampangan]]
+- tl-uses:: [[Bugtong - Tatlong bundok]], [[Aakyat tayo sa bundok bukas]], [[K12 Papuntang Sagada]] · where Tagalog uses [[bundok]]
 
 ## My palace
 

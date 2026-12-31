@@ -38,3 +38,4 @@ Parents to children, or friends to a friend who ignores advice.
 - salita:: [[ulo]]
 - hub:: [[Sawikain]]
 - person:: [[Rose]]
+- words-inside:: [[matigas]] · auto: same spelling, check the meaning

@@ -42,6 +42,7 @@ Simply the same.
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[bato]]
+- tl-uses:: [[itaga sa bato]], [[May malaking bato sa tabi ng dagat]], [[M04 Ang unang paglapag]] · where Tagalog uses [[bato]]
 
 ## My palace
 

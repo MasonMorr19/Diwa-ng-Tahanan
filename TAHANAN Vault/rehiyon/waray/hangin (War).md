@@ -43,6 +43,7 @@ Simply the same.
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[hangin]]
+- tl-uses:: [[Bugtong - Heto na, heto na]], [[Maalat at mabasa ang hangin]], [[M09 Ang nayon sa latian]] · where Tagalog uses [[hangin]]
 
 ## My palace
 

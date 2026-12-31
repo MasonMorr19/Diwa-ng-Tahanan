@@ -42,6 +42,7 @@ Bisaya *kaon* too.
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[kain]]
+- tl-uses:: [[buto't balat]], [[Kapag may tiyaga, may nilaga]], [[Bigas ang binibili kanin ang kinakain]] · where Tagalog uses [[kain]]
 
 ## My palace
 

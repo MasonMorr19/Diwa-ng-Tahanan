@@ -64,3 +64,4 @@ Two origin stories of the national flower. In one, the chief's daughter Liwayway
 - locus:: [[Bulacan]]
 - connect:: [[bulaklak]] · [[bango]] · [[Love language]] · [[war - digmaan]] → [[Peace thread]]
 - person:: [[Rose]]
+- words-inside:: [[alamat]], [[sampaguita]] · auto: same spelling, check the meaning

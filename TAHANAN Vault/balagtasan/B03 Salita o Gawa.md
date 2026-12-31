@@ -72,3 +72,4 @@ salita · gawa · [[isip]] · [[hangin]] · [[katarungan]] · [[kapayapaan]] · 
 - grammar:: [[negation]], [[if-sentences]], [[linker]]
 - opposite:: salita ↔ gawa · map [[Opposites]]
 - peace-thread:: [[kapayapaan]]
+- words-inside:: [[bibig]], [[binhi]], [[gawa]], [[kamay]], [[pangarap]], [[plano]], [[sagot]], [[salita]], [[tunay]] · auto: same spelling, check the meaning

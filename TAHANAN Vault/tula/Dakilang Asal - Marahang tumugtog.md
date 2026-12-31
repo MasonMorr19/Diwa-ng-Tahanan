@@ -55,3 +55,4 @@ Visiting manners: knock softly and wait. Many visitors also call *Tao po!* (some
 - salita:: [[pinto]], [[pasok]]
 - hub:: [[Dakilang Asal]]
 - person:: [[Rose]]
+- words-inside:: [[malakas]] · auto: same spelling, check the meaning

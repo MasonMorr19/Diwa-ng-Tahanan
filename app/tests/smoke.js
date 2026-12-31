@@ -6,7 +6,7 @@ const { chromium } = require('playwright');
 
 const INDEX = 'file://' + path.resolve(__dirname, '..', 'web', 'index.html');
 const ROUTES = ['', 'drill', 'forge', 'voice', 'study', 'exercises', 'nest', 'map', 'pegs', 'baybayin',
-  'phrases', 'rehiyon', 'kultura', 'grammar', 'words', 'rose', 'search?q=kain', 'search?q=rose', 'drill?src=phrases', 'drill?src=words', 'drill?src=all&mode=build', 'phrases?quiz=1', 'rehiyon?quiz=1', 'forge?quiz=1', 'puno', 'larawan', 'larawan/Pasig', 'puno/23', 'puno/poster'];
+  'phrases', 'rehiyon', 'kultura', 'grammar', 'words', 'rose', 'search?q=kain', 'search?q=rose', 'drill?src=phrases', 'drill?src=words', 'drill?src=all&mode=build', 'phrases?quiz=1', 'rehiyon?quiz=1', 'forge?quiz=1', 'puno', 'larawan', 'larawan/Pasig', 'puno/23', 'puno/poster', 'pintuan', 'tingin'];
 
 (async () => {
   const browser = await chromium.launch(process.env.CHROMIUM ? { executablePath: process.env.CHROMIUM } : {});
@@ -47,8 +47,12 @@ const ROUTES = ['', 'drill', 'forge', 'voice', 'study', 'exercises', 'nest', 'ma
   await page.goto(INDEX + '#/study'); await page.waitForTimeout(400);
   const box = page.locator('[data-t]').first();
   if (await box.count()) {
-    await box.check(); await page.reload(); await page.waitForTimeout(400);
-    if (!(await page.locator('[data-t]').first().isChecked())) errors.push('#/study: tick was not saved');
+    // wait for the tick to reach storage before reloading, then give the room time to draw again (slow CI runners)
+    await box.check(); await page.waitForTimeout(200); await page.reload();
+    await page.waitForSelector('[data-t]', { timeout: 5000 }).catch(() => {});
+    let kept = false;
+    for (let i = 0; i < 10 && !kept; i++) { kept = await page.locator('[data-t]').first().isChecked().catch(() => false); if (!kept) await page.waitForTimeout(200); }
+    if (!kept) errors.push('#/study: tick was not saved');
   }
   // clicking inside a room keeps your place on the page; a new room starts at the top
   await page.setViewportSize({ width: 1280, height: 700 });
@@ -103,6 +107,16 @@ const ROUTES = ['', 'drill', 'forge', 'voice', 'study', 'exercises', 'nest', 'ma
   // Kultura shelves; Balagtasan play button and own Panig; Balarila path; Salita drill status; Rose check health card
   await page.goto(INDEX + '#/kultura'); await page.waitForTimeout(300);
   if (!/Kuwento · stories/.test(await page.textContent('#view')) || /sentence-bank|drills \(/.test(await page.textContent('#view'))) errors.push('#/kultura: shelves missing or working folders shown');
+  await page.goto(INDEX + '#/butas'); await page.waitForTimeout(300);
+  { const c = page.locator('#bzC [data-c]'); if ((await c.count()) < 2) errors.push('#/butas: no choices');
+    else { await c.first().click(); await page.waitForTimeout(150); if (!(await page.$('#bzN'))) errors.push('#/butas: no Next after answering'); } }
+  await page.goto(INDEX + '#/saksi'); await page.waitForTimeout(400);
+  { const cards = await page.locator('#skOut .panel').count(); if (cards !== 3) errors.push('#/saksi: expected 3 witness cards, got ' + cards);
+    await page.fill('#skT', 'Kakain ako ng mangga kahapon.'); await page.click('#skGo'); await page.waitForTimeout(150);
+    if (!/🔴/.test(await page.locator('#skOut').innerText())) errors.push('#/saksi: kakain + kahapon not flagged red');
+    if ((await page.locator('#skAsk li').count()) < 1) errors.push('#/saksi: empty ask-a-speaker list'); }
+  await page.goto(INDEX + '#/rasad'); await page.waitForTimeout(300);
+  if (!(await page.$('#rRule')) || !(await page.$('#rCheck'))) errors.push('#/rasad: no rule box or check button');
   await page.goto(INDEX + '#/balagtasan'); await page.waitForTimeout(300);
   if (!(await page.$('#bPlay')) || !(await page.$('#bPanig'))) errors.push('#/balagtasan: no play button or own Panig box');
   await page.goto(INDEX + '#/grammar'); await page.waitForTimeout(300);

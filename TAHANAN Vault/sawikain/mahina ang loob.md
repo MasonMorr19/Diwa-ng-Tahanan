@@ -37,3 +37,4 @@ About the *loob*, the inner self: courage lives there. Opposite of *malakas ang 
 - sanga:: [[Sanga 02 - Damdamin at loob]] (02.4 Loob at pagkatao · Inner self and character)
 - salita:: [[loob]]
 - hub:: [[Sawikain]]
+- words-inside:: [[malakas]] · auto: same spelling, check the meaning

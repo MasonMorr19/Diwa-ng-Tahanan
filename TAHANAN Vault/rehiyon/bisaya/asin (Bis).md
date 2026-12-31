@@ -42,6 +42,7 @@ Simply the same.
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[asin]]
+- tl-uses:: [[Usapan - Short dialogues]] · where Tagalog uses [[asin]]
 
 ## My palace
 

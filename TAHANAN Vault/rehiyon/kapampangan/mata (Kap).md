@@ -42,6 +42,7 @@ Simply the same.
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[mata]]
+- tl-uses:: [[Bugtong - Dalawa kong kahon]], [[Bugtong - Dalawang balahibuhin]], [[Bugtong - Dalawang batong itim]] · where Tagalog uses [[mata]]
 
 ## My palace
 

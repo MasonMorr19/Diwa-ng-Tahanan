@@ -42,6 +42,7 @@ Simply the same.
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[init]]
+- tl-uses:: [[bungang-araw]], [[mainit ang ulo]], [[Mainit ang araw sa Broderick Park]] · where Tagalog uses [[init]]
 
 ## My palace
 

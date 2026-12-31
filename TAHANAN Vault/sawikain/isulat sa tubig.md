@@ -37,3 +37,4 @@ Water keeps no writing. Said to forgive a debt or a hurt.
 - sanga:: [[Sanga 23 - Digmaan at kapayapaan]] (23.2 Kapayapaan at pagkakasundo · Peace and reconciliation)
 - salita:: [[tubig]], [[patawad]]
 - hub:: [[Sawikain]]
+- words-inside:: [[away]] · auto: same spelling, check the meaning

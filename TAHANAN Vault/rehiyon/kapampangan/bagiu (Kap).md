@@ -49,6 +49,7 @@ Accents in the forms come from the post; a final glottal mark (â î û) may hav
 - wing:: [[Kapampangan]]
 - season:: [[Limbúlan]]
 - tl-note:: [[bagyo]] · map [[Cousin words]]
+- tl-uses:: [[Dumating ang bagyo, kaya lumipat sila sa New Orleans]], [[M09 Ang nayon sa latian]], [[Weather]] · where Tagalog uses [[bagyo]]
 
 ## My palace
 

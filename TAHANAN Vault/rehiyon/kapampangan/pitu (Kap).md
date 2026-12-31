@@ -42,6 +42,7 @@ Tagalog *-o*, Kapampangan *-u*.
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[pito]]
+- tl-uses:: [[Bugtong - Isang bayabas]], [[Numbers 1 to 10]] · where Tagalog uses [[pito]]
 
 ## My palace
 

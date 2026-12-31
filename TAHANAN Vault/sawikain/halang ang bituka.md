@@ -37,3 +37,4 @@ Strong words for a criminal or someone who would do anything. Not for jokes.
 - sanga:: [[Sanga 22 - Pamahalaan at batas]] (22.2 Batas at krimen · Law, crime and police)
 - salita:: [[katarungan]]
 - hub:: [[Sawikain]]
+- words-inside:: [[magnanakaw]] · auto: same spelling, check the meaning

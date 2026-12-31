@@ -35,6 +35,7 @@ Bisaya **gahapon** = Tagalog [[kahapon]]
 - wing:: [[Bisaya]]
 - tl-note:: [[kahapon]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[Mas masakit kahapon kaysa ngayon]], [[Nagluto si Rose kahapon]], [[M03 Ngayon]] · where Tagalog uses [[kahapon]]
 
 ## My palace
 

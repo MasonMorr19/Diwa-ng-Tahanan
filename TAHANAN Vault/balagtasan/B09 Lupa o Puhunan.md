@@ -77,3 +77,4 @@ Where it breaks: Marx held that labour is the source of value; critics answer th
 - history:: [[Reporma sa lupa]], [[Hukbalahap]]
 - lesson:: [[Basahin - Dalawang Magbubukid]]
 - peace-thread:: [[kapayapaan]]
+- words-inside:: [[bayan]], [[bigas]], [[binhi]], [[dalawa]], [[galing]], [[kahoy]], [[kamay]], [[makina]], [[prutas]], [[tanong]] · auto: same spelling, check the meaning

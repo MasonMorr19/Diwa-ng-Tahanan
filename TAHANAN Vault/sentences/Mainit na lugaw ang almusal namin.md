@@ -35,3 +35,4 @@ verified: "no"
 - person:: [[Rose]]
 - locus:: [[Marilao]]
 - source:: [[Kain tayo - food and care]]
+- words-inside:: [[mainit]] · auto: same spelling, check the meaning

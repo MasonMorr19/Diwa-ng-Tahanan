@@ -38,3 +38,4 @@ A hen scratches once and eats what she finds, with nothing saved. Said with symp
 - sanga:: [[Sanga 16 - Pera at kalakalan]] (16.3 Ekonomiya · Economy)
 - salita:: [[manok]], [[manggagawa]], [[kahirapan]]
 - hub:: [[Sawikain]]
+- words-inside:: [[buhay]] · auto: same spelling, check the meaning

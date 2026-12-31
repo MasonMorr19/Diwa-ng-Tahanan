@@ -32,3 +32,4 @@ verified: "no"
 - uses:: [[mang-verbs]], [[bulaklak]], [[rosas]], [[contemplated]], [[time-markers]]
 - locus:: [[Cabagan]]
 - person:: [[Rose]]
+- words-inside:: [[Abril]] · auto: same spelling, check the meaning

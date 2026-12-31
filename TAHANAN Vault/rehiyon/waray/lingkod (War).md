@@ -39,6 +39,7 @@ Waray **lingkod** = Tagalog [[upo]]
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[upo]]
+- same-form:: [[lingkod]] · Tagalog has the same spelling: false friend, different meaning · map [[Kambal at linlang]]
 
 ## My palace
 

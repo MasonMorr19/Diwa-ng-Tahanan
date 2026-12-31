@@ -38,6 +38,7 @@ Kapampangan **makaba** = Tagalog [[mahaba]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[mahaba]]
+- tl-uses:: [[Mahaba ang ilog Pasig]], [[Long high tall]] · where Tagalog uses [[mahaba]]
 
 ## My palace
 

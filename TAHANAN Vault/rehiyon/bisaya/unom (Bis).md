@@ -35,6 +35,7 @@ Bisaya **unom** = Tagalog [[anim]]
 - wing:: [[Bisaya]]
 - tl-note:: [[anim]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[Numbers 1 to 10]] · where Tagalog uses [[anim]]
 
 ## My palace
 

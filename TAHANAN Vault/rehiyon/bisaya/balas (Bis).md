@@ -38,6 +38,7 @@ Bisaya **balas** = Tagalog [[buhangin]]
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[buhangin]]
+- tl-uses:: [[Maaalat ang mga daing sa buhangin]], [[Tara sumayaw tayo sa buhangin]] · where Tagalog uses [[buhangin]]
 
 ## My palace
 

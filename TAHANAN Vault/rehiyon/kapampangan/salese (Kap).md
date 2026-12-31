@@ -59,6 +59,7 @@ Accents in the forms come from the post; a final glottal mark (â î û) may hav
 
 - wing:: [[Kapampangan]]
 - tl-note:: [[maayos]] · map [[Cousin words]]
+- tl-uses:: [[Dakilang Asal - Bahay na maayos]], [[Manner words]] · where Tagalog uses [[maayos]]
 
 ## My palace
 

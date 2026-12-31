@@ -64,3 +64,4 @@ Two golden-winged crows sing in the garden of Sinukuan, god of the world, until 
 - locus:: [[Bulacan]]
 - connect:: Sinukuan is the spirit of Mount Arayat in Pampanga: [[Kapampangan]]
 - person:: [[Rose]]
+- words-inside:: [[uwak]] · auto: same spelling, check the meaning

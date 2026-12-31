@@ -38,6 +38,7 @@ Waray **iroy** = Tagalog [[ina]]
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[ina]]
+- tl-uses:: [[Dakilang Asal - Pagkagising mo]], [[Pilipino ang ama at Lingít ang ina, kaya dalawa ang kultura nila]] · where Tagalog uses [[ina]]
 
 ## My palace
 

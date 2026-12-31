@@ -64,3 +64,4 @@ A greedy king keeps all his palace fruit for himself and has the birds driven aw
 - locus:: [[Cabagan]]
 - connect:: [[Palay at bigas]] (sharing food) · [[buko]] · [[niyog]]
 - person:: [[Rose]]
+- words-inside:: [[alamat]] · auto: same spelling, check the meaning

@@ -39,6 +39,7 @@ Waray **ini** = Tagalog [[ito]]
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[ito]]
+- tl-uses:: [[Usapan - Short spoken forms]] · where Tagalog uses [[ito]]
 
 ## My palace
 

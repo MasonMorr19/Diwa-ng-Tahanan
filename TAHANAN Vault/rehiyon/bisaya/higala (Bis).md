@@ -35,6 +35,7 @@ Bisaya **higala** = Tagalog [[kaibigan]]
 - wing:: [[Bisaya]]
 - tl-note:: [[kaibigan]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[Ang matapat na kaibigan, tunay na maaasahan]], [[Masayang-masaya ang limang magkakaibigan]], [[May mga kaibigan si Rose sa Baguio]] · where Tagalog uses [[kaibigan]]
 
 ## My palace
 

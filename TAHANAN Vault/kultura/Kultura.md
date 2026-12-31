@@ -43,6 +43,7 @@ verified: "no"
 | [[Palengke at sari-sari - market and corner store]] | buying a little at a time; street food | [[Caloocan]] |
 | [[Pamamanhikan at harana - courtship and feasts]] | families meet, serenades, lechon, mano po | [[Bohol]] |
 | [[Mga petsa - the Filipino year]] | holidays, feasts, ber months, first Fridays | [[Maynila]] |
+| [[Pananampalataya - faith in everyday words]] | faith words in daily life, the feast months, many faiths side by side (2020 census), the Bangsamoro peace | [[Cebu]] |
 | [[Mga pamahiin - beliefs elders pass on]] | tikbalang weddings, no whistling at night, itchy palms | [[Bulacan]] |
 
 ## Where it leads

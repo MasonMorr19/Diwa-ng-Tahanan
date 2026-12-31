@@ -3,13 +3,15 @@
 Row: (Kapampangan word, English, Tagalog bridge, part of speech, theme, source codes, note)
 """
 SOURCES = {
+    "C": ("Austronesian Comparative Dictionary (Blust and Trussel), Kapampangan forms (from Forman 1971), read from the lexibank/acd CLDF copy on GitHub, 20 December 2026",
+          "https://acd.clld.org/languages/291"),
     "A": ("Austronesian Basic Vocabulary Database (Greenhill, Blust and Gray), Kapampangan wordlist (language 33), CC BY 4.0, read from the lexibank/abvd CLDF copy on GitHub, 20 December 2026",
           "https://abvd.eva.mpg.de/austronesian/language.php?id=33"),
     "W": ("Wiktionary, Kapampangan entries, read through kaikki.org on 20 December 2026", "https://kaikki.org/dictionary/Kapampangan/"),
 }
-SHORT = {"A": "ABVD Kapampangan list", "W": "Wiktionary"}
+SHORT = {"C": "Austronesian Comparative Dictionary", "A": "ABVD Kapampangan list", "W": "Wiktionary"}
 THEMES = {"numbers": "numbers", "body": "body", "nature": "nature", "animals": "animals", "people": "people",
-          "describing": "describing", "actions": "actions", "small": "small words"}
+          "describing": "describing", "everyday": "everyday words", "actions": "actions", "small": "small words"}
 S = "A W"
 WORDS = [
     ("metung", "one", "isa", "num", "numbers", S, ""),
@@ -96,4 +98,35 @@ WORDS = [
     ("nung", "if", "kung", "conj", "small", S, ""),
     ("ampo", "and", "at", "conj", "small", S, ""),
     ("babo", "above", "itaas", "adv", "small", S, ""),
+    # round two (20 December 2026): in both the Austronesian Comparative Dictionary and Wiktionary
+    ("abut", "to reach", "abot", "verb", "actions", "C W", ""),
+    ("balik", "return", "balik", "noun", "everyday", "C W", "Simply the same."),
+    ("sake", "to board, to embark, to ride", "sakay", "verb", "actions", "C W", ""),
+    ("kayu", "you", "kayo", "pron", "small", "C W", ""),
+    ("una", "first (ahead of others)", "una", "adj", "describing", "C W", "Simply the same."),
+    ("minum", "to drink", "inom", "verb", "actions", "C W", ""),
+    ("manuk", "chicken", "manok", "noun", "everyday", "C W", ""),
+    ("baga", "lung", "baga", "noun", "everyday", "C W", "Simply the same."),
+    ("tete", "bridge", "tulay", "noun", "everyday", "C W", ""),
+    ("bage", "thing", "bagay", "noun", "everyday", "C W", ""),
+    ("alun", "wave", "alon", "noun", "everyday", "C W", ""),
+    ("pusu", "heart", "puso", "noun", "everyday", "C W", ""),
+    ("mapait", "bitter", "mapait", "adj", "describing", "C W", "Simply the same."),
+    ("wanan", "right (of direction)", "kanan", "adj", "describing", "C W", ""),
+    ("bayat", "weight", "bigat", "noun", "everyday", "C W", ""),
+    ("sugat", "wound", "sugat", "noun", "everyday", "C W", "Simply the same."),
+    ("bisa", "want", "gusto", "verb", "actions", "C W", ""),
+    ("bigla", "suddenly", "bigla", "adv", "small", "C W", "Simply the same."),
+    ("laban", "fight", "laban", "noun", "everyday", "C W", "Simply the same."),
+    ("ulas", "blanket", "kumot", "noun", "everyday", "C W", ""),
+    ("bitis", "foot", "paa", "noun", "everyday", "C W", ""),
+    ("bunduk", "mountain", "bundok", "noun", "everyday", "C W", ""),
+    ("bayani", "hero", "bayani", "noun", "everyday", "C W", "Simply the same."),
+    ("saup", "help", "tulong", "noun", "everyday", "C W", ""),
+    ("kapilan", "when", "kailan", "pron", "small", "C W", ""),
+    ("kambal", "twin", "kambal", "noun", "everyday", "C W", "Simply the same."),
+    ("ugtu", "noon", "tanghali", "noun", "everyday", "C W", ""),
+    ("ayun", "earthquake", "lindol", "noun", "everyday", "C W", ""),
+    ("bunsu", "baby", "sanggol", "noun", "everyday", "C W", ""),
+    ("kiyak", "cry", "iyak", "noun", "everyday", "C W", ""),
 ]

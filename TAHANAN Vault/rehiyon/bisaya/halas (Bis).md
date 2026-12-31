@@ -38,6 +38,7 @@ Bisaya **halas** = Tagalog [[ahas]]
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[ahas]]
+- tl-uses:: [[K05 Ahas]] · where Tagalog uses [[ahas]]
 
 ## My palace
 

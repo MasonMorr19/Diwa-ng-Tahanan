@@ -43,6 +43,7 @@ Simply the same.
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[walo]]
+- tl-uses:: [[Numbers 1 to 10]] · where Tagalog uses [[walo]]
 
 ## My palace
 

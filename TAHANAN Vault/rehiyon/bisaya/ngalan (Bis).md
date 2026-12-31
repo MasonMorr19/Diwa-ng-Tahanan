@@ -38,6 +38,7 @@ Bisaya **ngalan** = Tagalog [[pangalan]]
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[pangalan]]
+- tl-uses:: [[Historic Filipinotown ang pangalan ng lugar na ito]], [[Usapan - Po at opo]] · where Tagalog uses [[pangalan]]
 
 ## My palace
 

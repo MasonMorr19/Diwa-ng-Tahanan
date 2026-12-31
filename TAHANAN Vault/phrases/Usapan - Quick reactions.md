@@ -72,3 +72,4 @@ Every line is a Tatoeba sentence (ids: 5361471, 2281467, 8660535, 8635245, 47200
 - hub:: [[Phrase Bank]]
 - see:: [[Usapan - Fillers]], [[Usapan - Short dialogues]]
 - person:: [[Rose]]
+- words-inside:: [[sabi]] · auto: same spelling, check the meaning

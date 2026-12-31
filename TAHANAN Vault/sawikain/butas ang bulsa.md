@@ -40,3 +40,4 @@ Said about yourself with a laugh at the end of the month, or by a friend excusin
 - salita:: [[bahay]]
 - hub:: [[Sawikain]]
 - person:: [[Rose]]
+- words-inside:: [[bulsa]], [[ngayon]] · auto: same spelling, check the meaning

@@ -71,3 +71,4 @@ verified: "no"
 - locus:: [[Pasig]]
 - person:: [[Rose]], [[Belle]]
 - peace-thread:: [[kapayapaan]]
+- words-inside:: [[mainit]], [[sabi]], [[tanong]] · auto: same spelling, check the meaning

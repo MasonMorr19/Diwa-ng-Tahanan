@@ -48,6 +48,7 @@ Accents in the forms come from the post; a final glottal mark (â î û) may hav
 - tl-word:: [[pampang]]
 - wing:: [[Kapampangan]]
 - tl-note:: [[pampang]] · map [[Cousin words]]
+- tl-uses:: [[B01 Ilog o Dagat]] · where Tagalog uses [[pampang]]
 
 ## My palace
 

@@ -34,3 +34,4 @@ verified: "no"
 - uses:: [[um-pattern]], [[Heriverto Zarcal]]
 - locus:: [[Palawan]]
 - person:: [[Rose]]
+- words-inside:: [[perlas]] · auto: same spelling, check the meaning

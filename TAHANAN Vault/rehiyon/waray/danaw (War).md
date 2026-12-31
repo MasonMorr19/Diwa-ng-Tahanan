@@ -38,6 +38,7 @@ Waray **danaw** = Tagalog [[lawa]]
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[lawa]]
+- tl-uses:: [[Galing sa lawa ang ilog ng Pasig]], [[Lilinis ang ilog kung lilinis ang lawa]], [[Nanghihipon sila sa lawa]] · where Tagalog uses [[lawa]]
 
 ## My palace
 

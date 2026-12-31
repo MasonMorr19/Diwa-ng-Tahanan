@@ -51,3 +51,4 @@ Riddles start with *Bugtong-bugtong!* and the listener answers *Ano ito?* (What 
 - sanga:: [[Sanga 01 - Katawan at kalusugan]] (01.1 Bahagi ng katawan · Body parts)
 - hub:: [[Mga Bugtong]]
 - person:: [[Rose]]
+- words-inside:: [[masarap]], [[mata]] · auto: same spelling, check the meaning

@@ -61,3 +61,4 @@ The debt to parents is the deepest *utang na loob*: a debt of the inner self tha
 - salita:: [[utang]], [[buhay]], [[magulang]]
 - hub:: [[Dakilang Asal]]
 - person:: [[Rose]]
+- words-inside:: [[loob]], [[mahal]], [[malakas]], [[sampu]] · auto: same spelling, check the meaning

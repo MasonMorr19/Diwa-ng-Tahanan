@@ -51,6 +51,7 @@ Accents in the forms come from the post; a final glottal mark (â î û) may hav
 
 - wing:: [[Kapampangan]]
 - tl-note:: [[sigaw]] · map [[Cousin words]]
+- tl-uses:: [[Welga! Ito ang sigaw sa Delano]], [[Words of strength]] · where Tagalog uses [[sigaw]]
 
 ## My palace
 

@@ -81,3 +81,4 @@ Little Manila grew around Lafayette and El Dorado Streets in Stockton, where Fil
 - locus:: [[Stockton]]
 - walk:: [[Amerika]]
 - person:: [[Rose]]
+- words-inside:: [[mainit]], [[maliit]], [[sabi]], [[tanong]] · auto: same spelling, check the meaning

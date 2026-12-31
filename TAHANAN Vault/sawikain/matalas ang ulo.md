@@ -38,3 +38,4 @@ Praise for a quick learner.
 - salita:: [[ulo]], [[isip]]
 - hub:: [[Sawikain]]
 - person:: [[Rose]]
+- words-inside:: [[numero]] · auto: same spelling, check the meaning

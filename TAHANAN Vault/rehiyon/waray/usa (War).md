@@ -45,6 +45,7 @@ Tagalog *isa*, with the old *u* kept.
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[isa]]
+- tl-uses:: [[Magkano po ang isang kilo ng alimango]], [[Numbers 1 to 10]] · where Tagalog uses [[isa]]
 
 ## My palace
 

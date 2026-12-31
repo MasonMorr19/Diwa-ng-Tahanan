@@ -42,6 +42,7 @@ Simply the same.
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[dila]]
+- tl-uses:: [[makati ang dila]], [[matamis ang dila]] · where Tagalog uses [[dila]]
 
 ## My palace
 

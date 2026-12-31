@@ -35,3 +35,4 @@ verified: "no"
 - uses:: [[commands]], [[buko]], [[matamis]], [[demonstratives]]
 - locus:: [[Siargao]]
 - person:: [[Rose]]
+- words-inside:: [[sabaw]] · auto: same spelling, check the meaning

@@ -64,3 +64,4 @@ Sunny the cat roams an apartment complex. Two tenants each claim her and put eve
 - locus:: [[Pinellas Park]]
 - connect:: [[Kapwa - shared self]] (friendship without ownership)
 - person:: [[Rose]]
+- words-inside:: [[pusa]] · auto: same spelling, check the meaning

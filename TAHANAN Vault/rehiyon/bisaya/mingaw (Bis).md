@@ -35,6 +35,7 @@ Bisaya **mingaw** = Tagalog [[miss]]
 - wing:: [[Bisaya]]
 - tl-note:: [[miss]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[M01 Miss na kita]], [[M03 Ngayon]], [[Love in the Visayas]] · where Tagalog uses [[miss]]
 
 ## My palace
 

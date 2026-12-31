@@ -38,6 +38,7 @@ Kapampangan **nung** = Tagalog [[kung]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[kung]]
+- tl-uses:: [[Kung may dikya huwag kang lumangoy]], [[Lilinis ang ilog kung lilinis ang lawa]], [[Hugot lines]] · where Tagalog uses [[kung]]
 
 ## My palace
 

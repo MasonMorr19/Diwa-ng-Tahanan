@@ -41,6 +41,7 @@ Mix-up! In Tagalog *aso* is a dog.
 - wing:: [[Bisaya]]
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
+- same-form:: [[aso]] · Tagalog has the same spelling: false friend, different meaning · map [[Kambal at linlang]]
 
 ## My palace
 

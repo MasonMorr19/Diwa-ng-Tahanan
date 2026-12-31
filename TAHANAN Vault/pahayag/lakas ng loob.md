@@ -37,3 +37,4 @@ A value Enriquez sets beside *utang na loob*: courage in the face of problems an
 - sanga:: [[Sanga 30 - Agham-tao]] (30.3 Mga konseptong Pilipino · Filipino value concepts)
 - salita:: [[loob]], [[tapang]]
 - hub:: [[Pahayag]]
+- words-inside:: [[utang]] · auto: same spelling, check the meaning

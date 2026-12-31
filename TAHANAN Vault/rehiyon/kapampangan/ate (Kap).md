@@ -41,6 +41,7 @@ Mix-up! In Tagalog *ate* is an older sister.
 - wing:: [[Kapampangan]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
+- same-form:: [[ate]] · Tagalog has the same spelling: false friend, different meaning · map [[Kambal at linlang]]
 
 ## My palace
 

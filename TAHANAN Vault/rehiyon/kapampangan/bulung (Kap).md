@@ -38,6 +38,7 @@ Kapampangan **bulung** = Tagalog [[dahon]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[dahon]]
+- tl-uses:: [[Bugtong - Kahoy ko sa Marigundong]], [[Bugtong - Sa araw ay bungbong]], [[Nagsalo ang mga sundalo sa iisang dahon ng saging]] · where Tagalog uses [[dahon]]
 
 ## My palace
 

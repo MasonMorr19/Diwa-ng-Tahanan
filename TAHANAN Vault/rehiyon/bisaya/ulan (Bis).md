@@ -35,6 +35,7 @@ Same as Tagalog.
 - wing:: [[Bisaya]]
 - tl-note:: [[ulan]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[Bugtong - Baston ni Adan]], [[Nagbabasa si Rose habang umuulan]], [[M03 Ngayon]] · where Tagalog uses [[ulan]]
 
 ## My palace
 

@@ -40,7 +40,7 @@ Cebu is where the second walk crosses the sea. Most people here speak Bisaya (Ce
 - culture:: [[Buhay probinsya - province life]] (Bisaya words)
 - wing:: [[Bisaya]] · map [[Bisaya cousins]]
 - grammar:: [[kahit]], [[ability-verbs]], [[question-words]], [[contemplated]]
-- practice:: [[ex-39 Across the sea]]
+- practice:: [[ex-39 Across the sea]], [[ex-51 Linlang]]
 - diplomacy:: [[Moro diplomacy]] · map [[Diplomacy web]]
 - person:: [[Rose]]
 

@@ -1012,10 +1012,31 @@ def build_regional(notes, vault: Path):
         body = re.sub(r"!\[\[[^\]]+\]\]", "", drop_title(n.body))
         e["html"] = md_to_html(body)
         out.append(e)
+    marks = stress_marks(notes)
+    for e in out:
+        e["accented"], e["stress_src"] = marks.get(e["name"], ("", ""))
     return sorted(out, key=lambda w: (w["lang"], w["name"].lower()))
 
 
+def stress_marks(notes, source="Stress marks"):
+    """{note name: (word with stress marks, sources)} from rehiyon/Stress marks.md (cousin words)
+    or grammar/Tagalog stress marks.md, whose rows read | [[note|word]] | dáhon | AW | note |.
+    A row without a mark gives nothing."""
+    n = notes.get(source)
+    out = {}
+    if not n:
+        return out
+    for line in n.body.splitlines():
+        m = re.match(r"^\|\s*\[\[([^\]|\\]+)(?:\\?\|[^\]]*)?\]\]\s*\|\s*([^|]*?)\s*\|\s*([^|]*?)\s*\|\s*([^|]*?)\s*\|", line)
+        if m and m.group(2) not in ("", "—"):
+            out[m.group(1)] = (m.group(2), m.group(3) + (" · " + m.group(4) if m.group(4) else ""))
+    return out
+
+
 POOK_FIELDS = ("room", "stair", "item", "meaning", "sounds", "imago", "statue", "action", "peg", "sentence", "reviewed")
+
+
+COUSIN_VOICE = {"Bisaya": "facebook/mms-tts-ceb", "Waray": "facebook/mms-tts-war", "Kapampangan": "facebook/mms-tts-pam"}
 
 
 def build_pook(notes):
@@ -1053,6 +1074,8 @@ def build_pook(notes):
             "nasa_tl": nm.group(1) if nm else strip_md(nasa), "nasa_en": nm.group(2) if nm else "",
             "geo": {"lat": float(lat) if lat not in (None, "") else None, "lon": float(lon) if lon not in (None, "") else None},
             "facts_html": md_to_html(facts), "rooms": rooms, "html": md_to_html(drop_title(n.body)),
+            # a language pook (rehiyon): its room words are read by that language's own recorded voice
+            "lang": str(m.get("lang", "") or ""), "voice": COUSIN_VOICE.get(str(m.get("lang", "") or ""), ""),
         })
     return sorted(out, key=lambda p: (p["parent_station"], p["name"]))
 
@@ -1276,6 +1299,9 @@ def build(vault: Path):
     exercises = build_exercises(notes)
     grammar = build_grammar(notes)
     words = build_words(notes)
+    tl_marks = stress_marks(notes, "Tagalog stress marks")
+    for w in words:
+        w["accented"], w["stress_src"] = tl_marks.get(w["name"], ("", ""))
     auto_tag_sentences(sentences, loci, words)
     people = build_people(notes)
     chains = build_simple(notes, "chain", ["from", "to", "resonance", "kind", "rose"])
@@ -1299,6 +1325,27 @@ def build(vault: Path):
     # The memory wheel (written into the vault by tools/gulong/make_gulong.py); missing file = no Gulong data.
     gp = vault / "_data" / "gulong" / "gulong.json"
     gulong = json.loads(gp.read_text(encoding="utf-8")) if gp.exists() else None
+    # Butas, the gap drill (written into the vault by tools/butas/make_butas.py); missing file = no Butas room data.
+    bp = vault / "_data" / "butas" / "butas.json"
+    butas = json.loads(bp.read_text(encoding="utf-8")) if bp.exists() else None
+    # Tatlong Saksi, the crowd witness's word lists (tools/saksi/make_corpus.py); missing file = no crowd witness.
+    sp = vault / "_data" / "saksi" / "corpus.json"
+    saksi = json.loads(sp.read_text(encoding="utf-8")) if sp.exists() else None
+    # The Peace Gate (rasad/Pintuan ng Kapayapaan.md, type gate): its table of four peace words is the master.
+    pintuan = None
+    for n in notes.values():
+        if n.type == "gate":
+            for _, text in sections(drop_title(n.body)):
+                for table in md_tables(text):
+                    hdr = [strip_md(c).lower() for c in table[0]]
+                    if "salita" in hdr:
+                        keys = ["lang", "w", "root", "affix", "rootmean", "ex", "en", "src"]
+                        pintuan = {"name": n.name, "summary": first_callout(n.body), "html": md_to_html(drop_title(n.body)),
+                                   "doors": [dict(zip(keys, [strip_md(c) for c in row])) for row in table[1:]]}
+    assert pintuan is None or len(pintuan["doors"]) == 4, "the Peace Gate has four doors"
+    # Tingin ng Dayuhan, old outsider sentences (tools/tingin/make_tingin.py); PRIVATE copy only, missing file = empty room.
+    tg = vault / "_data" / "tingin" / "tingin.json"
+    tingin = json.loads(tg.read_text(encoding="utf-8")) if tg.exists() else None
     index = {name: {"type": n.type, "path": n.rel} for name, n in notes.items()}
 
     data = {
@@ -1318,7 +1365,7 @@ def build(vault: Path):
         "loci": loci, "sentences": sentences, "exercises": exercises, "grammar": grammar,
         "words": words, "people": people, "chains": chains, "bridges": bridges,
         "guides": guides, "rose_check": check, "index": index,
-        "collections": collections, "regional": regional, "pook": pook, "learn": learn, "phrases": phrases, "study": study, "audio": audio, "major": major, "verbs": [w["name"] for w in verbs], "tree": tree, "gulong": gulong, "larawan": larawan,
+        "collections": collections, "regional": regional, "pook": pook, "learn": learn, "phrases": phrases, "study": study, "audio": audio, "major": major, "verbs": [w["name"] for w in verbs], "tree": tree, "gulong": gulong, "butas": butas, "saksi": saksi, "tingin": tingin, "pintuan": pintuan, "larawan": larawan,
         # Drop-in replacements for the hard-coded lists in tahanan-app.html
         "app": {
             "LOCI": [{"name": L["name"], "theme": L["theme"], "seeds": ", ".join(L["seeds"])} for L in loci],

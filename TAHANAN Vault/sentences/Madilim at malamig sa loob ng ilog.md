@@ -34,3 +34,4 @@ verified: "no"
 - uses:: [[dilim]], [[lamig]], [[at]], [[position-words]], [[ilog]]
 - locus:: [[Palawan]]
 - person:: [[Rose]]
+- words-inside:: [[loob]], [[malamig]] · auto: same spelling, check the meaning

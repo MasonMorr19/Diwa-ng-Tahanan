@@ -42,6 +42,7 @@ Simply the same.
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[ulo]]
+- tl-uses:: [[mainit ang ulo]], [[matalas ang ulo]], [[matigas ang ulo]] · where Tagalog uses [[ulo]]
 
 ## My palace
 

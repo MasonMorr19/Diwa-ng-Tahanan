@@ -77,3 +77,4 @@ The synthesis is not reform in disguise. It keeps the revolutionary's demand tha
 - history:: [[Kasunduan ng 1974]], [[Usapang pangkapayapaan]]
 - lesson:: [[Basahin - Dilim at Kaliwanagan]]
 - peace-thread:: [[kapayapaan]]
+- words-inside:: [[buhay]], [[dahon]], [[malalim]], [[maliit]], [[sagot]] · auto: same spelling, check the meaning

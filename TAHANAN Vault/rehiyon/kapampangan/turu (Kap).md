@@ -54,6 +54,7 @@ Accents in the forms come from the post; a final glottal mark (â î û) may hav
 
 - wing:: [[Kapampangan]]
 - tl-note:: [[turo]] · map [[Cousin words]]
+- tl-uses:: [[Dakilang Asal - Bahay na maayos]], [[Dakilang Asal - Katapusan]] · where Tagalog uses [[turo]]
 
 ## My palace
 

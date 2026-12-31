@@ -51,6 +51,7 @@ Accents in the forms come from the post; a final glottal mark (â î û) may hav
 - tl-word:: [[bili]]
 - wing:: [[Kapampangan]]
 - tl-note:: [[bili]] · map [[Cousin words]]
+- tl-uses:: [[Bibilhin ko ang pulang rosas]], [[Bigas ang binibili kanin ang kinakain]], [[Binili nila ang tinapay]] · where Tagalog uses [[bili]]
 
 ## My palace
 

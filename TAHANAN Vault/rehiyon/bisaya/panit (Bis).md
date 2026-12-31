@@ -38,6 +38,7 @@ Bisaya **panit** = Tagalog [[balat]]
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[balat]]
+- tl-uses:: [[buto't balat]] · where Tagalog uses [[balat]]
 
 ## My palace
 

@@ -38,6 +38,8 @@ Kapampangan **tau** = Tagalog [[tao]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[tao]]
+- tulay:: [[tao po]] · at the gate, Kapampangan asks *Tau pu?* and Tagalog asks *Tao po?* (Wiktionary example, see [[Kapampangan sentences]])
+- tl-uses:: [[Akala ko walang tao rito]], [[Kahit malamig, nagkapit-bisig ang libu-libong tao]], [[Kapag dumating ang ibong kiling magtatanim na ang mga tao]] · where Tagalog uses [[tao]]
 
 ## My palace
 

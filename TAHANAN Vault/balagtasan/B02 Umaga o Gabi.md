@@ -72,3 +72,4 @@ Here *araw* does double work: it means both sun and day. The synthesis word alre
 - grammar:: [[time-markers]], [[ma-pattern]]
 - opposite:: [[umaga]] ↔ [[gabi]] · map [[Opposites]]
 - peace-thread:: [[kapayapaan]]
+- words-inside:: [[bata]], [[bayan]], [[bituin]], [[ikot]], [[maganda]], [[magulang]], [[mainit]], [[malamig]], [[pahinga]], [[payapa]], [[simula]], [[tahimik]] · auto: same spelling, check the meaning

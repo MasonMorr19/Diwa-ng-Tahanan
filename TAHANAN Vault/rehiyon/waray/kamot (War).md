@@ -42,6 +42,7 @@ Bisaya *kamot* too.
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[kamay]]
+- tl-uses:: [[mabigat ang kamay]], [[Dakilang Asal - Pagbangon mo]], [[Dakilang Asal - Pagkagising mo]] · where Tagalog uses [[kamay]]
 
 ## My palace
 

@@ -81,3 +81,4 @@ The first fifteen sakadas came from Candon, Ilocos Sur, in December 1906; most o
 - locus:: [[Hawaii]]
 - walk:: [[Amerika]]
 - person:: [[Rose]]
+- words-inside:: [[anak]], [[mabigat]], [[mainit]], [[matamis]], [[pera]], [[sakada]], [[sulat]] · auto: same spelling, check the meaning

@@ -35,3 +35,4 @@ verified: "no"
 - uses:: [[maliit]], [[comparison]], [[plural-adjectives]], [[demonstratives]], [[pero]]
 - locus:: [[Bohol]]
 - person:: [[Rose]]
+- words-inside:: [[mata]] · auto: same spelling, check the meaning

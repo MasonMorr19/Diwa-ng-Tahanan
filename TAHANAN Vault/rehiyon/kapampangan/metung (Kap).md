@@ -38,6 +38,7 @@ Kapampangan **metung** = Tagalog [[isa]]
 - map:: [[More Kapampangan words]]
 - locus:: [[Pampanga]]
 - tl-word:: [[isa]]
+- tl-uses:: [[Magkano po ang isang kilo ng alimango]], [[Numbers 1 to 10]] · where Tagalog uses [[isa]]
 
 ## My palace
 

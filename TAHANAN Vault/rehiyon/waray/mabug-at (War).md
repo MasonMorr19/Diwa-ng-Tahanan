@@ -38,6 +38,7 @@ Waray **mabug-at** = Tagalog [[mabigat]]
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[mabigat]]
+- tl-uses:: [[mabigat ang kamay]], [[Ang mabigat ay gumagaan kung pinagtutulungan]], [[M10 Ang sulat ng sakada]] · where Tagalog uses [[mabigat]]
 
 ## My palace
 

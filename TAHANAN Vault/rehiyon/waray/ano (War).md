@@ -43,6 +43,7 @@ Simply the same.
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[ano]]
+- tl-uses:: [[Ano ang gusto mo Rose]], [[Ano ang ibig sabihin ng pamana]], [[Ano ang niluto ni Rose]] · where Tagalog uses [[ano]]
 
 ## My palace
 

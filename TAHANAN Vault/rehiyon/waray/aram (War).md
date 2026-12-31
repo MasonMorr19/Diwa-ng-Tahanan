@@ -42,6 +42,7 @@ Waray **aram** = Tagalog [[alam]]
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[alam]]
+- tl-uses:: [[Alam ni Rose ang daan pauwi]], [[Hindi alam ng marami ang kuwentong ito]], [[B01 Ilog o Dagat]] · where Tagalog uses [[alam]]
 
 ## My palace
 

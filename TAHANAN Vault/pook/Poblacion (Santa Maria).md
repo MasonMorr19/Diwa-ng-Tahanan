@@ -28,6 +28,10 @@ kind:: barangay (an official unit, with its PSGC code)
 
 - The town centre (*poblacion*) of Santa Maria, Bulacan.
 - The poet José Corazón de Jesús, who wrote the words of [[Bayan Ko]] (1929), is linked to Santa Maria ⚠️.
+- **The Minor Basilica of La Purísima Concepción** (Immaculate Conception) stands in the town centre: GCatholic's map point is about 350 m from this barangay's centre, so we place it here ⚠️.
+- Founded by the **Franciscans**; the parish dates to **1792** (GCatholic; LiCAS News). Wikipedia's infobox says 1793, so both are given.
+- Raised to **minor basilica** by Pope Francis and formally declared on **27 November 2021**, the feast of Our Lady of the Miraculous Medal (LiCAS News; the Diocese of Malolos page title). The decree date differs: 19 February 2021 (GCatholic) or 21 March 2021 (Wikipedia; LiCAS says the bishop announced it on 21 March).
+- The Diocese of Malolos's second minor basilica, after Malolos Cathedral (1999) (LiCAS News, one source ⚠️).
 - PSGC code **0301423016** (Philippine Statistics Authority place code).
 
 ## Rooms

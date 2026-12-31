@@ -72,3 +72,4 @@ Anger names the wrong; forgiveness lets life go on; justice repairs the wrong so
 - grammar:: [[if-sentences]], [[linker]], [[negation]]
 - opposite:: [[galit]] ↔ [[patawad]] · map [[Opposites]]
 - peace-thread:: [[kapayapaan]]
+- words-inside:: [[mabigat]], [[pinto]], [[tahimik]], [[tunay]] · auto: same spelling, check the meaning

@@ -43,6 +43,7 @@ Bisaya says *napulo* too.
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[sampu]]
+- tl-uses:: [[Dakilang Asal - Ang iyong hininga]], [[Numbers 1 to 10]] · where Tagalog uses [[sampu]]
 
 ## My palace
 

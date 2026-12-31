@@ -35,6 +35,7 @@ Bisaya **napulo** = Tagalog [[sampu]]
 - wing:: [[Bisaya]]
 - tl-note:: [[sampu]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[Dakilang Asal - Ang iyong hininga]], [[Numbers 1 to 10]] · where Tagalog uses [[sampu]]
 
 ## My palace
 

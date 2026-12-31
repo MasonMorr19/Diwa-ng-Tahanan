@@ -42,6 +42,7 @@ Accents in the forms come from the post; a final glottal mark (â î û) may hav
 
 - wing:: [[Kapampangan]]
 - tl-note:: [[kalabasa]] · map [[Cousin words]]
+- tl-uses:: [[Bugtong - Ang anak ay nakaupo na]], [[Nagtanim si Lola ng kalabasa]] · where Tagalog uses [[kalabasa]]
 
 ## My palace
 

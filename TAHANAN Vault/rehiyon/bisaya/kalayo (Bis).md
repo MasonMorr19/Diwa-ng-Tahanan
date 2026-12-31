@@ -38,6 +38,7 @@ Bisaya **kalayo** = Tagalog [[apoy]]
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[apoy]]
+- tl-uses:: [[ningas-kugon]], [[B06 Galit o Patawad]] · where Tagalog uses [[apoy]]
 
 ## My palace
 

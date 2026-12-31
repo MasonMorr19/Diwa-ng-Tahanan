@@ -27,6 +27,7 @@ route::
 
 - salawikain:: [[Ang sakit ng kalingkingan, damdam ng buong katawan]]
 - part-of:: [[Bulacan]]
+- pook:: [[Poblacion I (Marilao)]] · [[Tabing Ilog]] · [[Santa Rosa I (Marilao)]] (National Shrine of the Divine Mercy)
 - value:: MALASAKIT (Physician’s House, Seal 23)
 - culture:: [[Loob - the inner self]] · map [[Diplomacy web]]
 - person:: [[Rose]]

@@ -42,6 +42,7 @@ Simply the same. Think of the San Juanico Bridge between Samar and Leyte.
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[tulay]]
+- tl-uses:: [[B09 Lupa o Puhunan]] · where Tagalog uses [[tulay]]
 
 ## My palace
 

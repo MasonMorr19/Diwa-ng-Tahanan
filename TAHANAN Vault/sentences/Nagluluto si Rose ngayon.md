@@ -33,3 +33,4 @@ verified: "no"
 - person:: [[Rose]]
 - locus:: [[Bulacan]]
 - source:: [[Rose Practice Sentences]]
+- words-inside:: [[ngayon]] · auto: same spelling, check the meaning

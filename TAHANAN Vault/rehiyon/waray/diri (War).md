@@ -38,6 +38,7 @@ Waray **diri** = Tagalog [[hindi]]
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[hindi]]
+- tl-uses:: [[Usapan - Short spoken forms]] · where Tagalog uses [[hindi]]
 
 ## My palace
 

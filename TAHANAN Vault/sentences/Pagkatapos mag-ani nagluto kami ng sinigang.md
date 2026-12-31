@@ -33,3 +33,4 @@ verified: "no"
 - uses:: [[sequence-words]], [[ani]], [[luto]]
 - locus:: [[Cabagan]]
 - person:: [[Rose]]
+- words-inside:: [[sinigang]] · auto: same spelling, check the meaning

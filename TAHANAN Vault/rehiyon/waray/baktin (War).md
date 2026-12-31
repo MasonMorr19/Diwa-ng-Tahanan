@@ -38,6 +38,7 @@ Waray **baktin** = Tagalog [[baboy]]
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[baboy]]
+- tl-uses:: [[Bugtong - Baboy ko sa pulo]] · where Tagalog uses [[baboy]]
 
 ## My palace
 

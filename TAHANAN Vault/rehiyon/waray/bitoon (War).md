@@ -42,6 +42,7 @@ The Samar-Leyte list spells it *bitu-on*.
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[bituin]]
+- tl-uses:: [[Bugtong - Nagsabog ako]], [[B02 Umaga o Gabi]], [[B11 Isip o Puso]] · where Tagalog uses [[bituin]]
 
 ## My palace
 

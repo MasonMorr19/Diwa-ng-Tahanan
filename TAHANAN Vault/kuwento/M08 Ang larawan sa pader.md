@@ -81,3 +81,4 @@ The mural *Gintong Kasaysayan, Gintong Pamana* (Golden History, Golden Heritage)
 - locus:: [[Los Angeles]]
 - walk:: [[Amerika]]
 - person:: [[Rose]]
+- words-inside:: [[asul]], [[bata]], [[kasaysayan]], [[manong]], [[pula]], [[sabi]], [[tanong]] · auto: same spelling, check the meaning

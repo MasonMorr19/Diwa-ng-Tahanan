@@ -35,6 +35,7 @@ Same root as Tagalog.
 - wing:: [[Bisaya]]
 - tl-note:: [[inom]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[Iinumin mo ang tubig]], [[Ininom ni Rose ang tsaa]], [[Umiinom ka ng tubig]] · where Tagalog uses [[inom]]
 
 ## My palace
 

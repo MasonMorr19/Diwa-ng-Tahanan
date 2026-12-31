@@ -37,3 +37,4 @@ A warning about someone who will spread what you tell them. Mildly critical.
 - sanga:: [[Sanga 27 - Isip at pananalita]] (27.2 Pananalita · Saying and asking)
 - salita:: [[salita]]
 - hub:: [[Sawikain]]
+- words-inside:: [[dila]] · auto: same spelling, check the meaning

@@ -35,6 +35,7 @@ Tagalog *kapitbahay* is *next house*; Bisaya *silingan* is the one beside you.
 - wing:: [[Bisaya]]
 - tl-note:: [[kapitbahay]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[Tumulong si Rose sa kapitbahay]] · where Tagalog uses [[kapitbahay]]
 
 ## My palace
 

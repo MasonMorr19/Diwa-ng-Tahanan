@@ -35,6 +35,7 @@ Same as Tagalog.
 - wing:: [[Bisaya]]
 - tl-note:: [[busog]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[Busog na ako salamat]], [[B05 Tinapay o Rosas]], [[At the table]] · where Tagalog uses [[busog]]
 
 ## My palace
 

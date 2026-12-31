@@ -35,6 +35,7 @@ Bisaya **duha** = Tagalog [[dalawa]]
 - wing:: [[Bisaya]]
 - tl-note:: [[dalawa]] · map [[Bisaya cousins]]
 - locus:: [[Cebu]]
+- tl-uses:: [[Bugtong - Dalawa kong kahon]], [[M11 Ang bulwagan]], [[B09 Lupa o Puhunan]] · where Tagalog uses [[dalawa]]
 
 ## My palace
 

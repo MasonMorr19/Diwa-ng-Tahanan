@@ -44,6 +44,7 @@ Simply the same.
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[siyam]]
+- tl-uses:: [[Numbers 1 to 10]] · where Tagalog uses [[siyam]]
 
 ## My palace
 

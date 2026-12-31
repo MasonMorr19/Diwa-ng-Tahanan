@@ -33,3 +33,4 @@ verified: "no"
 - uses:: [[saan]], [[simula]], [[ilog]]
 - locus:: [[Laguna]]
 - person:: [[Rose]]
+- words-inside:: [[lawa]] · auto: same spelling, check the meaning

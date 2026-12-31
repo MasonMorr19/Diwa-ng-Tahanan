@@ -44,6 +44,7 @@ Simply the same.
 - map:: [[Waray cousins]]
 - locus:: [[Tacloban]]
 - tl-word:: [[mata]]
+- tl-uses:: [[Bugtong - Dalawa kong kahon]], [[Bugtong - Dalawang balahibuhin]], [[Bugtong - Dalawang batong itim]] · where Tagalog uses [[mata]]
 
 ## My palace
 

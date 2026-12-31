@@ -180,6 +180,16 @@ class VaultBuild(unittest.TestCase):
         for bad in ("Araw natin", "monthsary", "Agosto 1"):
             self.assertNotIn(bad, out)
 
+    def test_public_phone_copy_drops_roses_home_church(self):
+        sys.path.insert(0, str(APP.parent / "tools"))
+        import build_phone
+        shrine = next(p for p in self.data["pook"] if p["name"] == "Santa Rosa I (Marilao)")
+        self.assertEqual(shrine["parent_station"], 21)
+        self.assertIn("home church", shrine["html"])  # the private copy keeps it
+        out = build_phone.scrub_private(shrine["html"])
+        self.assertNotIn("home church", out)
+        self.assertIn("Divine Mercy", out)  # the public facts stay
+
     def test_pook_have_three_rooms_inside_a_locus(self):
         d = self.data
         names = {L["name"] for L in d["loci"]}

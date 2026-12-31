@@ -38,6 +38,7 @@ Bisaya **bug-at** = Tagalog [[mabigat]]
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[mabigat]]
+- tl-uses:: [[mabigat ang kamay]], [[Ang mabigat ay gumagaan kung pinagtutulungan]], [[M10 Ang sulat ng sakada]] · where Tagalog uses [[mabigat]]
 
 ## My palace
 

@@ -42,6 +42,7 @@ Simply the same.
 - map:: [[More Bisaya words]]
 - locus:: [[Cebu]]
 - tl-word:: [[dugo]]
+- tl-uses:: [[kumukulo ang dugo]], [[Uminom sina Sikatuna at Legazpi ng alak na may halong dugo nila]], [[K23 Ang Katangian ng Puno ng Niyog]] · where Tagalog uses [[dugo]]
 
 ## My palace
 
