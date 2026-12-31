@@ -44,6 +44,18 @@ The schedules are cron times: every day at 8:00, and Sundays at 18:00. Leave out
 
 Only `TAHANAN Vault/_drafts/hermes/`. The study app ignores folders starting with `_`, and nothing in the real folders changes until a draft is merged. Ask Claude in the project to "merge the Hermes drafts", or move them yourself.
 
+## Knowledge from Claude and ChatGPT
+
+**(Claude + ChatGPT) → you check it → Hermes**
+
+The three do not share a memory, and nothing moves between them by itself.
+
+1. Ask Claude or ChatGPT for a short note: what was decided, where each fact comes from, and what is still unsure.
+2. Read it. Take out private names, tokens and anything you don't trust.
+3. Give the note to Hermes, in its window or its own Telegram bot, and ask it to save a draft. It lands in `_drafts/hermes/` like everything else.
+
+The Telegram bot for Claude and the one for Hermes are two different programs. Give each its own bot and token. If two programs use one token, messages get lost.
+
 ## Privacy
 
 Whatever Hermes reads goes to the model you chose in `hermes setup`. Rose, Belle, `people/`, `rehiyon/` and `_media/` are private: don't point Hermes at a public channel, and keep its memory on your own machine.

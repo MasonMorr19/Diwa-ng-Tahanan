@@ -642,6 +642,8 @@ For people who want to use Obsidian and Hermes themselves, with no private notes
 
 Hermes writes **only** to `TAHANAN Vault/_drafts/hermes/`; drafts are merged by hand or on request. Setup steps are in `hermes/README.md`.
 
+**(Claude + ChatGPT) → you check it → Hermes.** What Claude and ChatGPT work out reaches Hermes as a short note that you have read first. The three do not share a memory. How to do it: "Knowledge from Claude and ChatGPT" in `hermes/README.md`.
+
 ---
 
 ## Health checks, tests and CI

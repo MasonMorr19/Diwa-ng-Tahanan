@@ -43,6 +43,14 @@ Features and commands change. Check Hermes's own docs before you rely on a comma
 4. Build small: one outline or prototype, then check it against your sources.
 5. Record: what you chose and why, in a decision note.
 
+## Bringing in what other assistants know
+
+**(Claude + ChatGPT) -> you check it -> Hermes**
+
+Hermes does not see your chats with Claude or ChatGPT. To pass something on, ask that assistant for a short note with its sources, read it, remove private details, then give it to Hermes to save as a draft. Treat the note as a claim to check, not as a fact.
+
+If you also run a Claude bot in Telegram, give each program its own bot and token.
+
 ## Set up (once)
 
 1. Install Hermes from its website and run `hermes setup`.
