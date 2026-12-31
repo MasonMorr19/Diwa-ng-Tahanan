@@ -13,6 +13,7 @@ Diplomacy makes the most connections, but Rose binds everything.
 
 ## Contents
 
+- [BLUE ATLAS: evolution of the agent workshop](#blue-atlas-evolution-of-the-agent-workshop)
 1. [At a glance](#at-a-glance)
 2. [The idea](#the-idea)
 3. [Repository layout](#repository-layout)
@@ -684,6 +685,54 @@ For people who want to use Obsidian and Hermes themselves, with no private notes
 | `tahanan-inbox` | screenshots or links → draft notes |
 
 Hermes writes **only** to `TAHANAN Vault/_drafts/hermes/`; drafts are merged by hand or on request. Setup steps are in `hermes/README.md`.
+
+---
+
+## BLUE ATLAS: evolution of the agent workshop
+
+BLUE ATLAS is the shared development and review workflow connecting the language palaces. It is **inspired by GitHub's pull-request process**, but does not replace Git, the vaults or the offline applications. Each task has an owner, a portable handoff, a reviewed draft, an explicit approval and a record of what changed. Research approval is not permission to record audio or release an application.
+
+### From containers to one shared workbench
+
+```text
+Debian Container Pilot (also verified on Fedora)
+    -> Palace Audio Library
+    -> BLUE ATLAS Agent Workshop
+    -> Agent Workbench V1 and V2
+    -> Unified Agent Workbench
+```
+
+| Stage | What it established |
+|---|---|
+| Debian Container Pilot | Isolated, rootless Podman workers on Debian and Fedora; the same task packet passed nine deterministic container checks on each. Windows uses Docker for the existing isolated Hermes companion. |
+| Palace Audio Library | A local catalog for comparing recordings, exact script IDs, languages, source and rights metadata, pronunciation flags and missing lines before spending recording credits. |
+| Agent Workshop | A shared task list and portable Markdown/JSON handoffs between research, language review, audio planning, engineering and cultural review. |
+| Workbench V1 and V2 | Manual prompts, local browser review, saved drafts and reusable task packets. |
+| Unified Agent Workbench | A single authoritative local board, SQLite-backed revisions and approvals, downstream invalidation when upstream material changes, and a shared authenticated link between Debian and Fedora. |
+
+### The agent team
+
+```text
+Research & language       Dialogue & audio       World engineering        Cultural review
+      Qwen              ->     Claude         ->   ChatGPT / Codex       -> Peace Bot (Barış)
+         ^                       ^
+         +-- Sauna / Kimi -------+   optional independent research and review
+
+              BLUE ATLAS task packets / Hermes Agent container workflow
+```
+
+- **Qwen** compares multilingual expressions, sources and uncertainties. **Claude** prepares scripts, pronunciation review flags, audio reuse and credit estimates. **ChatGPT/Codex** builds and tests isolated staging previews and proposes world integration.
+- **Peace Bot (Barış)** is the independent cultural and sourcing review lane. **Sauna** is an optional WhatsApp/web research companion and **Kimi** an optional research/agent lane. Their reports are reviewed before entering the shared handoff; they are not required for the main path.
+- **Hermes Agent** is the intended coordinator and container-based execution layer. The Windows Hermes container and rootless Linux worker pilots are established; cross-provider calls, automatic Telegram/WhatsApp routing and unattended multi-agent execution are **not yet live**. Current handoffs are manual, portable JSON/Markdown packets and local command previews.
+- The Workbench runs independently of the offline Palace runtime. A task moves through draft, review and approval; the next lane receives approved material. The human reviewer can reject or revise a draft. A GitHub pull request and normal project tests are still required for release.
+
+### First end-to-end pilot: BA-PILOT-001
+
+The first shared pilot is a fictional Tagalog jeepney learning journey (boarding, fare and alighting). Qwen researched wording; Claude prepared a 19-line bilingual script; Codex built a separate silent caption preview using those exact lines. The local draft has 18 unique potential speech recordings; the preview passed 18 browser interaction checks on each Linux laptop. It is **not a released Palace scene**, not a claim about a real transit route, and not fluent-speaker-approved. The Peace review and human pronunciation/wording signoff are separate steps. Audio generation, private voice use, spending, publication and map changes require separate approval.
+
+The approach is portable to Windows, Debian and Fedora, and keeps the private task state, credentials, personal recordings and unlicensed drafts outside Git. Only reviewed, redistributable project material belongs in the public repositories.
+
+See [Hermes agent skills](hermes/README.md), the shared [BashTat Palace project](https://github.com/MasonMorr19/BashTat-Palace) and its [Hermes Peace Bot setup](https://github.com/MasonMorr19/BashTat-Palace/blob/main/docs/hermes-peace-bot.md). Preserve the vault as the source of truth; the Workbench does not write directly into it.
 
 ---
 
