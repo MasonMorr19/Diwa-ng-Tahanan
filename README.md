@@ -692,6 +692,8 @@ Hermes writes **only** to `TAHANAN Vault/_drafts/hermes/`; drafts are merged by 
 
 BLUE ATLAS is the shared development and review workflow connecting the language palaces. It is **inspired by GitHub's pull-request process**, but does not replace Git, the vaults or the offline applications. Each task has an owner, a portable handoff, a reviewed draft, an explicit approval and a record of what changed. Research approval is not permission to record audio or release an application.
 
+**Three optional paths for an idea:** explore a standalone legacy prototype, ask one specialist for a focused manual draft, or deliberately queue a coordinated Workbench review. The v3.3 Experiment Desk keeps an editable local backlog, mode choice, priority, review-candidate queue and revision history without reusing prior task approvals. BA-PILOT-001's H1 standalone heritage journey (five illustrated scenes, twelve knowledge markers and the original nineteen pending captions) is an example of free exploration. No private evidence or provider calls travel automatically. v3.3 is now the authoritative live staging board after owner acceptance; fluent-speaker, recording and release approvals remain separate. See the [Workbench's own README and portable source](https://github.com/MasonMorr19/BashTat-Palace/tree/main/tools/blue-atlas-workbench).
+
 ### From containers to one shared workbench
 
 ```text
