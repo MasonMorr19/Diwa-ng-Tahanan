@@ -2,8 +2,8 @@
 
 The shared engineering workshop is being documented in the sister project [BashTat Palace, draft PR #200](https://github.com/MasonMorr19/BashTat-Palace/pull/200). It is not part of the released Diwa app, and no TAHANAN vault, generated data, phone build or learning content is changed here.
 
-**Claude handoff:** [Read the exact proposed handoff at the review commit](https://github.com/MasonMorr19/BashTat-Palace/blob/a984782a4e547e73a6552bbeb4dfbc1165699643/docs/blue-atlas-workshops/CLAUDE-HANDOFF.md).
-**Workshop index:** [Mind Mesh, direct Ethernet, R research, three standalone synthetic labs, and changelog](https://github.com/MasonMorr19/BashTat-Palace/tree/a984782a4e547e73a6552bbeb4dfbc1165699643/docs/blue-atlas-workshops).
+**Claude handoff:** [Read the exact proposed handoff at the review commit](https://github.com/MasonMorr19/BashTat-Palace/blob/b57a5717c8ad405111803b4d615753b690ae974d/docs/blue-atlas-workshops/CLAUDE-HANDOFF.md).
+**Workshop index:** [Mind Mesh, direct Ethernet, R research, three standalone synthetic labs, and changelog](https://github.com/MasonMorr19/BashTat-Palace/tree/b57a5717c8ad405111803b4d615753b690ae974d/docs/blue-atlas-workshops).
 
 ## Diwa's contribution
 - TAHANAN Vault remains the human-readable master; `tools/vault_health.py` and `app/build_data.py` are existing checks/builders. Export only curated, rights-reviewed source rows for R; do not edit generated files.
@@ -16,3 +16,5 @@ The shared engineering workshop is being documented in the sister project [BashT
 Window-to-Windows dedicated Ethernet proof passed four replies each direction at 1–3 ms, zero loss; the negotiated physical link was 1 Gbps. A cross-OS test, measured throughput, R execution, actual headset integration and publication of additional content are still pending. No private addresses, recordings, device IDs, credentials, personal notes or database contents belong in GitHub.
 
 For future edits, use the central workshop index rather than duplicating the synthetic labs. Preserve this repository's existing [AGENTS.md](../AGENTS.md) guidance and normal tests.
+
+The first transfer principle is package by project, hash, transfer, verify and unpack; judge compression and measured throughput separately.
