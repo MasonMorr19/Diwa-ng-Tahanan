@@ -2,8 +2,8 @@
 
 The shared engineering workshop is being documented in the sister project [BashTat Palace, draft PR #200](https://github.com/MasonMorr19/BashTat-Palace/pull/200). It is not part of the released Diwa app, and no TAHANAN vault, generated data, phone build or learning content is changed here.
 
-**Claude handoff:** [Read the exact proposed handoff at the review commit](https://github.com/MasonMorr19/BashTat-Palace/blob/b57a5717c8ad405111803b4d615753b690ae974d/docs/blue-atlas-workshops/CLAUDE-HANDOFF.md).
-**Workshop index:** [Mind Mesh, direct Ethernet, R research, three standalone synthetic labs, and changelog](https://github.com/MasonMorr19/BashTat-Palace/tree/b57a5717c8ad405111803b4d615753b690ae974d/docs/blue-atlas-workshops).
+**Claude handoff:** [Read the exact proposed handoff at the review commit](https://github.com/MasonMorr19/BashTat-Palace/blob/76be84dcc346e11da3ea2dc6edc2c82cd019f777/docs/blue-atlas-workshops/CLAUDE-HANDOFF.md).
+**Workshop index:** [Mind Mesh, direct Ethernet, R research, three standalone synthetic labs, and changelog](https://github.com/MasonMorr19/BashTat-Palace/tree/76be84dcc346e11da3ea2dc6edc2c82cd019f777/docs/blue-atlas-workshops).
 
 ## Diwa's contribution
 - TAHANAN Vault remains the human-readable master; `tools/vault_health.py` and `app/build_data.py` are existing checks/builders. Export only curated, rights-reviewed source rows for R; do not edit generated files.
@@ -18,3 +18,6 @@ Window-to-Windows dedicated Ethernet proof passed four replies each direction at
 For future edits, use the central workshop index rather than duplicating the synthetic labs. Preserve this repository's existing [AGENTS.md](../AGENTS.md) guidance and normal tests.
 
 The first transfer principle is package by project, hash, transfer, verify and unpack; judge compression and measured throughput separately.
+
+## Consolidated two-day guide
+[Mind Mesh Principles and fourteen use cases](https://github.com/MasonMorr19/BashTat-Palace/blob/76be84dcc346e11da3ea2dc6edc2c82cd019f777/docs/blue-atlas-workshops/MIND-MESH-PRINCIPLES.md) · [Claude 104-item checklist](https://github.com/MasonMorr19/BashTat-Palace/blob/76be84dcc346e11da3ea2dc6edc2c82cd019f777/docs/blue-atlas-workshops/CLAUDE-48H-CHECKLIST.md). These documents distinguish reported local milestones from checked implementation, public drafts and pending human review; do not execute the entire checklist at once.
