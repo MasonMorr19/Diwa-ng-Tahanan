@@ -13,7 +13,7 @@ The shared engineering workshop is being documented in the sister project [BashT
 - The separate fictional terminus variant is a designed game rule rather than a real transit law. The player's independent leave-simulation control is always available.
 - R checks evidence and behavioral states; Python prepares existing data; a future Java/OOP learning experiment remains optional and standalone; the browser/Godot worlds execute approved behavior. This is not a new runtime dependency.
 
-Window-to-Windows dedicated Ethernet proof passed four replies each direction at 1–3 ms, zero loss; the negotiated physical link was 1 Gbps. A cross-OS test, measured throughput, R execution, actual headset integration and publication of additional content are still pending. No private addresses, recordings, device IDs, credentials, personal notes or database contents belong in GitHub.
+Window-to-Windows dedicated Ethernet proof passed four replies each direction at 1–3 ms, zero loss; the negotiated physical link was 1 Gbps. The three synthetic labs agree in JavaScript and R 4.5.2 (Windows). A cross-OS test, measured throughput, actual headset integration and publication of additional content are still pending. No private addresses, recordings, device IDs, credentials, personal notes or database contents belong in GitHub.
 
 For future edits, use the central workshop index rather than duplicating the synthetic labs. Preserve this repository's existing [AGENTS.md](../AGENTS.md) guidance and normal tests.
 
